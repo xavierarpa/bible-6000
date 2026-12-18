@@ -1,0 +1,750 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="busca.title">Biblia · Busca palabras</title>
+  <script src="i18n.js"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #0d1117; color: #e6edf3; }
+    header { padding: 1rem 2rem; background: #161b22; border-bottom: 1px solid #30363d; }
+    header h1 { margin: 0 0 .3rem; font-size: 1.4rem; }
+    header a { color: #58a6ff; font-size: .9rem; }
+    select, input, button { font-size: .95rem; padding: .3rem .5rem; background: #161b22; color: #e6edf3; border: 1px solid #30363d; border-radius: 6px; }
+    .controls { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; padding: 1rem 2rem; border-bottom: 1px solid #30363d; }
+    .controls label { display: flex; gap: .4rem; align-items: center; }
+    .summary { padding: .6rem 2rem 0; color: #8b949e; font-size: .9rem; }
+    main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1.5rem; padding: 1rem 2rem 2rem; }
+    table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+    th, td { padding: .35rem .5rem; border-bottom: 1px solid #21262d; text-align: left; }
+    th { color: #8b949e; font-weight: 600; position: sticky; top: 0; background: #0d1117; }
+    td.num { text-align: right; font-variant-numeric: tabular-nums; }
+    tr.row { cursor: pointer; }
+    tr.row:hover { background: #161b22; }
+    tr.selected { background: #1f2a3a; }
+    .panel { max-height: calc(100vh - 170px); overflow-y: auto; }
+    .stacked { display: flex; height: 22px; border-radius: 4px; overflow: hidden; background: #161b22; margin: .5rem 0 .75rem; }
+    .stacked > div { height: 100%; min-width: 1px; transition: opacity .15s; }
+    .stacked.focusing > div:not(.on) { opacity: .25; }
+    .stacked > div.on { box-shadow: inset 0 0 0 2px #fff; }
+    .legend-item { transition: opacity .15s; }
+    .legend.dim .legend-item:not(.on) { opacity: .4; }
+    .legend-item.on { font-weight: 600; text-decoration: underline; }
+    .legend-item { cursor: pointer; }
+    .legend-item.picked { outline: 1px solid #fff; border-radius: 3px; }
+    .stacked > div { cursor: pointer; }
+    .legend { display: flex; flex-wrap: wrap; gap: .25rem .75rem; font-size: .85rem; }
+    .legend-item { display: inline-flex; align-items: center; gap: .3rem; white-space: nowrap; }
+    .legend-item i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; }
+    .verse { margin: .4rem 0; line-height: 1.5; }
+    .verse .ref { color: #58a6ff; text-decoration: none; margin-right: .4rem; font-weight: 600; }
+    mark { background: #3d3a1f; color: #e3b341; border-radius: 3px; padding: 0 2px; }
+    .muted { color: #8b949e; }
+    .error { color: #f85149; }
+    .scope { padding: .6rem 2rem; border-bottom: 1px solid #30363d; }
+    .scope > summary { cursor: pointer; }
+    .scope-body { padding-top: .6rem; }
+    .scope-btns { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .5rem; }
+    .books-group h4 { margin: .6rem 0 .3rem; color: #8b949e; font-size: .85rem; font-weight: 600; }
+    .books { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: .2rem .6rem; font-size: .85rem; }
+    .books label { display: flex; gap: .35rem; align-items: center; }
+    .scope-refs { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .6rem; }
+    .scope-refs input { flex: 1; min-width: 260px; }
+    button { cursor: pointer; }
+    button:disabled { opacity: .5; cursor: default; }
+    @media (max-width: 900px) { main { grid-template-columns: 1fr; } .panel { max-height: none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 data-i18n="busca.heading">Busca palabras</h1>
+    <a href="index.html" data-i18n="busca.home">← Panel principal</a>
+  </header>
+  <nav class="controls">
+    <label><span data-i18n="busca.edition">Edición</span> <select id="edition"></select></label>
+    <label><span data-i18n="busca.search">Buscar</span> <input id="query" type="search" data-i18n-attr="placeholder:busca.placeholder"></label>
+    <label><span data-i18n="busca.sort">Ordenar por</span>
+      <select id="sort">
+        <option value="n" data-i18n="busca.times">Apariciones</option>
+        <option value="v" data-i18n="busca.verses">Versículos</option>
+        <option value="b" data-i18n="busca.books">Libros</option>
+        <option value="alpha" data-i18n="busca.word">Palabra</option>
+      </select>
+    </label>
+    <label><span data-i18n="busca.direction">Dirección</span>
+      <select id="dir">
+        <option value="desc" data-i18n="busca.desc">Descendente</option>
+        <option value="asc" data-i18n="busca.asc">Ascendente</option>
+      </select>
+    </label>
+    <button id="reset" type="button" data-i18n="busca.reset">Resetear orden</button>
+    <button id="viewPicked" type="button" disabled></button>
+    <button id="clearPicked" type="button" data-i18n="busca.clearPicked" disabled>Limpiar selección</button>
+  </nav>
+  <details class="scope" id="scopeBox">
+    <summary><span data-i18n="busca.scope">Ámbito</span> · <span id="scopeInfo" class="muted"></span></summary>
+    <div class="scope-body">
+      <div class="scope-btns">
+        <button id="scopeAll" type="button" data-i18n="busca.scopeAll">Todos</button>
+        <button id="scopeNone" type="button" data-i18n="busca.scopeNone">Ninguno</button>
+        <button id="scopeOnlyOT" type="button" data-i18n="busca.scopeOnlyOT">Solo AT</button>
+        <button id="scopeOnlyNT" type="button" data-i18n="busca.scopeOnlyNT">Solo NT</button>
+      </div>
+      <div id="scopeBooks"></div>
+      <label class="scope-refs"><span data-i18n="busca.scopeRefs">Capítulos y versículos</span>
+        <input id="scopeRefs" type="text" data-i18n-attr="placeholder:busca.scopeRefsPh">
+        <button id="scopeClearRefs" type="button" data-i18n="busca.scopeClearRefs">Limpiar referencias</button>
+      </label>
+      <p class="error" id="scopeError"></p>
+    </div>
+  </details>
+  <p class="summary" id="summary"></p>
+  <p class="error" id="status"></p>
+  <main>
+    <section class="panel">
+      <table>
+        <thead>
+          <tr><th></th><th data-i18n="busca.word">Palabra</th><th class="num" data-i18n="busca.times">Veces</th><th class="num" data-i18n="busca.verses">Versículos</th><th class="num" data-i18n="busca.books">Libros</th></tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </section>
+    <section class="panel" id="detail">
+      <p class="muted" data-i18n="busca.hint">Elige una palabra para ver en qué libros aparece y en qué versículos.</p>
+    </section>
+  </main>
+  <script>
+    I18n.register({
+      es: {
+        'busca.title': 'Biblia · Busca palabras',
+        'busca.heading': 'Busca palabras',
+        'busca.home': '← Panel principal',
+        'busca.edition': 'Edición',
+        'busca.search': 'Buscar',
+        'busca.placeholder': 'p. ej. agua',
+        'busca.sort': 'Ordenar por',
+        'busca.times': 'Apariciones',
+        'busca.verses': 'Versículos',
+        'busca.books': 'Libros',
+        'busca.word': 'Palabra',
+        'busca.direction': 'Dirección',
+        'busca.desc': 'Descendente',
+        'busca.asc': 'Ascendente',
+        'busca.reset': 'Resetear orden',
+        'busca.hint': 'Elige una palabra para ver en qué libros aparece y en qué versículos.',
+        'busca.summary': '{words} palabras distintas · {occ} apariciones',
+        'busca.summaryFiltered': ' · {n} coinciden con la búsqueda',
+        'busca.stats': '{n} apariciones · {v} versículos · {b} libros',
+        'busca.byBook': 'Por libro',
+        'busca.loadingVerses': 'Cargando versículos…',
+        'busca.loadingLexicon': 'Cargando léxico…',
+        'busca.versesCount': 'Versículos ({n})',
+        'busca.versesOf': 'Versículos ({n} de {total})',
+        'busca.filteredBy': 'Filtrado por {book} · ',
+        'busca.clearFilter': 'Limpiar filtro',
+        'busca.scope': 'Ámbito',
+        'busca.scopeAll': 'Todos',
+        'busca.scopeNone': 'Ninguno',
+        'busca.scopeOT': 'Antiguo Testamento',
+        'busca.scopeNT': 'Nuevo Testamento',
+        'busca.scopeOnlyOT': 'Solo AT',
+        'busca.scopeOnlyNT': 'Solo NT',
+        'busca.scopeRefs': 'Capítulos y versículos',
+        'busca.scopeRefsPh': 'p. ej. Gen 1-3; Rom 8; Juan 3:16-21',
+        'busca.scopeClearRefs': 'Limpiar referencias',
+        'busca.scopeInfo': '{n} libros en el ámbito',
+        'busca.scopeInfoAll': 'Todos los libros',
+        'busca.scopeErrorRef': 'No entiendo «{ref}». Formato: Gen 1-3; Rom 8:1-10; Juan 3:16',
+        'busca.scopeErrorBook': 'Libro desconocido: «{book}»',
+        'busca.scopeErrorRange': 'Rango al revés: «{ref}»',
+        'busca.showMore': 'Mostrar más ({n} restantes)',
+        'busca.viewPicked': 'Ver seleccionadas ({n})',
+        'busca.clearPicked': 'Limpiar selección',
+        'busca.pick': 'Seleccionar {word}',
+        'busca.pickedStats': '{occ} apariciones · {v} versículos únicos',
+      },
+      en: {
+        'busca.title': 'Bible · Word search',
+        'busca.heading': 'Word search',
+        'busca.home': '← Main panel',
+        'busca.edition': 'Edition',
+        'busca.search': 'Search',
+        'busca.placeholder': 'e.g. water',
+        'busca.sort': 'Sort by',
+        'busca.times': 'Occurrences',
+        'busca.verses': 'Verses',
+        'busca.books': 'Books',
+        'busca.word': 'Word',
+        'busca.direction': 'Direction',
+        'busca.desc': 'Descending',
+        'busca.asc': 'Ascending',
+        'busca.reset': 'Reset order',
+        'busca.hint': 'Choose a word to see which books and verses it appears in.',
+        'busca.summary': '{words} distinct words · {occ} occurrences',
+        'busca.summaryFiltered': ' · {n} match the search',
+        'busca.stats': '{n} occurrences · {v} verses · {b} books',
+        'busca.byBook': 'By book',
+        'busca.loadingVerses': 'Loading verses…',
+        'busca.loadingLexicon': 'Loading lexicon…',
+        'busca.versesCount': 'Verses ({n})',
+        'busca.versesOf': 'Verses ({n} of {total})',
+        'busca.filteredBy': 'Filtered by {book} · ',
+        'busca.clearFilter': 'Clear filter',
+        'busca.scope': 'Scope',
+        'busca.scopeAll': 'All',
+        'busca.scopeNone': 'None',
+        'busca.scopeOT': 'Old Testament',
+        'busca.scopeNT': 'New Testament',
+        'busca.scopeOnlyOT': 'OT only',
+        'busca.scopeOnlyNT': 'NT only',
+        'busca.scopeRefs': 'Chapters and verses',
+        'busca.scopeRefsPh': 'e.g. Gen 1-3; Rom 8; John 3:16-21',
+        'busca.scopeClearRefs': 'Clear references',
+        'busca.scopeInfo': '{n} books in scope',
+        'busca.scopeInfoAll': 'All books',
+        'busca.scopeErrorRef': 'Not understood: "{ref}". Format: Gen 1-3; Rom 8:1-10; John 3:16',
+        'busca.scopeErrorBook': 'Unknown book: "{book}"',
+        'busca.scopeErrorRange': 'Reversed range: "{ref}"',
+        'busca.showMore': 'Show more ({n} remaining)',
+        'busca.viewPicked': 'Show selected ({n})',
+        'busca.clearPicked': 'Clear selection',
+        'busca.pick': 'Select {word}',
+        'busca.pickedStats': '{occ} occurrences · {v} unique verses',
+      },
+    });
+
+    const el = (id) => document.getElementById(id);
+    const PAGE_SIZE = 200;
+    const state = { edition: null, words: [], totalOccurrences: 0, books: new Map(), bookList: [], bookLookup: new Map(), scope: { books: new Set(), whole: new Set(), byBook: new Map() }, selected: null, verses: [], bookFilter: null, legendItems: new Map(), limit: PAGE_SIZE, verseLimit: PAGE_SIZE, queryTimer: null, picked: new Set(), multiToken: 0, multiVerses: [] };
+
+    // Misma normalización que el servidor (src/core/search.ts): sin tildes, en minúsculas.
+    const norm = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+
+    async function getJson(url) {
+      const res = await fetch(url);
+      const body = await res.json();
+      if (!res.ok) throw new Error(body.error ?? `Error ${res.status}`);
+      return body;
+    }
+
+    function setStatus(text) {
+      el('status').textContent = text;
+    }
+
+    function updateUrl() {
+      const params = new URLSearchParams({ ed: state.edition });
+      if (state.selected) params.set('w', state.selected);
+      history.replaceState(null, '', `?${params}`);
+    }
+
+    function visibleWords() {
+      const q = norm(el('query').value.trim());
+      const list = q ? state.words.filter((w) => w.w.includes(q)) : state.words;
+      const sort = el('sort').value;
+      const sign = el('dir').value === 'asc' ? 1 : -1;
+      const cmp = {
+        n: (a, b) => a.n - b.n,
+        v: (a, b) => a.v - b.v,
+        b: (a, b) => a.b.length - b.b.length,
+        alpha: (a, b) => (a.w < b.w ? -1 : a.w > b.w ? 1 : 0),
+      }[sort];
+      // Desempate por apariciones para que el orden sea estable y útil.
+      return [...list].sort((a, b) => sign * cmp(a, b) || b.n - a.n || (a.w < b.w ? -1 : a.w > b.w ? 1 : 0));
+    }
+
+    function renderList() {
+      const list = visibleWords();
+      const shown = list.slice(0, state.limit);
+      const rows = shown.map((w) => {
+        const tr = document.createElement('tr');
+        tr.className = 'row' + (w.w === state.selected ? ' selected' : '');
+        tr.dataset.key = w.w;
+        const pickCell = document.createElement('td');
+        const box = document.createElement('input');
+        box.type = 'checkbox';
+        box.checked = state.picked.has(w.w);
+        box.setAttribute('aria-label', I18n.t('busca.pick', { word: w.f }));
+        box.addEventListener('click', (e) => e.stopPropagation());
+        box.addEventListener('change', () => togglePick(w.w, box.checked));
+        pickCell.append(box);
+        tr.append(pickCell);
+        const cells = [w.f, w.n, w.v, w.b.length];
+        cells.forEach((value, i) => {
+          const td = document.createElement('td');
+          if (i > 0) td.className = 'num';
+          td.textContent = value;
+          tr.append(td);
+        });
+        tr.addEventListener('click', () => select(w.w));
+        return tr;
+      });
+      if (list.length > shown.length) {
+        const tr = document.createElement('tr');
+        const td = document.createElement('td');
+        td.colSpan = 5;
+        const more = document.createElement('button');
+        more.type = 'button';
+        more.textContent = I18n.t('busca.showMore', { n: (list.length - shown.length).toLocaleString(I18n.locale()) });
+        more.addEventListener('click', () => {
+          state.limit += PAGE_SIZE;
+          renderList();
+        });
+        td.append(more);
+        tr.append(td);
+        rows.push(tr);
+      }
+      el('rows').replaceChildren(...rows);
+      el('summary').textContent =
+        I18n.t('busca.summary', { words: state.words.length.toLocaleString(I18n.locale()), occ: state.totalOccurrences.toLocaleString(I18n.locale()) }) +
+        (list.length !== state.words.length ? I18n.t('busca.summaryFiltered', { n: list.length.toLocaleString(I18n.locale()) }) : '');
+    }
+
+    function select(key, { keepUrl = false } = {}) {
+      state.multiToken++;
+      state.selected = key;
+      renderList();
+      if (!keepUrl) updateUrl();
+      showDetail(key);
+    }
+
+    function highlight(text, key) {
+      const keys = key instanceof Set ? key : new Set([key]);
+      const frag = document.createDocumentFragment();
+      for (const part of text.split(/(\p{L}+)/u)) {
+        if (!part) continue;
+        if (/^\p{L}+$/u.test(part) && keys.has(norm(part))) {
+          const mark = document.createElement('mark');
+          mark.textContent = part;
+          frag.append(mark);
+        } else {
+          frag.append(document.createTextNode(part));
+        }
+      }
+      return frag;
+    }
+
+    async function showDetail(key) {
+      const entry = state.words.find((w) => w.w === key);
+      const panel = el('detail');
+      if (!entry) return;
+      const title = document.createElement('h2');
+      title.textContent = `${entry.f}`;
+      const stats = document.createElement('p');
+      stats.className = 'muted';
+      stats.textContent = I18n.t('busca.stats', { n: entry.n, v: entry.v, b: entry.b.length });
+      const bookTitle = document.createElement('h3');
+      bookTitle.textContent = I18n.t('busca.byBook');
+      const sorted = [...entry.b].sort((a, b) => b[1] - a[1]);
+      state.legendItems = new Map();
+      state.bookFilter = null;
+      const bar = document.createElement('div');
+      bar.className = 'stacked';
+      const legend = document.createElement('div');
+      legend.className = 'legend';
+      sorted.forEach(([index, n], i) => {
+        const color = `hsl(${(i * 137.508) % 360} 65% 55%)`;
+        const name = state.books.get(index) ?? String(index);
+        const seg = document.createElement('div');
+        seg.style.width = `${(n / entry.n) * 100}%`;
+        seg.style.background = color;
+        seg.title = `${name}: ${n}`;
+        bar.append(seg);
+        const item = document.createElement('span');
+        item.className = 'legend-item';
+        const swatch = document.createElement('i');
+        swatch.style.background = color;
+        item.append(swatch, `${name}: ${n}`);
+        legend.append(item);
+        const focus = (on) => {
+          bar.classList.toggle('focusing', on);
+          legend.classList.toggle('dim', on);
+          seg.classList.toggle('on', on);
+          item.classList.toggle('on', on);
+        };
+        for (const node of [seg, item]) {
+          node.addEventListener('mouseenter', () => focus(true));
+          node.addEventListener('mouseleave', () => focus(false));
+          node.addEventListener('click', () => setBookFilter(state.bookFilter === index ? null : index));
+        }
+        state.legendItems.set(index, [seg, item]);
+      });
+      panel.replaceChildren(title, stats, bookTitle, bar, legend);
+      const versesBox = document.createElement('div');
+      versesBox.id = 'verses';
+      panel.append(versesBox);
+      setStatus(I18n.t('busca.loadingVerses'));
+      try {
+        const data = await getJson(`/api/word?ed=${state.edition}&w=${encodeURIComponent(entry.w)}`);
+        if (state.selected !== key) return;
+        state.verses = data.verses;
+        state.bookFilter = null;
+        state.verseLimit = PAGE_SIZE;
+        renderVerses();
+        setStatus('');
+      } catch (err) {
+        setStatus(err.message);
+      }
+    }
+
+    function togglePick(key, on) {
+      if (on) state.picked.add(key);
+      else state.picked.delete(key);
+      updateMultiButtons();
+    }
+
+    function updateMultiButtons() {
+      const n = state.picked.size;
+      el('viewPicked').disabled = n === 0;
+      el('viewPicked').textContent = I18n.t('busca.viewPicked', { n });
+      el('clearPicked').disabled = n === 0;
+    }
+
+    async function showMulti() {
+      const keys = [...state.picked];
+      const entries = keys.map((k) => state.words.find((w) => w.w === k)).filter(Boolean);
+      if (!entries.length) return;
+      state.selected = null;
+      renderList();
+      const token = ++state.multiToken;
+      const title = document.createElement('h2');
+      title.textContent = entries.map((e) => e.f).join(', ');
+      const stats = document.createElement('p');
+      stats.className = 'muted';
+      const perWord = document.createElement('p');
+      perWord.className = 'muted';
+      perWord.textContent = entries.map((e) => `${e.f}: ${e.n}`).join(' · ');
+      const barBox = document.createElement('div');
+      const versesBox = document.createElement('div');
+      versesBox.id = 'verses';
+      el('detail').replaceChildren(title, stats, perWord, barBox, versesBox);
+      state.bookFilter = null;
+      setStatus(I18n.t('busca.loadingVerses'));
+      try {
+        const results = await Promise.all(keys.map((k) => getJson(`/api/word?ed=${state.edition}&w=${encodeURIComponent(k)}`)));
+        if (token !== state.multiToken) return;
+        const merged = new Map();
+        results.forEach((data, i) => {
+          for (const v of data.verses) {
+            const id = `${v.book}:${v.chapter}:${v.verse}`;
+            if (!merged.has(id)) merged.set(id, { ...v, keys: new Set() });
+            merged.get(id).keys.add(keys[i]);
+          }
+        });
+        state.multiVerses = [...merged.values()].sort((a, b) => a.book - b.book || a.chapter - b.chapter || a.verse - b.verse);
+        const occ = entries.reduce((sum, e) => sum + e.n, 0);
+        stats.textContent = I18n.t('busca.pickedStats', { occ: occ.toLocaleString(I18n.locale()), v: merged.size.toLocaleString(I18n.locale()) });
+        const perBook = new Map();
+        for (const v of state.multiVerses) perBook.set(v.book, (perBook.get(v.book) ?? 0) + 1);
+        const [bookBar] = buildBookBar(perBook, merged.size, (index) => {
+          state.bookFilter = state.bookFilter === index ? null : index;
+          state.verseLimit = PAGE_SIZE;
+          for (const [i, nodes] of bookBar.legendNodes) {
+            for (const node of nodes) node.classList.toggle('picked', i === state.bookFilter);
+          }
+          renderMultiVerses();
+        });
+        barBox.replaceChildren(bookBar);
+        state.verseLimit = PAGE_SIZE;
+        renderMultiVerses();
+        setStatus('');
+      } catch (err) {
+        if (token === state.multiToken) setStatus(err.message);
+      }
+    }
+
+    // Barra de libros para la vista multi-palabra: perBook = Map(libro -> versículos), total = versículos únicos.
+    function buildBookBar(perBook, total, onPick) {
+      const title = document.createElement('h3');
+      title.textContent = I18n.t('busca.byBook');
+      const bar = document.createElement('div');
+      bar.className = 'stacked';
+      const legend = document.createElement('div');
+      legend.className = 'legend';
+      const legendNodes = new Map();
+      [...perBook].sort((a, b) => b[1] - a[1]).forEach(([index, n], i) => {
+        const color = `hsl(${(i * 137.508) % 360} 65% 55%)`;
+        const name = state.books.get(index) ?? String(index);
+        const seg = document.createElement('div');
+        seg.style.width = `${(n / total) * 100}%`;
+        seg.style.background = color;
+        seg.title = `${name}: ${n}`;
+        seg.addEventListener('click', () => onPick(index));
+        bar.append(seg);
+        const item = document.createElement('span');
+        item.className = 'legend-item';
+        const swatch = document.createElement('i');
+        swatch.style.background = color;
+        item.append(swatch, `${name}: ${n}`);
+        item.addEventListener('click', () => onPick(index));
+        legend.append(item);
+        legendNodes.set(index, [seg, item]);
+      });
+      const wrap = document.createElement('div');
+      wrap.append(title, bar, legend);
+      wrap.legendNodes = legendNodes;
+      return [wrap];
+    }
+
+    function renderMultiVerses() {
+      const box = el('verses');
+      if (!box) return;
+      const all = state.multiVerses.filter((v) => (state.bookFilter == null || v.book === state.bookFilter) && inScope(v));
+      const shown = all.slice(0, state.verseLimit);
+      const heading = document.createElement('h3');
+      heading.textContent = I18n.t('busca.versesCount', { n: all.length.toLocaleString(I18n.locale()) });
+      const children = [heading];
+      for (const v of shown) {
+        const p = document.createElement('p');
+        p.className = 'verse';
+        const link = document.createElement('a');
+        link.className = 'ref';
+        link.href = `read.html?ed=${state.edition}&book=${v.book}&ch=${v.chapter}&v=${v.verse}`;
+        link.textContent = v.ref;
+        p.append(link, highlight(v.text, v.keys));
+        children.push(p);
+      }
+      if (all.length > shown.length) {
+        const more = document.createElement('button');
+        more.type = 'button';
+        more.textContent = I18n.t('busca.showMore', { n: (all.length - shown.length).toLocaleString(I18n.locale()) });
+        more.addEventListener('click', () => {
+          state.verseLimit += PAGE_SIZE;
+          renderMultiVerses();
+        });
+        children.push(more);
+      }
+      box.replaceChildren(...children);
+    }
+
+    const cmpPos = (a, b) => a[0] - b[0] || a[1] - b[1];
+    const inRange = (v, r) => cmpPos([v.chapter, v.verse], r.start) >= 0 && cmpPos([v.chapter, v.verse], r.end) <= 0;
+
+    // Acepta "Gen", "Gen 8", "Gen 8-9", "Gen 1:1-3:24", "Gen 1:1-3" y "Rom 8:1", separados por ";" o salto de línea.
+    function parseScope(text) {
+      const result = { books: new Set(), whole: new Set(), byBook: new Map(), error: null };
+      for (const piece of text.split(/[;,\n]+/).map((s) => s.trim()).filter(Boolean)) {
+        const m = piece.match(/^((?:[1-3]\s*)?\p{L}[\p{L}.\s]*?)\s*(\d.*)?$/u);
+        const book = m && state.bookLookup.get(norm(m[1]).replace(/[^a-z0-9]/g, ''));
+        if (!book) {
+          return { ...result, error: m ? I18n.t('busca.scopeErrorBook', { book: m[1].trim() }) : I18n.t('busca.scopeErrorRef', { ref: piece }) };
+        }
+        result.books.add(book.index);
+        const rest = (m[2] ?? '').replace(/\s+/g, '');
+        if (!rest) {
+          result.whole.add(book.index);
+          continue;
+        }
+        const r = rest.match(/^(\d+)(?::(\d+))?(?:-(\d+)(?::(\d+))?)?$/);
+        if (!r) return { ...result, error: I18n.t('busca.scopeErrorRef', { ref: piece }) };
+        const [, c1, v1, c2, v2] = r;
+        const a = Number(c1);
+        const start = [a, v1 === undefined ? 1 : Number(v1)];
+        let end;
+        if (c2 === undefined) end = v1 === undefined ? [a, Infinity] : start;
+        else if (v2 !== undefined) end = [Number(c2), Number(v2)];
+        else if (v1 === undefined) end = [Number(c2), Infinity];
+        else end = [a, Number(c2)];
+        if (cmpPos(start, end) > 0) return { ...result, error: I18n.t('busca.scopeErrorRange', { ref: piece }) };
+        if (!result.byBook.has(book.index)) result.byBook.set(book.index, []);
+        result.byBook.get(book.index).push({ start, end });
+      }
+      return result;
+    }
+
+    // Sin libros elegidos, el ámbito es toda la Biblia.
+    function inScope(v) {
+      const { books, whole, byBook } = state.scope;
+      if (books.size && !books.has(v.book)) return false;
+      if (whole.has(v.book)) return true;
+      const ranges = byBook.get(v.book);
+      return !ranges || ranges.some((r) => inRange(v, r));
+    }
+
+    function applyScope() {
+      const checked = [...el('scopeBooks').querySelectorAll('input:checked')].map((i) => Number(i.value));
+      const parsed = parseScope(el('scopeRefs').value);
+      const books = new Set(checked);
+      if (parsed.error) {
+        state.scope = { books, whole: new Set(), byBook: new Map() };
+      } else {
+        for (const b of parsed.books) books.add(b);
+        state.scope = { books, whole: parsed.whole, byBook: parsed.byBook };
+      }
+      el('scopeError').textContent = parsed.error ?? '';
+      el('scopeInfo').textContent = books.size ? I18n.t('busca.scopeInfo', { n: books.size }) : I18n.t('busca.scopeInfoAll');
+      state.verseLimit = PAGE_SIZE;
+      renderVerses();
+      renderMultiVerses();
+    }
+
+    function buildScopeBooks() {
+      const groups = ['OT', 'NT'].map((testament) => {
+        const wrap = document.createElement('div');
+        wrap.className = 'books-group';
+        const heading = document.createElement('h4');
+        heading.textContent = I18n.t(testament === 'OT' ? 'busca.scopeOT' : 'busca.scopeNT');
+        const grid = document.createElement('div');
+        grid.className = 'books';
+        for (const b of state.bookList.filter((x) => x.testament === testament)) {
+          const label = document.createElement('label');
+          const box = document.createElement('input');
+          box.type = 'checkbox';
+          box.value = String(b.index);
+          label.append(box, b.name);
+          grid.append(label);
+        }
+        wrap.append(heading, grid);
+        return wrap;
+      });
+      el('scopeBooks').replaceChildren(...groups);
+    }
+
+    function setScopeChecks(pred) {
+      for (const box of el('scopeBooks').querySelectorAll('input')) {
+        box.checked = pred(state.bookList.find((b) => b.index === Number(box.value)));
+      }
+      applyScope();
+    }
+
+    function setBookFilter(index) {
+      state.bookFilter = index;
+      state.verseLimit = PAGE_SIZE;
+      for (const [i, nodes] of state.legendItems) {
+        for (const node of nodes) node.classList.toggle('picked', i === index);
+      }
+      renderVerses();
+    }
+
+    function renderVerses() {
+      const box = el('verses');
+      const entry = state.words.find((w) => w.w === state.selected);
+      if (!box || !entry) return;
+      const inScopeVerses = state.verses.filter(inScope);
+      const shown = state.bookFilter === null
+        ? inScopeVerses
+        : inScopeVerses.filter((v) => v.book === state.bookFilter);
+      const heading = document.createElement('h3');
+      heading.textContent = state.bookFilter === null
+        ? I18n.t('busca.versesCount', { n: shown.length })
+        : I18n.t('busca.versesOf', { n: shown.length, total: inScopeVerses.length });
+      const children = [heading];
+      if (state.bookFilter !== null) {
+        const bar = document.createElement('p');
+        bar.className = 'muted';
+        bar.append(I18n.t('busca.filteredBy', { book: state.books.get(state.bookFilter) ?? state.bookFilter }));
+        const clear = document.createElement('button');
+        clear.type = 'button';
+        clear.textContent = I18n.t('busca.clearFilter');
+        clear.addEventListener('click', () => setBookFilter(null));
+        bar.append(clear);
+        children.push(bar);
+      }
+      for (const v of shown.slice(0, state.verseLimit)) {
+        const p = document.createElement('p');
+        p.className = 'verse';
+        const link = document.createElement('a');
+        link.className = 'ref';
+        link.href = `read.html?ed=${state.edition}&book=${v.book}&ch=${v.chapter}&v=${v.verse}`;
+        link.textContent = v.ref;
+        p.append(link, highlight(v.text, entry.w));
+        children.push(p);
+      }
+      if (shown.length > state.verseLimit) {
+        const more = document.createElement('button');
+        more.type = 'button';
+        more.textContent = I18n.t('busca.showMore', { n: (shown.length - state.verseLimit).toLocaleString(I18n.locale()) });
+        more.addEventListener('click', () => {
+          state.verseLimit += PAGE_SIZE;
+          renderVerses();
+        });
+        children.push(more);
+      }
+      box.replaceChildren(...children);
+    }
+
+
+    async function loadEdition(ed) {
+      state.edition = ed;
+      state.selected = null;
+      state.picked.clear();
+      setStatus(I18n.t('busca.loadingLexicon'));
+      try {
+        const [lexicon, books] = await Promise.all([
+          getJson(`/api/lexicon?ed=${ed}`),
+          getJson(`/api/books?ed=${ed}`),
+        ]);
+        state.words = lexicon.words;
+        state.totalOccurrences = lexicon.words.reduce((sum, w) => sum + w.n, 0);
+        state.books = new Map(books.books.map((b) => [b.index, b.name]));
+        state.bookList = books.books;
+        state.bookLookup = new Map();
+        for (const b of books.books) {
+          state.bookLookup.set(norm(b.osis).replace(/[^a-z0-9]/g, ''), b);
+          state.bookLookup.set(norm(b.name).replace(/[^a-z0-9]/g, ''), b);
+        }
+        if (!el('scopeBooks').childElementCount) buildScopeBooks();
+        applyScope();
+        setStatus('');
+        renderList();
+        updateMultiButtons();
+      } catch (err) {
+        setStatus(err.message);
+      }
+    }
+
+    el('edition').addEventListener('change', (e) => {
+      loadEdition(e.target.value).then(() => updateUrl());
+    });
+    el('query').addEventListener('input', () => {
+      clearTimeout(state.queryTimer);
+      state.queryTimer = setTimeout(() => { state.limit = PAGE_SIZE; renderList(); }, 150);
+    });
+    el('sort').addEventListener('change', () => { state.limit = PAGE_SIZE; renderList(); });
+    el('dir').addEventListener('change', () => { state.limit = PAGE_SIZE; renderList(); });
+    el('viewPicked').addEventListener('click', () => showMulti());
+    el('clearPicked').addEventListener('click', () => {
+      state.picked.clear();
+      renderList();
+      updateMultiButtons();
+    });
+    el('scopeBooks').addEventListener('change', () => applyScope());
+    let scopeTimer = null;
+    el('scopeRefs').addEventListener('input', () => {
+      clearTimeout(scopeTimer);
+      scopeTimer = setTimeout(applyScope, 300);
+    });
+    el('scopeAll').addEventListener('click', () => setScopeChecks(() => true));
+    el('scopeNone').addEventListener('click', () => setScopeChecks(() => false));
+    el('scopeOnlyOT').addEventListener('click', () => setScopeChecks((b) => b.testament === 'OT'));
+    el('scopeOnlyNT').addEventListener('click', () => setScopeChecks((b) => b.testament === 'NT'));
+    el('scopeClearRefs').addEventListener('click', () => {
+      el('scopeRefs').value = '';
+      applyScope();
+    });
+    el('reset').addEventListener('click', () => {
+      el('sort').value = 'n';
+      el('dir').value = 'desc';
+      state.limit = PAGE_SIZE;
+      renderList();
+    });
+
+    async function init() {
+      const params = new URLSearchParams(location.search);
+      const { editions } = await getJson('/api/editions');
+      const ed = params.get('ed') ?? editions[editions.length - 1];
+      el('edition').replaceChildren(...editions.map((e) => {
+        const opt = document.createElement('option');
+        opt.value = e;
+        opt.textContent = I18n.editionLabel(e);
+        return opt;
+      }));
+      await loadEdition(ed);
+      const key = params.get('w');
+      if (key) select(norm(key), { keepUrl: true });
+      updateUrl();
+    }
+
+    init().catch((err) => setStatus(err.message));
+  </script>
+</body>
+</html>

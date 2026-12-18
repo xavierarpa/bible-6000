@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="christo.title">Biblia · Cristofanías</title>
+  <script src="i18n.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; background: #0d1117; color: #e6edf3; line-height: 1.45; }
+    header { padding: .9rem 1.5rem; border-bottom: 1px solid #30363d; background: #161b22; display: flex; align-items: center; gap: 1rem; }
+    header a { color: #58a6ff; text-decoration: none; font-size: .9rem; }
+    header h1 { margin: 0; font-size: 1.1rem; font-weight: 600; }
+    main { max-width: 900px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+    .intro { text-align: center; color: #8b949e; font-size: 1rem; margin: 0 0 1rem; }
+    .toolbar { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .6rem; margin: 0 0 1.2rem; font-size: .95rem; color: #c9d1d9; }
+    select, .chip { background: #161b22; color: #e6edf3; border: 1px solid #30363d; border-radius: 6px; padding: .3rem .7rem; font-size: .95rem; font-family: inherit; }
+    .chip { cursor: pointer; }
+    .chip[aria-pressed="true"] { border-color: #58a6ff; color: #58a6ff; }
+    .summary { text-align: center; color: #8b949e; font-size: .95rem; margin-bottom: 1rem; }
+
+    .items { list-style: none; padding: 0; margin: 0; }
+    .item { display: grid; grid-template-columns: 110px 1fr; gap: 1rem; padding: 1rem .6rem; border-bottom: 1px solid #21262d; }
+    .item[hidden] { display: none; }
+    .tag { display: inline-block; font-size: .8rem; font-weight: 600; border-radius: 4px; padding: .05rem .45rem; margin-bottom: .3rem; }
+    .tag.AT { background: #1f3a5f; color: #79c0ff; }
+    .tag.NT { background: #3d2a4f; color: #d2a8ff; }
+    .tag.ang { background: #3d3a1f; color: #e3b341; }
+    .tag.lim { background: #30363d; color: #8b949e; }
+    .links { display: flex; flex-wrap: wrap; gap: .4rem .9rem; margin-top: .4rem; }
+    .links a { font-size: .78rem; color: #8b949e; text-decoration: none; border-bottom: 1px dotted #8b949e; }
+    .links a:hover { color: #e6edf3; }
+    .note-box { margin: .8rem 0; padding: .6rem .8rem; border-left: 3px solid #e3b341; background: #161b22; border-radius: 4px; font-size: .85rem; color: #c9d1d9; line-height: 1.5; }
+    .period { font-variant-numeric: tabular-nums; color: #e3b341; font-size: 1rem; font-weight: 700; }
+    .period small { display: block; color: #8b949e; font-weight: normal; font-size: .85rem; }
+    .item h3 { margin: 0 0 .3rem; font-size: 1.15rem; font-weight: 600; }
+    .item p { margin: 0; font-size: .8rem; color: #c9d1d9; line-height: 1.5; }
+    .refs { margin-top: .4rem; display: flex; flex-wrap: wrap; gap: .4rem; }
+    .refs a { color: #58a6ff; text-decoration: none; background: #161b22; border: 1px solid #30363d; border-radius: 4px; padding: .05rem .4rem; font-size: .8rem; }
+    .refs a:hover { border-color: #58a6ff; }
+    .conecta { margin-top: .5rem; padding: .35rem .6rem; border-left: 3px solid #e3b341; background: #161b22; border-radius: 4px; }
+    .conecta p { margin: .15rem 0; font-size: .78rem; color: #8b949e; line-height: 1.4; }
+    .conecta a { color: #e3b341; text-decoration: none; font-weight: 600; }
+    .footnote { margin-top: 2rem; font-size: .85rem; color: #8b949e; border-top: 1px solid #30363d; padding-top: 1rem; }
+    @media (max-width: 600px) { .item { grid-template-columns: 1fr; gap: .2rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" data-i18n="christo.back">← Panel principal</a>
+    <h1 data-i18n="christo.heading">Cristofanías · apariciones de Cristo</h1>
+  </header>
+  <main>
+    <p class="intro" data-i18n="christo.intro">Momentos en que Jesús (el Hijo, la Palabra) se manifiesta, antes de la encarnación y después de la resurrección.</p>
+    <div class="toolbar" role="group" aria-label="Filtros" data-i18n-attr="aria-label:christo.filters">
+      <button class="chip" data-f="period" data-v="all" aria-pressed="true" data-i18n="christo.chipAll">Todas</button>
+      <button class="chip" data-f="period" data-v="AT" aria-pressed="false" data-i18n="christo.chipAT">Antiguo Testamento</button>
+      <button class="chip" data-f="period" data-v="NT" aria-pressed="false" data-i18n="christo.chipNT">Nuevo Testamento</button>
+      <button class="chip" data-f="ang" aria-pressed="false" data-i18n="christo.chipAng">Ángel del SEÑOR</button>
+      <button class="chip" data-f="lim" aria-pressed="false" data-i18n="christo.chipLim">Limítrofes</button>
+      <button class="chip" data-f="conn" aria-pressed="false" data-i18n="christo.chipConn">Con conexiones</button>
+      <select id="f-tl" data-i18n-attr="aria-label:christo.filterTimeline"></select>
+      <select id="f-pro" data-i18n-attr="aria-label:christo.filterProphecy">
+        <option value="" data-i18n="christo.proAny">Profecía: cualquiera</option>
+        <option value="con" data-i18n="christo.proWith">Con profecía relacionada</option>
+        <option value="sin" data-i18n="christo.proWithout">Sin profecía relacionada</option>
+        <option value="cumplida" data-i18n="christo.proFulfilled">Cumplida</option>
+        <option value="parcial" data-i18n="christo.proPartial">Parcial</option>
+        <option value="no_cumplida" data-i18n="christo.proNot">No cumplida</option>
+      </select>
+      <button class="chip" id="clear-filters" data-i18n="christo.clearFilters">Quitar filtros</button>
+      <label for="edition" data-i18n="christo.passagesIn">Pasajes en</label>
+      <select id="edition"></select>
+    </div>
+    <div class="note-box" data-i18n-html="christo.noteHtml"><strong>Cómo leer al «ángel del SEÑOR».</strong> En varios pasajes del Antiguo Testamento aparece un ángel que habla y actúa como si fuera el SEÑOR, y los propios personajes entienden que han visto a Dios (Agar, Gedeón, Manoa). La lectura tradicional, la que sigo aquí, lo identifica con el Hijo antes de encarnarse. Argumento principal: nadie ha visto a Dios en su gloria (Éx 33:20; Juan 1:18), pero sí aparece alguien que se deja ver y habla con autoridad divina. En el Nuevo Testamento el patrón es el mismo: Dios está en el cielo y es el Hijo quien actúa en la tierra. El Espíritu Santo no se llama «ángel» en estos pasajes ni se presenta con forma visible; por eso la lectura mayoritaria apunta al Hijo y no al Espíritu. Es una interpretación teológica, no una afirmación explícita del texto. Las entradas con la etiqueta «ángel del SEÑOR» usan esta lectura.</div>
+    <p class="summary" id="summary"></p>
+
+    <ol class="items" id="items"></ol>
+
+    <p class="footnote" data-i18n="christo.footnote">
+      Identificar al «ángel del SEÑOR» o a «un varón» del Antiguo Testamento con el Hijo es una lectura tradicional, no algo que todos los comentaristas acepten; se marca como interpretación. Las apariciones después de la resurrección y la visión de Isaías 6 (que Juan 12:41 aplica a Jesús) son los casos más claros.
+    </p>
+  </main>
+
+  <script>
+    I18n.register({
+      es: {
+        'christo.title': 'Biblia · Cristofanías',
+        'christo.back': '← Panel principal',
+        'christo.heading': 'Cristofanías · apariciones de Cristo',
+        'christo.intro': 'Momentos en que Jesús (el Hijo, la Palabra) se manifiesta, antes de la encarnación y después de la resurrección.',
+        'christo.filters': 'Filtros',
+        'christo.chipAll': 'Todas',
+        'christo.chipAT': 'Antiguo Testamento',
+        'christo.chipNT': 'Nuevo Testamento',
+        'christo.chipAng': 'Ángel del SEÑOR',
+        'christo.chipLim': 'Limítrofes',
+        'christo.chipConn': 'Con conexiones',
+        'christo.filterTimeline': 'Filtrar por evento de la línea de tiempo',
+        'christo.filterProphecy': 'Filtrar por estado de la profecía relacionada',
+        'christo.proAny': 'Profecía: cualquiera',
+        'christo.proWith': 'Con profecía relacionada',
+        'christo.proWithout': 'Sin profecía relacionada',
+        'christo.proFulfilled': 'Cumplida',
+        'christo.proPartial': 'Parcial',
+        'christo.proNot': 'No cumplida',
+        'christo.clearFilters': 'Quitar filtros',
+        'christo.passagesIn': 'Pasajes en',
+        'christo.noteHtml': '<strong>Cómo leer al «ángel del SEÑOR».</strong> En varios pasajes del Antiguo Testamento aparece un ángel que habla y actúa como si fuera el SEÑOR, y los propios personajes entienden que han visto a Dios (Agar, Gedeón, Manoa). La lectura tradicional, la que sigo aquí, lo identifica con el Hijo antes de encarnarse. Argumento principal: nadie ha visto a Dios en su gloria (Éx 33:20; Juan 1:18), pero sí aparece alguien que se deja ver y habla con autoridad divina. En el Nuevo Testamento el patrón es el mismo: Dios está en el cielo y es el Hijo quien actúa en la tierra. El Espíritu Santo no se llama «ángel» en estos pasajes ni se presenta con forma visible; por eso la lectura mayoritaria apunta al Hijo y no al Espíritu. Es una interpretación teológica, no una afirmación explícita del texto. Las entradas con la etiqueta «ángel del SEÑOR» usan esta lectura.',
+        'christo.footnote': 'Identificar al «ángel del SEÑOR» o a «un varón» del Antiguo Testamento con el Hijo es una lectura tradicional, no algo que todos los comentaristas acepten; se marca como interpretación. Las apariciones después de la resurrección y la visión de Isaías 6 (que Juan 12:41 aplica a Jesús) son los casos más claros.',
+        'christo.labelAT': 'Antiguo Testamento',
+        'christo.labelNT': 'Nuevo Testamento',
+        'christo.limit': 'limítrofe',
+        'christo.timelineLink': 'Línea de tiempo: año {year} · {title}',
+        'christo.prophecyLink': 'Profecía relacionada: {id} · {label}',
+        'christo.statusFulfilled': 'cumplida',
+        'christo.statusPartial': 'parcial',
+        'christo.statusNot': 'no cumplida',
+        'christo.echo': 'Eco temático',
+        'christo.explicit': 'Cita explícita',
+        'christo.timelineAny': 'Línea de tiempo: cualquiera',
+        'christo.timelineNone': 'Sin evento de línea de tiempo',
+        'christo.shown': '{shown} apariciones mostradas de {total}.',
+      },
+      en: {
+        'christo.title': 'Bible · Christophanies',
+        'christo.back': '← Main panel',
+        'christo.heading': 'Christophanies · appearances of Christ',
+        'christo.intro': 'Moments when Jesus (the Son, the Word) makes himself visible, before the incarnation and after the resurrection.',
+        'christo.filters': 'Filters',
+        'christo.chipAll': 'All',
+        'christo.chipAT': 'Old Testament',
+        'christo.chipNT': 'New Testament',
+        'christo.chipAng': 'Angel of the LORD',
+        'christo.chipLim': 'Borderline',
+        'christo.chipConn': 'With connections',
+        'christo.filterTimeline': 'Filter by timeline event',
+        'christo.filterProphecy': 'Filter by status of the related prophecy',
+        'christo.proAny': 'Prophecy: any',
+        'christo.proWith': 'With related prophecy',
+        'christo.proWithout': 'Without related prophecy',
+        'christo.proFulfilled': 'Fulfilled',
+        'christo.proPartial': 'Partial',
+        'christo.proNot': 'Not fulfilled',
+        'christo.clearFilters': 'Clear filters',
+        'christo.passagesIn': 'Passages in',
+        'christo.noteHtml': '<strong>How to read the «angel of the LORD».</strong> In several Old Testament passages an angel speaks and acts as if he were the LORD, and the characters themselves understand that they have seen God (Hagar, Gideon, Manoah). The traditional reading, the one followed here, identifies him with the Son before his incarnation. Main argument: no one has seen God in his glory (Exod 33:20; John 1:18), yet someone appears who lets himself be seen and speaks with divine authority. In the New Testament the pattern is the same: God is in heaven and it is the Son who acts on earth. The Holy Spirit is not called an «angel» in these passages nor presented in visible form; that is why the majority reading points to the Son and not to the Spirit. It is a theological interpretation, not an explicit statement of the text. Entries tagged «angel of the LORD» follow this reading.',
+        'christo.footnote': 'Identifying the «angel of the LORD» or «a man» of the Old Testament with the Son is a traditional reading, not something all commentators accept; it is marked as an interpretation. The appearances after the resurrection and the vision of Isaiah 6 (which John 12:41 applies to Jesus) are the clearest cases.',
+        'christo.labelAT': 'Old Testament',
+        'christo.labelNT': 'New Testament',
+        'christo.limit': 'borderline',
+        'christo.timelineLink': 'Timeline: year {year} · {title}',
+        'christo.prophecyLink': 'Related prophecy: {id} · {label}',
+        'christo.statusFulfilled': 'fulfilled',
+        'christo.statusPartial': 'partial',
+        'christo.statusNot': 'not fulfilled',
+        'christo.echo': 'Thematic echo',
+        'christo.explicit': 'Explicit quotation',
+        'christo.timelineAny': 'Timeline: any',
+        'christo.timelineNone': 'No timeline event',
+        'christo.shown': '{shown} appearances shown of {total}.',
+      },
+    });
+    const editionSelect = document.getElementById('edition');
+    const ITEMS = [
+      { period: 'AT', lim: true, title: 'Dios que camina en el huerto', text: 'Después de la caída, Adán y Eva oyen la voz del SEÑOR Dios que se paseaba por el huerto al fresco del día. Se esconden entre los árboles por vergüenza, y Dios los llama preguntando dónde están. El relato habla de una presencia que recorre el jardín y dialoga con el ser humano, sin describir ninguna forma visible. Por eso lo marco como caso limítrofe: el texto no dice que sea el Hijo, pero es uno de los primeros encuentros personales de Dios con la criatura, y en ese mismo capítulo aparece la primera promesa de una simiente que vencería a la serpiente.', refs: [{ b: 1, c: 3, v: 8, l: 'Gén 3:8–9' }] },
+      { period: 'AT', ang: true, title: 'Hagar y el ángel del SEÑOR', text: 'El ángel del SEÑOR encuentra a Agar huyendo de Sara junto a una fuente en el desierto. La envía de vuelta con su señora y le promete una descendencia tan numerosa que no podrá contarse. Agar llama a Dios «El que me ve» y da nombre al pozo según esa experiencia. Interpretación tradicional: el ángel habla con autoridad divina y se identifica con el SEÑOR, por eso se lee como una manifestación preencarnada del Hijo.', refs: [{ b: 1, c: 16, v: 7, l: 'Gén 16:7–13' }] },
+      { period: 'AT', title: 'Abraham recibe a tres visitantes', text: 'En el calor del día, Abraham ve a tres hombres de pie junto a él y los recibe bajo la encina de Mamré, con agua, pan y un becerro. Uno de ellos repite la promesa de un hijo para Sara el año siguiente, y Sara se ríe en la tienda. Después el SEÑOR se queda a solas con Abraham, le revela su intención sobre Sodoma y Abraham intercede por la ciudad.', refs: [{ b: 1, c: 18, v: 1, l: 'Gén 18:1–33' }] },
+      { period: 'AT', ang: true, title: 'Abraham y el sacrificio de Isaac', text: 'Abraham ha levantado el altar y atado a Isaac. Cuando toma el cuchillo, el ángel del SEÑOR lo llama desde el cielo y le prohíbe tocar al muchacho, porque ahora sabe que teme a Dios. Abraham ve un carnero trabado en un matorral y lo ofrece en lugar de su hijo. El ángel jura en nombre propio que, por esta obediencia, bendecirá a su descendencia y en ella serán benditas todas las naciones.', refs: [{ b: 1, c: 22, v: 11, l: 'Gén 22:11–18' }], conecta: [{ r: { b: 43, c: 8, v: 56, l: 'Juan 8:56' }, nota: 'Jesús dice que Abraham vio su día y se gozó.' }] },
+      { period: 'AT', title: 'Jacob sueña con la escalera', text: 'Jacob huye de su hermano Esaú y pasa la noche en un lugar donde toma una piedra como almohada. Sueña con una escalera apoyada en la tierra cuyo extremo toca el cielo, con ángeles de Dios que suben y bajan por ella. Sobre la escalera está el SEÑOR, que se presenta como el Dios de Abraham e Isaac y le promete la tierra, una descendencia numerosa y la bendición para todas las familias de la tierra. Jacob llama a ese lugar Betel, «casa de Dios».', refs: [{ b: 1, c: 28, v: 12, l: 'Gén 28:10–17' }], conecta: [{ r: { b: 43, c: 1, v: 51, l: 'Juan 1:51' }, nota: 'Jesús dice que verán los cielos abiertos y a los ángeles subir y bajar sobre el Hijo del hombre.', tipo: 'explicit' }] },
+      { period: 'AT', title: 'Jacob lucha con un varón', text: 'Jacob se queda solo de noche junto al vado de Jaboc y un varón lucha con él hasta el amanecer. Al ver que no puede vencerlo, el varón le toca la cadera y se la disloca, pero Jacob no lo suelta sin antes recibir una bendición. Le cambia el nombre por Israel. Jacob llama al lugar Peniel porque vio a Dios cara a cara y, aun así, conservó la vida.', refs: [{ b: 1, c: 32, v: 24, l: 'Gén 32:24–30' }] },
+      { period: 'AT', title: 'La zarza ardiente', text: 'Moisés pastorea las ovejas de Jetró cerca del monte Horeb cuando ve una zarza que arde sin consumirse. Dios lo llama por su nombre desde la zarza, se presenta como el Dios de sus padres y le encarga sacar a Israel de Egipto. Moisés se cubre el rostro por temor a mirar a Dios. Es el primer gran encuentro en que Dios se revela con el nombre «Yo soy».', refs: [{ b: 2, c: 3, v: 2, l: 'Éx 3:2–6' }], conecta: [{ r: { b: 43, c: 8, v: 58, l: 'Juan 8:58' }, nota: 'Jesús aplica a sí mismo el «Yo soy» de la zarza.' }] },
+      { period: 'AT', ang: true, title: 'El ángel en quien está el nombre de Dios', text: 'Dios promete enviar un ángel delante de Israel para guardarlo en el camino hacia la tierra prometida. Advierte que deben obedecerle, porque en él está su nombre, y que no perdonará la rebelión. Si Israel escucha su voz y hace lo que Dios dice, el ángel será enemigo de sus enemigos y adversario de sus adversarios.', refs: [{ b: 2, c: 23, v: 20, l: 'Éx 23:20–23' }] },
+      { period: 'AT', title: 'Moisés ve la gloria del SEÑOR', text: 'Moisés habla con el SEÑOR en la tienda de reunión, como habla un hombre con su amigo. Luego pide ver la gloria de Dios. Dios responde que nadie puede ver su rostro y, mientras pasa, lo esconde en la hendidura de la peña y deja que Moisés vea solo sus espaldas. El pasaje muestra la cercanía de Moisés con Dios y el límite de lo que un ser humano puede contemplar.', refs: [{ b: 2, c: 33, v: 11, l: 'Éx 33:11–23' }] },
+      { period: 'AT', ang: true, title: 'El ángel del SEÑOR en el camino de Balaam', text: 'Balaam cabalga hacia Moab con dos siervos, aunque Dios le había prohibido maldecir a Israel. El ángel del SEÑOR se pone en el camino con una espada desenvainada. La burra se aparta tres veces y Balaam la golpea sin ver nada; solo cuando Dios le abre los ojos ve al ángel y se postra. El ángel le ordena ir, pero decir únicamente lo que Dios le indique. Balaam termina bendiciendo a Israel en lugar de maldecirlo, y la presencia del ángel marca el límite de lo que puede hacer.', refs: [{ b: 4, c: 22, v: 22, l: 'Núm 22:22–35' }] },
+      { period: 'AT', title: 'Jefe del ejército del SEÑOR', text: 'Antes de atacar Jericó, Josué se acerca a un varón con la espada desenvainada y le pregunta de qué lado está. Él responde que viene como jefe del ejército del SEÑOR, y Josué se postra en tierra y lo adora. Se le ordena quitarse las sandalias porque el lugar es santo, igual que ocurrió con Moisés junto a la zarza.', refs: [{ b: 6, c: 5, v: 13, l: 'Jos 5:13–15' }], conecta: [{ r: { b: 66, c: 19, v: 11, l: 'Apoc 19:11–16' }, nota: 'El jinete de Apocalipsis también aparece como jefe de guerra.', tipo: 'eco' }] },
+      { period: 'AT', ang: true, title: 'El ángel del SEÑOR reprende a Israel en Boquim', text: 'El ángel del SEÑOR sube de Gilgal a Boquim y habla al pueblo en primera persona. Recuerda que Dios los sacó de Egipto y les dio la tierra prometida, y les reprocha haber hecho pacto con los habitantes de la tierra y no haber derribado sus altares. Como consecuencia, esas naciones quedarán como adversarios y sus dioses serán una trampa. El pueblo llora y ofrece sacrificios, y el lugar recibe el nombre de Boquim.', refs: [{ b: 7, c: 2, v: 1, l: 'Jue 2:1–5' }] },
+      { period: 'AT', ang: true, title: 'Gedeón y el ángel del SEÑOR', text: 'Gedeón trilla trigo escondido de los madianitas cuando el ángel del SEÑOR se sienta bajo una encina y lo llama «valiente». Gedeón trae una ofrenda y el ángel la consume con fuego que sale de la peña, y luego desaparece. Al darse cuenta de que había visto al ángel del SEÑOR, Gedeón teme morir, pero el SEÑOR le dice que no morirá. Él levanta allí un altar que llama «El SEÑOR es paz».', refs: [{ b: 7, c: 6, v: 11, l: 'Jue 6:11–24' }] },
+      { period: 'AT', ang: true, title: 'Manoa y el ángel del SEÑOR', text: 'La esposa de Manoa, que no podía tener hijos, recibe la visita de un hombre con aspecto de ángel de Dios que anuncia que dará a luz un hijo consagrado como nazareo. Después ella cuenta la visita a Manoa, que pide volver a oír al mensajero para saber qué hacer con el niño. El ángel repite las instrucciones. Cuando sube en la llama del altar, Manoa y su esposa caen rostro en tierra, y Manoa teme haber visto a Dios.', refs: [{ b: 7, c: 13, v: 3, l: 'Jue 13:3–22' }] },
+      { period: 'AT', ang: true, title: 'El ángel del SEÑOR detiene la peste', text: 'Después del censo que ordenó David, Dios envía una peste sobre Israel. Cuando el ángel del SEÑOR extiende la mano hacia Jerusalén, Dios se arrepiente del mal y le ordena detener la mano. El ángel está junto a la era de Arauna, el jebuseo. David lo ve y pide que el castigo caiga sobre él y su casa. Dios le manda levantar allí un altar, y ese lugar quedará ligado después al templo.', refs: [{ b: 10, c: 24, v: 16, l: '2 Sam 24:16–17' }] },
+      { period: 'AT', ang: true, title: 'El ángel del SEÑOR alimenta a Elías', text: 'Elías huye al desierto, se sienta bajo un enebro y pide morir. Se duerme, y un ángel lo toca y le ordena comer: junto a su cabeza hay una torta cocida y una vasija de agua. Come y vuelve a dormir, y el ángel lo despierta de nuevo porque el camino es demasiado largo. Con la fuerza de ese alimento camina cuarenta días y cuarenta noches hasta el monte de Dios, Horeb.', refs: [{ b: 11, c: 19, v: 5, l: '1 Re 19:5–8' }] },
+      { period: 'AT', ang: true, title: 'El ángel del SEÑOR habla a Elías contra Ocozías', text: 'El rey Ocozías, herido, envía mensajeros a consultar a Baal-zebub, dios de Ecrón, en vez de preguntar al Dios de Israel. El ángel del SEÑOR habla a Elías y le ordena salir al encuentro de los mensajeros con una sentencia: el rey no se levantará de la cama porque morirá. Cuando el rey lo sabe, reconoce al profeta y la palabra se cumple. El episodio muestra que la autoridad de la palabra viene de Dios y no de los dioses ajenos.', refs: [{ b: 12, c: 1, v: 3, l: '2 Re 1:3–4' }] },
+      { period: 'AT', title: 'Visión del trono de Dios', text: 'En el año en que murió el rey Uzías, Isaías ve al Señor sentado en un trono alto y elevado, y el borde de su manto llena el templo. Los serafines claman que el SEÑOR de los ejércitos es santo y que toda la tierra está llena de su gloria. Isaías reconoce su impureza, es purificado con un carbón del altar y responde: «Heme aquí, envíame».', refs: [{ b: 23, c: 6, v: 1, l: 'Isa 6:1–5' }], conecta: [{ r: { b: 43, c: 12, v: 41, l: 'Juan 12:41' }, nota: 'Juan dice que Isaías vio la gloria de Jesús.' }] },
+      { period: 'AT', lim: true, title: 'El ángel de su presencia los salvó', text: 'Isaías recuerda la misericordia del SEÑOR hacia Israel en el pasado. Dice que, en su angustia, no fue un mensajero ni un intermediario quien los salvó, sino la presencia del propio SEÑOR, que los redimió en su amor y su compasión y los sostuvo todos los días de antaño. Es un texto que muchos leen como Dios actuando personalmente en la historia, a través de una presencia que se distingue del resto de seres celestiales. Lo incluyo como caso limítrofe porque no lo llama Hijo.', refs: [{ b: 23, c: 63, v: 9, l: 'Isa 63:9' }] },
+      { period: 'AT', title: 'Visión de Ezequiel del trono', text: 'Ezequiel, entre los desterrados junto al río Quebar, ve una tormenta que viene del norte, cuatro seres vivientes y ruedas dentro de ruedas. Sobre una bóveda aparece un trono de zafiro y, encima, una figura con semejanza de hombre rodeada de un fulgor como el arco iris. Ezequiel dice que era la semejanza de la gloria del SEÑOR y cae rostro en tierra. Esa visión abre su misión profética.', refs: [{ b: 26, c: 1, v: 26, l: 'Ezeq 1:26–28' }], conecta: [{ r: { b: 66, c: 1, v: 12, l: 'Apoc 1:12–18' }, nota: 'Juan ve al Hijo del hombre con rasgos parecidos a esta visión.', tipo: 'eco' }] },
+      { period: 'AT', title: 'Cuarto hombre en el horno', text: 'El rey Nabucodonosor manda arrojar a tres jóvenes judíos al horno de fuego por negarse a adorar su estatua. Se asombra al ver que caminan libres en medio de las llamas con un cuarto personaje, al que describe como semejante a un hijo de los dioses. Los jóvenes salen sin quemarse y sin olor a humo, y el rey reconoce al Dios que los libró.', refs: [{ b: 27, c: 3, v: 25, l: 'Dan 3:19–25' }] },
+      { period: 'AT', title: 'Hijo del hombre que recibe el reino', text: 'Daniel ve en visión cuatro bestias que salen del mar y después un tribunal celestial donde se sienta el Anciano de días. Entonces viene con las nubes del cielo alguien semejante a un hijo de hombre, se acerca al Anciano y recibe dominio, gloria y un reino para que le sirvan todos los pueblos. Ese dominio no pasará. Es una de las profecías más citadas en el Nuevo Testamento sobre el Hijo del hombre.', refs: [{ b: 27, c: 7, v: 13, l: 'Dan 7:13–14' }], conecta: [{ r: { b: 44, c: 7, v: 56, l: 'Hech 7:56' }, nota: 'Esteban ve al Hijo del hombre a la diestra de Dios.' }, { r: { b: 66, c: 1, v: 13, l: 'Apoc 1:13' }, nota: 'Juan describe a «uno semejante al Hijo del hombre».', tipo: 'eco' }] },
+      { period: 'AT', title: 'Varón vestido de lino junto al río', text: 'Daniel está de duelo durante tres semanas. Junto al gran río ve a un varón vestido de lino, con la cintura ceñida de oro fino, el cuerpo como piedra preciosa, el rostro como relámpago, los ojos como antorchas y los brazos y pies de un brillo como bronce pulido. Los hombres que estaban con Daniel huyen, y él queda sin fuerzas y cae rostro en tierra. Una mano lo toca y lo levanta, y el varón le revela lo que ocurrirá a su pueblo en los días finales. La descripción es muy parecida a la que Juan ve en Apocalipsis.', refs: [{ b: 27, c: 10, v: 5, l: 'Dan 10:5–9' }], conecta: [{ r: { b: 66, c: 1, v: 13, l: 'Apoc 1:13–15' }, nota: 'La misma figura, vestida de lino y con rasgos brillantes.', tipo: 'eco' }] },
+      { period: 'AT', ang: true, title: 'Visión del varón entre los mirtos', text: 'De noche, Zacarías ve a un varón montado en un caballo bermejo que está entre los mirtos, y detrás de él caballos de varios colores. Un ángel que habla con Zacarías le explica que son los que recorren la tierra. El varón entre los mirtos, identificado como el ángel del SEÑOR, intercede por Jerusalén y pregunta hasta cuándo seguirá la indignación de Dios contra las ciudades de Judá. La respuesta es de consuelo: Dios vuelve a Jerusalén con misericordia y su casa será edificada.', refs: [{ b: 38, c: 1, v: 8, l: 'Zac 1:8–17' }] },
+      { period: 'AT', ang: true, title: 'Ángel del SEÑOR y el sumo sacerdote', text: 'Zacarías ve al sumo sacerdote Josué de pie delante del ángel del SEÑOR, mientras el acusador está a su derecha para señalarlo. El SEÑOR reprende al acusador, quita de Josué las vestiduras sucias y le pone vestiduras limpias. Luego promete traer a su siervo el Renuevo y quitar la iniquidad de la tierra en un solo día.', refs: [{ b: 38, c: 3, v: 1, l: 'Zac 3:1–2' }] },
+      { period: 'NT', lim: true, title: 'Gabriel anuncia a Zacarías', text: 'Mientras Zacarías ofrece el incienso en el templo, se le aparece un ángel de pie a la derecha del altar del incienso. Se identifica como Gabriel, que está delante de Dios, y anuncia que su esposa Elisabet tendrá un hijo que preparará el camino del Señor. Zacarías pide una señal y queda mudo hasta que nace el niño. Lo incluyo como caso limítrofe: es un mensajero celestial, no el Hijo, pero el anuncio prepara la venida del Señor.', refs: [{ b: 42, c: 1, v: 11, l: 'Luc 1:11–20' }] },
+      { period: 'NT', title: 'Transfiguración', text: 'Jesús sube con Pedro, Santiago y Juan a un monte alto, donde su rostro resplandece y sus vestidos se vuelven blanquísimos. Aparecen Moisés y Elías conversando con él. Una nube los cubre y una voz del cielo declara que este es el Hijo amado y ordena escucharlo. Al bajar, Jesús les pide no contar lo visto hasta que el Hijo del hombre resucite.', refs: [{ b: 40, c: 17, v: 1, l: 'Mat 17:1–8' }], conecta: [{ r: { b: 5, c: 18, v: 15, l: 'Deut 18:15' }, nota: 'La voz manda escuchar al Profeta prometido, como a Moisés.', tipo: 'eco' }] },
+      { period: 'NT', title: 'Ascensión desde el monte de los Olivos', text: 'Durante cuarenta días después de la resurrección, Jesús se presenta vivo a sus discípulos con muchas pruebas y les habla del reino de Dios. Les promete el Espíritu Santo y les encarga ser testigos hasta lo último de la tierra. Mientras lo miran, es levantado y una nube lo oculta de sus ojos. Dos varones vestidos de blanco les aseguran que este mismo Jesús volverá de la misma manera en que lo han visto ir al cielo.', refs: [{ b: 44, c: 1, v: 3, l: 'Hech 1:3' }, { b: 44, c: 1, v: 9, l: 'Hech 1:9–11' }] },
+      { period: 'NT', title: 'Pablo relata su visión ante Agripa', text: 'Pablo cuenta al rey Agripa su conversión. Dice que, en medio del día, una luz más fuerte que el sol lo rodeó en el camino a Damasco, y oyó una voz que le hablaba en hebreo. Jesús le dice que es a él a quien persigue y lo envía a los gentiles para abrirles los ojos y convertirlos de las tinieblas a la luz. Es el tercer relato de la misma experiencia que aparece en Hechos 9 y 22.', refs: [{ b: 44, c: 26, v: 12, l: 'Hech 26:12–18' }] },
+      { period: 'NT', title: 'Esteban ve al Hijo del hombre', text: 'Esteban, lleno del Espíritu Santo, mira al cielo mientras el Consejo lo acusa. Dice que ve los cielos abiertos y al Hijo del hombre de pie a la diestra de Dios. Los oyentes se tapan los oídos, lo sacan de la ciudad y lo apedrean. Antes de morir pide que el Señor Jesús reciba su espíritu y no les tome en cuenta este pecado.', refs: [{ b: 44, c: 7, v: 55, l: 'Hech 7:55–56' }], conecta: [{ r: { b: 27, c: 7, v: 13, l: 'Dan 7:13' }, nota: 'Recoge la visión de Daniel 7 del hijo de hombre que recibe el reino.' }] },
+      { period: 'NT', title: 'Pablo en el camino a Damasco', text: 'Saulo viaja a Damasco con cartas para arrestar a los seguidores de Jesús. Cerca de la ciudad, una luz del cielo lo rodea y cae a tierra. Oye una voz que le pregunta por qué lo persigue; él pregunta quién es, y la voz responde que es Jesús. Queda ciego y lo llevan a la ciudad, donde permanece tres días sin comer ni beber. Esta experiencia cambia por completo su vida y su ministerio.', refs: [{ b: 44, c: 9, v: 3, l: 'Hech 9:3–6' }] },
+      { period: 'NT', title: 'Mujeres en el sepulcro', text: 'Al amanecer, las mujeres que van al sepulcro encuentran la piedra removida y un mensajero que anuncia que Jesús ha resucitado. Cuando van a avisar a los discípulos, Jesús sale a su encuentro y las saluda. Ellas se acercan, se postran y lo adoran. Él les encarga que digan a sus hermanos que vayan a Galilea, donde lo verán.', refs: [{ b: 40, c: 28, v: 9, l: 'Mat 28:9–10' }] },
+      { period: 'NT', title: 'María Magdalena en el huerto', text: 'María se queda llorando junto al sepulcro. Ve a dos ángeles y después a alguien que cree que es el encargado del huerto. Cuando él dice su nombre, ella lo reconoce y le responde en hebreo: «Rabboni». Jesús le dice que no se aferre a él porque aún no ha subido al Padre, y la envía a anunciar a los discípulos que va a su Padre y a su Dios. Marcos resume la misma aparición en pocas líneas.', refs: [{ b: 43, c: 20, v: 11, l: 'Juan 20:11–18' }, { b: 41, c: 16, v: 9, l: 'Mar 16:9' }] },
+      { period: 'NT', title: 'Camino a Emaús', text: 'Dos discípulos caminan a Emaús hablando de lo ocurrido en Jerusalén. Un desconocido se les une y les explica las Escrituras, comenzando por Moisés y siguiendo con los profetas. Al sentarse a cenar, él toma el pan, lo bendice y lo parte, y entonces se les abren los ojos y lo reconocen. Él desaparece de su vista, y ellos regresan de inmediato a Jerusalén para contarlo.', refs: [{ b: 42, c: 24, v: 13, l: 'Luc 24:13–35' }] },
+      { period: 'NT', title: 'Aparición a los discípulos reunidos', text: 'Mientras los discípulos hablan de lo sucedido, Jesús se pone en medio de ellos y dice: «Paz a vosotros». Se asustan pensando que ven un espíritu, y él les muestra las manos y los pies y les pide que lo toquen. Come un trozo de pescado delante de ellos. Luego les abre el entendimiento para comprender las Escrituras y les anuncia el envío del Espíritu Santo.', refs: [{ b: 42, c: 24, v: 36, l: 'Luc 24:36–43' }, { b: 43, c: 20, v: 19, l: 'Juan 20:19–23' }] },
+      { period: 'NT', title: 'Tomás', text: 'Tomás no estaba con los discípulos cuando Jesús se apareció y dice que no creerá hasta ver las marcas de los clavos y meter la mano en su costado. Ocho días después, Jesús se pone en medio de ellos con las puertas cerradas, lo invita a tocar sus heridas y le pide que deje de ser incrédulo. Tomás responde: «¡Señor mío y Dios mío!». Jesús le dice que son dichosos los que creen sin haber visto.', refs: [{ b: 43, c: 20, v: 24, l: 'Juan 20:24–29' }] },
+      { period: 'NT', title: 'Junto al lago de Galilea', text: 'Los discípulos pescan toda la noche sin resultado. Al amanecer, Jesús está en la orilla, sin que ellos lo reconozcan, y les dice que echen la red a la derecha de la barca. La red se llena de peces. Juan reconoce al Señor, Pedro se lanza al agua, y en la orilla encuentran brasas, pescado y pan. Después Jesús restaura a Pedro con tres preguntas de amor, una por cada negación.', refs: [{ b: 43, c: 21, v: 1, l: 'Juan 21:1–14' }] },
+      { period: 'NT', title: 'Monte en Galilea', text: 'En un monte de Galilea, los once adoran a Jesús, aunque algunos todavía dudan. Él declara que se le ha dado toda potestad en el cielo y en la tierra. Los envía a hacer discípulos de todas las naciones, bautizándolos y enseñándoles a guardar lo que él ha mandado. Les promete estar con ellos todos los días hasta el fin de la época.', refs: [{ b: 40, c: 28, v: 16, l: 'Mat 28:16–20' }] },
+      { period: 'NT', title: 'Lista de apariciones', text: 'Pablo recuerda el evangelio que recibió: Cristo murió por nuestros pecados, fue sepultado y resucitó al tercer día según las Escrituras. Luego enumera sus apariciones: a Cefas, a los doce, a más de quinientos hermanos a la vez (la mayoría aún vivía), a Jacobo y a todos los apóstoles. Por último se apareció también a él, como a alguien nacido fuera de tiempo.', refs: [{ b: 46, c: 15, v: 5, l: '1 Cor 15:5–8' }] },
+      { period: 'NT', title: 'Visión de Pablo en Corinto', text: 'Pablo predica en Corinto con temor y quiere callar, pero de noche el Señor le habla en una visión y le dice que no tenga miedo, que siga hablando y no calle. Le asegura que nadie le hará daño, porque tiene un pueblo numeroso en esa ciudad. Pablo se queda allí un año y medio enseñando la palabra de Dios.', refs: [{ b: 44, c: 18, v: 9, l: 'Hech 18:9–10' }] },
+      { period: 'NT', title: 'El Señor se pone junto a Pablo', text: 'Pablo ha sido arrestado en Jerusalén y está en el cuartel bajo custodia romana. En la noche siguiente, el Señor se presenta junto a él y le da ánimo: así como ha dado testimonio de él en Jerusalén, debe dar testimonio también en Roma. Esta palabra le da fuerzas en medio de la persecución y de los planes de sus enemigos para matarlo.', refs: [{ b: 44, c: 23, v: 11, l: 'Hech 23:11' }] },
+      { period: 'NT', title: 'Visión del Cristo glorificado', text: 'Juan, desterrado en Patmos en el día del Señor, oye una voz potente detrás de él y ve siete candelabros de oro. En medio aparece uno semejante a un hijo de hombre, vestido hasta los pies, con cabeza y cabellos blancos, ojos como llama de fuego, pies como bronce bruñido, voz como muchas aguas y siete estrellas en la mano derecha. Juan cae como muerto, y él pone la mano sobre él y dice: «No temas; yo soy el primero y el último, el que vive».', refs: [{ b: 66, c: 1, v: 12, l: 'Apoc 1:12–18' }], conecta: [{ r: { b: 26, c: 1, v: 26, l: 'Ezeq 1:26–28' }, nota: 'La gloria vista por Ezequiel.', tipo: 'eco' }, { r: { b: 27, c: 7, v: 13, l: 'Dan 7:13' }, nota: 'Retoma la figura de «uno semejante al Hijo del hombre».', tipo: 'eco' }] },
+      { period: 'NT', title: 'El Fiel y Verdadero regresa a caballo', text: 'Juan ve el cielo abierto y aparece un caballo blanco. Su jinete se llama Fiel y Verdadero, tiene ojos como llama de fuego y muchas diademas en la cabeza, y su manto está empapado en sangre. Su nombre es la Palabra de Dios. Lo siguen los ejércitos del cielo, también en caballos blancos. De su boca sale una espada aguda para herir a las naciones, y en su manto y en su muslo está escrito: Rey de reyes y Señor de señores. Es la figura del regreso de Cristo para juzgar y hacer la guerra con justicia.', refs: [{ b: 66, c: 19, v: 11, l: 'Apoc 19:11–16' }], conecta: [{ r: { b: 6, c: 5, v: 13, l: 'Jos 5:13–15' }, nota: 'El jefe del ejército del SEÑOR también aparece con la espada en la mano.', tipo: 'eco' }] },
+    ];
+
+    // Evento de timeline.html que corresponde al pasaje (null si ninguno).
+    const TL = {
+      creacion: { year: 0, title: 'Creación' },
+      diluvio: { year: 1656, title: 'Caída y diluvio' },
+      abraham: { year: 1921, title: 'Llamado de Abraham' },
+      sinai: { year: 2513, title: 'Éxodo y ley en el Sinaí' },
+      david: { year: 2990, title: 'Reino de David y Salomón' },
+      exilio: { year: 3416, title: 'Exilio en Babilonia' },
+      cristo: { year: 4000, title: 'Nacimiento de Cristo' },
+      cruz: { year: 4030, title: 'Ministerio, cruz y resurrección' },
+      iglesia: { year: 4033, title: 'Pentecostés e inicio de la iglesia' },
+      regreso: { year: 6000, title: 'Regreso de Cristo y arrebatamiento' },
+    };
+    // Evento de timeline.html que corresponde al pasaje (null si ninguno).
+    function timelineFor({ b, c }) {
+      if (b === 1) return c <= 1 ? TL.creacion : c <= 11 ? TL.diluvio : TL.abraham;
+      if (b === 2 || b === 4) return TL.sinai;
+      if (b === 10 || b === 11) return TL.david;
+      if (b === 12) return c >= 24 ? TL.exilio : TL.david;
+      if (b === 26 || b === 27) return TL.exilio;
+      if (b >= 40 && b <= 43) return TL.cruz;
+      if (b === 66) return c === 19 ? TL.regreso : TL.iglesia;
+      if (b === 44 || b === 46 || b === 48) return TL.iglesia;
+      return null;
+    }
+    // Estado tomado de data/tags/prophecies (mismo color que prophecy.html).
+    const PROPHECY = {
+      '1:3': { id: 'Gen-3-15', status: 'parcial', color: '#9bd25a' },
+      '1:22': { id: 'Gen-22-8', status: 'cumplida', color: '#2ea043' },
+      '5:18': { id: 'Deut-18-15', status: 'cumplida', color: '#2ea043' },
+      '23:6': { id: 'Isa-6-9', status: 'cumplida', color: '#2ea043' },
+      '38:3': { id: 'Zech-3-8', status: 'parcial', color: '#9bd25a' },
+      '66:1': { id: 'Rev-1-7', status: 'no_cumplida', color: '#f85149' },
+    };
+    const STATUS_LABEL = { cumplida: I18n.t('christo.statusFulfilled'), parcial: I18n.t('christo.statusPartial'), no_cumplida: I18n.t('christo.statusNot') };
+    const chip = (text, cls) => Object.assign(document.createElement('span'), { className: `tag ${cls}`, textContent: text });
+    const anchor = (href, text) => Object.assign(document.createElement('a'), { href, textContent: text });
+
+    const EDITION_NAMES = { rv1909: 'RV1909 (ES)', bsb: 'BSB (EN)' };
+    for (const [id, name] of Object.entries(EDITION_NAMES)) editionSelect.append(new Option(name, id));
+    const savedEdition = localStorage.getItem('prophecy-edition');
+    editionSelect.value = savedEdition in EDITION_NAMES ? savedEdition : 'rv1909';
+    editionSelect.addEventListener('change', () => {
+      localStorage.setItem('prophecy-edition', editionSelect.value);
+      renderRefs();
+    });
+
+    function readerHref(ref) {
+      const qs = new URLSearchParams({ ed: editionSelect.value, book: ref.b, ch: ref.c });
+      if (ref.v) qs.set('v', ref.v);
+      return `read.html?${qs}`;
+    }
+
+    const LABEL = { AT: I18n.t('christo.labelAT'), NT: I18n.t('christo.labelNT') };
+    const listEl = document.getElementById('items');
+    const rows = ITEMS.map((item) => {
+      const li = document.createElement('li');
+      li.className = 'item';
+      const left = document.createElement('div');
+      const tag = document.createElement('span');
+      tag.className = `tag ${item.period}`;
+      tag.textContent = LABEL[item.period];
+      left.append(tag);
+      if (item.ang) left.append(chip(I18n.t('christo.chipAng'), 'ang'));
+      if (item.lim) left.append(chip(I18n.t('christo.limit'), 'lim'));
+      const body = document.createElement('div');
+      const h = document.createElement('h3');
+      h.textContent = item.title;
+      const p = document.createElement('p');
+      p.textContent = item.text;
+      const refs = document.createElement('div');
+      refs.className = 'refs';
+      const key = `${item.refs[0].b}:${item.refs[0].c}`;
+      const links = document.createElement('div');
+      links.className = 'links';
+      const tlEvent = timelineFor(item.refs[0]);
+      if (tlEvent) links.append(anchor('timeline.html', I18n.t('christo.timelineLink', { year: tlEvent.year, title: tlEvent.title })));
+      const prophecy = PROPHECY[key];
+      if (prophecy) {
+        const a = anchor(`prophecy.html?p=${prophecy.id}`, I18n.t('christo.prophecyLink', { id: prophecy.id, label: STATUS_LABEL[prophecy.status] }));
+        const sw = document.createElement('span');
+        sw.style.cssText = `display:inline-block;width:.7em;height:.7em;border-radius:2px;background:${prophecy.color};margin-right:.35em;vertical-align:baseline`;
+        a.prepend(sw);
+        links.append(a);
+      }
+      body.append(h, p, refs, links);
+      if (item.conecta) {
+        const box = document.createElement('div');
+        box.className = 'conecta';
+        body.append(box);
+        li.append(left, body);
+        listEl.append(li);
+        return { li, item, refs, box };
+      }
+      li.append(left, body);
+      listEl.append(li);
+      return { li, item, refs };
+    });
+
+    function renderRefs() {
+      for (const row of rows) {
+        row.refs.replaceChildren(...row.item.refs.map((r) => {
+          const a = document.createElement('a');
+          a.href = readerHref(r);
+          a.textContent = r.l;
+          return a;
+        }));
+        if (row.box) {
+          row.box.replaceChildren(...row.item.conecta.map((c) => {
+            const line = document.createElement('p');
+            line.append('↔ ', Object.assign(document.createElement('a'), { href: readerHref(c.r), textContent: c.r.l }), ` · ${c.tipo === 'eco' ? I18n.t('christo.echo') : I18n.t('christo.explicit')} · ${c.nota}`);
+            return line;
+          }));
+        }
+      }
+    }
+
+    const summaryEl = document.getElementById('summary');
+    const tlSelect = document.getElementById('f-tl');
+    const proSelect = document.getElementById('f-pro');
+    tlSelect.append(new Option(I18n.t('christo.timelineAny'), ''));
+    for (const ev of Object.values(TL).sort((a, b) => a.year - b.year)) tlSelect.append(new Option(`${ev.year} · ${ev.title}`, ev.title));
+    tlSelect.append(new Option(I18n.t('christo.timelineNone'), '__none'));
+
+    const filters = { period: 'all', ang: false, lim: false, conn: false, tl: '', pro: '' };
+    function matches(item) {
+      const tl = timelineFor(item.refs[0]);
+      const pro = PROPHECY[`${item.refs[0].b}:${item.refs[0].c}`];
+      if (filters.period !== 'all' && item.period !== filters.period) return false;
+      if (filters.ang && !item.ang) return false;
+      if (filters.lim && !item.lim) return false;
+      if (filters.conn && !item.conecta) return false;
+      if (filters.tl === '__none' && tl) return false;
+      if (filters.tl && filters.tl !== '__none' && (!tl || tl.title !== filters.tl)) return false;
+      if (filters.pro === 'con' && !pro) return false;
+      if (filters.pro === 'sin' && pro) return false;
+      if (['cumplida', 'parcial', 'no_cumplida'].includes(filters.pro) && (!pro || pro.status !== filters.pro)) return false;
+      return true;
+    }
+    function applyFilters() {
+      let shown = 0;
+      for (const row of rows) {
+        const ok = matches(row.item);
+        row.li.hidden = !ok;
+        if (ok) shown++;
+      }
+      for (const chip of document.querySelectorAll('.chip[data-f]')) {
+        const on = chip.dataset.f === 'period' ? filters.period === chip.dataset.v : filters[chip.dataset.f] === true;
+        chip.setAttribute('aria-pressed', String(on));
+      }
+      summaryEl.textContent = I18n.t('christo.shown', { shown, total: rows.length });
+    }
+    for (const chip of document.querySelectorAll('.chip[data-f]')) {
+      chip.addEventListener('click', () => {
+        if (chip.dataset.f === 'period') filters.period = chip.dataset.v;
+        else filters[chip.dataset.f] = !filters[chip.dataset.f];
+        applyFilters();
+      });
+    }
+    tlSelect.addEventListener('change', () => { filters.tl = tlSelect.value; applyFilters(); });
+    proSelect.addEventListener('change', () => { filters.pro = proSelect.value; applyFilters(); });
+    document.getElementById('clear-filters').addEventListener('click', () => {
+      Object.assign(filters, { period: 'all', ang: false, lim: false, conn: false, tl: '', pro: '' });
+      tlSelect.value = '';
+      proSelect.value = '';
+      applyFilters();
+    });
+
+    renderRefs();
+    applyFilters();
+  </script>
+</body>
+</html>

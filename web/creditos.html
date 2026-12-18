@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="credits.title">Créditos y agradecimientos · Biblia 6000</title>
+  <script src="i18n.js"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: radial-gradient(1200px 500px at 50% -200px, #1f2a44 0%, #0d1117 60%); color: #e6edf3; min-height: 100vh; line-height: 1.55; }
+    header { padding: 2.5rem 2rem 2rem; text-align: center; }
+    header a.back { color: #8b949e; text-decoration: none; font-size: .9rem; }
+    header a.back:hover { color: #58a6ff; }
+    header h1 { margin: 1rem 0 0; font-size: 2.4rem; font-weight: 800; background: linear-gradient(90deg, #f7c948, #ff8a5b 50%, #7ee787); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    header .lead { max-width: 640px; margin: .75rem auto 0; color: #aab4bf; }
+    main { max-width: 1000px; margin: 0 auto; padding: 1rem 2rem 3rem; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+    section { position: relative; overflow: hidden; background: linear-gradient(160deg, #1c2330 0%, #161b22 100%); border: 1px solid #30363d; border-radius: 14px; padding: 1.4rem 1.3rem; box-shadow: 0 4px 14px rgba(0,0,0,.35); }
+    section::before { content: ""; position: absolute; left: 0; top: 0; right: 0; height: 3px; background: var(--accent); }
+    section .icon { font-size: 1.6rem; }
+    section h2 { margin: .4rem 0 .3rem; font-size: 1.15rem; color: var(--accent); }
+    section p { margin: .3rem 0; color: #aab4bf; font-size: .93rem; }
+    section ul { margin: .4rem 0 0; padding-left: 1.1rem; color: #aab4bf; font-size: .93rem; }
+    section li { margin: .25rem 0; }
+    section a { color: #e6edf3; }
+    section a:hover { color: var(--accent); }
+    .license { display: inline-block; margin-top: .5rem; font-size: .78rem; color: #8b949e; border: 1px solid #30363d; border-radius: 999px; padding: .1rem .55rem; }
+    .thanks { grid-column: 1 / -1; text-align: center; border-color: #f7c948; }
+    .thanks p { font-size: 1.05rem; color: #e6edf3; }
+    .heart { color: #ff7b72; }
+    footer { text-align: center; padding: 0 2rem 3rem; color: #8b949e; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="back" href="index.html" data-i18n="credits.back">← Volver al inicio</a>
+    <h1 data-i18n="credits.heading">Créditos y agradecimientos</h1>
+    <p class="lead" data-i18n="credits.lead">Este proyecto existe gracias al trabajo de muchas personas y comunidades. Aquí reconocemos a cada una de ellas, con respeto y gratitud.</p>
+  </header>
+
+  <main>
+    <section style="--accent:#58a6ff">
+      <div class="icon">📖</div>
+      <h2 data-i18n="credits.bsb.h">Berean Standard Bible (BSB)</h2>
+      <p data-i18n="credits.bsb.p">Texto bíblico en inglés, dedicado al dominio público por el Berean Bible Translation Committee, en colaboración con Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer y OpenBible.com.</p>
+      <span class="license" data-i18n="credits.bsb.license">Dominio público</span>
+    </section>
+
+    <section style="--accent:#7ee787">
+      <div class="icon">📜</div>
+      <h2 data-i18n="credits.rv.h">Reina-Valera 1909 (RV1909)</h2>
+      <p data-i18n="credits.rv.p">Texto bíblico en español, en formato USFM, publicado por eBible.org (edición spaRV1909).</p>
+      <span class="license" data-i18n="credits.rv.license">Dominio público</span>
+    </section>
+
+    <section style="--accent:#f0883e">
+      <div class="icon">🔗</div>
+      <h2 data-i18n="credits.openbible.h">OpenBible.info</h2>
+      <p data-i18n="credits.openbible.p">Base de datos de referencias cruzadas entre versículos que alimenta el mapa de conexiones del proyecto.</p>
+      <p><a href="https://www.openbible.info/labs/cross-references/" target="_blank" rel="noopener">openbible.info/labs/cross-references</a></p>
+      <span class="license">CC-BY</span>
+    </section>
+
+    <section style="--accent:#ff9bd2">
+      <div class="icon">💡</div>
+      <h2 data-i18n="credits.inspiration.h">Inspiración</h2>
+      <p data-i18n="credits.inspiration.p">Proyectos que nos mostraron lo que es posible con los datos bíblicos y que aportaron ideas al diseño:</p>
+      <ul>
+        <li><a href="https://github.com/trekhleb/bible-cross-references" target="_blank" rel="noopener">trekhleb/bible-cross-references</a></li>
+        <li><a href="https://www.stepbible.org/" target="_blank" rel="noopener">STEP Bible</a></li>
+      </ul>
+    </section>
+
+    <section style="--accent:#a371f7">
+      <div class="icon">🛠️</div>
+      <h2 data-i18n="credits.tech.h">Herramientas</h2>
+      <p data-i18n="credits.tech.p">Hecho con software libre:</p>
+      <ul>
+        <li>TypeScript</li>
+        <li>Node.js</li>
+        <li>tsx</li>
+        <li>Vitest</li>
+      </ul>
+    </section>
+
+    <section class="thanks" style="--accent:#f7c948">
+      <div class="icon">✝️</div>
+      <h2 data-i18n="credits.thanks.h">Gracias</h2>
+      <p data-i18n="credits.thanks.p">A Dios, fuente de la Palabra, sea toda la gloria. A los traductores, editores y voluntarios que hicieron posible que la Escritura llegue a más personas en su propio idioma. Y a quienes estudian, enseñan y comparten la Palabra.</p>
+      <p><span class="heart">♥</span></p>
+    </section>
+  </main>
+
+  <footer data-i18n="credits.footer">Si falta algún recurso que hayamos usado, avísanos y lo añadimos.</footer>
+
+  <script>
+    I18n.register({
+      es: {
+        'credits.title': 'Créditos y agradecimientos · Biblia 6000',
+        'credits.back': '← Volver al inicio',
+        'credits.heading': 'Créditos y agradecimientos',
+        'credits.lead': 'Este proyecto existe gracias al trabajo de muchas personas y comunidades. Aquí reconocemos a cada una de ellas, con respeto y gratitud.',
+        'credits.bsb.h': 'Berean Standard Bible (BSB)',
+        'credits.bsb.p': 'Texto bíblico en inglés, dedicado al dominio público por el Berean Bible Translation Committee, en colaboración con Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer y OpenBible.com.',
+        'credits.bsb.license': 'Dominio público',
+        'credits.rv.h': 'Reina-Valera 1909 (RV1909)',
+        'credits.rv.p': 'Texto bíblico en español, en formato USFM, publicado por eBible.org (edición spaRV1909).',
+        'credits.rv.license': 'Dominio público',
+        'credits.openbible.h': 'OpenBible.info',
+        'credits.openbible.p': 'Base de datos de referencias cruzadas entre versículos que alimenta el mapa de conexiones del proyecto.',
+        'credits.inspiration.h': 'Inspiración',
+        'credits.inspiration.p': 'Proyectos que nos mostraron lo que es posible con los datos bíblicos y que aportaron ideas al diseño:',
+        'credits.tech.h': 'Herramientas',
+        'credits.tech.p': 'Hecho con software libre:',
+        'credits.thanks.h': 'Gracias',
+        'credits.thanks.p': 'A Dios, fuente de la Palabra, sea toda la gloria. A los traductores, editores y voluntarios que hicieron posible que la Escritura llegue a más personas en su propio idioma. Y a quienes estudian, enseñan y comparten la Palabra.',
+        'credits.footer': 'Si falta algún recurso que hayamos usado, avísanos y lo añadimos.'
+      },
+      en: {
+        'credits.title': 'Credits and acknowledgements · Biblia 6000',
+        'credits.back': '← Back to home',
+        'credits.heading': 'Credits and acknowledgements',
+        'credits.lead': 'This project exists thanks to the work of many people and communities. Here we acknowledge each of them with respect and gratitude.',
+        'credits.bsb.h': 'Berean Standard Bible (BSB)',
+        'credits.bsb.p': 'English Bible text, dedicated to the public domain by the Berean Bible Translation Committee, in cooperation with Bible Hub, Discovery Bible, unfoldingWord, Bible Aquifer and OpenBible.com.',
+        'credits.bsb.license': 'Public domain',
+        'credits.rv.h': 'Reina-Valera 1909 (RV1909)',
+        'credits.rv.p': 'Spanish Bible text, in USFM format, published by eBible.org (spaRV1909 edition).',
+        'credits.rv.license': 'Public domain',
+        'credits.openbible.h': 'OpenBible.info',
+        'credits.openbible.p': 'Cross-reference database between verses that powers the connections map of the project.',
+        'credits.inspiration.h': 'Inspiration',
+        'credits.inspiration.p': 'Projects that showed us what is possible with Bible data and shaped the design ideas:',
+        'credits.tech.h': 'Tools',
+        'credits.tech.p': 'Built with free software:',
+        'credits.thanks.h': 'Thank you',
+        'credits.thanks.p': 'To God, the source of the Word, be all the glory. To the translators, editors and volunteers who made Scripture reach more people in their own language. And to everyone who studies, teaches and shares the Word.',
+        'credits.footer': 'If a resource we have used is missing, let us know and we will add it.'
+      }
+    });
+  </script>
+</body>
+</html>

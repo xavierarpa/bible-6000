@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="ref.title">Biblia · Referencias cruzadas</title>
+  <script src="i18n.js"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #0d1117; color: #e6edf3; }
+    header { padding: 1rem 2rem; background: #161b22; border-bottom: 1px solid #30363d; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+    header h1 { margin: 0; font-size: 1.25rem; flex: 1; }
+    header a { color: #58a6ff; }
+    select, input { font-size: .95rem; padding: .3rem .5rem; background: #161b22; color: #e6edf3; border: 1px solid #30363d; border-radius: 6px; }
+    nav.controls { padding: 1rem 2rem; display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+    nav.controls label { display: flex; flex-direction: column; font-size: .8rem; color: #8b949e; gap: .2rem; }
+    button { font-size: .95rem; padding: .35rem .8rem; background: #238636; color: #fff; border: 1px solid #2ea043; border-radius: 6px; cursor: pointer; align-self: flex-end; }
+    button:hover { background: #2ea043; }
+    main { padding: 0 2rem 3rem; display: grid; grid-template-columns: minmax(0, 36rem) minmax(0, 1fr); gap: 2rem; align-items: start; }
+    section.panel { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 1rem 1.25rem; margin-bottom: 1.25rem; }
+    #wrap { position: relative; }
+    canvas { background: #161b22; border: 1px solid #30363d; border-radius: 6px; cursor: crosshair; display: block; width: 100%; height: auto; }
+    #tip { position: absolute; pointer-events: none; background: #0d1117; border: 1px solid #30363d; padding: .35rem .5rem; border-radius: 6px; font-size: .85rem; display: none; white-space: nowrap; z-index: 1; }
+    .legend { display: flex; align-items: center; gap: .5rem; font-size: .8rem; color: #8b949e; margin-top: .5rem; }
+    .legend i { display: inline-block; width: 120px; height: 10px; border-radius: 3px; background: linear-gradient(90deg, #0d1117, #58a6ff); }
+    .pair { display: grid; grid-template-columns: 1.6rem 1fr auto; gap: .5rem; align-items: center; padding: .3rem 0; border-bottom: 1px solid #21262d; font-size: .9rem; }
+    .pair .rank { color: #8b949e; }
+    .bar { height: 8px; border-radius: 4px; background: #1f6feb; }
+    .pair .count { color: #8b949e; font-variant-numeric: tabular-nums; }
+    .step { padding: .5rem .75rem; border-left: 3px solid #58a6ff; margin: .4rem 0; background: #0d1117; border-radius: 0 6px 6px 0; }
+    .step a { color: #58a6ff; text-decoration: none; font-weight: 600; }
+    .step p { margin: .2rem 0 0; color: #c9d1d9; font-size: .9rem; line-height: 1.5; }
+    .hint, #status { color: #8b949e; font-size: .9rem; }
+    #status.error { color: #f85149; }
+    h2 { font-size: 1.05rem; margin: 0 0 .6rem; }
+    @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+    .intro { margin: 1rem 1.5rem 0; font-size: .9rem; line-height: 1.5; }
+    .intro ul { margin: .5rem 0 0; padding-left: 1.2rem; }
+  </style>
+
+</head>
+<body>
+  <header>
+    <h1 data-i18n="ref.h1">Referencias cruzadas</h1>
+    <a href="index.html">← <span data-i18n="common.home">Panel principal</span></a>
+  </header>
+  <section class="panel intro">
+    <p data-i18n-html="ref.intro"><strong>Qué es esto:</strong> las referencias cruzadas son notas que conectan un versículo con otro que dice algo parecido o relacionado. Esta página resume todas esas conexiones de la Biblia a la vez.</p>
+    <ul>
+      <li data-i18n-html="ref.introHeat"><strong>Mapa de calor:</strong> cada cuadro muestra cuántas conexiones van de un libro a otro. Cuanto más brillante, más conexiones.</li>
+      <li data-i18n-html="ref.introPath"><strong>Camino más corto:</strong> cuántos saltos de referencia cruzada hacen falta para llegar de un versículo a otro.</li>
+      <li data-i18n-html="ref.introStrong"><strong>Conexiones más fuertes:</strong> los pares de libros con más referencias entre sí.</li>
+    </ul>
+  </section>
+  <nav class="controls">
+    <label data-i18n-attr="title:ref.minVotesTitle"><span data-i18n="ref.minVotes">Votos mínimos</span>
+      <select id="minVotes">
+        <option value="1" selected>1</option>
+        <option value="3">3</option>
+        <option value="10">10</option>
+        <option value="50">50</option>
+      </select>
+    </label>
+    <label data-i18n-attr="title:ref.topNTitle"><span data-i18n="ref.topN">Top conexiones</span>
+      <select id="topN">
+        <option value="10">10</option>
+        <option value="20" selected>20</option>
+        <option value="50">50</option>
+      </select>
+    </label>
+    <span class="hint" data-i18n="ref.gridHint">Filas: libro de origen · Columnas: libro citado. Pasa el ratón por una celda para ver el dato.</span>
+  </nav>
+  <main>
+    <div>
+      <section class="panel">
+        <h2 data-i18n="ref.heatmap">Mapa de calor entre libros</h2>
+        <div id="wrap">
+          <canvas id="grid" width="660" height="660"></canvas>
+          <div id="tip"></div>
+        </div>
+        <div class="legend"><span>0</span><i></i><span id="maxLabel" data-i18n="ref.max">máx</span></div>
+      </section>
+    </div>
+    <div>
+      <section class="panel">
+        <h2 data-i18n="ref.shortest">Camino más corto entre versículos</h2>
+        <div class="hint" style="margin-bottom:.75rem" data-i18n="ref.pickHint">Desde y hasta se eligen por libro, capítulo y versículo.</div>
+        <nav class="controls" style="padding:0 0 .75rem">
+          <div id="fromPicker" class="picker" data-i18n-attr="title:ref.fromTitle"></div>
+          <div id="toPicker" class="picker" data-i18n-attr="title:ref.toTitle"></div>
+          <button id="findPath" type="button" data-i18n="ref.findPath" data-i18n-attr="title:ref.findPathTitle">Buscar camino</button>
+        </nav>
+        <div id="path"></div>
+      </section>
+      <section class="panel">
+        <h2 data-i18n="ref.strongest">Conexiones más fuertes entre libros</h2>
+        <div id="pairs"></div>
+      </section>
+      <p id="status"></p>
+    </div>
+  </main>
+  <script>
+    I18n.register({
+      es: {
+        'ref.title': 'Biblia · Referencias cruzadas',
+        'ref.h1': 'Referencias cruzadas',
+        'ref.intro': '<strong>Qué es esto:</strong> las referencias cruzadas son notas que conectan un versículo con otro que dice algo parecido o relacionado. Esta página resume todas esas conexiones de la Biblia a la vez.',
+        'ref.introHeat': '<strong>Mapa de calor:</strong> cada cuadro muestra cuántas conexiones van de un libro a otro. Cuanto más brillante, más conexiones.',
+        'ref.introPath': '<strong>Camino más corto:</strong> cuántos saltos de referencia cruzada hacen falta para llegar de un versículo a otro.',
+        'ref.introStrong': '<strong>Conexiones más fuertes:</strong> los pares de libros con más referencias entre sí.',
+        'ref.minVotesTitle': 'Solo cuenta las conexiones con al menos este número de votos. Más votos = conexiones más fiables o frecuentes.',
+        'ref.minVotes': 'Votos mínimos',
+        'ref.topNTitle': 'Cuántos pares de libros mostrar en la lista de conexiones más fuertes.',
+        'ref.topN': 'Top conexiones',
+        'ref.gridHint': 'Filas: libro de origen · Columnas: libro citado. Pasa el ratón por una celda para ver el dato.',
+        'ref.heatmap': 'Mapa de calor entre libros',
+        'ref.max': 'máx',
+        'ref.shortest': 'Camino más corto entre versículos',
+        'ref.pickHint': 'Desde y hasta se eligen por libro, capítulo y versículo.',
+        'ref.fromTitle': 'Versículo de inicio del recorrido.',
+        'ref.toTitle': 'Versículo de destino del recorrido.',
+        'ref.findPath': 'Buscar camino',
+        'ref.findPathTitle': 'Calcula el camino más corto de referencias cruzadas entre los dos versículos (máximo 6 saltos).',
+        'ref.strongest': 'Conexiones más fuertes entre libros',
+        'ref.from': 'Desde',
+        'ref.to': 'Hasta',
+        'ref.pickerBook': '{name}: libro',
+        'ref.pickerChapter': '{name}: capítulo',
+        'ref.pickerVerse': '{name}: versículo',
+        'ref.chapter': 'Cap. {n}',
+        'ref.verse': 'Vers. {n}',
+        'ref.loadingBooks': 'Cargando libros…',
+        'ref.noPath': 'No hay camino de hasta 6 saltos con ≥ {votes} votos.',
+        'ref.sameVerse': 'Es el mismo versículo.',
+        'ref.hops': '{n} salto(s).',
+        'ref.calculating': 'Calculando matriz…',
+        'ref.bookFallback': 'Libro {n}',
+      },
+      en: {
+        'ref.title': 'Bible · Cross references',
+        'ref.h1': 'Cross references',
+        'ref.intro': '<strong>What is this:</strong> cross references are notes that link a verse to another one that says something similar or related. This page summarizes all of those connections in the Bible at once.',
+        'ref.introHeat': '<strong>Heat map:</strong> each cell shows how many connections go from one book to another. The brighter the cell, the more connections.',
+        'ref.introPath': '<strong>Shortest path:</strong> how many cross-reference hops it takes to get from one verse to another.',
+        'ref.introStrong': '<strong>Strongest connections:</strong> the pairs of books with the most references between them.',
+        'ref.minVotesTitle': 'Only counts connections with at least this many votes. More votes = more reliable or frequent connections.',
+        'ref.minVotes': 'Minimum votes',
+        'ref.topNTitle': 'How many book pairs to show in the strongest connections list.',
+        'ref.topN': 'Top connections',
+        'ref.gridHint': 'Rows: source book · Columns: cited book. Hover over a cell to see its value.',
+        'ref.heatmap': 'Heat map between books',
+        'ref.max': 'max',
+        'ref.shortest': 'Shortest path between verses',
+        'ref.pickHint': 'From and to are chosen by book, chapter and verse.',
+        'ref.fromTitle': 'Starting verse of the path.',
+        'ref.toTitle': 'Destination verse of the path.',
+        'ref.findPath': 'Find path',
+        'ref.findPathTitle': 'Calculates the shortest cross-reference path between the two verses (up to 6 hops).',
+        'ref.strongest': 'Strongest connections between books',
+        'ref.from': 'From',
+        'ref.to': 'To',
+        'ref.pickerBook': '{name}: book',
+        'ref.pickerChapter': '{name}: chapter',
+        'ref.pickerVerse': '{name}: verse',
+        'ref.chapter': 'Ch. {n}',
+        'ref.verse': 'v. {n}',
+        'ref.loadingBooks': 'Loading books…',
+        'ref.noPath': 'No path of up to 6 hops with ≥ {votes} votes.',
+        'ref.sameVerse': 'It is the same verse.',
+        'ref.hops': '{n} hop(s).',
+        'ref.calculating': 'Calculating matrix…',
+        'ref.bookFallback': 'Book {n}',
+      },
+    });
+
+    const N = 66;
+    const CELL = 10;
+    const el = (id) => document.getElementById(id);
+    const state = { names: [], books: [], matrix: null, max: 1 };
+
+    async function getJson(url) {
+      const res = await fetch(url);
+      const body = await res.json();
+      if (!res.ok) throw new Error(body.error ?? `Error ${res.status}`);
+      return body;
+    }
+
+    function setStatus(text, isError = false) {
+      el('status').textContent = text;
+      el('status').classList.toggle('error', isError);
+    }
+
+    function fillSelect(select, options, selected) {
+      select.replaceChildren(...options.map(([value, label]) => {
+        const opt = document.createElement('option');
+        opt.value = value;
+        opt.textContent = label;
+        opt.selected = String(value) === String(selected);
+        return opt;
+      }));
+    }
+
+    // Tres selectores encadenados: libro → capítulo → versículo.
+    function makePicker(container, title, initial) {
+      const books = document.createElement('select');
+      const chapters = document.createElement('select');
+      const verses = document.createElement('select');
+      books.title = I18n.t('ref.pickerBook', { name: title });
+      chapters.title = I18n.t('ref.pickerChapter', { name: title });
+      verses.title = I18n.t('ref.pickerVerse', { name: title });
+      const label = document.createElement('div');
+      label.className = 'hint';
+      label.textContent = title;
+      container.replaceChildren(label, books, chapters, verses);
+      const picker = { books, chapters, verses, book: initial.book, chapter: initial.chapter, verse: initial.verse };
+      const refreshChapters = () => {
+        const counts = state.books[picker.book - 1].verseCounts;
+        fillSelect(chapters, counts.map((_, i) => [i + 1, I18n.t('ref.chapter', { n: i + 1 })]), picker.chapter);
+        picker.chapter = Number(chapters.value);
+        refreshVerses();
+      };
+      const refreshVerses = () => {
+        const count = state.books[picker.book - 1].verseCounts[picker.chapter - 1];
+        fillSelect(verses, Array.from({ length: count }, (_, i) => [i + 1, I18n.t('ref.verse', { n: i + 1 })]), picker.verse);
+        picker.verse = Number(verses.value);
+      };
+      fillSelect(books, state.books.map((b) => [b.index, b.name]), picker.book);
+      picker.book = Number(books.value);
+      books.addEventListener('change', () => { picker.book = Number(books.value); picker.chapter = 1; picker.verse = 1; refreshChapters(); });
+      chapters.addEventListener('change', () => { picker.chapter = Number(chapters.value); picker.verse = 1; refreshVerses(); });
+      verses.addEventListener('change', () => { picker.verse = Number(verses.value); });
+      refreshChapters();
+      picker.osis = () => `${state.books[picker.book - 1].osis}.${picker.chapter}.${picker.verse}`;
+      return picker;
+    }
+
+    let fromPicker;
+    let toPicker;
+
+    async function findPath() {
+      const out = el('path');
+      out.replaceChildren();
+      try {
+        if (!fromPicker || !toPicker) {
+          setStatus(I18n.t('ref.loadingBooks'), true);
+          return;
+        }
+        const minVotes = el('minVotes').value;
+        const from = fromPicker.osis();
+        const to = toPicker.osis();
+        const data = await getJson(`/api/xrefs/path?from=${from}&to=${to}&minVotes=${minVotes}&depth=6`);
+        if (!data.path) {
+          setStatus(I18n.t('ref.noPath', { votes: minVotes }), true);
+          return;
+        }
+        setStatus(data.path.length === 1 ? I18n.t('ref.sameVerse') : I18n.t('ref.hops', { n: data.path.length - 1 }));
+        out.replaceChildren(...data.path.map((step) => {
+          const card = document.createElement('div');
+          card.className = 'step';
+          const a = document.createElement('a');
+          a.href = `read.html?${new URLSearchParams({ ed: 'bsb', book: step.book, ch: step.chapter, v: step.verse })}`;
+          a.textContent = step.ref;
+          const p = document.createElement('p');
+          p.textContent = step.text;
+          card.append(a, p);
+          return card;
+        }));
+      } catch (err) {
+        setStatus(err.message, true);
+      }
+    }
+
+    // Escala logarítmica para que los pares con pocas citas se vean.
+    function colorFor(count) {
+      if (count === 0) return '#0d1117';
+      const t = Math.log(1 + count) / Math.log(1 + state.max);
+      const r = Math.round(13 + (88 - 13) * t);
+      const g = Math.round(17 + (166 - 17) * t);
+      const b = Math.round(23 + (255 - 23) * t);
+      return `rgb(${r},${g},${b})`;
+    }
+
+    function draw() {
+      const canvas = el('grid');
+      const ctx = canvas.getContext('2d');
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      for (let from = 1; from <= N; from++) {
+        for (let to = 1; to <= N; to++) {
+          const count = state.matrix[from][to];
+          ctx.fillStyle = from === to ? '#21262d' : colorFor(count);
+          ctx.fillRect((to - 1) * CELL, (from - 1) * CELL, CELL - 1, CELL - 1);
+        }
+      }
+    }
+
+    function nameOf(index) {
+      return state.names[index - 1] ?? I18n.t('ref.bookFallback', { n: index });
+    }
+
+    function renderPairs() {
+      const top = Number(el('topN').value);
+      const pairs = [];
+      for (let from = 1; from <= N; from++) {
+        for (let to = 1; to <= N; to++) {
+          const count = state.matrix[from][to];
+          if (from !== to && count > 0) pairs.push({ from, to, count });
+        }
+      }
+      pairs.sort((a, b) => b.count - a.count);
+      const shown = pairs.slice(0, top);
+      const best = shown[0]?.count ?? 1;
+      el('pairs').replaceChildren(...shown.map((p, i) => {
+        const row = document.createElement('div');
+        row.className = 'pair';
+        const rank = document.createElement('span');
+        rank.className = 'rank';
+        rank.textContent = `${i + 1}.`;
+        const label = document.createElement('div');
+        label.textContent = `${nameOf(p.from)} → ${nameOf(p.to)}`;
+        const bar = document.createElement('div');
+        bar.className = 'bar';
+        bar.style.width = `${Math.max(4, (p.count / best) * 100)}%`;
+        label.append(bar);
+        const count = document.createElement('span');
+        count.className = 'count';
+        count.textContent = p.count.toLocaleString(I18n.locale());
+        row.append(rank, label, count);
+        return row;
+      }));
+    }
+
+    async function load() {
+      setStatus(I18n.t('ref.calculating'));
+      try {
+        const minVotes = el('minVotes').value;
+        const [matrixData, books] = await Promise.all([
+          getJson(`/api/xrefs/matrix?minVotes=${minVotes}`),
+          getJson('/api/books?ed=bsb'),
+        ]);
+        state.names = books.books.map((b) => b.name);
+        state.books = books.books;
+        state.matrix = matrixData.matrix;
+        state.max = 1;
+        for (let from = 1; from <= N; from++) {
+          for (let to = 1; to <= N; to++) {
+            if (from !== to) state.max = Math.max(state.max, state.matrix[from][to]);
+          }
+        }
+        el('maxLabel').textContent = state.max.toLocaleString(I18n.locale());
+        draw();
+        renderPairs();
+        setStatus('');
+      } catch (err) {
+        setStatus(err.message, true);
+      }
+    }
+
+    el('grid').addEventListener('mousemove', (event) => {
+      const canvas = el('grid');
+      const rect = canvas.getBoundingClientRect();
+      const x = Math.floor(((event.clientX - rect.left) * canvas.width / rect.width) / CELL) + 1;
+      const y = Math.floor(((event.clientY - rect.top) * canvas.height / rect.height) / CELL) + 1;
+      const tip = el('tip');
+      if (!state.matrix || x < 1 || y < 1 || x > N || y > N) {
+        tip.style.display = 'none';
+        return;
+      }
+      tip.textContent = `${nameOf(y)} → ${nameOf(x)}: ${state.matrix[y][x].toLocaleString(I18n.locale())}`;
+      tip.style.display = 'block';
+      tip.style.left = `${event.clientX - rect.left + 12}px`;
+      tip.style.top = `${event.clientY - rect.top + 12}px`;
+    });
+    el('grid').addEventListener('mouseleave', () => { el('tip').style.display = 'none'; });
+    el('minVotes').addEventListener('change', load);
+    el('topN').addEventListener('change', () => state.matrix && renderPairs());
+    el('findPath').addEventListener('click', findPath);
+
+    (async () => {
+      const books = await getJson('/api/books?ed=bsb');
+      state.books = books.books;
+      fromPicker = makePicker(el('fromPicker'), I18n.t('ref.from'), { book: 1, chapter: 1, verse: 1 });
+      toPicker = makePicker(el('toPicker'), I18n.t('ref.to'), { book: 66, chapter: 22, verse: 21 });
+      load();
+    })().catch((err) => setStatus(err.message, true));
+  </script>
+</body>
+</html>

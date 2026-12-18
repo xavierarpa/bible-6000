@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="herm.title">Biblia · Hermenéutica bíblica</title>
+  <script src="i18n.js"></script>
+  <script>
+    I18n.register({
+      es: {
+        'herm.title': 'Biblia · Hermenéutica bíblica',
+        'herm.h1': 'Hermenéutica bíblica',
+        'herm.whatH': 'Qué es',
+        'herm.whatP': 'La hermenéutica es el estudio de los principios para interpretar un texto. La <b>exégesis</b> es aplicar esos principios a un pasaje concreto para averiguar qué quiso decir su autor y a quién se dirigió. Antes de preguntar qué significa hoy un texto, la pregunta es qué significó para sus primeros lectores.',
+        'herm.principlesH': 'Principios básicos',
+        'herm.pr1': '<b>Contexto histórico-cultural.</b> Quién escribe, a quién, en qué época y bajo qué circunstancias. Ejemplo: las cartas a Corinto responden a problemas concretos de esa iglesia.',
+        'herm.pr2': '<b>Contexto literario.</b> Leer la frase dentro del párrafo, del capítulo y del libro. Un versículo aislado puede decir lo contrario de lo que dice su contexto.',
+        'herm.pr3': '<b>Gramática y vocabulario.</b> Estudiar el sentido de las palabras en su lengua original y su uso en otros pasajes. Ejemplo: <i>ágape</i> y <i>filía</i> en griego, o <i>hesed</i> en hebreo.',
+        'herm.pr4': '<b>Género literario.</b> No se lee igual una ley, un salmo, una parábola, una profecía, un relato histórico o una carta. Leer un poema como crónica, o una visión apocalíptica como manual de cronología, lleva a errores.',
+        'herm.pr5': '<b>Analogía de la Escritura.</b> Interpretar un pasaje oscuro a la luz de pasajes más claros sobre el mismo tema. Así se evita que una doctrina se construya sobre un solo versículo.',
+        'herm.pr6': '<b>Revelación progresiva.</b> Dios se revela por etapas. El Antiguo Testamento prepara lo que el Nuevo Testamento cumple, y el Nuevo ilumina al Antiguo (Heb 1:1–2).',
+        'herm.pr7': '<b>Cristo como centro.</b> Lucas 24:27 presenta a Jesús explicando «en todas las Escrituras» lo referente a él. Este principio es debatido: unos lo leen como clave central y otros como un enfoque que debe equilibrarse con el sentido histórico.',
+        'herm.citesH': 'Cómo se leen las citas del Antiguo Testamento en el Nuevo',
+        'herm.citesIntro': 'El Nuevo Testamento cita el Antiguo de varias formas. Conviene distinguirlas:',
+        'herm.thType': 'Tipo',
+        'herm.thAction': 'Qué hace el autor',
+        'herm.thExample': 'Ejemplo',
+        'herm.t1type': 'Cita directa',
+        'herm.t1action': 'Reproduce el texto con su sentido original',
+        'herm.t1ex': 'Mat 4:4 cita Deut 8:3',
+        'herm.t2type': 'Promesa y cumplimiento',
+        'herm.t2action': 'Muestra que un hecho cumple una promesa anterior',
+        'herm.t2ex': 'Mat 1:22–23 cita Isa 7:14',
+        'herm.t3type': 'Tipología',
+        'herm.t3action': 'Una persona, hecho o institución anticipa algo posterior',
+        'herm.t3ex': '1 Cor 10:1–11 con el éxodo',
+        'herm.t4type': 'Uso alusivo',
+        'herm.t4action': 'Retoma palabras o imágenes sin citar',
+        'herm.t4ex': 'Apoc 5 con imágenes de Éx 12',
+        'herm.seeTypologies': 'Ver también la página de <a href="tipologias.html">Tipologías</a>.',
+        'herm.schoolsH': 'Escuelas y métodos',
+        'herm.s1': '<b>Literal o gramático-histórico:</b> busca el sentido que el texto tenía para su público. Es el método más extendido en la exégesis académica.',
+        'herm.s2': '<b>Alegórico:</b> busca significados ocultos más allá del texto. Lo usaron Orígenes y Filón; hoy se usa con cautela.',
+        'herm.s3': '<b>Tipológico:</b> reconoce correspondencias entre personas o hechos del Antiguo y del Nuevo Testamento, sin negar el sentido histórico del primero.',
+        'herm.s4': '<b>Canónico:</b> lee cada libro como parte del canon completo.',
+        'herm.errorsH': 'Errores frecuentes',
+        'herm.e1': 'Leer un versículo fuera de su contexto (textos «sacados de contexto»).',
+        'herm.e2': 'Aplicar directamente a hoy una instrucción dada a un pueblo o una iglesia concreta, sin preguntar qué principio general contiene.',
+        'herm.e3': 'Forzar al texto una interpretación que ya se tenía antes de leerlo.',
+        'herm.e4': 'Tratar cada palabra como si tuviera un único significado en todos los pasajes.',
+        'herm.e5': 'Confundir la descripción de un hecho con su aprobación (por ejemplo, los relatos de Jueces).',
+        'herm.webH': 'Cómo puede usar esta web',
+        'herm.w1': 'Para ver todos los usos de una palabra y sus contextos: <a href="busca-palabras.html">Busca palabras</a>.',
+        'herm.w2': 'Para leer un pasaje completo con su contexto: <a href="read.html">el lector</a>, que permite comparar ediciones.',
+        'herm.w3': 'Para revisar las conexiones entre el Antiguo y el Nuevo Testamento: <a href="tipologias.html">Tipologías</a>.',
+        'herm.webNote': 'Esta página es una introducción general. Las listas de principios son una síntesis y no sustituyen a un estudio de los autores citados.',
+      },
+      en: {
+        'herm.title': 'Bible · Biblical hermeneutics',
+        'herm.h1': 'Biblical hermeneutics',
+        'herm.whatH': 'What it is',
+        'herm.whatP': 'Hermeneutics is the study of the principles for interpreting a text. <b>Exegesis</b> is applying those principles to a specific passage to determine what its author meant and to whom it was addressed. Before asking what a text means today, the question is what it meant for its first readers.',
+        'herm.principlesH': 'Basic principles',
+        'herm.pr1': '<b>Historical-cultural context.</b> Who writes, to whom, at what time and under what circumstances. Example: the letters to Corinth respond to concrete problems in that church.',
+        'herm.pr2': '<b>Literary context.</b> Read the sentence within its paragraph, chapter and book. An isolated verse can say the opposite of what its context says.',
+        'herm.pr3': '<b>Grammar and vocabulary.</b> Study the meaning of words in their original language and how they are used in other passages. Example: <i>agapē</i> and <i>philia</i> in Greek, or <i>hesed</i> in Hebrew.',
+        'herm.pr4': '<b>Literary genre.</b> A law, a psalm, a parable, a prophecy, a historical narrative or a letter are not read the same way. Reading a poem as a chronicle, or an apocalyptic vision as a timeline manual, leads to errors.',
+        'herm.pr5': '<b>Analogy of Scripture.</b> Interpret an obscure passage in light of clearer passages on the same topic. This prevents a doctrine from being built on a single verse.',
+        'herm.pr6': '<b>Progressive revelation.</b> God reveals himself in stages. The Old Testament prepares what the New Testament fulfills, and the New sheds light on the Old (Heb 1:1–2).',
+        'herm.pr7': '<b>Christ at the center.</b> Luke 24:27 presents Jesus explaining what concerns him "in all the Scriptures". This principle is debated: some read it as the central key, others as an approach that must be balanced with the historical sense.',
+        'herm.citesH': 'How New Testament quotations of the Old Testament are read',
+        'herm.citesIntro': 'The New Testament quotes the Old in several ways. It helps to tell them apart:',
+        'herm.thType': 'Type',
+        'herm.thAction': 'What the author does',
+        'herm.thExample': 'Example',
+        'herm.t1type': 'Direct quotation',
+        'herm.t1action': 'Reproduces the text with its original meaning',
+        'herm.t1ex': 'Matt 4:4 quotes Deut 8:3',
+        'herm.t2type': 'Promise and fulfillment',
+        'herm.t2action': 'Shows that an event fulfills an earlier promise',
+        'herm.t2ex': 'Matt 1:22–23 quotes Isa 7:14',
+        'herm.t3type': 'Typology',
+        'herm.t3action': 'A person, event or institution foreshadows something later',
+        'herm.t3ex': '1 Cor 10:1–11 with the exodus',
+        'herm.t4type': 'Allusion',
+        'herm.t4action': 'Picks up words or images without quoting',
+        'herm.t4ex': 'Rev 5 with images from Exod 12',
+        'herm.seeTypologies': 'See also the <a href="tipologias.html">Typologies</a> page.',
+        'herm.schoolsH': 'Schools and methods',
+        'herm.s1': '<b>Literal or grammatical-historical:</b> seeks the meaning the text had for its audience. It is the most widespread method in academic exegesis.',
+        'herm.s2': '<b>Allegorical:</b> seeks hidden meanings beyond the text. Origen and Philo used it; today it is used with caution.',
+        'herm.s3': '<b>Typological:</b> recognizes correspondences between people or events in the Old and New Testaments, without denying the historical sense of the former.',
+        'herm.s4': '<b>Canonical:</b> reads each book as part of the complete canon.',
+        'herm.errorsH': 'Common mistakes',
+        'herm.e1': 'Reading a verse out of its context ("proof-texts" taken out of context).',
+        'herm.e2': 'Applying directly today an instruction given to a specific people or church, without asking what general principle it contains.',
+        'herm.e3': 'Forcing an interpretation onto the text that was held before reading it.',
+        'herm.e4': 'Treating every word as if it had a single meaning in all passages.',
+        'herm.e5': 'Confusing the description of an event with its approval (for example, the accounts in Judges).',
+        'herm.webH': 'How you can use this website',
+        'herm.w1': 'To see all the uses of a word and their contexts: <a href="busca-palabras.html">Word search</a>.',
+        'herm.w2': 'To read a full passage with its context: <a href="read.html">the reader</a>, which lets you compare editions.',
+        'herm.w3': 'To review the connections between the Old and New Testaments: <a href="tipologias.html">Typologies</a>.',
+        'herm.webNote': 'This page is a general introduction. The lists of principles are a summary and do not replace the study of the authors cited.',
+      },
+    });
+  </script>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #0d1117; color: #e6edf3; }
+    header { padding: 1.5rem 2rem; background: #161b22; border-bottom: 1px solid #30363d; }
+    header h1 { margin: 0; font-size: 1.5rem; }
+    header a { color: #58a6ff; font-size: .9rem; }
+    main { padding: 2rem; max-width: 900px; }
+    .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 1.25rem; box-shadow: 0 1px 3px rgba(0,0,0,.3); margin-bottom: 1rem; }
+    .card h2 { margin: 0 0 .4rem; font-size: 1.1rem; }
+    .card p, .card li { font-size: .9rem; color: #c9d1d9; line-height: 1.5; }
+    .card ol, .card ul { padding-left: 1.2rem; margin: .4rem 0 0; }
+    .card li { margin-bottom: .5rem; }
+    .muted { color: #8b949e; font-size: .85rem; }
+    .pasaje { color: #8b949e; }
+    a { color: #58a6ff; }
+    table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+    th, td { text-align: left; padding: .4rem .5rem; border-bottom: 1px solid #30363d; vertical-align: top; }
+    th { color: #8b949e; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html">← <span data-i18n="common.home">Panel principal</span></a>
+    <h1 data-i18n="herm.h1">Hermenéutica bíblica</h1>
+  </header>
+  <main>
+    <section class="card">
+      <h2 data-i18n="herm.whatH">Qué es</h2>
+      <p data-i18n-html="herm.whatP">La hermenéutica es el estudio de los principios para interpretar un texto. La <b>exégesis</b> es aplicar esos principios a un pasaje concreto para averiguar qué quiso decir su autor y a quién se dirigió. Antes de preguntar qué significa hoy un texto, la pregunta es qué significó para sus primeros lectores.</p>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="herm.principlesH">Principios básicos</h2>
+      <ol>
+        <li data-i18n-html="herm.pr1"><b>Contexto histórico-cultural.</b> Quién escribe, a quién, en qué época y bajo qué circunstancias. Ejemplo: las cartas a Corinto responden a problemas concretos de esa iglesia.</li>
+        <li data-i18n-html="herm.pr2"><b>Contexto literario.</b> Leer la frase dentro del párrafo, del capítulo y del libro. Un versículo aislado puede decir lo contrario de lo que dice su contexto.</li>
+        <li data-i18n-html="herm.pr3"><b>Gramática y vocabulario.</b> Estudiar el sentido de las palabras en su lengua original y su uso en otros pasajes. Ejemplo: <i>ágape</i> y <i>filía</i> en griego, o <i>hesed</i> en hebreo.</li>
+        <li data-i18n-html="herm.pr4"><b>Género literario.</b> No se lee igual una ley, un salmo, una parábola, una profecía, un relato histórico o una carta. Leer un poema como crónica, o una visión apocalíptica como manual de cronología, lleva a errores.</li>
+        <li data-i18n-html="herm.pr5"><b>Analogía de la Escritura.</b> Interpretar un pasaje oscuro a la luz de pasajes más claros sobre el mismo tema. Así se evita que una doctrina se construya sobre un solo versículo.</li>
+        <li data-i18n-html="herm.pr6"><b>Revelación progresiva.</b> Dios se revela por etapas. El Antiguo Testamento prepara lo que el Nuevo Testamento cumple, y el Nuevo ilumina al Antiguo (Heb 1:1–2).</li>
+        <li data-i18n-html="herm.pr7"><b>Cristo como centro.</b> Lucas 24:27 presenta a Jesús explicando «en todas las Escrituras» lo referente a él. Este principio es debatido: unos lo leen como clave central y otros como un enfoque que debe equilibrarse con el sentido histórico.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="herm.citesH">Cómo se leen las citas del Antiguo Testamento en el Nuevo</h2>
+      <p data-i18n="herm.citesIntro">El Nuevo Testamento cita el Antiguo de varias formas. Conviene distinguirlas:</p>
+      <table>
+        <thead>
+          <tr><th data-i18n="herm.thType">Tipo</th><th data-i18n="herm.thAction">Qué hace el autor</th><th data-i18n="herm.thExample">Ejemplo</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-i18n="herm.t1type">Cita directa</td><td data-i18n="herm.t1action">Reproduce el texto con su sentido original</td><td data-i18n="herm.t1ex">Mat 4:4 cita Deut 8:3</td></tr>
+          <tr><td data-i18n="herm.t2type">Promesa y cumplimiento</td><td data-i18n="herm.t2action">Muestra que un hecho cumple una promesa anterior</td><td data-i18n="herm.t2ex">Mat 1:22–23 cita Isa 7:14</td></tr>
+          <tr><td data-i18n="herm.t3type">Tipología</td><td data-i18n="herm.t3action">Una persona, hecho o institución anticipa algo posterior</td><td data-i18n="herm.t3ex">1 Cor 10:1–11 con el éxodo</td></tr>
+          <tr><td data-i18n="herm.t4type">Uso alusivo</td><td data-i18n="herm.t4action">Retoma palabras o imágenes sin citar</td><td data-i18n="herm.t4ex">Apoc 5 con imágenes de Éx 12</td></tr>
+        </tbody>
+      </table>
+      <p class="muted" data-i18n-html="herm.seeTypologies">Ver también la página de <a href="tipologias.html">Tipologías</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="herm.schoolsH">Escuelas y métodos</h2>
+      <ul>
+        <li data-i18n-html="herm.s1"><b>Literal o gramático-histórico:</b> busca el sentido que el texto tenía para su público. Es el método más extendido en la exégesis académica.</li>
+        <li data-i18n-html="herm.s2"><b>Alegórico:</b> busca significados ocultos más allá del texto. Lo usaron Orígenes y Filón; hoy se usa con cautela.</li>
+        <li data-i18n-html="herm.s3"><b>Tipológico:</b> reconoce correspondencias entre personas o hechos del Antiguo y del Nuevo Testamento, sin negar el sentido histórico del primero.</li>
+        <li data-i18n-html="herm.s4"><b>Canónico:</b> lee cada libro como parte del canon completo.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="herm.errorsH">Errores frecuentes</h2>
+      <ul>
+        <li data-i18n="herm.e1">Leer un versículo fuera de su contexto (textos «sacados de contexto»).</li>
+        <li data-i18n="herm.e2">Aplicar directamente a hoy una instrucción dada a un pueblo o una iglesia concreta, sin preguntar qué principio general contiene.</li>
+        <li data-i18n="herm.e3">Forzar al texto una interpretación que ya se tenía antes de leerlo.</li>
+        <li data-i18n="herm.e4">Tratar cada palabra como si tuviera un único significado en todos los pasajes.</li>
+        <li data-i18n="herm.e5">Confundir la descripción de un hecho con su aprobación (por ejemplo, los relatos de Jueces).</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="herm.webH">Cómo puede usar esta web</h2>
+      <ul>
+        <li data-i18n-html="herm.w1">Para ver todos los usos de una palabra y sus contextos: <a href="busca-palabras.html">Busca palabras</a>.</li>
+        <li data-i18n-html="herm.w2">Para leer un pasaje completo con su contexto: <a href="read.html">el lector</a>, que permite comparar ediciones.</li>
+        <li data-i18n-html="herm.w3">Para revisar las conexiones entre el Antiguo y el Nuevo Testamento: <a href="tipologias.html">Tipologías</a>.</li>
+      </ul>
+      <p class="muted" data-i18n="herm.webNote">Esta página es una introducción general. Las listas de principios son una síntesis y no sustituyen a un estudio de los autores citados.</p>
+    </section>
+  </main>
+</body>
+</html>

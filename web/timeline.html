@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="i18n.js"></script>
+  <title data-i18n="timeline.title">Biblia · Línea de tiempo</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; background: #0d1117; color: #e6edf3; line-height: 1.45; }
+    header { padding: .9rem 1.5rem; border-bottom: 1px solid #30363d; background: #161b22; display: flex; align-items: center; gap: 1rem; }
+    header a { color: #58a6ff; text-decoration: none; font-size: .9rem; }
+    header h1 { margin: 0; font-size: 1.1rem; font-weight: 600; }
+    main { max-width: 900px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+    h2 { font-size: 1rem; font-weight: 600; margin: 0 0 .6rem; text-align: center; }
+    .intro { text-align: center; color: #8b949e; font-size: .9rem; margin: 0 0 1.2rem; }
+
+    .toolbar { display: flex; justify-content: center; align-items: center; gap: .5rem; margin: 0 0 1rem; font-size: .95rem; color: #c9d1d9; }
+    select { background: #161b22; color: #e6edf3; border: 1px solid #30363d; border-radius: 6px; padding: .3rem .5rem; font-size: .95rem; }
+    .axis { position: relative; border: 1px solid #30363d; border-radius: 8px; background: #161b22; padding: 2.6rem .8rem 2.6rem; }
+    .days { display: flex; height: 52px; border-radius: 6px; overflow: hidden; }
+    .day { display: flex; align-items: center; justify-content: center; font-size: .95rem; color: #0d1117; font-weight: 700; border-right: 1px solid rgba(0,0,0,.25); }
+    .day:last-child { border-right: 0; }
+    .day.sabbath { color: #fff; }
+    .ticks { position: relative; height: 1.3rem; margin-top: 1.7rem; font-size: .85rem; color: #8b949e; }
+    .ticks span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+    .track { position: relative; height: 6.6rem; }
+    .mlabel { position: absolute; top: .6rem; padding: 0 .25rem; background: #161b22; font-size: .66rem; line-height: 1.3; color: #8b949e; white-space: nowrap; text-decoration: none; }
+    .mline { position: absolute; top: 0; width: 0; border-left: 1px solid #30363d; z-index: 2; pointer-events: none; }
+    .mlabel:hover, .mlabel.hl { color: #fff; text-shadow: 0 0 6px #58a6ff; }
+    .mtip { position: fixed; z-index: 10; pointer-events: none; background: #0d1117; border: 1px solid #30363d; border-radius: 6px; padding: .35rem .5rem; font-size: .72rem; line-height: 1.4; color: #e6edf3; white-space: pre-line; max-width: 22rem; }
+    .mline.hl { border-left-color: #58a6ff; box-shadow: 0 0 6px #58a6ff; }
+    .now-row { position: relative; height: 1.4rem; margin-bottom: .3rem; }
+    .now-label { position: absolute; bottom: 0; z-index: 1; transform: translateX(-50%); padding: 0 .3rem; background: #161b22; font-size: .85rem; color: #f85149; white-space: nowrap; font-weight: 600; }
+    .now-label::after { content: ""; position: absolute; left: 50%; top: 100%; width: 2px; height: calc(.3rem + 52px); transform: translateX(-50%); background: #f85149; }
+
+    .events { list-style: none; padding: 0; margin: 2rem 0 0; position: relative; }
+    .event { display: grid; grid-template-columns: 130px 1fr; gap: 1rem; padding: 1rem .6rem; border-bottom: 1px solid #21262d; scroll-margin-top: 1rem; }
+    .event:target { background: #1c1f26; border-radius: 6px; }
+    .event .year { font-variant-numeric: tabular-nums; color: #e3b341; font-size: 1.1rem; font-weight: 700; }
+    .event .year small { display: block; color: #8b949e; font-weight: normal; font-size: .85rem; }
+    .event h3 { margin: 0 0 .3rem; font-size: 1.15rem; font-weight: 600; }
+    .event p { margin: 0; font-size: 1rem; color: #c9d1d9; }
+    .event .refs { margin-top: .4rem; font-size: .95rem; display: flex; flex-wrap: wrap; gap: .4rem; }
+    .refs a { color: #58a6ff; text-decoration: none; background: #161b22; border: 1px solid #30363d; border-radius: 4px; padding: .1rem .45rem; }
+    .refs a:hover { border-color: #58a6ff; }
+    .event.now-event { background: #1c1f26; border-radius: 6px; }
+    .footnote { margin-top: 2rem; font-size: .8rem; color: #8b949e; border-top: 1px solid #30363d; padding-top: 1rem; }
+    .books { margin-top: .8rem; padding-bottom: .4rem; }
+    .books .intro { margin: 0 .9rem .6rem; font-size: .78rem; text-align: left; }
+    .btrack { position: relative; height: 22px; background: #21262d; border-radius: 4px; margin: .2rem .9rem 0; }
+    .btrack .prof { position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(45deg, #f85149 0 4px, #8b1e1e 4px 8px); opacity: .55; }
+    .tick { position: absolute; top: 3px; bottom: 3px; width: 2px; border-radius: 1px; }
+    .tick.AT { background: #d29922; }
+    .tick.NT { background: #58a6ff; }
+    .chips { display: flex; flex-wrap: wrap; gap: .3rem; margin: .7rem .9rem 0; }
+    .chip { font-size: .7rem; padding: 1px 6px; border-radius: 10px; border: 1px solid #30363d; color: #c9d1d9; text-decoration: none; white-space: nowrap; }
+    .chip.AT { border-color: #d29922; }
+    .chip.NT { border-color: #58a6ff; }
+    .chip:hover { background: #21262d; }
+    .chip small { color: #8b949e; margin-left: 3px; }
+    .book-legend { font-size: .8rem; color: #8b949e; margin-top: .8rem; display: flex; gap: 1rem; justify-content: center; }
+    .book-legend i { display: inline-block; width: .8em; height: .8em; border-radius: 2px; vertical-align: middle; margin-right: .3em; }
+    .rapture-countdown { font-size: .7rem; color: #8b949e; margin: .3rem 0 0; text-align: center; }
+    .rapture-countdown p { margin: .15rem 0; }
+    @media (max-width: 600px) { .book-row { grid-template-columns: 96px 1fr; } }
+  </style>
+
+</head>
+<body>
+  <header>
+    <a href="index.html" data-i18n="timeline.back">← Panel principal</a>
+    <h1 data-i18n="timeline.h1">Línea de tiempo · 7000 años</h1>
+  </header>
+  <main>
+    <p class="intro" data-i18n="timeline.intro">Desde la creación hasta el fin de los tiempos, según el esquema de 7 días de 1000 años (el séptimo, el milenio). Fechas aproximadas, en años desde la creación.</p>
+    <div class="toolbar">
+      <label for="edition" data-i18n="timeline.passagesIn">Pasajes en</label>
+      <select id="edition"></select>
+    </div>
+
+    <section class="axis" data-i18n-attr="aria-label:timeline.axisAria" aria-label="Eje de 7000 años">
+      <div class="now-row" id="nowRow"></div>
+      <div class="days" id="days"></div>
+      <div class="ticks" id="ticks"></div>
+      <div class="track" id="track"></div>
+
+      <div class="books" data-i18n-attr="aria-label:timeline.booksAria" aria-label="Libros de la Biblia en el tiempo">
+        <p class="intro" data-i18n="timeline.booksIntro">Una sola línea de tiempo (creación → 7000). Cada marca es un libro en su periodo aproximado (punto medio). Debajo, todos los libros en orden cronológico; clic para abrir su primer capítulo.</p>
+        <div id="books"></div>
+        <div class="book-legend">
+          <span><i style="background:#d29922"></i><span data-i18n="timeline.legend.ot">Antiguo Testamento</span></span>
+          <span><i style="background:#58a6ff"></i><span data-i18n="timeline.legend.nt">Nuevo Testamento</span></span>
+          <span><i style="background:#8d6e63"></i><span data-i18n="timeline.era.antediluvian">Era antediluviana</span></span>
+          <span><i style="background:#c9a227"></i><span data-i18n="timeline.era.patriarchs">Era de los patriarcas</span></span>
+          <span><i style="background:#b5651d"></i><span data-i18n="timeline.era.israel">Era de Israel</span></span>
+          <span><i style="background:#3fb950"></i><span data-i18n="timeline.era.church">Era de la iglesia</span></span>
+          <span><i style="background:#8b1e1e"></i><span data-i18n="timeline.era.tribulation">Gran tribulación</span></span>
+          <span><i style="background:#a371f7"></i><span data-i18n="timeline.era.millennium">Reinado de mil años</span></span>
+          <span><i style="background:repeating-linear-gradient(45deg,#f85149 0 3px,#8b1e1e 3px 6px)"></i><span data-i18n="timeline.legend.revelation">Apocalipsis</span></span>
+        </div>
+        <div class="rapture-countdown" id="rapture-countdown"></div>
+      </div>
+    </section>
+
+    <ol class="events" id="events"></ol>
+
+    <p class="footnote">
+      Esta es una lectura interpretativa (futurista, no preterista).       El regreso de Cristo está fijado en el año 6000 desde la creación (inicio del milenio), y la cruz y Pentecostés (33 d.C.) caen 2000 años antes, así que la tribulación de 7 años va justo antes y, con el año actual en 5993, estamos en su inicio (2026 d.C.) y el regreso sería en 2033 d.C. Esto es un modelo de cronología, no datos bíblicos explícitos; las fechas intermedias son aproximadas. El nacimiento se fija en 4 a.C., dentro del rango más probable (4 a 6 a.C.): Mateo sitúa el nacimiento antes de la muerte de Herodes (hacia el 4 a.C.), y Lucas, al datar el inicio del ministerio hacia el año 28–29 d.C., con Jesús de unos 30 años, lleva a 6–5 a.C. El censo de Lucas 2:2 (hacia el 6 d.C.) es el punto más discutido. La cruz se toma en el 33 d.C. (Pentecostés, 50 días después, en el mismo año) y la edad de Jesús en su muerte es de unos 36 años (36–37 según el mes exacto). El marcador rojo usa el año actual según el calendario real.
+    </p>
+    <p class="footnote">
+      Base bíblica del esquema de los días de 1000 años: «un día es como mil años» (<a href="read.html?ed=bsb&book=61&ch=3&v=8">2 Pedro 3:8</a>; <a href="read.html?ed=bsb&book=19&ch=90&v=4">Salmo 90:4</a>), y el texto que habla de «dos días» y «al tercer día» (<a href="read.html?ed=bsb&book=28&ch=6&v=2">Oseas 6:2</a>). El reinado de mil años aparece en <a href="read.html?ed=bsb&book=66&ch=20&v=4">Apocalipsis 20:4-6</a>. Que estos textos justifiquen esta cronología es una interpretación, no una afirmación explícita de la Biblia.
+    </p>
+          <p class="footnote">
+            Posible fecha de la segunda venida: la frase «del día y la hora nadie sabe» (<a href="read.html?ed=bsb&book=40&ch=24&v=36">Mateo 24:36</a>) se relaciona tradicionalmente con la Fiesta de las Trompetas (Yom Teruáh), que hoy en el judaísmo se celebra como Rosh Hashaná (el Año Nuevo judío). Ese día se asocia con el sonido de trompeta de <a href="read.html?ed=bsb&book=40&ch=24&v=31">Mateo 24:31</a>. Para 5788 (calendario hebreo), Rosh Hashaná cae entre el viernes 1 y el domingo 3 de octubre de 2027, y el sábado 2 de octubre de 2027 cae dentro de ese rango. Es una posibilidad a partir de la tradición festiva y del calendario, no una fecha fijada por la Escritura, que dice que nadie conoce el día ni la hora.
+          </p>
+          <p class="footnote">
+            Lectura personal (interpretación, no dato bíblico explícito): tomando el domingo 3 de octubre de 2027 como inicio del arrebatamiento, se apoya en el mes 8 (7 + 1, el día siguiente al sábado, es decir, domingo, día de la resurrección en el «tercer día», <a href="read.html?ed=bsb&book=46&ch=15&v=4">1 Corintios 15:4</a>) y en el otoño, la época de la plenitud de la cosecha. Dentro de este mismo modelo, el año 2027 se contaría como 5996 del inicio de la tribulación. Revisar antes de publicar: con el año 2033 como regreso (6000) que usa esta página, 2027 corresponde a 5994, y la nota de arriba sitúa el inicio de la tribulación en 2026.
+          </p>
+  </main>
+
+  <script>
+    I18n.register({
+      es: {
+        'timeline.title': 'Biblia · Línea de tiempo',
+        'timeline.back': '← Panel principal',
+        'timeline.h1': 'Línea de tiempo · 7000 años',
+        'timeline.intro': 'Desde la creación hasta el fin de los tiempos, según el esquema de 7 días de 1000 años (el séptimo, el milenio). Fechas aproximadas, en años desde la creación.',
+        'timeline.passagesIn': 'Pasajes en',
+        'timeline.axisAria': 'Eje de 7000 años',
+        'timeline.booksAria': 'Libros de la Biblia en el tiempo',
+        'timeline.booksIntro': 'Una sola línea de tiempo (creación → 7000). Cada marca es un libro en su periodo aproximado (punto medio). Debajo, todos los libros en orden cronológico; clic para abrir su primer capítulo.',
+        'timeline.legend.ot': 'Antiguo Testamento',
+        'timeline.legend.nt': 'Nuevo Testamento',
+        'timeline.legend.revelation': 'Apocalipsis',
+        'timeline.era.antediluvian': 'Era antediluviana',
+        'timeline.era.patriarchs': 'Era de los patriarcas',
+        'timeline.era.israel': 'Era de Israel',
+        'timeline.era.church': 'Era de la iglesia',
+        'timeline.era.tribulation': 'Gran tribulación',
+        'timeline.era.millennium': 'Reinado de mil años',
+        'timeline.day': 'Día {n}',
+        'timeline.millennium': 'Milenio',
+        'timeline.yearsRange': '{from}–{to} años',
+        'timeline.rangeTitle': '{name}: años {from}–{to}',
+        'timeline.propheticPeriod': 'Periodo profético: años {from}–{to}',
+        'timeline.tooltip': 'Año {year} desde la creación · Día {day}',
+        'timeline.afterChrist': 'año {n} d.C.',
+        'timeline.beforeChrist': 'año {n} a.C.',
+        'timeline.now': 'Hoy ≈ año {year} ({cal} d.C.)',
+        'timeline.rapture.left': 'Arrebatamiento posible: {year} d.C. (faltan {n} años)',
+        'timeline.rapture.today': 'Arrebatamiento posible: {year} d.C. (aún no ha ocurrido)',
+        'timeline.rapture.past': 'Arrebatamiento posible: {year} d.C. (ya habría ocurrido)',
+        'timeline.return': 'Regreso de Cristo (inicio del milenio): {year} d.C.',
+        'timeline.age': 'Edad de Jesús al morir: ~{n} años',
+      },
+      en: {
+        'timeline.title': 'Bible · Timeline',
+        'timeline.back': '← Main panel',
+        'timeline.h1': 'Timeline · 7000 years',
+        'timeline.intro': 'From creation to the end of time, following the scheme of 7 days of 1000 years each (the seventh being the millennium). Approximate dates, in years since creation.',
+        'timeline.passagesIn': 'Passages in',
+        'timeline.axisAria': '7000-year axis',
+        'timeline.booksAria': 'Bible books over time',
+        'timeline.booksIntro': 'A single timeline (creation → 7000). Each mark is a book at its approximate period (midpoint). Below, all books in chronological order; click to open its first chapter.',
+        'timeline.legend.ot': 'Old Testament',
+        'timeline.legend.nt': 'New Testament',
+        'timeline.legend.revelation': 'Revelation',
+        'timeline.era.antediluvian': 'Antediluvian era',
+        'timeline.era.patriarchs': 'Era of the patriarchs',
+        'timeline.era.israel': 'Era of Israel',
+        'timeline.era.church': 'Church era',
+        'timeline.era.tribulation': 'Great tribulation',
+        'timeline.era.millennium': 'Millennial reign',
+        'timeline.day': 'Day {n}',
+        'timeline.millennium': 'Millennium',
+        'timeline.yearsRange': '{from}–{to} years',
+        'timeline.rangeTitle': '{name}: years {from}–{to}',
+        'timeline.propheticPeriod': 'Prophetic period: years {from}–{to}',
+        'timeline.tooltip': 'Year {year} since creation · Day {day}',
+        'timeline.afterChrist': 'year {n} AD',
+        'timeline.beforeChrist': 'year {n} BC',
+        'timeline.now': 'Today ≈ year {year} ({cal} AD)',
+        'timeline.rapture.left': 'Possible rapture: {year} AD ({n} years to go)',
+        'timeline.rapture.today': 'Possible rapture: {year} AD (has not happened yet)',
+        'timeline.rapture.past': 'Possible rapture: {year} AD (would already have happened)',
+        'timeline.return': 'Return of Christ (start of the millennium): {year} AD',
+        'timeline.age': 'Jesus\' age at death: ~{n} years',
+      },
+    });
+    const TOTAL = 7000;
+    const pct = (y) => (y / TOTAL) * 100;
+
+    const DAYS = [
+      { n: 1, from: 0, to: 1000, color: '#2ea043' },
+      { n: 2, from: 1000, to: 2000, color: '#3fb950' },
+      { n: 3, from: 2000, to: 3000, color: '#56d364' },
+      { n: 4, from: 3000, to: 4000, color: '#7ee787' },
+      { n: 5, from: 4000, to: 5000, color: '#d29922' },
+      { n: 6, from: 5000, to: 6000, color: '#db6d28' },
+      { n: 7, from: 6000, to: 7000, color: '#58a6ff', sabbath: true },
+    ];
+
+    // Libro según el orden canónico (índice que usa read.html).
+    const EVENTS = [
+      { year: 0, title: 'Creación', refs: [{ b: 1, c: 1, l: 'Gén 1–2' }], text: 'Dios crea los cielos, la tierra y el ser humano a su imagen.' },
+      { year: 1656, title: 'Caída y diluvio', refs: [{ b: 1, c: 3, l: 'Gén 3' }, { b: 1, c: 6, l: 'Gén 6–9' }], text: 'El pecado entra en el mundo; el diluvio destruye la humanidad salvo Noé y su familia. Pacto con Noé.' },
+      { year: 1921, title: 'Llamado de Abraham', refs: [{ b: 1, c: 12, l: 'Gén 12' }, { b: 1, c: 15, l: 'Gén 15' }, { b: 1, c: 17, l: 'Gén 17' }], text: 'Dios promete tierra, descendencia y bendición universal a través de Abraham.' },
+      { year: 2513, title: 'Éxodo y ley en el Sinaí', refs: [{ b: 2, c: 12, l: 'Éx 12–20' }, { b: 3, c: 1, l: 'Lev' }, { b: 4, c: 1, l: 'Núm' }], text: 'Israel sale de Egipto y recibe la ley y el pacto en el monte Sinaí.' },
+      { year: 2990, title: 'Reino de David y Salomón', refs: [{ b: 10, c: 7, l: '2 Sam 7' }, { b: 11, c: 1, l: '1 Re 1–11' }], text: 'Promesa de un trono eterno para la casa de David; construcción del templo.' },
+      { year: 3416, title: 'Exilio en Babilonia', refs: [{ b: 12, c: 24, l: '2 Re 24–25' }, { b: 24, c: 25, l: 'Jer 25' }, { b: 27, c: 1, l: 'Dan 1' }], text: 'Castigo por la idolatría, con el anuncio de un regreso tras setenta años.' },
+      { year: 4000, title: 'Nacimiento de Cristo', refs: [{ b: 48, c: 4, v: 4, l: 'Gál 4:4' }, { b: 33, c: 5, v: 2, l: 'Miq 5:2' }, { b: 23, c: 7, v: 14, l: 'Isa 7:14' }, { b: 42, c: 1, l: 'Luc 1–2' }], text: 'Llega «la plenitud del tiempo»: el Mesías nace en Belén, según las profecías.' },
+      { year: 4033, title: 'Ministerio, cruz y resurrección', refs: [{ b: 42, c: 24, l: 'Luc 24' }, { b: 43, c: 20, l: 'Juan 20' }, { b: 40, c: 28, l: 'Mat 28' }], text: 'Jesús enseña, muere en la cruz y resucita al tercer día. Se aparece vivo a sus discípulos y los envía.' },
+      { year: 4033, title: 'Pentecostés e inicio de la iglesia', refs: [{ b: 44, c: 2, l: 'Hech 2' }, { b: 40, c: 16, v: 18, l: 'Mat 16:18' }], text: 'Nace la iglesia y el evangelio se extiende a las naciones. Comienza la era de la iglesia.' },
+      { year: 5993, title: 'Arrebatamiento · inicio de la tribulación', refs: [{ b: 52, c: 4, v: 16, l: '1 Tes 4:16–17' }, { b: 46, c: 15, v: 51, l: '1 Cor 15:51–52' }], text: 'Los creyentes son arrebatados al inicio de los 7 años de tribulación (según este modelo).' },
+      { year: 6000, title: 'Regreso de Cristo', refs: [{ b: 66, c: 19, v: 11, l: 'Apoc 19:11–16' }], text: 'Regreso visible de Cristo tras la gran tribulación y el juicio sobre las naciones; comienza el milenio.' },
+      { year: 6000, title: 'Inicio del milenio', refs: [{ b: 66, c: 20, v: 1, l: 'Apoc 20:1–6' }], text: 'Satanás atado; Cristo reina mil años desde Jerusalén junto a los santos resucitados.' },
+      { year: 7000, title: 'Fin del milenio y juicio final', refs: [{ b: 66, c: 20, v: 7, l: 'Apoc 20:7–15' }], text: 'Rebelión final, derrota de Satanás y juicio del gran trono blanco.' },
+      { year: 7000, title: 'Nuevos cielos y nueva tierra', refs: [{ b: 66, c: 21, l: 'Apoc 21–22' }], text: 'Dios habita con su pueblo; no habrá más muerte ni llanto. Comienza la eternidad.' },
+    ];
+
+    const EDITION_NAMES = { rv1909: 'RV1909 (ES)', bsb: 'BSB (EN)' };
+    // Nacimiento fijo en 4 a.C.; la era de la iglesia empieza con Pentecostés (33 d.C.), igual que la cruz.
+    const BIRTH_BC = 4;
+    const DEATH_YEAR = 33;
+    // Año 0 d.C. está en la escala 3967, así que 2026 d.C. = 5993 (inicio de la tribulación), la cruz (33 d.C.) cae en 4000 y el regreso (6000) en 2033 d.C.
+    // El nacimiento (4 a.C.) solo mueve los eventos anteriores a la cruz.
+    const CHRIST_YEAR = 3967;
+    const shiftChrist = (y) => (y >= 4000 && y <= 4100 ? y - 33 - (y < 4030 ? BIRTH_BC : 0) : y);
+    // El regreso de Cristo y el milenio caen en el año 6000 desde la creación; la tribulación son los 7 años previos.
+    const CHURCH_START = shiftChrist(4033);
+    const RET = 6000;
+    const TRIB = RET - 7;
+    for (const e of EVENTS) e.year = e.year === 6000 ? RET : shiftChrist(e.year);
+    const editionSelect = document.getElementById('edition');
+    for (const [id, name] of Object.entries(EDITION_NAMES)) editionSelect.append(new Option(name, id));
+    editionSelect.value = localStorage.getItem('prophecy-edition') in EDITION_NAMES ? localStorage.getItem('prophecy-edition') : 'rv1909';
+    editionSelect.addEventListener('change', () => {
+      localStorage.setItem('prophecy-edition', editionSelect.value);
+      renderRefs();
+    });
+
+    function readerHref(ref) {
+      const qs = new URLSearchParams({ ed: editionSelect.value, book: ref.b, ch: ref.c });
+      if (ref.v) qs.set('v', ref.v);
+      return `read.html?${qs}`;
+    }
+
+
+    // "Hoy" en la escala: el año real del calendario, desplazado igual que el nacimiento de Cristo (año 0 d.C. = CHRIST_YEAR).
+    const nowYear = CHRIST_YEAR + new Date().getFullYear();
+
+    const daysEl = document.getElementById('days');
+    for (const d of DAYS) {
+      const seg = document.createElement('div');
+      seg.className = 'day' + (d.sabbath ? ' sabbath' : '');
+      seg.style.flex = '1';
+      seg.style.background = d.color;
+      seg.textContent = I18n.t('timeline.day', { n: d.n }) + (d.sabbath ? ` · ${I18n.t('timeline.millennium')}` : '');
+      seg.title = I18n.t('timeline.yearsRange', { from: d.from, to: d.to });
+      daysEl.append(seg);
+    }
+
+    const ticksEl = document.getElementById('ticks');
+    for (let y = 0; y <= TOTAL; y += 1000) {
+      const t = document.createElement('span');
+      t.style.left = `${pct(y)}%`;
+      if (y === 0) t.style.transform = 'translateX(0)';
+      if (y === TOTAL) t.style.transform = 'translateX(-100%)';
+      t.textContent = y.toLocaleString(I18n.locale());
+      ticksEl.append(t);
+    }
+
+    const trackEl = document.getElementById('track');
+    const milestones = new Map();
+    EVENTS.forEach((e, i) => {
+      if (!milestones.has(e.year)) milestones.set(e.year, { titles: [], idx: i });
+      milestones.get(e.year).titles.push(e.title);
+    });
+    const milestoneEls = [];
+    const tip = document.createElement('div');
+    tip.className = 'mtip';
+    tip.hidden = true;
+    document.body.append(tip);
+    for (const [year, m] of milestones) {
+      const lab = document.createElement('a');
+      lab.className = 'mlabel';
+      lab.href = `#ev-${m.idx}`;
+      lab.textContent = m.titles.join(' · ');
+      const tipText = `${m.titles.join(' · ')}\n${I18n.t('timeline.tooltip', { year, day: Math.min(Math.floor(year / 1000) + 1, 7) })}`;
+      const line = document.createElement('span');
+      line.className = 'mline';
+      line.style.left = `${pct(year)}%`;
+      trackEl.append(line, lab);
+      const setHl = on => { lab.classList.toggle('hl', on); line.classList.toggle('hl', on); };
+      lab.addEventListener('mouseenter', () => { setHl(true); tip.textContent = tipText; tip.hidden = false; });
+      lab.addEventListener('mousemove', e => { tip.style.left = `${e.clientX + 12}px`; tip.style.top = `${e.clientY + 12}px`; });
+      lab.addEventListener('mouseleave', () => { setHl(false); tip.hidden = true; });
+      milestoneEls.push({ lab, line, year });
+    }
+    function layoutMilestones() {
+      const W = trackEl.getBoundingClientRect().width;
+      const LEVELS = 10;
+      const items = milestoneEls.map((m) => ({ ...m, x: pct(m.year) / 100 * W, w: m.lab.offsetWidth }));
+      for (const m of items) { m.lab.style.display = 'none'; m.line.style.display = 'none'; }
+      // Una línea va desde el eje hasta su fila; no puede cruzar un texto ni solaparse con otro en la misma fila.
+      const conflicts = (c, p) =>
+        (p.level === c.level && !(c.end + 6 <= p.start || c.start >= p.end + 6)) ||
+        (p.level < c.level && c.x > p.start && c.x < p.end) ||
+        (c.level < p.level && p.x > c.start && p.x < c.end);
+      const candidates = (m) => {
+        const out = [];
+        for (let L = 0; L < LEVELS; L++) {
+          for (const right of [true, false]) {
+            const start = right ? m.x + 4 : m.x - 4 - m.w;
+            if (start < 0 || start + m.w > W) continue;
+            out.push({ start, end: start + m.w, level: L, x: m.x });
+          }
+        }
+        return out;
+      };
+      const chosen = [];
+      let budget = 300000;
+      const solve = (i) => {
+        if (i === items.length) return true;
+        if (--budget < 0) return false;
+        for (const c of candidates(items[i])) {
+          if (chosen.some((p) => conflicts(c, p))) continue;
+          chosen.push({ ...c, item: items[i] });
+          if (solve(i + 1)) return true;
+          chosen.pop();
+        }
+        return false;
+      };
+      if (!solve(0)) chosen.length = 0;
+      for (const p of chosen) {
+        const top = 0.6 + p.level * 0.95;
+        p.item.lab.style.display = '';
+        p.item.line.style.display = '';
+        p.item.lab.style.left = `${p.start}px`;
+        p.item.lab.style.top = `${top}rem`;
+        p.item.line.style.height = `calc(${top}rem + .5rem)`;
+      }
+    }
+    layoutMilestones();
+    window.addEventListener('resize', layoutMilestones);
+    const nowLabel = document.createElement('span');
+    nowLabel.className = 'now-label';
+    nowLabel.style.left = `${pct(nowYear)}%`;
+    nowLabel.textContent = I18n.t('timeline.now', { year: nowYear.toLocaleString(I18n.locale()), cal: new Date().getFullYear() });
+    {
+      // El arrebatamiento es el inicio de la tribulación (7 años antes del regreso, año 6000). Se compara por año, no por día.
+      const retYear = RET - CHRIST_YEAR;
+      const raptureYear = retYear - 7;
+      const currentYear = new Date().getFullYear();
+      const yearsLeft = raptureYear - currentYear;
+      const text = yearsLeft > 0
+        ? I18n.t('timeline.rapture.left', { year: raptureYear, n: yearsLeft })
+        : yearsLeft === 0
+          ? I18n.t('timeline.rapture.today', { year: raptureYear })
+          : I18n.t('timeline.rapture.past', { year: raptureYear });
+      const regresoText = I18n.t('timeline.return', { year: retYear });
+      // Edad de Jesús = año de la muerte + años antes de Cristo del nacimiento − 1 (no hay año 0).
+      const ageText = I18n.t('timeline.age', { n: DEATH_YEAR + BIRTH_BC - 1 });
+      const lines = [text, regresoText, ageText];
+      document.getElementById('rapture-countdown').innerHTML = lines.map(l => `<p>${l}</p>`).join('');
+    }
+    document.getElementById('nowRow').append(nowLabel);
+
+    // [libro canónico, nombre, desde, hasta, testamento]. Años desde la creación, aproximados.
+    const BOOKS = [
+      [1, 'Génesis', 0, 2369, 'AT'], [2, 'Éxodo', 2369, 2513, 'AT'], [3, 'Levítico', 2513, 2514, 'AT'],
+      [4, 'Números', 2513, 2553, 'AT'], [5, 'Deuteronomio', 2552, 2553, 'AT'], [6, 'Josué', 2553, 2580, 'AT'],
+      [7, 'Jueces', 2553, 2880, 'AT'], [8, 'Rut', 2790, 2800, 'AT'], [9, '1 Samuel', 2880, 2930, 'AT'],
+      [10, '2 Samuel', 2930, 2990, 'AT'], [11, '1 Reyes', 2990, 3050, 'AT'], [12, '2 Reyes', 3050, 3418, 'AT'],
+      [13, '1 Crónicas', 2930, 2990, 'AT'], [14, '2 Crónicas', 2990, 3418, 'AT'], [15, 'Esdras', 3466, 3546, 'AT'],
+      [16, 'Nehemías', 3546, 3559, 'AT'], [17, 'Ester', 3440, 3487, 'AT'], [18, 'Job', 1921, 2369, 'AT'],
+      [19, 'Salmos', 2930, 3418, 'AT'], [20, 'Proverbios', 2990, 3050, 'AT'], [21, 'Eclesiastés', 2990, 3050, 'AT'],
+      [22, 'Cantares', 2990, 2995, 'AT'], [23, 'Isaías', 3264, 3314, 'AT'], [24, 'Jeremías', 3377, 3418, 'AT'],
+      [25, 'Lamentaciones', 3418, 3420, 'AT'], [26, 'Ezequiel', 3411, 3433, 'AT'], [27, 'Daniel', 3399, 3468, 'AT'],
+      [28, 'Oseas', 3249, 3289, 'AT'], [29, 'Joel', 3240, 3260, 'AT'], [30, 'Amós', 3244, 3254, 'AT'],
+      [31, 'Abdías', 3418, 3420, 'AT'], [32, 'Jonás', 3224, 3254, 'AT'], [33, 'Miqueas', 3269, 3304, 'AT'],
+      [34, 'Nahúm', 3354, 3392, 'AT'], [35, 'Habacuc', 3394, 3404, 'AT'], [36, 'Sofonías', 3374, 3384, 'AT'],
+      [37, 'Hageo', 3482, 3484, 'AT'], [38, 'Zacarías', 3482, 3486, 'AT'], [39, 'Malaquías', 3570, 3574, 'AT'],
+      [40, 'Mateo', 4000, 4033, 'NT'], [41, 'Marcos', 4000, 4033, 'NT'], [42, 'Lucas', 4000, 4033, 'NT'],
+      [43, 'Juan', 4000, 4094, 'NT'], [44, 'Hechos', 4033, 4062, 'NT'], [45, 'Romanos', 4050, 4058, 'NT'],
+      [46, '1 Corintios', 4050, 4056, 'NT'], [47, '2 Corintios', 4051, 4057, 'NT'], [48, 'Gálatas', 4047, 4050, 'NT'],
+      [49, 'Efesios', 4060, 4062, 'NT'], [50, 'Filipenses', 4060, 4062, 'NT'], [51, 'Colosenses', 4060, 4062, 'NT'],
+      [52, '1 Tesalonicenses', 4050, 4051, 'NT'], [53, '2 Tesalonicenses', 4051, 4052, 'NT'], [54, '1 Timoteo', 4062, 4066, 'NT'],
+      [55, '2 Timoteo', 4066, 4067, 'NT'], [56, 'Tito', 4062, 4066, 'NT'], [57, 'Filemón', 4060, 4062, 'NT'],
+      [58, 'Hebreos', 4062, 4070, 'NT'], [59, 'Santiago', 4045, 4049, 'NT'], [60, '1 Pedro', 4062, 4064, 'NT'],
+      [61, '2 Pedro', 4066, 4067, 'NT'], [62, '1 Juan', 4090, 4094, 'NT'], [63, '2 Juan', 4090, 4094, 'NT'],
+      [64, '3 Juan', 4090, 4094, 'NT'], [65, 'Judas', 4066, 4067, 'NT'], [66, 'Apocalipsis', 5993, 7000, 'NT'],
+    ];
+    for (const b of BOOKS) { b[2] = b[0] === 66 ? TRIB : shiftChrist(b[2]); b[3] = shiftChrist(b[3]); }
+    // Periodos generales (no ligados a un libro), dibujados en la misma barra.
+    const ERAS = [
+      { name: 'era.antediluvian', from: 0, to: 1656, color: '#8d6e63' },
+      { name: 'era.patriarchs', from: 1656, to: 2513, color: '#c9a227' },
+      { name: 'era.israel', from: 2513, to: 4000, color: '#b5651d' },
+      { name: 'era.church', from: CHURCH_START, to: TRIB, color: '#3fb950' },
+      { name: 'era.tribulation', from: RET - 3.5, to: RET, color: '#8b1e1e' },
+      { name: 'era.millennium', from: RET, to: 7000, color: '#a371f7' },
+    ];
+    // Apocalipsis: desde el inicio de la tribulación hasta el final (7000).
+    const BOOK_PROPHECY = { 66: [TRIB, RET] };
+
+    function renderBooks() {
+      const booksEl = document.getElementById('books');
+      const track = document.createElement('div');
+      track.className = 'btrack';
+      for (const era of ERAS) {
+        const eraBar = document.createElement('div');
+        eraBar.className = 'prof';
+        eraBar.style.left = `${pct(era.from)}%`;
+        eraBar.style.width = `${Math.max(pct(era.to) - pct(era.from), 0.3)}%`;
+        eraBar.style.background = era.color;
+        eraBar.style.opacity = '.6';
+        eraBar.title = I18n.t('timeline.rangeTitle', { name: I18n.t(`timeline.${era.name}`), from: era.from.toLocaleString(I18n.locale()), to: era.to.toLocaleString(I18n.locale()) });
+        track.append(eraBar);
+      }
+      for (const [pf, pt] of Object.values(BOOK_PROPHECY)) {
+        const pbar = document.createElement('div');
+        pbar.className = 'prof';
+        pbar.style.left = `${pct(pf)}%`;
+        pbar.style.width = `${pct(pt) - pct(pf)}%`;
+        pbar.title = I18n.t('timeline.propheticPeriod', { from: pf.toLocaleString(I18n.locale()), to: pt.toLocaleString(I18n.locale()) });
+        track.append(pbar);
+      }
+      // Marca cada libro en el punto medio de su periodo, sobre una sola línea de tiempo.
+      for (const [b, name, from, to, testament] of BOOKS) {
+        const tick = document.createElement('a');
+        tick.className = `tick ${testament}`;
+        tick.href = readerHref({ b, c: 1 });
+        tick.title = I18n.t('timeline.rangeTitle', { name, from: from.toLocaleString(I18n.locale()), to: to.toLocaleString(I18n.locale()) });
+        tick.style.left = `${pct((from + to) / 2)}%`;
+        track.append(tick);
+      }
+      const chips = document.createElement('div');
+      chips.className = 'chips';
+      chips.append(...[...BOOKS].sort((a, c) => a[2] - c[2] || a[3] - c[3]).map(([b, name, from, to, testament]) => {
+        const chip = document.createElement('a');
+        chip.className = `chip ${testament}`;
+        chip.href = readerHref({ b, c: 1 });
+        chip.title = `${from.toLocaleString(I18n.locale())}–${to.toLocaleString(I18n.locale())}`;
+        chip.textContent = name;
+        const small = document.createElement('small');
+        small.textContent = from.toLocaleString(I18n.locale());
+        chip.append(small);
+        return chip;
+      }));
+      booksEl.replaceChildren(track, chips);
+    }
+
+    const eventsEl = document.getElementById('events');
+    EVENTS.forEach((e, i) => {
+      const li = document.createElement('li');
+      li.id = `ev-${i}`;
+      li.className = 'event' + (e.year <= nowYear && (EVENTS.find((x) => x.year > e.year)?.year ?? Infinity) > nowYear ? ' now-event' : '');
+      const year = document.createElement('div');
+      year.className = 'year';
+      year.textContent = e.year.toLocaleString(I18n.locale());
+      const dc = e.year - CHRIST_YEAR;
+      const small = document.createElement('small');
+      small.textContent = dc >= 0 ? I18n.t('timeline.afterChrist', { n: dc }) : I18n.t('timeline.beforeChrist', { n: -dc });
+      year.append(small);
+      const body = document.createElement('div');
+      const h = document.createElement('h3');
+      h.textContent = e.title;
+      const p = document.createElement('p');
+      p.textContent = e.text;
+      const refs = document.createElement('div');
+      refs.className = 'refs';
+      body.append(h, p, refs);
+      li.append(year, body);
+      eventsEl.append(li);
+      e.refsEl = refs;
+    });
+
+    function renderRefs() {
+      renderBooks();
+      for (const e of EVENTS) {
+        e.refsEl.replaceChildren(...e.refs.map((r) => {
+          const a = document.createElement('a');
+          a.href = readerHref(r);
+          a.textContent = r.l;
+          return a;
+        }));
+      }
+    }
+    renderRefs();
+  </script>
+
+</body>
+</html>

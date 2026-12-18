@@ -1,0 +1,5 @@
+- Implementar biblia en griego
+- Implementar biblia en Hebreo
+- Poder conectar las palabras con su significado real
+- Crear un interprete o algo que nos permita entender realmente qué quiere decir
+- Se puede integrar una IA a la app? 

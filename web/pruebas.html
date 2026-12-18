@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="pruebas.title">Biblia · Pruebas</title>
+  <script src="i18n.js"></script>
+  <script>
+    I18n.register({
+      es: {
+        'pruebas.title': 'Biblia · Pruebas',
+        'pruebas.h1': 'Pruebas',
+        'pruebas.evidenceH': 'Pruebas de que la Biblia es real',
+        'pruebas.intro': 'Lista en bruto para ir profundizando. Sin puntuar todavía.',
+        'pruebas.manusH': 'Manuscritos y transmisión del texto',
+        'pruebas.manus.1': '<b>Manuscritos del Mar Muerto:</b> copias hebreas del AT de hacia el 250 a.C. al 70 d.C., muy cercanas al texto masorético.',
+        'pruebas.manus.2': '<b>Papiro P52:</b> fragmento de Juan, hacia el 125 d.C.; de los más antiguos del NT.',
+        'pruebas.manus.3': '<b>Códices Sinaítico, Vaticano y Alejandrino:</b> copias completas del NT o gran parte de él, del siglo IV y V.',
+        'pruebas.manus.4': '<b>Cantidad de manuscritos del NT:</b> miles de copias griegas y versiones antiguas, más que cualquier otra obra de la antigüedad.',
+        'pruebas.manus.5': '<b>Texto masorético:</b> transmisión muy cuidada del AT hebreo durante siglos.',
+        'pruebas.arqH': 'Arqueología',
+        'pruebas.arq.1': '<b>Estela de Merneptah:</b> menciona a Israel en Canaán hacia el 1208 a.C.',
+        'pruebas.arq.2': '<b>Estela de Tel Dan:</b> inscripción aramea que menciona la «casa de David».',
+        'pruebas.arq.3': '<b>Piedra moabita (Mesa):</b> menciona a Omri, rey de Israel, y su dinastía.',
+        'pruebas.arq.4': '<b>Prisma de Senaquerib:</b> relato asirio del asedio a Jerusalén (2 Reyes 18–19).',
+        'pruebas.arq.5': '<b>Cilindro de Ciro:</b> decreto persa que permite regresar a los judíos (Esdras 1, Isaías 45).',
+        'pruebas.arq.6': '<b>Inscripción de Poncio Pilato:</b> hallada en Cesarea Marítima (1961), confirma el cargo de Pilato.',
+        'pruebas.arq.7': '<b>Osario de Caifás:</b> hallado en Jerusalén (1990), relacionado con el sumo sacerdote del proceso de Jesús.',
+        'pruebas.arq.8': '<b>Estanque de Siloé:</b> citado en Juan 9, excavado y confirmado.',
+        'pruebas.arq.9': '<b>Túnel de Ezequías:</b> canal de agua de Jerusalén descrito en 2 Reyes 20:20.',
+        'pruebas.arq.10': '<b>Laquis:</b> relieves y restos de la conquista asiria de Laquis, relacionados con 2 Reyes 18.',
+        'pruebas.arq.11': '<b>Estela de Nabonido y Belsasar:</b> menciona a Belsasar, citado en Daniel 5.',
+        'pruebas.arq.12': '<b>Hititas:</b> pueblo citado en la Biblia y negado por la crítica antes de 1876, cuando se hallaron sus ciudades.',
+        'pruebas.arq.13': '<b>Jericó:</b> excavaciones con resultados debatidos sobre la caída de sus muros.',
+        'pruebas.arq.14': '<b>Capas de destrucción de Jerusalén (586 a.C.):</b> restos de la caída que describe 2 Reyes 25.',
+        'pruebas.histH': 'Historia y exactitud de los autores',
+        'pruebas.hist.1': '<b>Lucas y la exactitud histórica:</b> títulos como procónsul, politarcas o Lisanias, confirmados por fuentes externas.',
+        'pruebas.hist.2': '<b>Sergio Paulo (Hechos 13):</b> procónsul de Chipre, con inscripciones que lo respaldan.',
+        'pruebas.hist.3': '<b>Galión (Hechos 18):</b> inscripción de Delfos que lo sitúa como procónsul de Acaya.',
+        'pruebas.hist.4': '<b>Censo de Quirinio (Lucas 2):</b> punto muy debatido por su datación.',
+        'pruebas.hist.5': '<b>Fuentes externas:</b> Josefo, Tácito, Suetonio y Plinio el Joven mencionan a Jesús, los cristianos o los hechos de la época.',
+        'pruebas.hist.6': '<b>Testigos presenciales (1 Cor 15):</b> lista de testigos de la resurrección y de su número.',
+        'pruebas.profH': 'Profecías',
+        'pruebas.prof.1': '<b>Tiro (Ezequiel 26):</b> predicción de la destrucción de Tiro y su ciudad sobre el mar.',
+        'pruebas.prof.2': '<b>Babilonia (Isaías 13, Jeremías 50–51):</b> predicción de su caída y de que no volvería a ser habitada.',
+        'pruebas.prof.3': '<b>Edom (Ezequiel 35):</b> predicción de la desolación de Edom.',
+        'pruebas.prof.4': '<b>Mesías en Miqueas 5:2:</b> lugar de nacimiento, Belén, citado siglos antes.',
+        'pruebas.prof.5': '<b>Siervo sufriente (Isaías 53):</b> anunciado varios siglos antes de Jesús.',
+        'pruebas.prof.6': '<b>Setenta semanas (Daniel 9):</b> cálculo de la llegada del Mesías.',
+        'pruebas.prof.7': '<b>Dispersión y regreso de Israel (Ezequiel 37, Deuteronomio 30):</b> dispersión, reconstitución de Israel en 1948.',
+        'pruebas.prof.8': '<b>Cumplimientos de la Pasión (Salmo 22, Zacarías 12):</b> detalles de la crucifixión anunciados siglos antes.',
+        'pruebas.cohH': 'Coherencia y ciencia',
+        'pruebas.coh.1': '<b>Unidad de 66 libros:</b> escritos por unos 40 autores en unos 1500 años, con un hilo temático coherente.',
+        'pruebas.coh.2': '<b>Isaías 40:22:</b> menciona el «círculo de la tierra», antes de que la mayoría lo aceptara.',
+        'pruebas.coh.3': '<b>Levítico:</b> normas de higiene, aislamiento de enfermos y circuncisión al octavo día.',
+        'pruebas.coh.4': '<b>Hidrología y cielos (Eclesiastés 1, Job 38):</b> descripciones del ciclo del agua y de los cielos.',
+        'pruebas.coh.5': '<b>Códigos bíblicos:</b> patrones de letras supuestamente ocultos; desacreditados por la mayoría de los expertos.',
+        'pruebas.masH': 'Más hallazgos',
+        'pruebas.mas.1': '<b>Gran Rollo de Isaías (Qumrán):</b> copia casi completa de Isaías, de hacia el 125 a.C.; coincide en gran medida con el texto masorético posterior.',
+        'pruebas.mas.2': '<b>Tácito, Anales 15.44:</b> historiador romano que dice que «Cristo» fue ejecutado bajo Poncio Pilato.',
+        'pruebas.mas.3': '<b>Testimonium Flavianum (Josefo):</b> mención de Jesús en Antigüedades 18.63; su texto está parcialmente interpolado, pero hay una base auténtica debatida.',
+        'pruebas.mas.4': '<b>Sello de Baruc (Ciudad de David):</b> sello de arcilla con el nombre «Berequías hijo de Nerías, escriba», vinculado a Baruc, escriba de Jeremías (Jer 32).',
+        'pruebas.mas.5': '<b>Bulla de Gemarías (Jerusalén):</b> sello con «Gemarías hijo de Safán», relacionado con Jeremías 36.',
+        'pruebas.mas.6': '<b>Tablillas de Ugarit (1928):</b> poesía cananea con paralelos de vocabulario y estilo con los Salmos.',
+        'pruebas.mas.7': '<b>Tablillas de Ebla:</b> archivo de la Edad del Bronce con nombres de ciudades; la lectura de «Sodoma» y «Gomorra» es muy debatida.',
+        'pruebas.mas.8': '<b>Manuscritos del NT en número:</b> unos 5.700 registros en el catálogo INTF (2023), de los que unos 5.541 excluyen los destruidos o perdidos; además hay versiones antiguas y citas de los Padres de la Iglesia.',
+        'pruebas.arq2H': 'Arqueología y profecías (segunda ronda)',
+        'pruebas.arq2.1': '<b>Sello de Ezequías:</b> sello de «Ezequías, hijo de Acaz, rey de Judá», hallado en excavación científica en Jerusalén (2015); primer sello real de Judá encontrado así.',
+        'pruebas.arq2.2': '<b>Anales de Senaquerib:</b> relato asirio del ataque a Judá bajo Ezequías (2 Reyes 18–19, Isaías 36–37).',
+        'pruebas.arq2.3': '<b>Estanque de Siloé (excavado en 2004):</b> confirma el lugar mencionado en Juan 9.',
+        'pruebas.arq2.4': '<b>Babilonia (Isaías 13:19–22):</b> predicción de que nunca volvería a ser una capital; hoy son ruinas arqueológicas. Punto debatido sobre el alcance de la predicción.',
+        'pruebas.arq2.5': '<b>Tiro (Ezequiel 26):</b> Nabucodonosor sitió la ciudad; la ciudad insular fue destruida después por Alejandro. Punto debatido según cómo se interprete la profecía.',
+        'pruebas.arq2.6': '<b>Citas cumplidas en Mateo:</b> Oseas 11:1 (Mt 2:15), Jeremías 31:15 (Mt 2:18), Isaías 7:14 (Mt 1:23). Son afirmaciones del propio texto, no pruebas externas.',
+        'pruebas.lucasH': 'Detalles históricos de Lucas (segunda búsqueda)',
+        'pruebas.lucas.1': '<b>Politarcas de Tesalónica (Hechos 17:6):</b> término griego durante siglos atestiguado solo en Lucas; hoy hay decenas de inscripciones que lo confirman, cinco de ellas de Tesalónica.',
+        'pruebas.lucas.2': '<b>Sergio Paulo, procónsul de Chipre (Hechos 13:7):</b> inscripción de Soli (Chipre) que menciona a un «Paulo» como procónsul; el título es correcto para la época.',
+        'pruebas.lucas.3': '<b>Galión, procónsul de Acaya (Hechos 18:12):</b> inscripción de Delfos (hacia el año 52 d.C.) que lo menciona en ese cargo.',
+        'pruebas.lucas.4': '<b>Lisanias, tetrarca de Abilene (Lucas 3:1):</b> inscripción cerca de Damasco que menciona a un Lisanias como tetrarca; durante mucho tiempo fue discutido.',
+        'pruebas.lucas.5': '<b>Quirinio (Lucas 2:2):</b> hay registros de un Quirinio con cargos en Siria, pero la fecha del censo sigue debatida.',
+        'pruebas.prof3H': 'Profecías mesiánicas y ciencia (tercera búsqueda)',
+        'pruebas.prof3.1': '<b>Pasión anunciada (Salmo 22, Isaías 53):</b> detalles de la crucifixión descritos siglos antes; debatido si son profecías o relatos escritos después.',
+        'pruebas.prof3.2': '<b>Treinta piezas de plata (Zacarías 11:12–13):</b> precio anunciado para el traidor, que aparece en Mateo 26:15 y 27:9.',
+        'pruebas.prof3.3': '<b>Isaías 53 en Qumrán:</b> el Gran Rollo de Isaías, anterior a Jesús, contiene el capítulo 53 con el mismo sentido que el texto posterior.',
+        'pruebas.prof3.4': '<b>Ciclo del agua (Eclesiastés 1:7):</b> el texto describe el movimiento del agua hacia el mar y su retorno; se citan como ejemplo de conocimiento temprano, pero es discutido por ser una descripción general.',
+        'pruebas.prof3.5': '<b>Sangre y vida (Levítico 17:11):</b> «la vida de la carne está en la sangre»; se cita como intuición temprana, aunque se usa a menudo como ejemplo de exageración.',
+        'pruebas.prof3.6': '<b>Isaías 40:22 y Job 26:7 (tierra «suspendida» sobre nada):</b> algunos los citan como anticipos científicos; los críticos señalan que son lenguaje poético y que el texto antiguo no implica una tierra esférica.',
+        'pruebas.papH': 'Papiros del NT y variantes',
+        'pruebas.pap.1': '<b>P46 (Chester Beatty):</b> cartas de Pablo, fechado hacia el 200 d.C. (datación debatida); parte de 2 Corintios.',
+        'pruebas.pap.2': '<b>P66 y P75 (Bodmer):</b> gran parte de Juan y de Lucas; fechados tradicionalmente hacia el 200 d.C., con debate sobre fechas más tardías.',
+        'pruebas.pap.3': '<b>Variantes textuales:</b> se estiman unas 500.000 variantes no ortográficas, sobre unas 138.000 palabras del texto griego; la mayoría son menores. Es un dato que se cita a favor y en contra según cómo se interprete.',
+        'pruebas.c4H': 'Cuarta búsqueda: matices y falsificaciones',
+        'pruebas.c4.1': '<b>Osario de la familia de Caifás:</b> caja de hueso con el nombre «José hijo de Caifás»; muchos estudiosos lo identifican con el sumo sacerdote de los Evangelios, pero la lectura del nombre se discute. La caja no menciona a Jesús.',
+        'pruebas.c4.2': '<b>Rollos del Mar Muerto falsos:</b> dieciséis fragmentos comprados por el Museo de la Biblia resultaron ser falsificaciones modernas. Los rollos excavados en Qumrán no se ven afectados; es un punto a tener en cuenta al usar fuentes de mercado.',
+        'pruebas.c4.3': '<b>Nota de cautela:</b> algunas páginas apologéticas presentan como prueba cosas que los arqueólogos discuten, por ejemplo la identificación de Caifás o la interpretación de Tiro y Babilonia. Por eso cada ítem necesita fuente académica antes de puntuarse.',
+        'pruebas.q5H': 'Quinta búsqueda: textos bíblicos antiguos',
+        'pruebas.q5.1': '<b>Amuletos de Ketef Hinnom (1979, Jerusalén):</b> dos láminas de plata con una bendición paralela a Números 6:24–26. Se suelen datar a finales del siglo VII o principios del VI a.C., aunque la datación se discute. Prueba que esa fórmula circulaba antes del exilio, no que todo Números esté escrito entonces.',
+        'pruebas.s6H': 'Sexta búsqueda: decreto de Nazaret',
+        'pruebas.s6.1': '<b>Inscripción de Nazaret (decreto imperial):</b> mármol griego con un edicto que prohíbe alterar tumbas y castiga el robo de cuerpos con pena de muerte. Se atribuye a Augusto, Tiberio o Claudio según la datación. Se ha relacionado con la tumba vacía, pero el análisis isotópico de 2020 sitúa el mármol en Kos, y la conexión con los relatos de la resurrección es debatida.',
+        'pruebas.s7H': 'Séptima búsqueda: topografía de Jerusalén',
+        'pruebas.s7.1': '<b>Estanque de Betesda (Juan 5:2):</b> excavaciones junto a la iglesia de Santa Ana revelaron dos estanques con cinco pórticos, como describe el texto. Se ha usado como prueba de exactitud topográfica de Juan. Los apologetas dicen que la identificación es sólida; algunos estudiosos señalan que la descripción pudo basarse en una memoria local y no en una visita directa, y que el nombre tiene variantes textuales («Betesda», «Betzatá»).',
+        'pruebas.o8H': 'Octava búsqueda: muro, túnel y hititas',
+        'pruebas.o8.1': '<b>Muro de Nehemías (Jerusalén):</b> Eilat Mazar (2007) propuso un muro en el Ofel que atribuyó a Nehemías. La datación es <i>Punto debatido</i>: Mazar la sitúa a finales del s. X a.C., fecha que Finkelstein y Maeir cuestionan. Kenyon (1962) ya había encontrado restos de muralla en la zona, sin resolver la atribución.',
+        'pruebas.o8.2': '<b>Inscripción del túnel de Siloé:</b> seis líneas en escritura paleo-hebrea que describen el encuentro de los excavadores. La mayoría de epigrafistas la data en tiempos de Ezequías (finales del s. VIII a.C.). El radiocarbono (Frumkin et al., 2003) sitúa el túnel hacia el 700 a.C. Una propuesta de Rogerson y Davies (1996) la llevaba a la época asmonea, pero fue rechazada por la mayoría. <i>Punto debatido</i> en la fecha exacta, no en la existencia del túnel.',
+        'pruebas.o8.3': '<b>Hititas:</b> Hattusa fue identificada como capital hitita tras los trabajos de Humann y Wright (después de 1876). Los hititas quedaron confirmados como pueblo histórico en los siglos XIX–XX. La relación entre los «hititas» bíblicos de Canaán y los de Anatolia es <i>Punto debatido</i>.',
+        'pruebas.o8.4': '<b>Papiro P52 (Rylands):</b> fragmento de Juan 18. La fecha tradicional es hacia el 125 d.C. Estudios más recientes (Orsini y Clarysse, Cambridge NTS) proponen 125–175 d.C., y algunos argumentan hasta cerca de 200 d.C. Sigue siendo uno de los papiros más antiguos del NT.',
+        'pruebas.o8.5': '<b>Profecías sobre ciudades arruinadas (Tiro, Babilonia, Edom, Moab):</b> los apologetas las presentan como cumplidas. Las fuentes de esta lista son sobre todo apologéticas y no académicas, así que se marcan como <i>Punto debatido</i> hasta verificarlas con fuentes académicas.',
+        'pruebas.n9H': 'Novena búsqueda: reyes y gobernantes',
+        'pruebas.n9.1': '<b>Prisma de Senaquerib (Taylor, 691 a.C.):</b> describe la campaña de 701 a.C. contra Judá, con 46 ciudades fortificadas tomadas y a Ezequías encerrado en Jerusalén «como un pájaro en jaula». Coincide con 2 Reyes 18:14 en 30 talentos de oro, pero da 800 talentos de plata frente a los 300 del texto bíblico. El prisma no narra explícitamente un asedio fallido de Jerusalén, así que la liberación de 2 Reyes 19 no aparece en la fuente asiria. Es un caso de coincidencia parcial y diferencia en las cifras.',
+        'pruebas.n9.2': '<b>Tablillas de raciones de Joaquín (Babilonia):</b> archivos de Nabucodonosor II, con raciones de aceite para «Ya\'u-kīnu, rey de la tierra de Yahudu» y sus cinco hijos. Confirman el exilio de Joaquín (2 Reyes 24:15) y su estatus real, unas décadas antes de su liberación en 2 Reyes 25:27–30.',
+        'pruebas.n9.3': '<b>Cilindro de Ciro (1879):</b> descubierto por Hormuzd Rassam en Babilonia. Describe la entrada pacífica de Ciro, la devolución de imágenes de culto y el retorno de pueblos desplazados. Es paralelo a los decretos de Esdras 1 y 6, pero el cilindro habla de dioses babilonios y no del templo de Jerusalén. Los estudiosos discuten si Esdras depende de una política aqueménida general o de un decreto concreto.',
+        'pruebas.n9.4': '<b>Belsasar (Daniel 5):</b> fuera de la Biblia era desconocido hasta 1854. Las crónicas de Nabónido muestran que era hijo y corregente de Nabónido, no hijo de Nabucodonosor, como dice Daniel. La crónica fecha la caída de Babilonia en octubre del 539 a.C. Estudios recientes sostienen que el núcleo de Daniel 5 es temprano, pero las menciones a Nabucodonosor se consideran añadidos. <i>Punto debatido</i> en la datación del texto.',
+        'pruebas.n9.5': '<b>Estela de Merneptah (c. 1208 a.C.):</b> la mención más antigua de «Israel» fuera de la Biblia. Aparece como pueblo en Canaán, no como estado con ciudades. Es la única mención egipcia de Israel que se acepta. La relación con el éxodo es debatida: muchos la leen como prueba de una presencia israelita ya asentada en Canaán hacia 1208 a.C.',
+        'pruebas.d10H': 'Décima búsqueda: estelas y cartas',
+        'pruebas.d10.1': '<b>Estela de Tel Dan (1993):</b> fragmentos en arameo con «casa de David» (bēt dāwid) y «rey de Israel». Se dató a principios del s. IX a.C., pero la reconsideración sitúa la inscripción a finales del s. IX, en una puerta destruida hacia los años 730 a.C. La expresión «casa de David» es la más discutida de la epigrafía bíblica. <i>Punto debatido</i> en la lectura y la reconstrucción de los fragmentos A y B.',
+        'pruebas.d10.2': '<b>Estela de Mesa (Moab, c. 840 a.C.):</b> hallada en 1868 en Dibón. Nombra a Omri, rey de Israel, y al dios de Israel (YHWH). Relata la rebelión moabita contra la casa de Omri, en paralelo con 2 Reyes 3:4–5. Algunos lectores ven también «casa de David» en la línea 31, lectura que no es unánime.',
+        'pruebas.d10.3': '<b>Cartas de Laquis (c. 588–587 a.C.):</b> 21 óstracos en escritura paleo-hebrea cursiva, en su mayoría cartas de Hoshayahu a Yaush. La carta 4 dice que no pueden ver Azeca, lo que encaja con Jeremías 34:7, donde Laquis y Azeca son las últimas ciudades fortificadas de Judá. Es un documento contemporáneo del asedio babilónico de Judá, aunque el texto no nombra a Jeremías.',
+        'pruebas.reasonH': 'Razonamiento lógico',
+        'pruebas.reason.1': '<b>Argumento de la tumba vacía:</b> la tumba de Jesús estaba vacía y los enemigos no pudieron presentar el cuerpo. Premisas: (1) la tumba fue hallada vacía por mujeres y discípulos; (2) ni las autoridades ni sus enemigos pudieron mostrar el cuerpo; (3) los discípulos afirmaron haber visto a Jesús vivo, y estuvieron dispuestos a morir por ello; (4) hubo conversiones de escépticos, como Santiago y Pablo. Conclusión: la explicación más simple es la resurrección. Punto debatido: las hipótesis alternativas (robo del cuerpo, tumba equivocada, alucinación).',
+        'pruebas.otherH': 'Otros',
+        'pruebas.other.1': '<b>Sábana Santa:</b> tela con la imagen de un hombre crucificado; su autenticidad es muy debatida.',
+        'pruebas.other.2': '<b>Testimonio del desarrollo del cristianismo:</b> expansión rápida del cristianismo en el siglo I.',
+      },
+      en: {
+        'pruebas.title': 'Bible · Evidence',
+        'pruebas.h1': 'Evidence',
+        'pruebas.evidenceH': 'Evidence that the Bible is real',
+        'pruebas.intro': 'Raw list to be explored further. Not yet graded.',
+        'pruebas.manusH': 'Manuscripts and transmission of the text',
+        'pruebas.manus.1': '<b>Dead Sea Scrolls:</b> Hebrew copies of the OT dating from about 250 BC to AD 70, very close to the Masoretic text.',
+        'pruebas.manus.2': '<b>Papyrus P52:</b> a fragment of John, from about AD 125; one of the oldest NT manuscripts.',
+        'pruebas.manus.3': '<b>Codices Sinaiticus, Vaticanus and Alexandrinus:</b> complete or nearly complete copies of the NT, from the 4th and 5th centuries.',
+        'pruebas.manus.4': '<b>Number of NT manuscripts:</b> thousands of Greek copies and early versions, more than any other work from antiquity.',
+        'pruebas.manus.5': '<b>Masoretic text:</b> very careful transmission of the Hebrew OT over centuries.',
+        'pruebas.arqH': 'Archaeology',
+        'pruebas.arq.1': '<b>Merneptah Stele:</b> mentions Israel in Canaan around 1208 BC.',
+        'pruebas.arq.2': '<b>Tel Dan Stele:</b> Aramaic inscription that mentions the "House of David".',
+        'pruebas.arq.3': '<b>Moabite Stone (Mesha):</b> mentions Omri, king of Israel, and his dynasty.',
+        'pruebas.arq.4': '<b>Sennacherib\'s Prism:</b> Assyrian account of the siege of Jerusalem (2 Kings 18–19).',
+        'pruebas.arq.5': '<b>Cyrus Cylinder:</b> Persian decree allowing Jews to return (Ezra 1, Isaiah 45).',
+        'pruebas.arq.6': '<b>Pontius Pilate inscription:</b> found in Caesarea Maritima (1961), confirms Pilate\'s office.',
+        'pruebas.arq.7': '<b>Caiaphas ossuary:</b> found in Jerusalem (1990), linked to the high priest of Jesus\' trial.',
+        'pruebas.arq.8': '<b>Pool of Siloam:</b> mentioned in John 9, excavated and confirmed.',
+        'pruebas.arq.9': '<b>Hezekiah\'s Tunnel:</b> Jerusalem water channel described in 2 Kings 20:20.',
+        'pruebas.arq.10': '<b>Lachish:</b> reliefs and remains of the Assyrian conquest of Lachish, related to 2 Kings 18.',
+        'pruebas.arq.11': '<b>Nabonidus and Belshazzar Stele:</b> mentions Belshazzar, cited in Daniel 5.',
+        'pruebas.arq.12': '<b>Hittites:</b> a people mentioned in the Bible and dismissed by critics until 1876, when their cities were found.',
+        'pruebas.arq.13': '<b>Jericho:</b> excavations with debated results on the fall of its walls.',
+        'pruebas.arq.14': '<b>Destruction layers of Jerusalem (586 BC):</b> remains of the fall described in 2 Kings 25.',
+        'pruebas.histH': 'History and accuracy of the authors',
+        'pruebas.hist.1': '<b>Luke and historical accuracy:</b> titles such as proconsul, politarchs or Lysanias, confirmed by external sources.',
+        'pruebas.hist.2': '<b>Sergius Paulus (Acts 13):</b> proconsul of Cyprus, supported by inscriptions.',
+        'pruebas.hist.3': '<b>Gallio (Acts 18):</b> Delphi inscription that places him as proconsul of Achaia.',
+        'pruebas.hist.4': '<b>Census of Quirinius (Luke 2):</b> a point much debated because of its dating.',
+        'pruebas.hist.5': '<b>External sources:</b> Josephus, Tacitus, Suetonius and Pliny the Younger mention Jesus, the Christians or events of the period.',
+        'pruebas.hist.6': '<b>Eyewitnesses (1 Cor 15):</b> a list of witnesses to the resurrection and their number.',
+        'pruebas.profH': 'Prophecies',
+        'pruebas.prof.1': '<b>Tyre (Ezekiel 26):</b> prediction of the destruction of Tyre and its city on the sea.',
+        'pruebas.prof.2': '<b>Babylon (Isaiah 13, Jeremiah 50–51):</b> prediction of its fall and that it would never be inhabited again.',
+        'pruebas.prof.3': '<b>Edom (Ezekiel 35):</b> prediction of the desolation of Edom.',
+        'pruebas.prof.4': '<b>Messiah in Micah 5:2:</b> birthplace, Bethlehem, mentioned centuries earlier.',
+        'pruebas.prof.5': '<b>Suffering servant (Isaiah 53):</b> announced several centuries before Jesus.',
+        'pruebas.prof.6': '<b>Seventy weeks (Daniel 9):</b> a calculation of the coming of the Messiah.',
+        'pruebas.prof.7': '<b>Dispersion and return of Israel (Ezekiel 37, Deuteronomy 30):</b> the dispersion and the re-establishment of Israel in 1948.',
+        'pruebas.prof.8': '<b>Fulfillments of the Passion (Psalm 22, Zechariah 12):</b> details of the crucifixion announced centuries before.',
+        'pruebas.cohH': 'Coherence and science',
+        'pruebas.coh.1': '<b>Unity of 66 books:</b> written by about 40 authors over about 1,500 years, with a coherent thematic thread.',
+        'pruebas.coh.2': '<b>Isaiah 40:22:</b> mentions the "circle of the earth", before most people accepted it.',
+        'pruebas.coh.3': '<b>Leviticus:</b> hygiene rules, isolation of the sick and circumcision on the eighth day.',
+        'pruebas.coh.4': '<b>Hydrology and skies (Ecclesiastes 1, Job 38):</b> descriptions of the water cycle and of the heavens.',
+        'pruebas.coh.5': '<b>Bible codes:</b> supposedly hidden letter patterns; discredited by most experts.',
+        'pruebas.masH': 'More findings',
+        'pruebas.mas.1': '<b>Great Isaiah Scroll (Qumran):</b> an almost complete copy of Isaiah, from about 125 BC; largely agrees with the later Masoretic text.',
+        'pruebas.mas.2': '<b>Tacitus, Annals 15.44:</b> Roman historian who says that "Christ" was executed under Pontius Pilate.',
+        'pruebas.mas.3': '<b>Testimonium Flavianum (Josephus):</b> a mention of Jesus in Antiquities 18.63; its text is partly interpolated, but there is a debated authentic core.',
+        'pruebas.mas.4': '<b>Seal of Baruch (City of David):</b> clay seal with the name "Berechiah son of Neriah, the scribe", linked to Baruch, Jeremiah\'s scribe (Jer 32).',
+        'pruebas.mas.5': '<b>Bulla of Gemariah (Jerusalem):</b> seal reading "Gemariah son of Shaphan", related to Jeremiah 36.',
+        'pruebas.mas.6': '<b>Ugarit tablets (1928):</b> Canaanite poetry with vocabulary and style parallels to the Psalms.',
+        'pruebas.mas.7': '<b>Ebla tablets:</b> a Bronze Age archive with city names; the reading of "Sodom" and "Gomorrah" is much debated.',
+        'pruebas.mas.8': '<b>NT manuscripts in number:</b> about 5,700 entries in the INTF catalogue (2023), of which about 5,541 exclude destroyed or lost ones; there are also early versions and quotations from the Church Fathers.',
+        'pruebas.arq2H': 'Archaeology and prophecies (second round)',
+        'pruebas.arq2.1': '<b>Seal of Hezekiah:</b> seal reading "Hezekiah son of Ahaz, king of Judah", found in a scientific excavation in Jerusalem (2015); the first royal seal of Judah found this way.',
+        'pruebas.arq2.2': '<b>Annals of Sennacherib:</b> Assyrian account of the attack on Judah under Hezekiah (2 Kings 18–19, Isaiah 36–37).',
+        'pruebas.arq2.3': '<b>Pool of Siloam (excavated in 2004):</b> confirms the place mentioned in John 9.',
+        'pruebas.arq2.4': '<b>Babylon (Isaiah 13:19–22):</b> prediction that it would never again be a capital; today it is archaeological ruins. A debated point about the scope of the prediction.',
+        'pruebas.arq2.5': '<b>Tyre (Ezekiel 26):</b> Nebuchadnezzar besieged the city; the island city was later destroyed by Alexander. A debated point depending on how the prophecy is interpreted.',
+        'pruebas.arq2.6': '<b>Quotations fulfilled in Matthew:</b> Hosea 11:1 (Matt 2:15), Jeremiah 31:15 (Matt 2:18), Isaiah 7:14 (Matt 1:23). These are claims of the text itself, not external proofs.',
+        'pruebas.lucasH': 'Historical details in Luke (second search)',
+        'pruebas.lucas.1': '<b>Politarchs of Thessalonica (Acts 17:6):</b> a Greek term attested for centuries only in Luke; today there are dozens of inscriptions that confirm it, five of them from Thessalonica.',
+        'pruebas.lucas.2': '<b>Sergius Paulus, proconsul of Cyprus (Acts 13:7):</b> inscription from Soli (Cyprus) that mentions a "Paulus" as proconsul; the title is correct for the period.',
+        'pruebas.lucas.3': '<b>Gallio, proconsul of Achaia (Acts 18:12):</b> Delphi inscription (around AD 52) that mentions him in that office.',
+        'pruebas.lucas.4': '<b>Lysanias, tetrarch of Abilene (Luke 3:1):</b> inscription near Damascus that mentions a Lysanias as tetrarch; for a long time it was disputed.',
+        'pruebas.lucas.5': '<b>Quirinius (Luke 2:2):</b> there are records of a Quirinius holding offices in Syria, but the date of the census is still debated.',
+        'pruebas.prof3H': 'Messianic prophecies and science (third search)',
+        'pruebas.prof3.1': '<b>Announced Passion (Psalm 22, Isaiah 53):</b> details of the crucifixion described centuries earlier; debated whether they are prophecies or accounts written afterwards.',
+        'pruebas.prof3.2': '<b>Thirty pieces of silver (Zechariah 11:12–13):</b> price announced for the traitor, which appears in Matthew 26:15 and 27:9.',
+        'pruebas.prof3.3': '<b>Isaiah 53 at Qumran:</b> the Great Isaiah Scroll, older than Jesus, contains chapter 53 with the same sense as the later text.',
+        'pruebas.prof3.4': '<b>Water cycle (Ecclesiastes 1:7):</b> the text describes water moving to the sea and returning; cited as an example of early knowledge, but disputed as a general description.',
+        'pruebas.prof3.5': '<b>Blood and life (Leviticus 17:11):</b> "the life of the flesh is in the blood"; cited as an early insight, though often used as an example of exaggeration.',
+        'pruebas.prof3.6': '<b>Isaiah 40:22 and Job 26:7 (earth "suspended" over nothing):</b> some cite them as scientific anticipations; critics point out that they are poetic language and that the ancient text does not imply a spherical earth.',
+        'pruebas.papH': 'NT papyri and variants',
+        'pruebas.pap.1': '<b>P46 (Chester Beatty):</b> letters of Paul, dated around AD 200 (dating debated); part of 2 Corinthians.',
+        'pruebas.pap.2': '<b>P66 and P75 (Bodmer):</b> much of John and Luke; traditionally dated around AD 200, with debate about later dates.',
+        'pruebas.pap.3': '<b>Textual variants:</b> an estimated 500,000 non-spelling variants, over about 138,000 words of the Greek text; most are minor. It is a figure cited both for and against, depending on how it is interpreted.',
+        'pruebas.c4H': 'Fourth search: nuances and forgeries',
+        'pruebas.c4.1': '<b>Ossuary of the family of Caiaphas:</b> bone box with the name "Joseph son of Caiaphas"; many scholars identify him with the high priest of the Gospels, but the reading of the name is disputed. The box does not mention Jesus.',
+        'pruebas.c4.2': '<b>Forged Dead Sea Scrolls:</b> sixteen fragments bought by the Museum of the Bible turned out to be modern forgeries. The scrolls excavated at Qumran are not affected; it is a point to keep in mind when using market sources.',
+        'pruebas.c4.3': '<b>Note of caution:</b> some apologetic pages present as proof things that archaeologists dispute, such as the identification of Caiaphas or the interpretation of Tyre and Babylon. That is why each item needs an academic source before it is graded.',
+        'pruebas.q5H': 'Fifth search: ancient biblical texts',
+        'pruebas.q5.1': '<b>Ketef Hinnom amulets (1979, Jerusalem):</b> two silver strips with a blessing parallel to Numbers 6:24–26. They are usually dated to the late 7th or early 6th century BC, although the dating is disputed. They show that this formula circulated before the exile, not that all of Numbers was written then.',
+        'pruebas.s6H': 'Sixth search: the Nazareth decree',
+        'pruebas.s6.1': '<b>Nazareth inscription (imperial decree):</b> Greek marble with an edict forbidding the disturbance of tombs and punishing grave robbery with death. It is attributed to Augustus, Tiberius or Claudius depending on the dating. It has been linked to the empty tomb, but the 2020 isotope analysis places the marble on Kos, and the connection with the resurrection accounts is debated.',
+        'pruebas.s7H': 'Seventh search: topography of Jerusalem',
+        'pruebas.s7.1': '<b>Pool of Bethesda (John 5:2):</b> excavations beside the church of St. Anne revealed two pools with five porticoes, as the text describes. It has been used as evidence of John\'s topographical accuracy. Apologists say the identification is solid; some scholars note that the description may have been based on local memory rather than a direct visit, and that the name has textual variants ("Bethesda", "Bethzatha").',
+        'pruebas.o8H': 'Eighth search: wall, tunnel and Hittites',
+        'pruebas.o8.1': '<b>Wall of Nehemiah (Jerusalem):</b> Eilat Mazar (2007) proposed a wall in the Ophel that she attributed to Nehemiah. The dating is <i>Disputed point</i>: Mazar places it at the end of the 10th century BC, a date that Finkelstein and Maeir question. Kenyon (1962) had already found remains of a wall in the area, without settling the attribution.',
+        'pruebas.o8.2': '<b>Siloam Tunnel inscription:</b> six lines in paleo-Hebrew script describing the meeting of the excavators. Most epigraphers date it to the time of Hezekiah (late 8th century BC). Radiocarbon (Frumkin et al., 2003) places the tunnel around 700 BC. A proposal by Rogerson and Davies (1996) put it in the Hasmonean period, but most scholars rejected it. <i>Disputed point</i> regarding the exact date, not the existence of the tunnel.',
+        'pruebas.o8.3': '<b>Hittites:</b> Hattusa was identified as the Hittite capital after the work of Humann and Wright (after 1876). The Hittites were confirmed as a historical people in the 19th and 20th centuries. The relationship between the biblical "Hittites" of Canaan and those of Anatolia is a <i>Disputed point</i>.',
+        'pruebas.o8.4': '<b>Papyrus P52 (Rylands):</b> a fragment of John 18. The traditional date is around AD 125. More recent studies (Orsini and Clarysse, NTS Cambridge) propose AD 125–175, and some argue for as late as about AD 200. It remains one of the oldest NT papyri.',
+        'pruebas.o8.5': '<b>Prophecies about ruined cities (Tyre, Babylon, Edom, Moab):</b> apologists present them as fulfilled. The sources for this list are mostly apologetic rather than academic, so they are marked as a <i>Disputed point</i> until verified with academic sources.',
+        'pruebas.n9H': 'Ninth search: kings and rulers',
+        'pruebas.n9.1': '<b>Sennacherib\'s Prism (Taylor, 691 BC):</b> describes the 701 BC campaign against Judah, with 46 fortified cities taken and Hezekiah shut up in Jerusalem "like a bird in a cage". It agrees with 2 Kings 18:14 on 30 talents of gold, but gives 800 talents of silver against the 300 of the biblical text. The prism does not explicitly narrate a failed siege of Jerusalem, so the deliverance of 2 Kings 19 does not appear in the Assyrian source. It is a case of partial agreement and difference in the figures.',
+        'pruebas.n9.2': '<b>Jehoiachin ration tablets (Babylon):</b> records from Nebuchadnezzar II, with oil rations for "Ya\'u-kīnu, king of the land of Yahudu" and his five sons. They confirm Jehoiachin\'s exile (2 Kings 24:15) and his royal status, a few decades before his release in 2 Kings 25:27–30.',
+        'pruebas.n9.3': '<b>Cyrus Cylinder (1879):</b> discovered by Hormuzd Rassam in Babylon. It describes Cyrus\' peaceful entry, the return of cult images and the return of displaced peoples. It parallels the decrees in Ezra 1 and 6, but the cylinder speaks of Babylonian gods and not of the temple in Jerusalem. Scholars debate whether Ezra depends on a general Achaemenid policy or on a specific decree.',
+        'pruebas.n9.4': '<b>Belshazzar (Daniel 5):</b> outside the Bible he was unknown until 1854. The Nabonidus chronicles show that he was the son and co-regent of Nabonidus, not the son of Nebuchadnezzar as Daniel says. The chronicle dates the fall of Babylon to October 539 BC. Recent studies argue that the core of Daniel 5 is early, but the mentions of Nebuchadnezzar are considered additions. <i>Disputed point</i> regarding the dating of the text.',
+        'pruebas.n9.5': '<b>Merneptah Stele (c. 1208 BC):</b> the earliest mention of "Israel" outside the Bible. It appears as a people in Canaan, not as a state with cities. It is the only Egyptian mention of Israel that is accepted. Its relationship to the exodus is debated: many read it as evidence of an Israelite presence already settled in Canaan around 1208 BC.',
+        'pruebas.d10H': 'Tenth search: stelae and letters',
+        'pruebas.d10.1': '<b>Tel Dan Stele (1993):</b> Aramaic fragments with "House of David" (bēt dāwid) and "king of Israel". It was first dated to the early 9th century BC, but reconsideration places the inscription at the end of the 9th century, in a gate destroyed around 730 BC. The phrase "House of David" is the most disputed in biblical epigraphy. <i>Disputed point</i> regarding the reading and reconstruction of fragments A and B.',
+        'pruebas.d10.2': '<b>Mesha Stele (Moab, c. 840 BC):</b> found in 1868 at Dibon. It names Omri, king of Israel, and the god of Israel (YHWH). It recounts the Moabite rebellion against the house of Omri, in parallel with 2 Kings 3:4–5. Some readers also see "House of David" in line 31, a reading that is not unanimous.',
+        'pruebas.d10.3': '<b>Lachish Letters (c. 588–587 BC):</b> 21 ostraca in cursive paleo-Hebrew script, mostly letters from Hoshayahu to Yaush. Letter 4 says they cannot see Azekah, which fits Jeremiah 34:7, where Lachish and Azekah are the last fortified cities of Judah. It is a document contemporary with the Babylonian siege of Judah, although the text does not name Jeremiah.',
+        'pruebas.reasonH': 'Logical reasoning',
+        'pruebas.reason.1': '<b>Empty tomb argument:</b> Jesus\' tomb was empty and his enemies could not produce the body. Premises: (1) the tomb was found empty by women and disciples; (2) neither the authorities nor his enemies could show the body; (3) the disciples claimed to have seen Jesus alive, and were willing to die for it; (4) skeptics were converted, such as James and Paul. Conclusion: the simplest explanation is the resurrection. Disputed point: the alternative hypotheses (stolen body, wrong tomb, hallucination).',
+        'pruebas.otherH': 'Others',
+        'pruebas.other.1': '<b>Shroud of Turin:</b> cloth bearing the image of a crucified man; its authenticity is much debated.',
+        'pruebas.other.2': '<b>Testimony of the spread of Christianity:</b> rapid expansion of Christianity in the 1st century.',
+      },
+    });
+  </script>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #0d1117; color: #e6edf3; }
+    header { padding: 1.5rem 2rem; background: #161b22; border-bottom: 1px solid #30363d; }
+    header h1 { margin: 0; font-size: 1.5rem; }
+    header a { color: #58a6ff; font-size: .9rem; }
+    main { padding: 2rem; max-width: 900px; }
+    .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 1.25rem; box-shadow: 0 1px 3px rgba(0,0,0,.3); margin-bottom: 1rem; }
+    .card h2 { margin: 0 0 .4rem; font-size: 1.1rem; }
+    .card p { margin: 0; font-size: .9rem; color: #8b949e; }
+    .tag { display: inline-block; margin-top: .6rem; font-size: .75rem; color: #e3b341; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html">← <span data-i18n="common.home">Panel principal</span></a>
+    <h1 data-i18n="pruebas.h1">Pruebas</h1>
+  </header>
+  <main>
+    <section class="card">
+      <h2 data-i18n="pruebas.evidenceH">Pruebas de que la Biblia es real</h2>
+      <p data-i18n="pruebas.intro">Lista en bruto para ir profundizando. Sin puntuar todavía.</p>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.manusH">Manuscritos y transmisión del texto</h2>
+      <ol>
+        <li data-i18n-html="pruebas.manus.1"><b>Manuscritos del Mar Muerto:</b> copias hebreas del AT de hacia el 250 a.C. al 70 d.C., muy cercanas al texto masorético.</li>
+        <li data-i18n-html="pruebas.manus.2"><b>Papiro P52:</b> fragmento de Juan, hacia el 125 d.C.; de los más antiguos del NT.</li>
+        <li data-i18n-html="pruebas.manus.3"><b>Códices Sinaítico, Vaticano y Alejandrino:</b> copias completas del NT o gran parte de él, del siglo IV y V.</li>
+        <li data-i18n-html="pruebas.manus.4"><b>Cantidad de manuscritos del NT:</b> miles de copias griegas y versiones antiguas, más que cualquier otra obra de la antigüedad.</li>
+        <li data-i18n-html="pruebas.manus.5"><b>Texto masorético:</b> transmisión muy cuidada del AT hebreo durante siglos.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.arqH">Arqueología</h2>
+      <ol>
+        <li data-i18n-html="pruebas.arq.1"><b>Estela de Merneptah:</b> menciona a Israel en Canaán hacia el 1208 a.C.</li>
+        <li data-i18n-html="pruebas.arq.2"><b>Estela de Tel Dan:</b> inscripción aramea que menciona la «casa de David».</li>
+        <li data-i18n-html="pruebas.arq.3"><b>Piedra moabita (Mesa):</b> menciona a Omri, rey de Israel, y su dinastía.</li>
+        <li data-i18n-html="pruebas.arq.4"><b>Prisma de Senaquerib:</b> relato asirio del asedio a Jerusalén (2 Reyes 18–19).</li>
+        <li data-i18n-html="pruebas.arq.5"><b>Cilindro de Ciro:</b> decreto persa que permite regresar a los judíos (Esdras 1, Isaías 45).</li>
+        <li data-i18n-html="pruebas.arq.6"><b>Inscripción de Poncio Pilato:</b> hallada en Cesarea Marítima (1961), confirma el cargo de Pilato.</li>
+        <li data-i18n-html="pruebas.arq.7"><b>Osario de Caifás:</b> hallado en Jerusalén (1990), relacionado con el sumo sacerdote del proceso de Jesús.</li>
+        <li data-i18n-html="pruebas.arq.8"><b>Estanque de Siloé:</b> citado en Juan 9, excavado y confirmado.</li>
+        <li data-i18n-html="pruebas.arq.9"><b>Túnel de Ezequías:</b> canal de agua de Jerusalén descrito en 2 Reyes 20:20.</li>
+        <li data-i18n-html="pruebas.arq.10"><b>Laquis:</b> relieves y restos de la conquista asiria de Laquis, relacionados con 2 Reyes 18.</li>
+        <li data-i18n-html="pruebas.arq.11"><b>Estela de Nabonido y Belsasar:</b> menciona a Belsasar, citado en Daniel 5.</li>
+        <li data-i18n-html="pruebas.arq.12"><b>Hititas:</b> pueblo citado en la Biblia y negado por la crítica antes de 1876, cuando se hallaron sus ciudades.</li>
+        <li data-i18n-html="pruebas.arq.13"><b>Jericó:</b> excavaciones con resultados debatidos sobre la caída de sus muros.</li>
+        <li data-i18n-html="pruebas.arq.14"><b>Capas de destrucción de Jerusalén (586 a.C.):</b> restos de la caída que describe 2 Reyes 25.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.histH">Historia y exactitud de los autores</h2>
+      <ol>
+        <li data-i18n-html="pruebas.hist.1"><b>Lucas y la exactitud histórica:</b> títulos como procónsul, politarcas o Lisanias, confirmados por fuentes externas.</li>
+        <li data-i18n-html="pruebas.hist.2"><b>Sergio Paulo (Hechos 13):</b> procónsul de Chipre, con inscripciones que lo respaldan.</li>
+        <li data-i18n-html="pruebas.hist.3"><b>Galión (Hechos 18):</b> inscripción de Delfos que lo sitúa como procónsul de Acaya.</li>
+        <li data-i18n-html="pruebas.hist.4"><b>Censo de Quirinio (Lucas 2):</b> punto muy debatido por su datación.</li>
+        <li data-i18n-html="pruebas.hist.5"><b>Fuentes externas:</b> Josefo, Tácito, Suetonio y Plinio el Joven mencionan a Jesús, los cristianos o los hechos de la época.</li>
+        <li data-i18n-html="pruebas.hist.6"><b>Testigos presenciales (1 Cor 15):</b> lista de testigos de la resurrección y de su número.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.profH">Profecías</h2>
+      <ol>
+        <li data-i18n-html="pruebas.prof.1"><b>Tiro (Ezequiel 26):</b> predicción de la destrucción de Tiro y su ciudad sobre el mar.</li>
+        <li data-i18n-html="pruebas.prof.2"><b>Babilonia (Isaías 13, Jeremías 50–51):</b> predicción de su caída y de que no volvería a ser habitada.</li>
+        <li data-i18n-html="pruebas.prof.3"><b>Edom (Ezequiel 35):</b> predicción de la desolación de Edom.</li>
+        <li data-i18n-html="pruebas.prof.4"><b>Mesías en Miqueas 5:2:</b> lugar de nacimiento, Belén, citado siglos antes.</li>
+        <li data-i18n-html="pruebas.prof.5"><b>Siervo sufriente (Isaías 53):</b> anunciado varios siglos antes de Jesús.</li>
+        <li data-i18n-html="pruebas.prof.6"><b>Setenta semanas (Daniel 9):</b> cálculo de la llegada del Mesías.</li>
+        <li data-i18n-html="pruebas.prof.7"><b>Dispersión y regreso de Israel (Ezequiel 37, Deuteronomio 30):</b> dispersión, reconstitución de Israel en 1948.</li>
+        <li data-i18n-html="pruebas.prof.8"><b>Cumplimientos de la Pasión (Salmo 22, Zacarías 12):</b> detalles de la crucifixión anunciados siglos antes.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.cohH">Coherencia y ciencia</h2>
+      <ol>
+        <li data-i18n-html="pruebas.coh.1"><b>Unidad de 66 libros:</b> escritos por unos 40 autores en unos 1500 años, con un hilo temático coherente.</li>
+        <li data-i18n-html="pruebas.coh.2"><b>Isaías 40:22:</b> menciona el «círculo de la tierra», antes de que la mayoría lo aceptara.</li>
+        <li data-i18n-html="pruebas.coh.3"><b>Levítico:</b> normas de higiene, aislamiento de enfermos y circuncisión al octavo día.</li>
+        <li data-i18n-html="pruebas.coh.4"><b>Hidrología y cielos (Eclesiastés 1, Job 38):</b> descripciones del ciclo del agua y de los cielos.</li>
+        <li data-i18n-html="pruebas.coh.5"><b>Códigos bíblicos:</b> patrones de letras supuestamente ocultos; desacreditados por la mayoría de los expertos.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.masH">Más hallazgos</h2>
+      <ol>
+        <li data-i18n-html="pruebas.mas.1"><b>Gran Rollo de Isaías (Qumrán):</b> copia casi completa de Isaías, de hacia el 125 a.C.; coincide en gran medida con el texto masorético posterior.</li>
+        <li data-i18n-html="pruebas.mas.2"><b>Tácito, Anales 15.44:</b> historiador romano que dice que «Cristo» fue ejecutado bajo Poncio Pilato.</li>
+        <li data-i18n-html="pruebas.mas.3"><b>Testimonium Flavianum (Josefo):</b> mención de Jesús en Antigüedades 18.63; su texto está parcialmente interpolado, pero hay una base auténtica debatida.</li>
+        <li data-i18n-html="pruebas.mas.4"><b>Sello de Baruc (Ciudad de David):</b> sello de arcilla con el nombre «Berequías hijo de Nerías, escriba», vinculado a Baruc, escriba de Jeremías (Jer 32).</li>
+        <li data-i18n-html="pruebas.mas.5"><b>Bulla de Gemarías (Jerusalén):</b> sello con «Gemarías hijo de Safán», relacionado con Jeremías 36.</li>
+        <li data-i18n-html="pruebas.mas.6"><b>Tablillas de Ugarit (1928):</b> poesía cananea con paralelos de vocabulario y estilo con los Salmos.</li>
+        <li data-i18n-html="pruebas.mas.7"><b>Tablillas de Ebla:</b> archivo de la Edad del Bronce con nombres de ciudades; la lectura de «Sodoma» y «Gomorra» es muy debatida.</li>
+        <li data-i18n-html="pruebas.mas.8"><b>Manuscritos del NT en número:</b> unos 5.700 registros en el catálogo INTF (2023), de los que unos 5.541 excluyen los destruidos o perdidos; además hay versiones antiguas y citas de los Padres de la Iglesia.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.arq2H">Arqueología y profecías (segunda ronda)</h2>
+      <ol>
+        <li data-i18n-html="pruebas.arq2.1"><b>Sello de Ezequías:</b> sello de «Ezequías, hijo de Acaz, rey de Judá», hallado en excavación científica en Jerusalén (2015); primer sello real de Judá encontrado así.</li>
+        <li data-i18n-html="pruebas.arq2.2"><b>Anales de Senaquerib:</b> relato asirio del ataque a Judá bajo Ezequías (2 Reyes 18–19, Isaías 36–37).</li>
+        <li data-i18n-html="pruebas.arq2.3"><b>Estanque de Siloé (excavado en 2004):</b> confirma el lugar mencionado en Juan 9.</li>
+        <li data-i18n-html="pruebas.arq2.4"><b>Babilonia (Isaías 13:19–22):</b> predicción de que nunca volvería a ser una capital; hoy son ruinas arqueológicas. Punto debatido sobre el alcance de la predicción.</li>
+        <li data-i18n-html="pruebas.arq2.5"><b>Tiro (Ezequiel 26):</b> Nabucodonosor sitió la ciudad; la ciudad insular fue destruida después por Alejandro. Punto debatido según cómo se interprete la profecía.</li>
+        <li data-i18n-html="pruebas.arq2.6"><b>Citas cumplidas en Mateo:</b> Oseas 11:1 (Mt 2:15), Jeremías 31:15 (Mt 2:18), Isaías 7:14 (Mt 1:23). Son afirmaciones del propio texto, no pruebas externas.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.lucasH">Detalles históricos de Lucas (segunda búsqueda)</h2>
+      <ol>
+        <li data-i18n-html="pruebas.lucas.1"><b>Politarcas de Tesalónica (Hechos 17:6):</b> término griego durante siglos atestiguado solo en Lucas; hoy hay decenas de inscripciones que lo confirman, cinco de ellas de Tesalónica.</li>
+        <li data-i18n-html="pruebas.lucas.2"><b>Sergio Paulo, procónsul de Chipre (Hechos 13:7):</b> inscripción de Soli (Chipre) que menciona a un «Paulo» como procónsul; el título es correcto para la época.</li>
+        <li data-i18n-html="pruebas.lucas.3"><b>Galión, procónsul de Acaya (Hechos 18:12):</b> inscripción de Delfos (hacia el año 52 d.C.) que lo menciona en ese cargo.</li>
+        <li data-i18n-html="pruebas.lucas.4"><b>Lisanias, tetrarca de Abilene (Lucas 3:1):</b> inscripción cerca de Damasco que menciona a un Lisanias como tetrarca; durante mucho tiempo fue discutido.</li>
+        <li data-i18n-html="pruebas.lucas.5"><b>Quirinio (Lucas 2:2):</b> hay registros de un Quirinio con cargos en Siria, pero la fecha del censo sigue debatida.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.prof3H">Profecías mesiánicas y ciencia (tercera búsqueda)</h2>
+      <ol>
+        <li data-i18n-html="pruebas.prof3.1"><b>Pasión anunciada (Salmo 22, Isaías 53):</b> detalles de la crucifixión descritos siglos antes; debatido si son profecías o relatos escritos después.</li>
+        <li data-i18n-html="pruebas.prof3.2"><b>Treinta piezas de plata (Zacarías 11:12–13):</b> precio anunciado para el traidor, que aparece en Mateo 26:15 y 27:9.</li>
+        <li data-i18n-html="pruebas.prof3.3"><b>Isaías 53 en Qumrán:</b> el Gran Rollo de Isaías, anterior a Jesús, contiene el capítulo 53 con el mismo sentido que el texto posterior.</li>
+        <li data-i18n-html="pruebas.prof3.4"><b>Ciclo del agua (Eclesiastés 1:7):</b> el texto describe el movimiento del agua hacia el mar y su retorno; se citan como ejemplo de conocimiento temprano, pero es discutido por ser una descripción general.</li>
+        <li data-i18n-html="pruebas.prof3.5"><b>Sangre y vida (Levítico 17:11):</b> «la vida de la carne está en la sangre»; se cita como intuición temprana, aunque se usa a menudo como ejemplo de exageración.</li>
+        <li data-i18n-html="pruebas.prof3.6"><b>Isaías 40:22 y Job 26:7 (tierra «suspendida» sobre nada):</b> algunos los citan como anticipos científicos; los críticos señalan que son lenguaje poético y que el texto antiguo no implica una tierra esférica.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.papH">Papiros del NT y variantes</h2>
+      <ol>
+        <li data-i18n-html="pruebas.pap.1"><b>P46 (Chester Beatty):</b> cartas de Pablo, fechado hacia el 200 d.C. (datación debatida); parte de 2 Corintios.</li>
+        <li data-i18n-html="pruebas.pap.2"><b>P66 y P75 (Bodmer):</b> gran parte de Juan y de Lucas; fechados tradicionalmente hacia el 200 d.C., con debate sobre fechas más tardías.</li>
+        <li data-i18n-html="pruebas.pap.3"><b>Variantes textuales:</b> se estiman unas 500.000 variantes no ortográficas, sobre unas 138.000 palabras del texto griego; la mayoría son menores. Es un dato que se cita a favor y en contra según cómo se interprete.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.c4H">Cuarta búsqueda: matices y falsificaciones</h2>
+      <ol>
+        <li data-i18n-html="pruebas.c4.1"><b>Osario de la familia de Caifás:</b> caja de hueso con el nombre «José hijo de Caifás»; muchos estudiosos lo identifican con el sumo sacerdote de los Evangelios, pero la lectura del nombre se discute. La caja no menciona a Jesús.</li>
+        <li data-i18n-html="pruebas.c4.2"><b>Rollos del Mar Muerto falsos:</b> dieciséis fragmentos comprados por el Museo de la Biblia resultaron ser falsificaciones modernas. Los rollos excavados en Qumrán no se ven afectados; es un punto a tener en cuenta al usar fuentes de mercado.</li>
+        <li data-i18n-html="pruebas.c4.3"><b>Nota de cautela:</b> algunas páginas apologéticas presentan como prueba cosas que los arqueólogos discuten, por ejemplo la identificación de Caifás o la interpretación de Tiro y Babilonia. Por eso cada ítem necesita fuente académica antes de puntuarse.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.q5H">Quinta búsqueda: textos bíblicos antiguos</h2>
+      <ol>
+        <li data-i18n-html="pruebas.q5.1"><b>Amuletos de Ketef Hinnom (1979, Jerusalén):</b> dos láminas de plata con una bendición paralela a Números 6:24–26. Se suelen datar a finales del siglo VII o principios del VI a.C., aunque la datación se discute. Prueba que esa fórmula circulaba antes del exilio, no que todo Números esté escrito entonces.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.s6H">Sexta búsqueda: decreto de Nazaret</h2>
+      <ol>
+        <li data-i18n-html="pruebas.s6.1"><b>Inscripción de Nazaret (decreto imperial):</b> mármol griego con un edicto que prohíbe alterar tumbas y castiga el robo de cuerpos con pena de muerte. Se atribuye a Augusto, Tiberio o Claudio según la datación. Se ha relacionado con la tumba vacía, pero el análisis isotópico de 2020 sitúa el mármol en Kos, y la conexión con los relatos de la resurrección es debatida.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.s7H">Séptima búsqueda: topografía de Jerusalén</h2>
+      <ol>
+        <li data-i18n-html="pruebas.s7.1"><b>Estanque de Betesda (Juan 5:2):</b> excavaciones junto a la iglesia de Santa Ana revelaron dos estanques con cinco pórticos, como describe el texto. Se ha usado como prueba de exactitud topográfica de Juan. Los apologetas dicen que la identificación es sólida; algunos estudiosos señalan que la descripción pudo basarse en una memoria local y no en una visita directa, y que el nombre tiene variantes textuales («Betesda», «Betzatá»).</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.o8H">Octava búsqueda: muro, túnel y hititas</h2>
+      <ol>
+        <li data-i18n-html="pruebas.o8.1"><b>Muro de Nehemías (Jerusalén):</b> Eilat Mazar (2007) propuso un muro en el Ofel que atribuyó a Nehemías. La datación es <i>Punto debatido</i>: Mazar la sitúa a finales del s. X a.C., fecha que Finkelstein y Maeir cuestionan. Kenyon (1962) ya había encontrado restos de muralla en la zona, sin resolver la atribución.</li>
+        <li data-i18n-html="pruebas.o8.2"><b>Inscripción del túnel de Siloé:</b> seis líneas en escritura paleo-hebrea que describen el encuentro de los excavadores. La mayoría de epigrafistas la data en tiempos de Ezequías (finales del s. VIII a.C.). El radiocarbono (Frumkin et al., 2003) sitúa el túnel hacia el 700 a.C. Una propuesta de Rogerson y Davies (1996) la llevaba a la época asmonea, pero fue rechazada por la mayoría. <i>Punto debatido</i> en la fecha exacta, no en la existencia del túnel.</li>
+        <li data-i18n-html="pruebas.o8.3"><b>Hititas:</b> Hattusa fue identificada como capital hitita tras los trabajos de Humann y Wright (después de 1876). Los hititas quedaron confirmados como pueblo histórico en los siglos XIX–XX. La relación entre los «hititas» bíblicos de Canaán y los de Anatolia es <i>Punto debatido</i>.</li>
+        <li data-i18n-html="pruebas.o8.4"><b>Papiro P52 (Rylands):</b> fragmento de Juan 18. La fecha tradicional es hacia el 125 d.C. Estudios más recientes (Orsini y Clarysse, Cambridge NTS) proponen 125–175 d.C., y algunos argumentan hasta cerca de 200 d.C. Sigue siendo uno de los papiros más antiguos del NT.</li>
+        <li data-i18n-html="pruebas.o8.5"><b>Profecías sobre ciudades arruinadas (Tiro, Babilonia, Edom, Moab):</b> los apologetas las presentan como cumplidas. Las fuentes de esta lista son sobre todo apologéticas y no académicas, así que se marcan como <i>Punto debatido</i> hasta verificarlas con fuentes académicas.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.n9H">Novena búsqueda: reyes y gobernantes</h2>
+      <ol>
+        <li data-i18n-html="pruebas.n9.1"><b>Prisma de Senaquerib (Taylor, 691 a.C.):</b> describe la campaña de 701 a.C. contra Judá, con 46 ciudades fortificadas tomadas y a Ezequías encerrado en Jerusalén «como un pájaro en jaula». Coincide con 2 Reyes 18:14 en 30 talentos de oro, pero da 800 talentos de plata frente a los 300 del texto bíblico. El prisma no narra explícitamente un asedio fallido de Jerusalén, así que la liberación de 2 Reyes 19 no aparece en la fuente asiria. Es un caso de coincidencia parcial y diferencia en las cifras.</li>
+        <li data-i18n-html="pruebas.n9.2"><b>Tablillas de raciones de Joaquín (Babilonia):</b> archivos de Nabucodonosor II, con raciones de aceite para «Ya'u-kīnu, rey de la tierra de Yahudu» y sus cinco hijos. Confirman el exilio de Joaquín (2 Reyes 24:15) y su estatus real, unas décadas antes de su liberación en 2 Reyes 25:27–30.</li>
+        <li data-i18n-html="pruebas.n9.3"><b>Cilindro de Ciro (1879):</b> descubierto por Hormuzd Rassam en Babilonia. Describe la entrada pacífica de Ciro, la devolución de imágenes de culto y el retorno de pueblos desplazados. Es paralelo a los decretos de Esdras 1 y 6, pero el cilindro habla de dioses babilonios y no del templo de Jerusalén. Los estudiosos discuten si Esdras depende de una política aqueménida general o de un decreto concreto.</li>
+        <li data-i18n-html="pruebas.n9.4"><b>Belsasar (Daniel 5):</b> fuera de la Biblia era desconocido hasta 1854. Las crónicas de Nabónido muestran que era hijo y corregente de Nabónido, no hijo de Nabucodonosor, como dice Daniel. La crónica fecha la caída de Babilonia en octubre del 539 a.C. Estudios recientes sostienen que el núcleo de Daniel 5 es temprano, pero las menciones a Nabucodonosor se consideran añadidos. <i>Punto debatido</i> en la datación del texto.</li>
+        <li data-i18n-html="pruebas.n9.5"><b>Estela de Merneptah (c. 1208 a.C.):</b> la mención más antigua de «Israel» fuera de la Biblia. Aparece como pueblo en Canaán, no como estado con ciudades. Es la única mención egipcia de Israel que se acepta. La relación con el éxodo es debatida: muchos la leen como prueba de una presencia israelita ya asentada en Canaán hacia 1208 a.C.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.d10H">Décima búsqueda: estelas y cartas</h2>
+      <ol>
+        <li data-i18n-html="pruebas.d10.1"><b>Estela de Tel Dan (1993):</b> fragmentos en arameo con «casa de David» (bēt dāwid) y «rey de Israel». Se dató a principios del s. IX a.C., pero la reconsideración sitúa la inscripción a finales del s. IX, en una puerta destruida hacia los años 730 a.C. La expresión «casa de David» es la más discutida de la epigrafía bíblica. <i>Punto debatido</i> en la lectura y la reconstrucción de los fragmentos A y B.</li>
+        <li data-i18n-html="pruebas.d10.2"><b>Estela de Mesa (Moab, c. 840 a.C.):</b> hallada en 1868 en Dibón. Nombra a Omri, rey de Israel, y al dios de Israel (YHWH). Relata la rebelión moabita contra la casa de Omri, en paralelo con 2 Reyes 3:4–5. Algunos lectores ven también «casa de David» en la línea 31, lectura que no es unánime.</li>
+        <li data-i18n-html="pruebas.d10.3"><b>Cartas de Laquis (c. 588–587 a.C.):</b> 21 óstracos en escritura paleo-hebrea cursiva, en su mayoría cartas de Hoshayahu a Yaush. La carta 4 dice que no pueden ver Azeca, lo que encaja con Jeremías 34:7, donde Laquis y Azeca son las últimas ciudades fortificadas de Judá. Es un documento contemporáneo del asedio babilónico de Judá, aunque el texto no nombra a Jeremías.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.reasonH">Razonamiento lógico</h2>
+      <ol>
+        <li data-i18n-html="pruebas.reason.1"><b>Argumento de la tumba vacía:</b> la tumba de Jesús estaba vacía y los enemigos no pudieron presentar el cuerpo. Premisas: (1) la tumba fue hallada vacía por mujeres y discípulos; (2) ni las autoridades ni sus enemigos pudieron mostrar el cuerpo; (3) los discípulos afirmaron haber visto a Jesús vivo, y estuvieron dispuestos a morir por ello; (4) hubo conversiones de escépticos, como Santiago y Pablo. Conclusión: la explicación más simple es la resurrección. Punto debatido: las hipótesis alternativas (robo del cuerpo, tumba equivocada, alucinación).</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2 data-i18n="pruebas.otherH">Otros</h2>
+      <ol>
+        <li data-i18n-html="pruebas.other.1"><b>Sábana Santa:</b> tela con la imagen de un hombre crucificado; su autenticidad es muy debatida.</li>
+        <li data-i18n-html="pruebas.other.2"><b>Testimonio del desarrollo del cristianismo:</b> expansión rápida del cristianismo en el siglo I.</li>
+      </ol>
+    </section>
+  </main>
+
+</body>
+</html>

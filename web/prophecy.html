@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="prophecy.title">Biblia · Profecías</title>
+  <script src="i18n.js"></script>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #0d1117; color: #e6edf3; }
+    header { padding: 1.25rem 2rem; background: #161b22; border-bottom: 1px solid #30363d; }
+    header a { color: #58a6ff; font-size: .9rem; }
+    header h1 { margin: .3rem 0 0; font-size: 1.4rem; }
+    main { padding: 1.5rem 2rem; max-width: 1000px; margin: 0 auto; }
+    .summary { margin: 0 0 1rem; color: #8b949e; text-align: center; }
+    .legend { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; margin-bottom: 1rem; font-size: .85rem; color: #8b949e; }
+    .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: .4rem; vertical-align: -2px; }
+    .cumplida { background: #2ea043; }
+    .parcial { background: #9bd25a; }
+    .en_curso { background: #4c9aff; }
+    .puede_cumplirse { background: #d29922; }
+    .no_cumplida { background: #f85149; }
+    .dudosa { background: #a371f7; }
+    .evitada { background: #8b949e; }
+
+    .overview-wrap { text-align: center; margin-bottom: 1.5rem; }
+    .overview-wrap h2 { margin: 0 0 .75rem; font-size: 1rem; font-weight: 600; color: #8b949e; }
+    .overview { display: grid; grid-template-columns: repeat(auto-fill, 76px); justify-content: center; gap: 8px; padding: 1rem; border: 1px solid #30363d; border-radius: 8px; background: #161b22; }
+    .tile { height: 54px; border-radius: 6px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #0d1117; text-decoration: none; font-weight: 700; line-height: 1.1; }
+    .tile b { font-size: .95rem; }
+    .tile small { font-size: .7rem; font-weight: 600; opacity: .85; }
+    .tile:hover { outline: 2px solid #58a6ff; outline-offset: 2px; }
+
+    .progress-wrap { margin: 1rem 0 0; text-align: left; }
+    .progress { display: flex; height: 22px; border-radius: 6px; overflow: hidden; border: 1px solid #30363d; background: #21262d; }
+    .progress div { display: flex; align-items: center; justify-content: center; font-size: .75rem; font-weight: 700; color: #0d1117; white-space: nowrap; overflow: hidden; }
+    .progress-labels { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.2rem; margin-top: .5rem; font-size: .85rem; color: #c9d1d9; }
+    .progress-wrap.messiah { margin-top: 1.5rem; padding: 1rem; border: 1px solid #30363d; border-radius: 8px; background: #161b22; }
+    .progress-wrap.messiah h3 { margin: 0 0 .6rem; text-align: center; font-size: 1rem; font-weight: 600; color: #e3b341; }
+    .messiah-summary { margin: .6rem 0 0; text-align: center; font-size: .85rem; color: #8b949e; }
+
+    .container { border: 1px solid #30363d; border-radius: 8px; background: #161b22; padding: 1rem; }
+    .book { padding: .7rem 0; border-bottom: 1px solid #21262d; scroll-margin-top: 1rem; }
+    .book:last-child { border-bottom: 0; }
+    .book h2 { margin: 0 0 .5rem; font-size: .95rem; font-weight: 600; }
+    .book h2 small { color: #8b949e; font-weight: normal; margin-left: .4rem; }
+    .book-toggle { all: unset; cursor: pointer; display: inline-flex; align-items: baseline; gap: .35rem; border-radius: 4px; }
+    .book-toggle:hover, .book-toggle:focus-visible { color: #58a6ff; }
+    .book-toggle .caret { display: inline-block; width: .8rem; color: #8b949e; transition: transform .15s; }
+    .book.open .book-toggle .caret { transform: rotate(90deg); }
+    .grid { display: flex; flex-wrap: wrap; gap: 4px; }
+    .cell { width: 14px; height: 14px; border-radius: 3px; display: block; cursor: pointer; border: 0; padding: 0; }
+    .cell:hover, .cell:focus-visible { outline: 2px solid #58a6ff; outline-offset: 1px; }
+    .cell .sw, .cell .ref, .cell .name { display: none; }
+    .book.open .grid { flex-direction: column; gap: 2px; }
+    .book.open .cell { width: auto; height: auto; display: flex; align-items: baseline; gap: .5rem; padding: .3rem .5rem; background: transparent; color: #c9d1d9; text-align: left; font: inherit; font-size: .9rem; border-radius: 5px; }
+    .book.open .cell:hover { background: #21262d; outline: 0; }
+    .book.open .cell .sw { display: inline-block; flex: none; margin: 0; vertical-align: 0; }
+    .book.open .cell .ref { display: inline; flex: 0 0 auto; max-width: 35%; text-align: right; color: #8b949e; font-size: .8rem; }
+    .book.open .cell .name { display: flex; flex-direction: column; flex: 1 1 auto; min-width: 0; }
+    .book.open .cell { padding: .45rem .5rem; }
+    .cell .p-desc { margin-top: .15rem; font-size: .78rem; line-height: 1.35; color: #adbac7; }
+    .cell .p-note { margin-top: .1rem; font-size: .72rem; line-height: 1.35; color: #768390; }
+    .legend button { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: .3rem; border-radius: 4px; padding: .1rem .3rem; }
+    .legend button:hover, .legend button:focus-visible { color: #58a6ff; }
+    .legend button.active { color: #e6edf3; outline: 1px solid #58a6ff; }
+    .filter-bar { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-bottom: .8rem; font-size: .9rem; color: #c9d1d9; }
+    .filter-bar button { background: #21262d; color: #c9d1d9; border: 1px solid #30363d; border-radius: 6px; padding: .3rem .8rem; cursor: pointer; font: inherit; font-size: .85rem; }
+    .filter-bar button:hover { border-color: #58a6ff; }
+    [hidden] { display: none !important; }
+
+    .toggle-all button { background: #21262d; color: #c9d1d9; border: 1px solid #30363d; border-radius: 6px; padding: .3rem .8rem; cursor: pointer; font: inherit; font-size: .85rem; }
+    .toggle-all button:hover { border-color: #58a6ff; }
+
+    dialog { background: #161b22; color: #e6edf3; border: 1px solid #30363d; border-radius: 10px; max-width: 680px; width: calc(100% - 2rem); max-height: calc(100vh - 3rem); padding: 0; }
+    dialog::backdrop { background: rgba(0,0,0,.6); }
+    .d-head { padding: 1.1rem 1.5rem .8rem; border-bottom: 1px solid #30363d; }
+    .d-head h3 { margin: 0 0 .35rem; font-size: 1.1rem; }
+    .badge { display: inline-block; font-size: .75rem; padding: .1rem .5rem; border-radius: 999px; color: #0d1117; font-weight: 600; margin-right: .4rem; }
+    .tag { display: inline-block; font-size: .72rem; padding: .1rem .45rem; border-radius: 999px; border: 1px solid #30363d; color: #8b949e; margin: .15rem .25rem 0 0; }
+    .d-body { padding: 1rem 1.5rem; overflow: auto; max-height: calc(100vh - 16rem); }
+    .d-body .lead { margin: 0 0 .6rem; line-height: 1.5; }
+    .d-body .note { margin: 0 0 .8rem; font-size: .85rem; color: #8b949e; }
+    .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: .8rem 0 .5rem; }
+    .toolbar h4 { margin: 0; font-size: .9rem; }
+    select { font: inherit; font-size: .85rem; background: #21262d; color: #e6edf3; border: 1px solid #30363d; border-radius: 6px; padding: .25rem .5rem; }
+    .passage { margin: 0 0 .9rem; }
+    .passage-ref { font-size: .8rem; font-weight: 600; color: #58a6ff; text-decoration: none; }
+    .verse { margin: .25rem 0; line-height: 1.6; }
+    .verse .n { font-size: .72rem; color: #d29922; font-weight: 700; margin-right: .35rem; }
+    .fulfil a { color: #58a6ff; margin-right: .6rem; font-size: .85rem; }
+    .d-foot { display: flex; gap: .75rem; justify-content: flex-end; padding: .8rem 1.5rem; border-top: 1px solid #30363d; }
+    .d-foot button, .d-foot a { font: inherit; font-size: .9rem; padding: .4rem .9rem; border-radius: 6px; border: 1px solid #30363d; background: #21262d; color: #e6edf3; text-decoration: none; cursor: pointer; }
+    .d-foot a { background: #1f6feb; border-color: #1f6feb; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" data-i18n="prophecy.back">← Panel principal</a>
+    <h1 data-i18n="prophecy.heading">Profecías</h1>
+  </header>
+  <main>
+    <section class="overview-wrap">
+      <h2 data-i18n="prophecy.overviewHeading">Estado por libro</h2>
+      <div class="overview" id="overview"></div>
+      <div class="progress-wrap">
+        <div class="progress" id="progress"></div>
+      </div>
+      <div class="progress-wrap messiah">
+        <h3 id="messiah-title" data-i18n="prophecy.messiahHeading">Profecías sobre el Mesías (Jesús)</h3>
+        <div class="progress" id="progress-messiah"></div>
+        <p class="messiah-summary" id="messiah-summary"></p>
+      </div>
+    </section>
+    <p class="summary" id="summary" data-i18n="common.loading">Cargando…</p>
+    <div class="legend" id="legend"></div>
+    <div class="toggle-all"><button type="button" id="toggle-all" data-i18n="prophecy.toggleExpand">Desplegar todo</button></div>
+    <div class="filter-bar" id="filter-bar" hidden>
+      <span id="filter-text"></span>
+      <button type="button" id="filter-clear" data-i18n="prophecy.clearFilter">Quitar filtro</button>
+    </div>
+    <div class="container" id="books"></div>
+  </main>
+
+  <dialog id="dlg">
+    <div class="d-head">
+      <h3 id="d-title"></h3>
+      <div id="d-meta"></div>
+    </div>
+    <div class="d-body">
+      <p class="lead" id="d-summary"></p>
+      <p class="note" id="d-note"></p>
+      <div class="fulfil" id="d-fulfil"></div>
+      <div class="toolbar">
+        <h4 id="d-count"></h4>
+        <label><span data-i18n="prophecy.version">Versión</span>
+          <select id="d-edition"></select>
+        </label>
+      </div>
+      <div id="d-verses"></div>
+    </div>
+    <div class="d-foot">
+      <button type="button" id="d-close" data-i18n="prophecy.close">Cerrar</button>
+            <a id="d-go" href="#" data-i18n="prophecy.openReader">Abrir en el lector</a>
+    </div>
+  </dialog>
+
+  <script>
+    I18n.register({
+      es: {
+        'prophecy.title': 'Biblia · Profecías',
+        'prophecy.back': '← Panel principal',
+        'prophecy.heading': 'Profecías',
+        'prophecy.overviewHeading': 'Estado por libro',
+        'prophecy.messiahHeading': 'Profecías sobre el Mesías (Jesús)',
+        'prophecy.messiahTitle': 'Profecías sobre el Mesías (Jesús): {count}',
+        'prophecy.messiahSummary': '{done} ya cumplidas (sobre todo en su primera venida), {partial} cumplidas en parte (una parte en su primera venida y el resto a su regreso) y {rest} que aún esperan cumplirse, la mayoría en su segunda venida.',
+        'prophecy.toggleExpand': 'Desplegar todo',
+        'prophecy.toggleCollapse': 'Plegar todo',
+        'prophecy.clearFilter': 'Quitar filtro',
+        'prophecy.close': 'Cerrar',
+        'prophecy.openReader': 'Abrir en el lector',
+        'prophecy.version': 'Versión',
+        'prophecy.summary': 'Total: {total} profecías en {withProphecies} de {bookCount} libros. Se asume que los {rest} libros restantes no tienen profecías. Cada cuadro es una profecía (puede abarcar varios versículos); haz clic para verla.',
+        'prophecy.loadFailed': 'No se pudieron cargar las profecías: {message}',
+        'prophecy.loadError': 'No se pudo cargar: {message}',
+        'prophecy.noText': '(sin texto en esta edición)',
+        'prophecy.outcome': 'Desenlace: ',
+        'prophecy.fulfilment': 'Cumplimiento: ',
+        'prophecy.verseOne': '{count} versículo',
+        'prophecy.verseMany': '{count} versículos',
+        'prophecy.toggleTitle': 'Desplegar o plegar los nombres de las profecías',
+        'prophecy.testamentOT': 'AT',
+        'prophecy.testamentNT': 'NT',
+        'prophecy.bookSummary': '{count} profecías · {verses} versículos · {testament}',
+        'prophecy.filterText': 'Mostrando solo: {status} ({total})',
+        'prophecy.tileTitle': '{name}: {count} profecías · ',
+        'prophecy.legendTitle': '{hint} · Clic para ver solo estas',
+        'prophecy.legendLabel': '{name}: {hint}',
+        'prophecy.segmentTitle': '{name}: {n} de {total} ({pct}%)',
+        'prophecy.status.cumplida': 'Cumplida',
+        'prophecy.status.parcial': 'Parcialmente cumplida',
+        'prophecy.status.en_curso': 'En curso',
+        'prophecy.status.puede_cumplirse': 'Se puede cumplir ya',
+        'prophecy.status.no_cumplida': 'Aún no se puede cumplir',
+        'prophecy.status.dudosa': 'Dudosa',
+        'prophecy.status.evitada': 'Evitada',
+        'prophecy.hint.cumplida': 'Ya se cumplió (incluye promesas perpetuas que se siguen cumpliendo)',
+        'prophecy.hint.parcial': 'Una parte central ya se cumplió; el resto requiere otros eventos',
+        'prophecy.hint.en_curso': 'Proceso que avanza ahora hacia una meta todavía pendiente',
+        'prophecy.hint.puede_cumplirse': 'Nada profetizado tiene que ocurrir antes (inminente)',
+        'prophecy.hint.no_cumplida': 'Requiere antes otros eventos profetizados',
+        'prophecy.hint.dudosa': 'Estado incierto: cumplimiento no verificable o muy discutido',
+        'prophecy.hint.evitada': 'Juicio condicional que no se ejecutó por arrepentimiento',
+        'prophecy.tag.mesianica': 'mesiánica',
+        'prophecy.tag.primera_venida': 'primera venida',
+        'prophecy.tag.segunda_venida': 'segunda venida',
+        'prophecy.tag.ultimos_tiempos': 'últimos tiempos',
+        'prophecy.tag.reino': 'reino',
+        'prophecy.tag.juicio_israel': 'juicio a Israel',
+        'prophecy.tag.juicio_naciones': 'juicio a las naciones',
+        'prophecy.tag.exilio': 'exilio',
+        'prophecy.tag.restauracion_israel': 'restauración de Israel',
+        'prophecy.tag.pacto': 'pacto',
+        'prophecy.tag.iglesia': 'iglesia',
+        'prophecy.tag.personal': 'personal',
+      },
+      en: {
+        'prophecy.title': 'Bible · Prophecies',
+        'prophecy.back': '← Main panel',
+        'prophecy.heading': 'Prophecies',
+        'prophecy.overviewHeading': 'Status by book',
+        'prophecy.messiahHeading': 'Prophecies about the Messiah (Jesus)',
+        'prophecy.messiahTitle': 'Prophecies about the Messiah (Jesus): {count}',
+        'prophecy.messiahSummary': '{done} already fulfilled (mostly at his first coming), {partial} partly fulfilled (part at his first coming and the rest at his return), and {rest} still awaiting fulfillment, mostly at his second coming.',
+        'prophecy.toggleExpand': 'Expand all',
+        'prophecy.toggleCollapse': 'Collapse all',
+        'prophecy.clearFilter': 'Clear filter',
+        'prophecy.close': 'Close',
+        'prophecy.openReader': 'Open in reader',
+        'prophecy.version': 'Version',
+        'prophecy.summary': 'Total: {total} prophecies in {withProphecies} of {bookCount} books. The remaining {rest} books are assumed to have no prophecies. Each square is one prophecy (it may span several verses); click to view it.',
+        'prophecy.loadFailed': 'The prophecies could not be loaded: {message}',
+        'prophecy.loadError': 'Could not load: {message}',
+        'prophecy.noText': '(no text in this edition)',
+        'prophecy.outcome': 'Outcome: ',
+        'prophecy.fulfilment': 'Fulfillment: ',
+        'prophecy.verseOne': '{count} verse',
+        'prophecy.verseMany': '{count} verses',
+        'prophecy.toggleTitle': 'Expand or collapse the prophecy names',
+        'prophecy.testamentOT': 'OT',
+        'prophecy.testamentNT': 'NT',
+        'prophecy.bookSummary': '{count} prophecies · {verses} verses · {testament}',
+        'prophecy.filterText': 'Showing only: {status} ({total})',
+        'prophecy.tileTitle': '{name}: {count} prophecies · ',
+        'prophecy.legendTitle': '{hint} · Click to show only these',
+        'prophecy.legendLabel': '{name}: {hint}',
+        'prophecy.segmentTitle': '{name}: {n} of {total} ({pct}%)',
+        'prophecy.status.cumplida': 'Fulfilled',
+        'prophecy.status.parcial': 'Partially fulfilled',
+        'prophecy.status.en_curso': 'In progress',
+        'prophecy.status.puede_cumplirse': 'Can be fulfilled now',
+        'prophecy.status.no_cumplida': 'Cannot be fulfilled yet',
+        'prophecy.status.dudosa': 'Doubtful',
+        'prophecy.status.evitada': 'Averted',
+        'prophecy.hint.cumplida': 'Already fulfilled (includes perpetual promises that are still being fulfilled)',
+        'prophecy.hint.parcial': 'A central part is already fulfilled; the rest requires other events',
+        'prophecy.hint.en_curso': 'A process now moving toward a goal that is still pending',
+        'prophecy.hint.puede_cumplirse': 'Nothing prophesied has to happen first (imminent)',
+        'prophecy.hint.no_cumplida': 'Requires other prophesied events to happen first',
+        'prophecy.hint.dudosa': 'Uncertain status: fulfillment cannot be verified or is highly debated',
+        'prophecy.hint.evitada': 'A conditional judgment not carried out because of repentance',
+        'prophecy.tag.mesianica': 'messianic',
+        'prophecy.tag.primera_venida': 'first coming',
+        'prophecy.tag.segunda_venida': 'second coming',
+        'prophecy.tag.ultimos_tiempos': 'end times',
+        'prophecy.tag.reino': 'kingdom',
+        'prophecy.tag.juicio_israel': 'judgment on Israel',
+        'prophecy.tag.juicio_naciones': 'judgment on the nations',
+        'prophecy.tag.exilio': 'exile',
+        'prophecy.tag.restauracion_israel': 'restoration of Israel',
+        'prophecy.tag.pacto': 'covenant',
+        'prophecy.tag.iglesia': 'church',
+        'prophecy.tag.personal': 'personal',
+      },
+    });
+    const $ = (id) => document.getElementById(id);
+    const STATUS_ORDER = ['cumplida', 'parcial', 'en_curso', 'puede_cumplirse', 'no_cumplida', 'dudosa', 'evitada'];
+    const STATUS_NAMES = Object.fromEntries(STATUS_ORDER.map((s) => [s, I18n.t(`prophecy.status.${s}`)]));
+    const STATUS_HINTS = Object.fromEntries(STATUS_ORDER.map((s) => [s, I18n.t(`prophecy.hint.${s}`)]));
+    const STATUS_COLORS = {
+      cumplida: '#2ea043', parcial: '#9bd25a', en_curso: '#4c9aff',
+      puede_cumplirse: '#d29922', no_cumplida: '#f85149', dudosa: '#a371f7', evitada: '#8b949e',
+    };
+    const TAG_NAMES = Object.fromEntries(['mesianica', 'primera_venida', 'segunda_venida', 'ultimos_tiempos', 'reino', 'juicio_israel', 'juicio_naciones', 'exilio', 'restauracion_israel', 'pacto', 'iglesia', 'personal'].map((t) => [t, I18n.t(`prophecy.tag.${t}`)]));
+    const EDITION_NAMES = { rv1909: 'RV1909 (ES)', bsb: 'BSB (EN)' };
+    const dlg = $('dlg');
+    const bookByOsis = new Map();
+    let current = null;
+
+    function el(tag, text, className) {
+      const node = document.createElement(tag);
+      if (text !== undefined && text !== null) node.textContent = text;
+      if (className) node.className = className;
+      return node;
+    }
+
+    function readerHref(ed, bookIndex, chapter, verse) {
+      return `read.html?ed=${ed}&book=${bookIndex}&ch=${chapter}&v=${verse}`;
+    }
+
+    function bookTile(book) {
+      const present = STATUS_ORDER.filter((s) => book.prophecies.some((p) => p.status === s));
+      const counts = Object.fromEntries(present.map((s) => [s, book.prophecies.filter((p) => p.status === s).length]));
+      const tile = el('a', null, 'tile');
+      tile.href = `#book-${book.index}`;
+      tile.title = I18n.t('prophecy.tileTitle', { name: book.name, count: book.prophecies.length }) + present.map((s) => `${STATUS_NAMES[s].toLowerCase()} ${counts[s]}`).join(' · ');
+      tile.append(el('b', book.name.slice(0, /^\d/.test(book.name) ? 5 : 3)), el('small', String(book.prophecies.length)));
+      if (present.length === 1) {
+        tile.classList.add(present[0]);
+      } else {
+        // Franjas proporcionales al número de profecías de cada estado.
+        let acc = 0;
+        const stops = present.map((s) => {
+          const from = (acc / book.prophecies.length) * 100;
+          acc += counts[s];
+          return `${STATUS_COLORS[s]} ${from}% ${(acc / book.prophecies.length) * 100}%`;
+        });
+        tile.style.background = `linear-gradient(90deg, ${stops.join(', ')})`;
+      }
+      return tile;
+    }
+
+    async function loadVerses() {
+      if (!current) return;
+      const { book, prophecy } = current;
+      const ed = $('d-edition').value;
+      localStorage.setItem('prophecy-edition', ed);
+      const box = $('d-verses');
+      box.replaceChildren(el('p', I18n.t('common.loading'), 'note'));
+      try {
+        const qs = new URLSearchParams({ ed, book: book.osis, passages: prophecy.passages.join(',') });
+        const res = await fetch(`/api/passage?${qs}`);
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error);
+        if (current?.prophecy !== prophecy) return;
+        box.replaceChildren();
+        for (const group of data.groups) {
+          const start = group.verses[0];
+          const section = el('div', null, 'passage');
+          const ref = el('a', `${book.name} ${group.passage}`, 'passage-ref');
+          ref.href = readerHref(ed, book.index, start.chapter, start.verse);
+          section.append(ref);
+          for (const v of group.verses) {
+            const p = el('p', null, 'verse');
+            p.append(el('span', v.label, 'n'), document.createTextNode(v.text || I18n.t('prophecy.noText')));
+            section.append(p);
+          }
+          box.append(section);
+        }
+        const start = data.groups[0].verses[0];
+        $('d-go').href = readerHref(ed, book.index, start.chapter, start.verse);
+      } catch (err) {
+        box.replaceChildren(el('p', I18n.t('prophecy.loadError', { message: err.message }), 'note'));
+      }
+    }
+
+    function renderFulfillment(prophecy) {
+      const fulfil = $('d-fulfil');
+      fulfil.replaceChildren();
+      if (!prophecy.fulfillment?.length) return;
+      fulfil.append(el('strong', I18n.t(prophecy.status === 'evitada' ? 'prophecy.outcome' : 'prophecy.fulfilment')));
+      for (const ref of prophecy.fulfillment) {
+        const [osis, range] = ref.split(' ');
+        const target = bookByOsis.get(osis);
+        const [c, v] = range.split('-')[0].split(':').map(Number);
+        const a = el('a', `${target?.name ?? osis} ${range}`);
+        a.href = target ? readerHref($('d-edition').value, target.index, c, v) : '#';
+        fulfil.append(a);
+      }
+    }
+
+    function openProphecy(book, prophecy) {
+      current = { book, prophecy };
+      $('d-title').textContent = prophecy.title;
+      const meta = $('d-meta');
+      meta.replaceChildren();
+      const badge = el('span', STATUS_NAMES[prophecy.status], `badge ${prophecy.status}`);
+      meta.append(badge, el('span', `${book.name} ${prophecy.passages.join('; ')}`, 'note'));
+      const tags = el('div');
+      for (const t of prophecy.tags ?? []) tags.append(el('span', TAG_NAMES[t] ?? t, 'tag'));
+      meta.append(tags);
+      $('d-summary').textContent = prophecy.summary;
+      $('d-note').textContent = prophecy.note ?? '';
+      $('d-note').hidden = !prophecy.note;
+
+      renderFulfillment(prophecy);
+      $('d-count').textContent = I18n.t(prophecy.verseCount === 1 ? 'prophecy.verseOne' : 'prophecy.verseMany', { count: prophecy.verseCount });
+      dlg.showModal();
+      loadVerses();
+    }
+
+    $('d-edition').addEventListener('change', () => {
+      if (!current) return;
+      renderFulfillment(current.prophecy);
+      loadVerses();
+    });
+    $('d-close').addEventListener('click', () => dlg.close());
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener('close', () => { current = null; });
+
+    function fillBar(bar, list) {
+      for (const s of STATUS_ORDER) {
+        const n = list.filter((p) => p.status === s).length;
+        if (!n) continue;
+        const pct = (n / list.length) * 100;
+        const seg = el('div', pct >= 6 ? `${Math.round(pct)}%` : '', s);
+        seg.style.width = `${pct}%`;
+        seg.title = I18n.t('prophecy.segmentTitle', { name: STATUS_NAMES[s], n, total: list.length, pct: pct.toFixed(1) });
+        bar.append(seg);
+      }
+    }
+
+    // Profecías sobre la persona y la obra de Jesús en cualquiera de sus dos venidas.
+    const isMessianic = (p) => p.tags.some((t) => t === 'mesianica' || t === 'primera_venida' || t === 'segunda_venida');
+
+    function renderProgress(books) {
+      const all = books.flatMap((b) => b.prophecies);
+      fillBar($('progress'), all);
+
+      const messianic = all.filter(isMessianic);
+      fillBar($('progress-messiah'), messianic);
+      const count = (s) => messianic.filter((p) => p.status === s).length;
+      const done = count('cumplida');
+      const partial = count('parcial');
+      const rest = messianic.length - done - partial;
+      $('messiah-title').textContent = I18n.t('prophecy.messiahTitle', { count: messianic.length });
+      $('messiah-summary').textContent = I18n.t('prophecy.messiahSummary', { done, partial, rest });
+
+      const legend = $('legend');
+      for (const s of STATUS_ORDER) {
+        const item = el('button');
+        item.type = 'button';
+        item.dataset.status = s;
+        item.title = I18n.t('prophecy.legendTitle', { hint: STATUS_HINTS[s] });
+        item.append(el('i', null, `sw ${s}`), document.createTextNode(I18n.t('prophecy.legendLabel', { name: STATUS_NAMES[s], hint: STATUS_HINTS[s].toLowerCase() })));
+        item.addEventListener('click', () => setFilter(s));
+        legend.append(item);
+      }
+    }
+
+    let activeFilter = null;
+    let applyFilterFn = () => {};
+    function setFilter(s) {
+      activeFilter = activeFilter === s ? null : s;
+      applyFilterFn();
+    }
+
+    async function load() {
+      const [editions, books, data] = await Promise.all([
+        fetch('/api/editions').then((r) => r.json()),
+        fetch('/api/books?ed=bsb').then((r) => r.json()),
+        fetch(`/api/prophecy?lang=${I18n.lang()}`).then((r) => r.json()),
+      ]);
+      for (const b of books.books) bookByOsis.set(b.osis, b);
+
+      const select = $('d-edition');
+      const available = ['rv1909', 'bsb'].filter((e) => editions.editions.includes(e));
+      for (const e of available) select.append(new Option(EDITION_NAMES[e], e));
+      const saved = localStorage.getItem('prophecy-edition');
+      select.value = available.includes(saved) ? saved : available[0];
+
+      const withProphecies = data.books.length;
+      $('summary').textContent = I18n.t('prophecy.summary', {
+        total: data.total, withProphecies, bookCount: data.bookCount, rest: data.bookCount - withProphecies,
+      });
+
+      const overview = $('overview');
+      const container = $('books');
+      const openBooks = new Set(JSON.parse(localStorage.getItem('prophecy-open-books') || '[]'));
+      const sections = [];
+      const toggleAll = $('toggle-all');
+      const refreshToggleAll = () => {
+        toggleAll.textContent = I18n.t(sections.every((s) => s.classList.contains('open')) ? 'prophecy.toggleCollapse' : 'prophecy.toggleExpand');
+      };
+      const setOpen = (section, osis, open) => {
+        section.classList.toggle('open', open);
+        section.querySelector('.book-toggle').setAttribute('aria-expanded', String(open));
+        if (open) openBooks.add(osis); else openBooks.delete(osis);
+        localStorage.setItem('prophecy-open-books', JSON.stringify([...openBooks]));
+      };
+      renderProgress(data.books);
+      for (const book of data.books) {
+        overview.append(bookTile(book));
+        const section = el('section', null, 'book');
+        section.id = `book-${book.index}`;
+        const heading = el('h2');
+        const toggle = el('button', null, 'book-toggle');
+        toggle.type = 'button';
+        toggle.title = I18n.t('prophecy.toggleTitle');
+        const verses = book.prophecies.reduce((n, p) => n + p.verseCount, 0);
+        const testament = I18n.t(book.testament === 'OT' ? 'prophecy.testamentOT' : 'prophecy.testamentNT');
+        toggle.append(el('span', '▸', 'caret'), el('span', book.name),
+          el('small', I18n.t('prophecy.bookSummary', { count: book.prophecies.length, verses, testament })));
+        toggle.addEventListener('click', () => {
+          setOpen(section, book.osis, !section.classList.contains('open'));
+          refreshToggleAll();
+        });
+        heading.append(toggle);
+        section.append(heading);
+        const grid = el('div', null, 'grid');
+        for (const prophecy of book.prophecies) {
+          const cell = el('button', null, `cell ${prophecy.status}`);
+          cell.type = 'button';
+          cell.dataset.status = prophecy.status;
+          cell.title = `${prophecy.title} · ${book.name} ${prophecy.passages.join('; ')} · ${STATUS_NAMES[prophecy.status]}`;
+          const name = el('span', null, 'name');
+          name.append(el('span', prophecy.title, 'p-title'));
+          if (prophecy.summary) name.append(el('span', prophecy.summary, 'p-desc'));
+          if (prophecy.note) name.append(el('span', prophecy.note, 'p-note'));
+          cell.append(el('i', null, `sw ${prophecy.status}`), name, el('span', prophecy.passages.map((p) => p.replace(/-/g, '\u2011')).join('; '), 'ref'));
+          cell.addEventListener('click', () => openProphecy(book, prophecy));
+          grid.append(cell);
+        }
+        section.append(grid);
+        container.append(section);
+        sections.push(section);
+        setOpen(section, book.osis, openBooks.has(book.osis));
+      }
+      toggleAll.addEventListener('click', () => {
+        const open = !sections.every((s) => s.classList.contains('open'));
+        sections.forEach((s, i) => setOpen(s, data.books[i].osis, open));
+        refreshToggleAll();
+      });
+      refreshToggleAll();
+
+      const deepId = new URLSearchParams(location.search).get('p');
+      if (deepId) {
+        for (const [i, book] of data.books.entries()) {
+          const prophecy = book.prophecies.find((p) => p.id === deepId);
+          if (!prophecy) continue;
+          setOpen(sections[i], book.osis, true);
+          refreshToggleAll();
+          sections[i].scrollIntoView();
+          openProphecy(book, prophecy);
+          break;
+        }
+      }
+
+      applyFilterFn = () => {
+        const f = activeFilter;
+        const total = f ? data.books.reduce((n, b) => n + b.prophecies.filter((p) => p.status === f).length, 0) : 0;
+        $('filter-bar').hidden = !f;
+        if (f) $('filter-text').textContent = I18n.t('prophecy.filterText', { status: STATUS_NAMES[f], total });
+        for (const btn of $('legend').querySelectorAll('button')) {
+          btn.classList.toggle('active', btn.dataset.status === f);
+        }
+        sections.forEach((section, i) => {
+          let shown = 0;
+          for (const cell of section.querySelectorAll('.cell')) {
+            const match = !f || cell.dataset.status === f;
+            cell.hidden = !match;
+            if (match) shown++;
+          }
+          section.hidden = Boolean(f) && shown === 0;
+          section.classList.toggle('open', f ? shown > 0 : openBooks.has(data.books[i].osis));
+        });
+        refreshToggleAll();
+      };
+      $('filter-clear').addEventListener('click', () => setFilter(activeFilter));
+    }
+
+    load().catch((err) => {
+      $('summary').textContent = I18n.t('prophecy.loadFailed', { message: err.message });
+    });
+  </script>
+</body>
+</html>

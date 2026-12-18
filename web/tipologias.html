@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="i18n.js"></script>
+  <title data-i18n="tipo.title">Biblia · Tipologías</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #0d1117; color: #e6edf3; }
+    header { padding: 1.5rem 2rem; background: #161b22; border-bottom: 1px solid #30363d; }
+    header h1 { margin: 0; font-size: 1.5rem; }
+    header a { color: #58a6ff; font-size: .9rem; }
+    main { padding: 2rem; max-width: 1040px; margin: 0 auto; }
+    body { line-height: 1.55; }
+    .muted { color: #8b949e; font-size: .9rem; }
+    table { width: 100%; border-collapse: collapse; font-size: .92rem; margin-top: .6rem; }
+    th, td { padding: .55rem .65rem; border-bottom: 1px solid #30363d; text-align: left; vertical-align: top; }
+    th { color: #8b949e; font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; font-weight: 600; }
+    tbody tr:hover { background: #1c2128; }
+    .intro { border-left: 3px solid #58a6ff; padding: .2rem 0 .2rem 1rem; margin: 1.2rem 0 0; color: #c9d1d9; }
+    .intro b { color: #e6edf3; }
+    .block { margin-top: 2.6rem; scroll-margin-top: 4rem; }
+    .block > h2 { margin: 0 0 .35rem; font-size: 1.3rem; padding-bottom: .4rem; border-bottom: 1px solid #30363d; }
+    .block > p { margin: .5rem 0 0; font-size: .92rem; color: #8b949e; }
+    .counts { display: flex; gap: .4rem; flex-wrap: wrap; margin-left: .6rem; }
+    a.pass { color: #e6edf3; text-decoration: none; }
+    a.pass:hover { color: #58a6ff; text-decoration: underline; }
+    .antitype a.pass, .note a.pass, .excl a.pass { color: #58a6ff; text-decoration: underline dotted; }
+    [hidden] { display: none !important; }
+    .pass-pop { position: absolute; z-index: 50; max-width: min(90vw, 460px); background: #161b22; border: 1px solid #30363d; border-radius: 6px; padding: .5rem .7rem; font-size: .85rem; color: #e6edf3; line-height: 1.45; box-shadow: 0 6px 18px #0008; pointer-events: none; }
+    .tag { display: inline-block; margin-top: .6rem; font-size: .75rem; color: #e3b341; }
+    .stats { display: flex; gap: .5rem; flex-wrap: wrap; margin: .8rem 0 0; }
+    .badge { display: inline-block; font-size: .72rem; font-weight: 600; padding: .12rem .55rem; border-radius: 999px; border: 1px solid; white-space: nowrap; }
+    .b-Cristo { color: #79c0ff; border-color: #1f6feb; background: #0c2d57; }
+    .b-Iglesia { color: #7ee787; border-color: #238636; background: #0f2f1a; }
+    .b-EP { color: #d2a8ff; border-color: #8957e5; background: #2a1d4a; }
+    .b-Persona { color: #ffa657; border-color: #9e6a03; background: #3a2a0c; }
+    .b-Institucion { color: #f0883e; border-color: #8a4b12; background: #36200f; }
+    .b-Objeto { color: #e3b341; border-color: #7d5c00; background: #33280a; }
+    .b-Evento { color: #ff7b72; border-color: #a33a33; background: #3d1a1a; }
+    .b-Lugar { color: #56d4dd; border-color: #1b7c83; background: #0b2e31; }
+    .ot-toolbar { display: flex; gap: .6rem; flex-wrap: wrap; align-items: center; margin: 1rem 0 .4rem; }
+    .ot-toolbar input, .ot-toolbar select { background: #0d1117; color: #e6edf3; border: 1px solid #30363d; border-radius: 6px; padding: .5rem .7rem; font: inherit; }
+    .ot-toolbar input { flex: 1 1 260px; }
+    .ot-toolbar #ot-count { margin-left: auto; }
+    details.book { border: 1px solid #30363d; border-radius: 8px; margin-top: .7rem; background: #0d1117; }
+    details.book > summary { cursor: pointer; padding: .75rem 1rem; font-weight: 600; display: flex; justify-content: space-between; gap: 1rem; list-style-position: inside; }
+    details.book[open] > summary { border-bottom: 1px solid #30363d; }
+    .book-body { padding: .2rem .8rem .6rem; }
+    .typo { border-left: 3px solid #30363d; background: #161b22; border-radius: 5px; padding: .4rem .6rem; margin: .35rem 0; display: grid; grid-template-columns: 1fr auto; column-gap: .8rem; align-items: center; }
+    .typo-head { grid-column: 1; grid-row: 1; display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; }
+    .typo-head h4 { margin: 0; font-size: .92rem; }
+    .typo .antitype { grid-column: 1; grid-row: 2; margin: .15rem 0 0; font-size: .82rem; color: #c9d1d9; line-height: 1.35; }
+    .typo .chips { grid-column: 2; grid-row: 1 / span 2; margin: 0; justify-self: end; text-align: right; }
+    .typo .note { grid-column: 1 / -1; grid-row: 3; }
+    .antitype b { color: #8b949e; font-weight: 500; }
+    .chips { margin-top: .25rem; }
+    .chips span, .chips a.pass { display: inline-block; font-size: .72rem; background: #21262d; border-radius: 4px; padding: .05rem .4rem; margin: 0 .25rem .15rem 0; font-family: ui-monospace, Consolas, monospace; }
+    .chips a.pass { color: #58a6ff; text-decoration: none; border: 1px solid #30363d; }
+    .chips a.pass:hover { border-color: #58a6ff; text-decoration: underline; }
+    .note { margin: .15rem 0 0; font-size: .78rem; color: #8b949e; line-height: 1.35; }
+    details.excl { margin: .4rem 0 .2rem; font-size: .88rem; color: #8b949e; }
+    details.excl summary { cursor: pointer; }
+    details.excl li { margin-bottom: .3rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" data-i18n="tipo.back">← Panel principal</a>
+    <h1 data-i18n="tipo.h1">Tipologías</h1>
+  </header>
+  <main>
+    <section class="intro">
+      <p data-i18n-html="tipo.intro"><b>Qué es una tipología:</b> una figura, persona, objeto o hecho de la Biblia (el <b>tipo</b>) que anticipa algo posterior (el <b>antitipo</b>), normalmente Cristo o un acontecimiento futuro. Hebreos 10:1 la llama «sombra de los bienes venideros». Lista en bruto: algunas conexiones son interpretación de la tradición cristiana, no algo que el propio texto declare.</p>
+    </section>
+    <section id="at" class="block">
+      <h2 data-i18n="tipo.blockTitle">Tipologías, libro por libro</h2>
+      <p id="ot-summary" data-i18n="common.loading">Cargando…</p>
+      <div class="ot-toolbar">
+        <input id="ot-search" type="search" data-i18n-attr="placeholder:tipo.searchPh" placeholder="Buscar en títulos, antitipos o pasajes (ej. Cordero, Ex 12, Gn 22)">
+        <select id="ot-type">
+          <option value="" data-i18n="tipo.typeAll">Todos los tipos</option>
+          <option value="Cristo">Cristo</option>
+          <option value="Iglesia">Iglesia</option>
+          <option value="Espíritu Santo">Espíritu Santo</option>
+          <option value="Persona">Persona</option>
+          <option value="Institución">Institución</option>
+          <option value="Objeto">Objeto</option>
+          <option value="Evento">Evento</option>
+          <option value="Lugar">Lugar</option>
+        </select>
+        <span id="ot-count" class="muted"></span>
+      </div>
+      <div id="ot-books"></div>
+    </section>
+  </main>
+  <script>
+    I18n.register({
+      es: {
+        'tipo.title': 'Biblia · Tipologías',
+        'tipo.back': '← Panel principal',
+        'tipo.h1': 'Tipologías',
+        'tipo.intro': '<b>Qué es una tipología:</b> una figura, persona, objeto o hecho de la Biblia (el <b>tipo</b>) que anticipa algo posterior (el <b>antitipo</b>), normalmente Cristo o un acontecimiento futuro. Hebreos 10:1 la llama «sombra de los bienes venideros». Lista en bruto: algunas conexiones son interpretación de la tradición cristiana, no algo que el propio texto declare.',
+        'tipo.blockTitle': 'Tipologías, libro por libro',
+        'tipo.searchPh': 'Buscar en títulos, antitipos o pasajes (ej. Cordero, Ex 12, Gn 22)',
+        'tipo.typeAll': 'Todos los tipos',
+        'tipo.summary': '{total} tipologías en {books} libros de la Biblia. Cada entrada indica el tipo, el pasaje (BSB (EN)) y el antitipo; las exclusiones quedan listadas con su motivo.',
+        'tipo.antitype': 'Antitipo: ',
+        'tipo.open': 'Abrir {book} {passage} en la lectura',
+        'tipo.excluded': 'Excluidos ({n})',
+        'tipo.loadFail': 'No se pudo cargar el texto.',
+        'tipo.count': '{shown} de {total} tipologías',
+      },
+      en: {
+        'tipo.title': 'Bible · Typologies',
+        'tipo.back': '← Main panel',
+        'tipo.h1': 'Typologies',
+        'tipo.intro': '<b>What a typology is:</b> a figure, person, object or event in the Bible (the <b>type</b>) that foreshadows something later (the <b>antitype</b>), usually Christ or a future event. Hebrews 10:1 calls it a «shadow of the good things to come». Raw list: some connections are interpretation from the Christian tradition, not something the text itself states.',
+        'tipo.blockTitle': 'Typologies, book by book',
+        'tipo.searchPh': 'Search titles, antitypes or passages (e.g. Lamb, Ex 12, Gen 22)',
+        'tipo.typeAll': 'All types',
+        'tipo.summary': '{total} typologies in {books} books of the Bible. Each entry gives the type, the passage (BSB (EN)) and the antitype; exclusions are listed with their reason.',
+        'tipo.antitype': 'Antitype: ',
+        'tipo.open': 'Open {book} {passage} in the reader',
+        'tipo.excluded': 'Excluded ({n})',
+        'tipo.loadFail': 'The text could not be loaded.',
+        'tipo.count': '{shown} of {total} typologies',
+      },
+    });
+    (async function () {
+      const res = await fetch(`/api/typology?lang=${I18n.lang()}`);
+      const data = await res.json();
+      document.getElementById('ot-summary').textContent = I18n.t('tipo.summary', { total: data.total, books: data.curatedBooks });
+      const host = document.getElementById('ot-books');
+      const search = document.getElementById('ot-search');
+      const typeSel = document.getElementById('ot-type');
+      const countEl = document.getElementById('ot-count');
+      const badgeClass = {
+        'Cristo': 'b-Cristo', 'Iglesia': 'b-Iglesia', 'Espíritu Santo': 'b-EP',
+        'Persona': 'b-Persona', 'Institución': 'b-Institucion', 'Objeto': 'b-Objeto',
+        'Evento': 'b-Evento', 'Lugar': 'b-Lugar',
+      };
+      const el = (tag, cls, text) => {
+        const n = document.createElement(tag);
+        if (cls) n.className = cls;
+        if (text !== undefined) n.textContent = text;
+        return n;
+      };
+      const passageHref = (index, p) => {
+        const m = /^(\d+):(\d+)/.exec(p);
+        if (!m) return null;
+        return `read.html?${new URLSearchParams({ ed: 'bsb', book: index, ch: m[1], v: m[2] })}`;
+      };
+      const ES_ABBR = {
+        Gen: ['Gn', 'Gén'], Exod: ['Ex', 'Éx'], Lev: ['Lv'], Num: ['Nm', 'Núm'], Deut: ['Dt', 'Deu'],
+        Josh: ['Jos'], Judg: ['Jue', 'Jc'], Ruth: ['Rt', 'Rut'], '1Sam': ['1S', '1Sam'], '2Sam': ['2S', '2Sam'],
+        '1Kgs': ['1R', '1Re'], '2Kgs': ['2R', '2Re'], '1Chr': ['1Cr', '1Cro'], '2Chr': ['2Cr', '2Cro'],
+        Ezra: ['Esd', 'Esdr'], Neh: ['Neh', 'Ne'], Esth: ['Est', 'Ester'], Job: ['Job', 'Jb'], Ps: ['Sal', 'Salmos'],
+        Prov: ['Pr', 'Prov'], Eccl: ['Ec', 'Ecl'], Song: ['Cnt', 'Cant'], Isa: ['Is', 'Isa'], Jer: ['Jer'],
+        Lam: ['Lm', 'Lam'], Ezek: ['Ez', 'Ezq'], Dan: ['Dn', 'Dan'], Hos: ['Os'], Joel: ['Jl'], Amos: ['Am'],
+        Obad: ['Abd'], Jonah: ['Jon'], Mic: ['Mi', 'Miq'], Nah: ['Nah'], Hab: ['Hab'], Zeph: ['Sof'],
+        Hag: ['Hag', 'Ag'], Zech: ['Zac'], Mal: ['Mal'], Matt: ['Mt'], Mark: ['Mr', 'Mc'], Luke: ['Lc'],
+        John: ['Jn', 'Jua'], Acts: ['Hch', 'Hech'], Rom: ['Ro', 'Rom'], '1Cor': ['1Co', '1Cor'], '2Cor': ['2Co', '2Cor'],
+        Gal: ['Gá', 'Gál'], Eph: ['Ef'], Phil: ['Fil', 'Flp'], Col: ['Col'], '1Thess': ['1Ts', '1Tes'],
+        '2Thess': ['2Ts', '2Tes'], '1Tim': ['1Ti', '1Tim'], '2Tim': ['2Ti', '2Tim'], Titus: ['Tit'], Phlm: ['Flm'],
+        Heb: ['He', 'Heb'], Jas: ['Stg', 'Sant'], '1Pet': ['1P', '1Pe'], '2Pet': ['2P', '2Pe'], '1John': ['1Jn'],
+        '2John': ['2Jn'], '3John': ['3Jn'], Jude: ['Jud'], Rev: ['Ap', 'Apoc'],
+      };
+      const normKey = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[\s.]/g, '');
+      const abbrIndex = new Map();
+      for (const b of data.books) {
+        for (const a of ES_ABBR[b.osis] || []) abbrIndex.set(normKey(a), b);
+      }
+      const REF_RE = /(?:(\d\s?)?(\p{L}+\.?)\s+)?(\d+)(?::(\d+)(?:[–-](\d+))?)?/gu;
+      const linkify = (text) => {
+        const frag = document.createDocumentFragment();
+        let last = 0;
+        let lastBook = null;
+        let lastEnd = -1;
+        REF_RE.lastIndex = 0;
+        let m;
+        while ((m = REF_RE.exec(text))) {
+          let book = null;
+          if (m[2]) {
+            book = abbrIndex.get(normKey((m[1] || '') + m[2]));
+            if (!book) {
+              REF_RE.lastIndex = m.index + 1;
+              continue;
+            }
+          } else {
+            // Cita sin libro: hereda el libro anterior solo si va seguida por ; o , (p. ej. "Ap 21:2; 21:10").
+            if (!m[4] || !lastBook || !/^\s*[;,]?\s*$/.test(text.slice(lastEnd, m.index))) continue;
+            book = lastBook;
+          }
+          if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+          const params = { ed: 'bsb', book: book.index, ch: m[3] };
+          if (m[4]) params.v = m[4];
+          const a = el('a', 'pass', m[0]);
+          a.href = `read.html?${new URLSearchParams(params)}`;
+          a.dataset.osis = book.osis;
+          if (m[4]) a.dataset.ref = `${m[3]}:${m[4]}${m[5] ? `-${m[5]}` : ''}`;
+          frag.appendChild(a);
+          last = m.index + m[0].length;
+          lastBook = book;
+          lastEnd = last;
+        }
+        if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+        return frag;
+      };
+
+      const bookEls = [];
+
+      for (const b of data.books) {
+        const details = el('details', 'book');
+        const summary = el('summary');
+        const counts = el('span', 'counts');
+        const byType = {};
+        for (const t of b.typologies) byType[t.type] = (byType[t.type] || 0) + 1;
+        for (const [type, n] of Object.entries(byType)) counts.appendChild(el('span', `badge ${badgeClass[type] || ''}`, `${type} ${n}`));
+        summary.append(el('span', '', `${b.name} (${b.osis})`), counts);
+        details.appendChild(summary);
+        const body = el('div', 'book-body');
+        const items = [];
+        for (const t of b.typologies) {
+          const card = el('div', 'typo');
+          const head = el('div', 'typo-head');
+          head.append(el('span', `badge ${badgeClass[t.type] || ''}`, t.type), el('h4', '', t.title));
+          card.appendChild(head);
+          const antitype = el('p', 'antitype');
+          antitype.append(el('b', '', I18n.t('tipo.antitype')), linkify(t.antitype));
+          card.appendChild(antitype);
+          const chips = el('div', 'chips');
+          for (const p of t.passages) {
+            const href = passageHref(b.index, p);
+            if (href) {
+              const a = el('a', 'pass', p);
+              a.href = href;
+              a.title = I18n.t('tipo.open', { book: b.name, passage: p });
+              a.dataset.osis = b.osis;
+              a.dataset.ref = p;
+              chips.appendChild(a);
+            } else {
+              chips.appendChild(el('span', '', p));
+            }
+          }
+          card.appendChild(chips);
+          if (t.note) {
+            const note = el('p', 'note');
+            note.appendChild(linkify(t.note));
+            card.appendChild(note);
+          }
+          body.appendChild(card);
+          items.push({ node: card, text: `${t.type} ${t.title} ${t.antitype} ${t.passages.join(' ')} ${t.note || ''}`.toLowerCase(), type: t.type });
+        }
+        if (b.excluded.length) {
+          const ex = el('details', 'excl');
+          ex.appendChild(el('summary', '', I18n.t('tipo.excluded', { n: b.excluded.length })));
+          const ul = el('ul');
+          for (const e of b.excluded) {
+            const li = el('li');
+            li.appendChild(linkify(`${e.passages.join('; ')}: ${e.reason}`));
+            ul.appendChild(li);
+          }
+          ex.appendChild(ul);
+          body.appendChild(ex);
+        }
+        details.appendChild(body);
+        host.appendChild(details);
+        bookEls.push({ details, items, name: `${b.name} ${b.osis}`.toLowerCase() });
+      }
+
+      const applyFilter = () => {
+        const q = search.value.trim().toLowerCase();
+        const type = typeSel.value;
+        let shown = 0;
+        for (const book of bookEls) {
+          let bookShown = 0;
+          for (const it of book.items) {
+            const ok = (!type || it.type === type) && (!q || it.text.includes(q) || book.name.includes(q));
+            it.node.hidden = !ok;
+            if (ok) bookShown++;
+          }
+          shown += bookShown;
+          book.details.hidden = bookShown === 0;
+          book.details.open = !!(q || type) && bookShown > 0;
+        }
+        countEl.textContent = I18n.t('tipo.count', { shown, total: data.total });
+      };
+      search.addEventListener('input', applyFilter);
+      typeSel.addEventListener('change', applyFilter);
+      applyFilter();
+
+      const pop = el('div', 'pass-pop');
+      pop.hidden = true;
+      document.body.appendChild(pop);
+      const passCache = new Map();
+      const passageText = async (osis, ref) => {
+        const key = `${osis} ${ref}`;
+        if (!passCache.has(key)) {
+          passCache.set(key, (async () => {
+            const r = await fetch(`/api/passage?${new URLSearchParams({ book: osis, passages: ref })}`);
+            const j = await r.json();
+            return j.groups ? j.groups[0].verses.map((v) => `${v.label} ${v.text}`).join(' ') : '';
+          })());
+        }
+        return passCache.get(key);
+      };
+      const placePop = (a) => {
+        const rect = a.getBoundingClientRect();
+        pop.style.position = 'fixed';
+        pop.style.left = `${Math.max(8, Math.min(rect.left, innerWidth - pop.offsetWidth - 8))}px`;
+        const above = rect.top - pop.offsetHeight - 8;
+        pop.style.top = `${above >= 8 ? above : rect.bottom + 8}px`;
+      };
+      document.addEventListener('mouseover', async (e) => {
+        const a = e.target.closest ? e.target.closest('a.pass[data-ref]') : null;
+        if (!a) return;
+        const key = `${a.dataset.osis} ${a.dataset.ref}`;
+        pop.dataset.key = key;
+        pop.textContent = I18n.t('common.loading');
+        pop.hidden = false;
+        placePop(a);
+        const text = await passageText(a.dataset.osis, a.dataset.ref);
+        if (pop.dataset.key !== key) return;
+        pop.textContent = text || I18n.t('tipo.loadFail');
+        placePop(a);
+      });
+      document.addEventListener('mouseout', (e) => {
+        if (e.target.closest && e.target.closest('a.pass[data-ref]')) pop.hidden = true;
+      });
+    })();
+  </script>
+</body>
+</html>
