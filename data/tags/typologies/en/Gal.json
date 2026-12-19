@@ -1,0 +1,19 @@
+{
+  "items": {
+    "gal-ismael-perseguidor": {
+      "title": "Ishmael, the child of the flesh who persecutes the child of the Spirit",
+      "antitype": "The flesh, which persecutes the one born of the Spirit, and the expulsion of the slave woman and her son, who do not share the inheritance with the free son (Gal 4:29-30; cf. 5:17)",
+      "note": "Paul does not name Ishmael; the identification comes from Gen 16 and 21 and the context of 4:22-23. The persecution alludes to Gen 21:9 (Ishmael mocked Isaac). The flesh/Spirit reading is Paul's interpretive and allegorical reading. This figure is distinct from Hagar (gal-agar-sara-dos-pactos)."
+    },
+    "gal-agar-sara-dos-pactos": {
+      "title": "Hagar and Sarah, two covenants and two Jerusalems",
+      "antitype": "The Jerusalem above, free, mother of the children of the promise, the Church",
+      "note": "Paul says the account is an allegory (Gen 16 and 21): Hagar represents the covenant of Mount Sinai and slavery; Sarah, the Jerusalem above. Paul himself uses the allegorical term, so this is an apostolic reading and not a direct correspondence to the text of Genesis."
+    },
+    "gal-sinai-esclavitud": {
+      "title": "Mount Sinai, mother of slavery",
+      "antitype": "The covenant of the law, which begets slavery, in contrast to the freedom of the promise (Gal 4:24-25)",
+      "note": "Paul identifies Hagar with Mount Sinai, the place of the law. It is Paul's own allegorical reading of Exod 19-20, not a direct correspondence to the text of Genesis."
+    }
+  }
+}

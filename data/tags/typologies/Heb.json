@@ -1,0 +1,191 @@
+{
+  "book": "Heb",
+  "typologies": [
+    {
+      "id": "heb-melquisedec",
+      "title": "Melquisedec, rey de Salem y sacerdote sin genealogía",
+      "type": "Persona",
+      "passages": ["7:1-3", "7:15-17"],
+      "antitype": "Cristo, sacerdote para siempre según el orden de Melquisedec (Heb 7:17, 7:24; Sal 110:4)",
+      "note": "El autor interpreta el silencio de Gn 14:18-20 sobre el origen y el fin de Melquisedec como señal de un sacerdocio que no depende de la genealogía levítica. El relato de Génesis no aparece en este archivo; el paralelo con el Sal 110:4 está en ps-melquisedec."
+    },
+    {
+      "id": "heb-moises-hijo",
+      "title": "Moisés, siervo fiel en la casa de Dios",
+      "type": "Persona",
+      "passages": ["3:2-6"],
+      "antitype": "Cristo, Hijo fiel sobre la casa de Dios, al que Moisés da testimonio (Heb 3:5-6; Dt 18:15)",
+      "note": "El autor contrasta al siervo (Moisés) con el Hijo sobre la casa. Moisés testifica de lo que vendría después, así que su figura apunta hacia Cristo. Para el profeta semejante a Moisés, ver amos-profeta-revela-secreto."
+    },
+    {
+      "id": "heb-fuera-campamento",
+      "title": "Quemar los cuerpos fuera del campamento",
+      "type": "Institución",
+      "passages": ["13:10-13"],
+      "antitype": "Jesús, que padece fuera de la puerta de la ciudad para santificar al pueblo con su sangre (Heb 13:12)",
+      "note": "En el día de la expiación, los cuerpos de los animales cuya sangre entra al santuario se queman fuera del campamento (Lv 16:27). El autor lo aplica a la pasión de Jesús fuera de Jerusalén. La conexión con Lv 16:27 es del propio autor en Hebreos, no un añadido de tradición."
+    },
+    {
+      "id": "heb-sombra-sacrificios",
+      "title": "Los sacrificios de la ley, sombra de los bienes venideros",
+      "type": "Institución",
+      "passages": ["10:1-4"],
+      "antitype": "Cristo, cuyo único sacrificio perfecciona para siempre a los que se acercan (Heb 10:10-14)",
+      "note": "Hebreos 10:1 es la clave: la ley tiene solo una sombra de los bienes venideros y no la realidad misma. Este pasaje es el marco general de los sacrificios; los ritos concretos se tratan en lev-dia-expiacion y lev-sangre-expiacion."
+    },
+    {
+      "id": "heb-aaron-llamado",
+      "title": "Aarón, llamado por Dios al sacerdocio",
+      "type": "Persona",
+      "passages": ["5:1-4"],
+      "antitype": "Cristo, llamado por Dios como sumo sacerdote según el orden de Melquisedec (Heb 5:5-6, 5:10)",
+      "note": "El sumo sacerdote es tomado de entre los hombres y llamado por Dios como lo fue Aarón. El autor usa ese llamamiento para mostrar que Cristo no se glorificó a sí mismo."
+    },
+    {
+      "id": "heb-sacerdocio-levitico",
+      "title": "El sacerdocio levítico, imperfecto y cambiado",
+      "type": "Institución",
+      "passages": ["7:11-12", "7:23-25"],
+      "antitype": "Cristo, sacerdote permanente que salva perfectamente (Heb 7:24-25; 8:1-2)",
+      "note": "La ley dada bajo el sacerdocio levítico no podía dar la perfección; al cambiar el sacerdocio, cambia también la ley (7:12). Había muchos sacerdotes porque la muerte les impedía continuar (7:23)."
+    },
+    {
+      "id": "heb-santuario-verdadero",
+      "title": "El tabernáculo terrenal, copia del santuario celestial",
+      "type": "Lugar",
+      "passages": ["8:1-5", "9:11-12", "9:23-24"],
+      "antitype": "El santuario celestial, al que Cristo entró una vez para siempre con su propia sangre (Heb 9:12, 9:24)",
+      "note": "El tabernáculo terrenal es copia y sombra del verdadero, que está en el cielo (8:5). Para la descripción del tabernáculo ver exod-tabernaculo."
+    },
+    {
+      "id": "heb-mobiliario",
+      "title": "El mobiliario del santuario",
+      "type": "Objeto",
+      "passages": ["9:2-5"],
+      "antitype": "Las realidades celestiales que el culto figuraba: el acceso a Dios por medio de Cristo (Heb 9:8, 9:11)",
+      "note": "Candelabro, mesa, panes de la proposición, velo, lugar santísimo, arca del pacto y propiciatorio. El autor no los explica uno por uno, sino que los ve como parte de un culto que no daba acceso pleno (9:8-9). Para el propiciatorio ver exod-propiciatorio."
+    },
+    {
+      "id": "heb-velo",
+      "title": "El velo que separa el lugar santísimo",
+      "type": "Objeto",
+      "passages": ["6:19-20", "10:19-20"],
+      "antitype": "Cristo, que entra tras el velo y abre un camino nuevo y vivo por su carne (Heb 6:20; 10:20)",
+      "note": "El velo separa el lugar santísimo del resto del santuario. Jesús atraviesa el velo como precursor, y el autor identifica el velo con su carne."
+    },
+    {
+      "id": "heb-sangre-rociada",
+      "title": "La sangre rociada sobre el libro, el pueblo y el tabernáculo",
+      "type": "Objeto",
+      "passages": ["9:13-14", "9:19-22"],
+      "antitype": "La sangre de Cristo, que limpia la conciencia de obras muertas (Heb 9:14; 12:24)",
+      "note": "Moisés rocía con sangre el libro, al pueblo y el tabernáculo, con agua, lana escarlata e hisopo (9:19). Sin derramamiento de sangre no hay perdón (9:22)."
+    },
+    {
+      "id": "heb-dia-expiacion",
+      "title": "El sacrificio del día de la expiación",
+      "type": "Institución",
+      "passages": ["9:6-7", "9:25"],
+      "antitype": "Cristo, que entra una vez en el santuario con su propia sangre y no necesita repetir la ofrenda (Heb 9:12, 9:25-26)",
+      "note": "Solo el sumo sacerdote entraba al lugar santísimo una vez al año, con sangre por sí mismo y por los pecados del pueblo (9:7). Los ritos concretos se describen en lev-dia-expiacion."
+    },
+    {
+      "id": "heb-pacto-antiguo",
+      "title": "El primer pacto, figura del nuevo",
+      "type": "Institución",
+      "passages": ["8:6-7", "8:13"],
+      "antitype": "El nuevo pacto, establecido sobre mejores promesas (Heb 8:6, 8:8-12; Jer 31:31-34)",
+      "note": "El primer pacto resultó insuficiente y el autor lo llama envejecido y próximo a desaparecer (8:13). Su función era anticipar el pacto de la gracia."
+    },
+    {
+      "id": "heb-reposo-sabatico",
+      "title": "El reposo sabático de Dios",
+      "type": "Institución",
+      "passages": ["4:4-5", "4:9-10"],
+      "antitype": "El reposo que queda para el pueblo de Dios, en el que se entra por la fe en Cristo (Heb 4:9-11; Mt 11:28)",
+      "note": "El autor cita Gn 2:2 y el reposo de Dios al séptimo día. El reposo de Josué no era el definitivo (4:8), por eso queda un reposo sabático para el pueblo de Dios (4:9)."
+    },
+    {
+      "id": "heb-sion-celestial",
+      "title": "El monte Sion y la Jerusalén celestial",
+      "type": "Lugar",
+      "passages": ["12:22-24"],
+      "antitype": "La Jerusalén celestial, ciudad del Dios vivo, y la iglesia de los primogénitos inscritos en el cielo (Ap 21:2; Gál 4:26)",
+      "note": "El monte Sinaí, con fuego, tiniebla y voz, se contrapone al monte Sion y a la ciudad del Dios vivo. Para el monte Sion en el AT ver mic-monte-casa-de-jehova y obad-monte-sion-santo."
+          },
+          {
+            "id": "heb-isaias-hijos-senales",
+            "title": "Isaías y los hijos que Dios le dio, como señales",
+            "type": "Persona",
+            "passages": ["2:12-13"],
+            "antitype": "Jesús, que llama hermanos a los creyentes y pone su confianza en Dios junto a los hijos que Dios le ha dado (Heb 2:11-13)",
+            "note": "Heb 2:13 cita Is 8:17-18, donde Isaías confía en el SEÑOR y muestra a sus hijos como señales para Israel. El autor pone las palabras del profeta en boca de Cristo. Que Isaías sea figura de Cristo es una lectura tipológica del propio Hebreos, no una tipología que el texto de Isaías declare."
+          },
+          {
+            "id": "heb-lavado-agua-pura",
+            "title": "El lavado con agua de los sacerdotes en su consagración",
+            "type": "Institución",
+            "passages": ["10:22"],
+            "antitype": "La purificación del creyente por la sangre de Cristo y el lavamiento de la regeneración (Heb 10:22; Tit 3:5)",
+            "note": "Heb 10:22 alude a los ritos de consagración, en los que Aarón y sus hijos se lavaban con agua antes de servir (Ex 29:4; Ex 30:18-21). El autor lo menciona de paso, junto a la aspersión de los corazones; la conexión con el rito es una alusión, no una cita explícita."
+                },
+                {
+                  "id": "heb-sacrificio-alabanza",
+                  "title": "El sacrificio de alabanza y de buenas obras",
+                  "type": "Institución",
+                  "passages": ["13:15-16"],
+                  "antitype": "La alabanza que confiesa el nombre de Dios y la práctica de hacer el bien, como sacrificios agradables a Dios (Heb 13:15-16; 1 Pe 2:5)",
+                  "note": "El autor toma la idea del sacrificio de acción de gracias (Lv 7:12-15; Sal 50:14) y la traslada a los labios que confiesan a Dios y a las obras de bien. No cita ningún rito concreto; es una transferencia del lenguaje sacrificial."
+    }
+  ],
+  "excluded": [
+          {
+            "passages": ["3:7-11"],
+            "reason": "El 'hoy' de Sal 95 y la rebelión en el desierto ya están en ps-hoy-no-endurezcan y deut-cuarenta-anos. Es advertencia, no un nuevo tipo."
+          },
+          {
+            "passages": ["9:4"],
+            "reason": "El maná, la vara de Aarón y las tablas en el arca ya están tratados en exod-maná, num-vara-aaron y exod-arca-pacto."
+          },
+          {
+            "passages": ["10:5-10"],
+            "reason": "El cuerpo preparado en lugar de los sacrificios (Sal 40:6-8) ya está en ps-sacrificio-cuerpo."
+          },
+          {
+            "passages": ["11:29-30"],
+            "reason": "El paso del mar Rojo y la caída de Jericó como actos de fe ya están en exod-mar-rojo y josh-jericho-muros. Heb 11 solo los menciona entre los héroes de fe."
+          },
+          {
+            "passages": ["12:18-21"],
+            "reason": "El monte Sinaí con fuego y tiniebla ya está en exod-sinai; Heb 12:22-24 lo contrapone al monte Sion en heb-sion-celestial."
+          },
+    {
+      "passages": ["4:8"],
+      "reason": "Josué como figura de Jesús y del reposo del pueblo de Dios ya está en josh-josue-jesus y num-josue."
+    },
+    {
+      "passages": ["11:4", "12:24"],
+      "reason": "Abel y la sangre que habla mejor ya están en gen-abel-sacrificio."
+    },
+    {
+      "passages": ["11:17-19"],
+      "reason": "Isaac ofrecido y restituido ya está en gen-isaac-ofrecido."
+    },
+    {
+      "passages": ["11:28"],
+      "reason": "La Pascua en Heb 11:28 ya está tratada en exod-cordero-pascua."
+    },
+    {
+      "passages": ["11:31"],
+      "reason": "El cordón de Rahab y la salvación por fe ya están en josh-cordon-escarlata. Heb 11:31 solo la menciona entre los héroes de fe, sin tipología explícita."
+    },
+    {
+      "passages": ["11:7"],
+      "reason": "Noé es tratado como figura del bautismo en 1Pet (ver 1pet-noe-bautismo). En Hebreos solo se le menciona como hombre de fe."
+    },
+    {
+      "passages": ["11:26"],
+      "reason": "Moisés estima el vituperio de Cristo como riqueza. Es una aplicación ética, no una correspondencia tipológica."
+    }
+  ]
+}

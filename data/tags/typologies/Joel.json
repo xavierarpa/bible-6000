@@ -1,0 +1,91 @@
+{
+  "book": "Joel",
+  "typologies": [
+    {
+      "id": "joel-derramamiento-espiritu",
+      "title": "El derramamiento del Espíritu sobre todo el pueblo",
+      "type": "Evento",
+      "passages": ["2:28-29"],
+      "antitype": "El Espíritu Santo derramado sobre hijos, hijas, siervos y siervas en Pentecostés (Hch 2:16-21)",
+      "note": "Pedro declara que el día de Pentecostés cumple la profecía de Joel. La promesa de un derramamiento universal del Espíritu se realiza con la venida del Espíritu sobre la iglesia."
+    },
+    {
+      "id": "joel-invocar-nombre-salvacion",
+      "title": "Todo el que invoque el nombre del Señor será salvo",
+      "type": "Institución",
+      "passages": ["2:32"],
+      "antitype": "La salvación en el nombre de Jesús, único nombre dado a los hombres (Hch 2:21; Ro 10:13; Hch 4:12)",
+      "note": "Pablo y Pedro citan esta promesa y la aplican a la salvación por medio de Jesucristo, el Señor. El nombre del Señor que salva se revela plenamente en Cristo."
+    },
+    {
+      "id": "joel-monte-sion-refugio",
+      "title": "El Señor, refugio en Sion, su monte santo",
+      "type": "Lugar",
+      "passages": ["3:16-17"],
+      "antitype": "La iglesia, la Jerusalén celestial y el monte Sion, donde habita Dios con su pueblo (Heb 12:22-24)",
+      "note": "Sion aparece como lugar de refugio y morada de Dios. El Nuevo Testamento presenta a la iglesia como el Sion espiritual, reunida alrededor de Cristo, el mediador."
+    },
+    {
+      "id": "joel-fuente-casa-senor",
+      "title": "La fuente que brota de la casa del Señor",
+      "type": "Objeto",
+      "passages": ["3:18"],
+      "antitype": "El agua viva que brota del interior del creyente, dada por el Espíritu (Jn 7:37-39; Ap 22:1)",
+      "note": "Una fuente sale de la casa del Señor y riega la tierra. Jesús identifica el agua viva con el Espíritu que recibirían los que creyeran en él."
+    },
+    {
+      "id": "joel-siega-cosecha",
+      "title": "La hoz y la cosecha madura",
+      "type": "Evento",
+      "passages": ["3:13"],
+      "antitype": "El Hijo del hombre que siega la tierra con su hoz en el juicio final (Ap 14:14-20)",
+      "note": "Joel llama a segar porque la cosecha está madura. En Apocalipsis, uno semejante al Hijo del hombre lleva una hoz afilada para segar la tierra."
+    },
+    {
+      "id": "joel-valle-josafat-juicio",
+      "title": "El valle de Josafat, donde el Señor juzga a las naciones",
+      "type": "Lugar",
+      "passages": ["3:2", "3:12"],
+      "antitype": "Cristo, juez de vivos y muertos y de todas las naciones (Jn 5:22; Mt 25:31-32)",
+      "note": "El Señor reúne a las naciones para juzgarlas en el valle de Josafat. El Nuevo Testamento atribuye al Hijo el juicio final de todos los pueblos."
+    },
+    {
+      "id": "joel-dia-de-jehova",
+      "title": "El día de Jehová que viene como destrucción",
+      "type": "Evento",
+      "passages": ["2:1-2"],
+      "antitype": "El día del Señor, que llega como ladrón en la noche (1 Ts 5:2; 2 P 3:10)",
+      "note": "Joel llama a tocar trompeta en Sion porque viene el día de Jehová, día de tinieblas y oscuridad. Pablo y Pedro aplican la imagen del día del Señor al tiempo final."
+    },
+    {
+      "id": "joel-senales-sol-luna",
+      "title": "El sol convertido en tinieblas y la luna en sangre",
+      "type": "Evento",
+      "passages": ["2:30-31"],
+      "antitype": "Las señales cósmicas que acompañan la venida del día del Señor (Hch 2:19-20; Mt 24:29)",
+      "note": "Joel anuncia prodigios en el cielo y en la tierra antes del día grande y terrible. Pedro cita este pasaje en Pentecostés y lo vincula con la venida del Señor."
+    },
+    {
+      "id": "joel-lluvia-temprana-tardia",
+      "title": "La lluvia temprana y la tardía en su tiempo",
+      "type": "Objeto",
+      "passages": ["2:23"],
+      "antitype": "El Espíritu derramado como lluvia sobre la iglesia (Hch 2:17-18)",
+      "note": "Dios da la lluvia temprana y la tardía como en el principio. Esta imagen se une a la del derramamiento del Espíritu del versículo 28."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["1:4-12"],
+      "reason": "Descripción de la plaga de langostas y de la sequía sobre la tierra. Es un relato de la calamidad de Judá sin un paralelo tipológico claro en el Nuevo Testamento."
+    },
+    {
+      "passages": ["2:3-11"],
+      "reason": "Retrato del ejército invasor y de su avance. Es una imagen de juicio histórico sobre Judá, sin tipo bíblico identificable que vaya más allá de su contexto."
+    },
+    {
+      "passages": ["3:4-8"],
+      "reason": "Oráculo contra Tiro, Sidón y Filistea por el trato dado a los hijos de Judá. Es un juicio sobre naciones concretas, y forzar una lectura tipológica aquí no tiene apoyo en el texto ni en el Nuevo Testamento."
+    }
+  ]
+}

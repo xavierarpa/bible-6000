@@ -1,0 +1,35 @@
+{
+  "book": "2Tim",
+  "typologies": [
+    {
+      "id": "2tim-jannes-jambres",
+      "title": "Janes y Jambres, opositores de la verdad",
+      "type": "Persona",
+      "passages": ["3:8-9"],
+      "antitype": "Los falsos maestros que se oponen a la verdad en la iglesia (2 Tim 3:5-8; 2 Pe 2:1)",
+      "note": "Pablo compara explícitamente a los opositores con Janes y Jambres, que resistieron a Moisés. Los nombres no aparecen en el Éxodo (allí son solo 'magos', Ex 7:11), sino en la tradición judía; la comparación es del NT, pero la identificación de los nombres es de tradición."
+    },
+    {
+      "id": "2tim-libacion-pablo",
+      "title": "Pablo derramado como libación",
+      "type": "Institución",
+      "passages": ["4:6"],
+      "antitype": "El creyente que se ofrece en sacrificio vivo y a costa de su vida (Rom 12:1; Flp 2:17)",
+      "note": "La libación era el vino derramado junto a los sacrificios (Núm 15:1-10). Lectura tipológica de tradición: el texto no cita el ritual, pero la imagen de la ofrenda derramada está en el lenguaje de Pablo."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["2:8"],
+      "reason": "La descendencia davídica de Cristo ya se trata en 2Sam (pacto davídico); no se repite aquí."
+    },
+    {
+      "passages": ["2:20-21"],
+      "reason": "La casa con vasos de oro, plata, madera y barro es una ilustración moral sobre la santidad, no una figura que anticipe una realidad concreta."
+    },
+    {
+      "passages": ["4:17"],
+      "reason": "Ser librado de la boca del león alude a Dan 6 y Sal 22, pero el texto no lo presenta como tipo; es una imagen de rescate."
+    }
+  ]
+}

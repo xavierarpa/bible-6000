@@ -1,0 +1,103 @@
+{
+  "book": "Mark",
+  "typologies": [
+  ],
+  "excluded": [
+    {
+      "passages": ["1:6"],
+      "reason": "Juan vestido de pelo y cinturón de cuero evoca a Elías (2 Re 1:8), pero Marcos no lo aplica explícitamente; Elías ya está en mal-elias-que-vendra."
+    },
+    {
+      "passages": ["1:12-13"],
+      "reason": "Los cuarenta días en el desierto ya están en deut-cuarenta-anos."
+    },
+    {
+      "passages": ["1:44"],
+      "reason": "Mandato de ofrecer por la purificación lo que ordenó Moisés (Lev 14); instrucción ritual sin tipo explícito."
+    },
+    {
+      "passages": ["2:25-26"],
+      "reason": "David y los panes de la proposición como argumento; es ejemplo, no tipología."
+    },
+    {
+      "passages": ["6:34"],
+      "reason": "Ovejas sin pastor: imagen pastoral, sin cita de Números 27:17 ni tipo explícito."
+    },
+    {
+      "passages": ["6:35-44"],
+      "reason": "Multiplicación de los panes; el paralelo con el maná se trata en exod-maná."
+    },
+    {
+      "passages": ["9:12-13"],
+      "reason": "El Elías que ha de venir ya está en mal-elias-que-vendra."
+    },
+    {
+      "passages": ["11:1-11"],
+      "reason": "Entrada en Jerusalén sobre el pollino; ya tratada en zech-rey-humilde-asno."
+    },
+    {
+      "passages": ["11:17"],
+      "reason": "Purificación del templo con citas de Isaías 56:7 y Jeremías 7:11; acción profética, no tipo."
+    },
+    {
+      "passages": ["12:26"],
+      "reason": "Éxodo 3:6 usado como argumento sobre la resurrección; no es tipología."
+    },
+    {
+      "passages": ["14:12-16"],
+      "reason": "La Pascua como marco de la última cena; la tipología del cordero está en exod-cordero-pascua."
+    },
+    {
+      "passages": ["14:27"],
+      "reason": "Cita de Zacarías 13:7, ya tratada en zech-pastor-herido."
+    },
+    {
+      "passages": ["14:62"],
+      "reason": "Cita del Salmo 110:1 y de Daniel 7:13; el salmo ya está en ps-melquisedec."
+    },
+    {
+      "passages": ["15:38"],
+      "reason": "El velo rasgado ya está en exod-velo."
+    },
+    {
+      "passages": ["1:2-3"],
+      "reason": "La voz que clama en el desierto (Is 40:3) es cita profética que cumple la profecía sobre Juan el Bautista, no tipología."
+    },
+    {
+      "passages": ["12:1-12"],
+      "reason": "La parábola de la viña remite a Isaías 5:1-7, que es profecía de juicio, no tipología de Cristo."
+    },
+    {
+      "passages": ["12:10-11"],
+      "reason": "La piedra desechada ya está en ps-piedra-angular."
+    },
+    {
+      "passages": ["12:36"],
+      "reason": "Cita del Salmo 110:1, ya tratada en ps-melquisedec."
+    },
+    {
+      "passages": ["15:34"],
+      "reason": "El clamor del Salmo 22 ya está en ps-abandonado."
+          },
+          {
+            "passages": ["4:35-41"],
+            "reason": "Mismo episodio que matt-mar-calma (Mt 8:23-27); se trata allí."
+          },
+          {
+            "passages": ["14:24"],
+            "reason": "Misma sangre del pacto que matt-sangre-pacto (Mt 26:27-28); se trata allí."
+          },
+          {
+            "passages": ["2:27-28"],
+            "reason": "Mismo dicho sobre el Señor del sábado que matt-sabado-senor (Mt 12:8); se trata allí."
+          },
+          {
+            "passages": ["9:4-7"],
+            "reason": "Misma transfiguración con Moisés y Elías que matt-transfiguracion (Mt 17:3-5); se trata allí."
+          },
+          {
+            "passages": ["14:58", "15:29"],
+            "reason": "Mismo dicho sobre el templo que matt-templo-tres-dias (Mt 26:61; 27:40); se trata allí."
+    }
+  ]
+}

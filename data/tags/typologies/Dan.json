@@ -1,0 +1,139 @@
+{
+  "book": "Dan",
+  "typologies": [
+    {
+      "id": "dan-piedra-cortada",
+      "title": "La piedra cortada sin manos",
+      "type": "Objeto",
+      "passages": ["2:34-35", "2:44-45"],
+      "antitype": "Cristo, la piedra rechazada por los edificadores que llega a ser piedra angular (Mt 21:42-44; Hch 4:11; 1 Pe 2:4-8)",
+      "note": "La piedra que destruye la estatua y crece hasta llenar la tierra es un reino que Dios establece. Jesús se aplica a sí mismo la imagen de la piedra."
+    },
+    {
+      "id": "dan-cuarto-hombre-horno",
+      "title": "El cuarto hombre en el horno de fuego",
+      "type": "Persona",
+      "passages": ["3:24-25"],
+      "antitype": "Cristo, presente con su pueblo en la prueba del fuego (Is 43:2; Heb 13:5)",
+      "note": "Nabucodonosor ve a un cuarto hombre, semejante a un hijo de los dioses, junto a los tres jóvenes. La identidad de esa figura es tradicionalmente leída como una aparición de Cristo."
+    },
+    {
+      "id": "dan-hijo-del-hombre",
+      "title": "El Hijo del Hombre que recibe el reino",
+      "type": "Persona",
+      "passages": ["7:13-14"],
+      "antitype": "Cristo, el Hijo del Hombre que viene en las nubes y recibe dominio eterno (Mt 26:64; Mc 14:62; Ap 1:7)",
+      "note": "Jesús usa esta visión para describirse ante el sumo sacerdote. El reino que se le da no será destruido."
+    },
+    {
+      "id": "dan-mesias-cortado",
+      "title": "El Mesías cortado tras las setenta semanas",
+      "type": "Evento",
+      "passages": ["9:25-26"],
+      "antitype": "Cristo, el Mesías que muere y es cortado por el pecado de su pueblo (Is 53:8; Mt 16:21; Jn 10:11)",
+      "note": "La profecía de las setenta semanas marca el tiempo de la venida y muerte del Ungido. Es una de las profecías mesiánicas más detalladas del AT."
+    },
+    {
+      "id": "dan-foso-leones",
+      "title": "Daniel en el foso de los leones",
+      "type": "Persona",
+      "passages": ["6:16-23"],
+      "antitype": "Cristo, echado en el sepulcro sellado y librado de la muerte (Mt 27:66; Mt 28:2; Hch 2:24)",
+      "note": "Daniel es echado a un lugar cerrado con una piedra y sellado, y sale vivo al amanecer. Tiene paralelos con la sepultura y la resurrección de Cristo."
+    },
+    {
+      "id": "dan-anciano-de-dias",
+      "title": "El Anciano de días sentado en el trono",
+      "type": "Persona",
+      "passages": ["7:9-10"],
+      "antitype": "Cristo glorificado, cuya cabeza y cabello son blancos como lana, y cuyos ojos son como llama (Ap 1:13-14)",
+      "note": "Daniel ve tronos colocados y a uno sentado con vestido blanco y cabello como lana pura. Juan describe a Cristo glorificado con esos mismos rasgos."
+    },
+    {
+      "id": "dan-santos-reino",
+      "title": "Los santos del Altísimo que reciben el reino",
+      "type": "Persona",
+      "passages": ["7:18", "7:27"],
+      "antitype": "La iglesia, pueblo de reyes y sacerdotes que recibe el reino (Lc 12:32; 1 P 2:9; Ap 5:10)",
+      "note": "El reino y el dominio se dan al pueblo de los santos del Altísimo, que lo posee para siempre. El Nuevo Testamento aplica a la iglesia la dignidad de reino y sacerdocio."
+    },
+    {
+      "id": "dan-abominacion-desoladora",
+      "title": "La abominación desoladora en el santuario",
+      "type": "Evento",
+      "passages": ["11:31", "12:11"],
+      "antitype": "La abominación desoladora que Jesús anuncia y el hombre de pecado que se sienta en el templo (Mt 24:15; 2 Ts 2:3-4; Ap 13:14)",
+      "note": "Un poder profana el santuario, quita el sacrificio continuo y pone la abominación desoladora. Jesús remite a este texto como anuncio de una profanación futura del templo."
+    },
+    {
+      "id": "dan-resurreccion-muertos",
+      "title": "Los que duermen en el polvo de la tierra despertarán",
+      "type": "Evento",
+      "passages": ["12:2"],
+      "antitype": "La resurrección de los muertos, de vida o de condenación (Jn 5:28-29; 1 Co 15:52)",
+      "note": "Daniel anuncia el despertar de muchos que duermen en el polvo, unos para vida eterna y otros para afrenta. Jesús confirma la resurrección de todos los muertos."
+    },
+    {
+      "id": "dan-cuerno-pequeno",
+      "title": "El cuerno pequeño que habla arrogancia contra el Altísimo",
+      "type": "Persona",
+      "passages": ["7:8", "7:25", "8:9-11", "11:36-37"],
+      "antitype": "El anticristo, que habla contra el Altísimo y oprime a los santos por tiempo, tiempos y medio tiempo (2 Ts 2:3-4; Ap 13:5-7; Ap 12:14)",
+      "note": "El cuerno pequeño habla palabras arrogantes, quita el sacrificio continuo y piensa cambiar los tiempos y la ley. El rey de 11:36-37 que se engrandece sobre todo dios es la misma figura. La tradición escatológica lee en él una figura del adversario final, que Pablo y Juan describen con rasgos semejantes."
+    },
+    {
+      "id": "dan-inocente-acusado",
+      "title": "Daniel, hallado sin falta y acusado injustamente",
+      "type": "Persona",
+      "passages": ["6:4-5", "6:22"],
+      "antitype": "Cristo, inocente acusado injustamente por sus enemigos y declarado sin culpa (Lc 23:4, 14; Jn 18:38)",
+      "note": "Los ministros buscan un motivo de acusación contra Daniel y no lo hallan, pero lo acusan por la ley de su Dios. Pilato declara varias veces que no halla culpa en Jesús. La lectura es interpretativa y se apoya en el paralelo de la acusación injusta."
+    },
+    {
+      "id": "dan-libro-sellado",
+      "title": "El libro sellado hasta el tiempo del fin",
+      "type": "Objeto",
+      "passages": ["12:4", "12:9"],
+      "antitype": "El libro sellado con siete sellos que sólo el León de Judá, el Cordero, es digno de abrir (Ap 5:1-5)",
+      "note": "Daniel recibe la orden de sellar el libro hasta el tiempo del fin. Juan ve un libro sellado que nadie puede abrir hasta que el Cordero, digno de ello, toma el libro. Es una lectura tipológica habitual."
+    },
+    {
+      "id": "dan-libro-de-la-vida",
+      "title": "Los inscritos en el libro serán librados",
+      "type": "Objeto",
+      "passages": ["12:1"],
+      "antitype": "El libro de la vida del Cordero, donde están inscritos los redimidos (Ap 20:12; Ap 21:27)",
+      "note": "Daniel anuncia que serán librados todos los que estén escritos en el libro. Apocalipsis habla del libro de la vida del Cordero, y el paralelo verbal sugiere que Juan lo toma de Daniel."
+    },
+    {
+      "id": "dan-sabios-resplandecen",
+      "title": "Los sabios que resplandecen como el firmamento",
+      "type": "Persona",
+      "passages": ["12:3"],
+      "antitype": "Los justos que resplandecen como el sol en el reino del Padre y los que enseñan a muchos la justicia (Mt 13:43; Fil 2:15)",
+      "note": "Los sabios que enseñan a muchos la justicia resplandecerán como el firmamento y como las estrellas. Jesús dice que los justos resplandecerán como el sol en el reino de su Padre. La conexión es interpretativa."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["1:8-16"],
+      "reason": "Narra la fidelidad de Daniel en la dieta, un relato ético e histórico sin función tipológica establecida."
+    },
+    {
+      "passages": ["4:10-17"],
+      "reason": "Sueño del árbol talado sobre Nabucodonosor; es un juicio profético sobre un rey, no una figura de Cristo ni de la Iglesia."
+    },
+    {
+      "passages": ["10:5-6"],
+      "reason": "La visión del varón vestido de lino es descrita con rasgos semejantes a Cristo en Ap 1, pero la identificación en Daniel es debatida y no está establecida en el texto."
+    },
+    {
+      "passages": ["11:2-30"],
+      "reason": "Detalle histórico de los reyes del norte y del sur (en gran parte Antíoco IV). Es profecía cumplida en la historia, no tipología. El pasaje 11:31 se trata aparte como abominación desoladora."
+    },
+    {
+      "passages": ["11:32-45"],
+      "reason": "Continúa el relato histórico de los reyes del norte y del sur, sin función tipológica establecida."
+    }
+  ]
+}

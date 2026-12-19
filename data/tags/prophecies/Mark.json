@@ -1,0 +1,365 @@
+{
+  "book": "Mark",
+  "prophecies": [
+    {
+      "id": "Mark-1-7",
+      "title": "El que viene bautizará con Espíritu Santo",
+      "summary": "Juan anuncia que tras él viene uno más poderoso que bautizará con el Espíritu Santo.",
+      "passages": [
+        "1:7-8"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 2:1-4"
+      ]
+    },
+    {
+      "id": "Mark-1-17",
+      "title": "Pescadores de hombres",
+      "summary": "Jesús promete a Simón y Andrés que los hará pescadores de hombres.",
+      "passages": [
+        "1:17"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 2:41"
+      ]
+    },
+    {
+      "id": "Mark-2-20",
+      "title": "El esposo les será quitado",
+      "summary": "Jesús anuncia que vendrán días en que el esposo les será quitado y entonces ayunarán.",
+      "passages": [
+        "2:20"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Mark 15:37",
+        "Acts 13:2-3"
+      ]
+    },
+    {
+      "id": "Mark-4-26",
+      "title": "Crecimiento del reino y la siega",
+      "summary": "La semilla crece por sí sola hasta la siega, y el reino, como grano de mostaza, empieza pequeño y llega a ser la mayor de las hortalizas.",
+      "passages": [
+        "4:26-32"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "reino",
+        "iglesia"
+      ],
+      "note": "Crecimiento en curso; la siega final apunta al fin del siglo."
+    },
+    {
+      "id": "Mark-8-31",
+      "title": "Muerte y resurrección del Hijo del Hombre",
+      "summary": "Jesús enseña repetidamente que el Hijo del Hombre será rechazado, entregado a los gentiles, escarnecido y muerto, y que resucitará a los tres días.",
+      "passages": [
+        "8:31",
+        "9:9",
+        "9:31",
+        "10:32-34"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Mark 15:15-37",
+        "Mark 16:6"
+      ]
+    },
+    {
+      "id": "Mark-8-38",
+      "title": "El Hijo del Hombre vendrá en la gloria de su Padre",
+      "summary": "Jesús anuncia que vendrá en la gloria de su Padre con los santos ángeles, y que lo verán sentado a la diestra del Poder y viniendo con las nubes.",
+      "passages": [
+        "8:38",
+        "14:62"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "ultimos_tiempos"
+      ]
+    },
+    {
+      "id": "Mark-9-1",
+      "title": "Algunos verán el reino venir con poder",
+      "summary": "Jesús asegura que algunos de los presentes no morirán sin ver el reino de Dios venido con poder.",
+      "passages": [
+        "9:1"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "reino"
+      ],
+      "fulfillment": [
+        "Mark 9:2-8"
+      ],
+      "note": "Lectura más común: cumplido en la transfiguración. Otros lo refieren a la resurrección o a Pentecostés."
+    },
+    {
+      "id": "Mark-9-11",
+      "title": "Elías viene primero y restaura todo",
+      "summary": "Jesús confirma que Elías viene primero a restaurar todas las cosas y afirma que en cierto sentido ya vino y lo maltrataron.",
+      "passages": [
+        "9:11-13"
+      ],
+      "status": "parcial",
+      "tags": [
+        "ultimos_tiempos",
+        "restauracion_israel"
+      ],
+      "note": "Cumplimiento parcial en Juan el Bautista; la lectura futurista espera a Elías antes del día del Señor (Mal 4:5)."
+    },
+    {
+      "id": "Mark-10-38",
+      "title": "Jacobo y Juan beberán su copa",
+      "summary": "Jesús anuncia a los hijos de Zebedeo que beberán su copa y recibirán su bautismo de sufrimiento.",
+      "passages": [
+        "10:38-39"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Acts 12:1-2"
+      ]
+    },
+    {
+      "id": "Mark-11-2",
+      "title": "Hallarán un pollino atado",
+      "summary": "Jesús anuncia a dos discípulos que encontrarán un pollino atado en el que nadie ha montado y que les permitirán llevarlo.",
+      "passages": [
+        "11:2-3"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Mark 11:4-6"
+      ]
+    },
+    {
+      "id": "Mark-12-9",
+      "title": "La viña será dada a otros",
+      "summary": "En la parábola de los labradores, Jesús anuncia que el dueño destruirá a los labradores y dará la viña a otros, y que la piedra desechada será cabeza del ángulo.",
+      "passages": [
+        "12:9-11"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "iglesia",
+        "mesianica"
+      ],
+      "fulfillment": [
+        "Acts 4:10-11",
+        "Acts 13:46"
+      ],
+      "note": "La destrucción se entiende como el juicio del año 70."
+    },
+    {
+      "id": "Mark-13-1",
+      "title": "No quedará piedra sobre piedra",
+      "summary": "Ante los grandes edificios del templo, Jesús anuncia que todo será derribado.",
+      "passages": [
+        "13:1-2"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "note": "Cumplido en la destrucción del templo en el año 70."
+    },
+    {
+      "id": "Mark-13-5",
+      "title": "Principio de dolores y persecución",
+      "summary": "Jesús anuncia engañadores, guerras, terremotos y hambres, y que los discípulos serán entregados a concilios y odiados, pero el Espíritu hablará por ellos.",
+      "passages": [
+        "13:5-9",
+        "13:11-13"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "ultimos_tiempos",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 4:1-3",
+        "Acts 5:40"
+      ],
+      "note": "Cumplido ya en la iglesia primitiva y vigente a lo largo de la historia."
+    },
+    {
+      "id": "Mark-13-10",
+      "title": "El evangelio a todas las naciones",
+      "summary": "El evangelio debe predicarse primero a todas las naciones, y lo hecho por la mujer de Betania se contará en todo el mundo.",
+      "passages": [
+        "13:10",
+        "14:9"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "iglesia",
+        "ultimos_tiempos"
+      ],
+      "fulfillment": [
+        "Acts 1:8"
+      ]
+    },
+    {
+      "id": "Mark-13-14",
+      "title": "La abominación desoladora y la tribulación",
+      "summary": "Cuando vean la abominación desoladora donde no debe estar, los de Judea deben huir, porque vendrá una tribulación sin igual, acortada por los escogidos.",
+      "passages": [
+        "13:14-23"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "juicio_israel"
+      ],
+      "note": "Lectura futurista: tribulación final; los preteristas la ven cumplida en el año 70."
+    },
+    {
+      "id": "Mark-13-24",
+      "title": "Señales cósmicas y la venida en las nubes",
+      "summary": "Después de la tribulación se oscurecerán el sol y la luna, y verán al Hijo del Hombre venir en las nubes para reunir a sus escogidos; la higuera enseña que está cerca.",
+      "passages": [
+        "13:24-31"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "ultimos_tiempos"
+      ]
+    },
+    {
+      "id": "Mark-13-32",
+      "title": "Nadie sabe el día ni la hora",
+      "summary": "Solo el Padre conoce el día y la hora; como el dueño que se va de viaje, el Señor volverá cuando no se espera, por lo que hay que velar.",
+      "passages": [
+        "13:32-37"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "ultimos_tiempos"
+      ]
+    },
+    {
+      "id": "Mark-14-13",
+      "title": "El hombre con el cántaro y el aposento alto",
+      "summary": "Jesús anuncia que encontrarán a un hombre con un cántaro de agua que los llevará a un aposento alto ya dispuesto para la Pascua.",
+      "passages": [
+        "14:13-15"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Mark 14:16"
+      ]
+    },
+    {
+      "id": "Mark-14-18",
+      "title": "Uno de vosotros me entregará",
+      "summary": "En la cena, Jesús anuncia que uno de los doce que come con él lo entregará, y pronuncia un ay sobre ese hombre.",
+      "passages": [
+        "14:18-21"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "primera_venida",
+        "personal"
+      ],
+      "fulfillment": [
+        "Mark 14:43-46"
+      ]
+    },
+    {
+      "id": "Mark-14-25",
+      "title": "Beberá el vino nuevo en el reino de Dios",
+      "summary": "Jesús declara que no beberá más del fruto de la vid hasta beberlo nuevo en el reino de Dios.",
+      "passages": [
+        "14:25"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "segunda_venida"
+      ]
+    },
+    {
+      "id": "Mark-14-27",
+      "title": "Los discípulos serán dispersados; los precederá a Galilea",
+      "summary": "Jesús anuncia que todos se escandalizarán y se dispersarán, pero que tras resucitar irá delante de ellos a Galilea.",
+      "passages": [
+        "14:27-28",
+        "16:7"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Mark 14:50",
+        "Matt 28:16-17"
+      ]
+    },
+    {
+      "id": "Mark-14-30",
+      "title": "Pedro lo negará tres veces",
+      "summary": "Jesús anuncia a Pedro que esa noche, antes de que el gallo cante dos veces, lo negará tres veces.",
+      "passages": [
+        "14:30"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Mark 14:66-72"
+      ]
+    },
+    {
+      "id": "Mark-16-17",
+      "title": "Señales que acompañarán a los creyentes",
+      "summary": "El Resucitado anuncia que los creyentes echarán fuera demonios, hablarán nuevas lenguas, no sufrirán daño por serpientes y sanarán enfermos.",
+      "passages": [
+        "16:17-18"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 2:4",
+        "Acts 16:18",
+        "Acts 28:3-6",
+        "Acts 28:8"
+      ],
+      "note": "Pertenece al final largo de Marcos (16:9-20), ausente en algunos manuscritos antiguos."
+    }
+  ]
+}

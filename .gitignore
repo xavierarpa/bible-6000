@@ -1,0 +1,10 @@
+﻿node_modules/
+data/generated/
+others/
+.vscode/
+.idea/
+.env
+.env.*
+*.log
+Thumbs.db
+.DS_Store

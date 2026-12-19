@@ -1,0 +1,54 @@
+{
+  "items": {
+    "acts-moises-profeta": {
+      "title": "Moses rejected and sent as deliverer, and the prophet like him",
+      "antitype": "Christ, the prophet like Moses (Deut 18:15) and the deliverer rejected by the people",
+      "note": "Peter (3:22) and Stephen (7:37) quote Deut 18:15. The idea of Moses rejected and sent as deliverer (7:35) is Stephen's own argument in Acts."
+    },
+    "acts-jose-rechazado": {
+      "title": "Joseph, rejected by his brothers and exalted to save",
+      "antitype": "Christ, rejected by his own and exalted to save his people",
+      "note": "Stephen presents Joseph as a parallel of rejection and later exaltation, without using the word type. The correspondence with Christ is a reading of the speech, not an explicit identification."
+    },
+    "acts-pentecostes-sinai": {
+      "title": "Pentecost, with wind and fire",
+      "antitype": "The Holy Spirit poured out on the church",
+      "note": "The reading of Pentecost as corresponding to Sinai (fire, wind and voice in Exod 19:16-18) is a later Jewish tradition, not asserted in the text. The feast of weeks already appears in deut-fiesta-semanas."
+    },
+    "acts-exodo-prodigios": {
+      "title": "The wonders in Egypt, the Red Sea and the wilderness",
+      "antitype": "The deliverance wrought by God through his envoy, accomplished in the resurrection of Christ (Acts 3:15; 7:52)",
+      "note": "Stephen summarizes the exodus as wonders and signs in Egypt, at the Red Sea, and for forty years in the wilderness (Exod 7-14; Num 14:33-34)."
+    },
+    "acts-ekklesia-desierto": {
+      "title": "The congregation in the wilderness, the ekklesia of Israel",
+      "antitype": "The church (ekklesia), the congregation of God gathered by the living word (Matt 16:18; Acts 2:47)",
+      "note": "Stephen calls the congregation of Israel in the wilderness, beside Sinai, the ekklesia, with the angel and the living word received there (Exod 19; Deut 9:10). It is the same term Acts uses for the church."
+    },
+    "acts-tabernaculo-modelo": {
+      "title": "The tabernacle made according to the pattern",
+      "antitype": "The true temple: Christ and the church as the dwelling place of God, not a building made by hands (Acts 7:48; John 2:19; Heb 8:5)",
+      "note": "The tabernacle was made according to the pattern Moses saw (Exod 25:40), which Hebrews applies as a figure of the heavenly things (Heb 8:5). Stephen then introduces his critique of the temple (7:48-50), which is excluded below."
+    },
+    "acts-babel-pentecostes": {
+      "title": "Babel, the dispersion by confusion of languages, reversed at Pentecost",
+      "antitype": "The Holy Spirit gathers the nations in the confession of Christ, each in his own language, reversing the dispersion of Babel",
+      "note": "Traditional and interpretive. Acts does not cite Gen 11:1-9; the text, with its list of nations hearing in their own language (2:6-11), reverses the confusion of languages. It is a patristic reading, not an explicit statement of the text."
+    },
+    "acts-eliseo-eutiquio": {
+      "title": "Eutychus raised by Paul, as by Elijah and Elisha",
+      "antitype": "Christ, giver of life, and the apostolic ministry that restores life in his name",
+      "note": "Interpretive. Paul falls on the dead young man and embraces him (20:10), as Elijah (1 Kgs 17:21) and Elisha (2 Kgs 4:34-35) stretched themselves over the child. Acts does not cite those texts."
+    },
+    "acts-pedro-liberacion-pascua": {
+      "title": "Peter's deliverance at Passover time, at night, by the angel of the Lord",
+      "antitype": "The deliverance of the people of God from the prison of sin and death, through the Passover of Christ",
+      "note": "Interpretive. The days of Unleavened Bread and Passover coincide (12:3-4), along with the night, the chains that fall off, and the angel of the Lord who brings the prisoner out (cf. Exod 12:12-13; 14:19-31). The link with the Passover of Christ is from 1 Cor 5:7."
+    },
+    "acts-setenta-ancianos": {
+      "title": "Moses shares his burden with the seventy elders who receive the Spirit",
+      "antitype": "The shared ministry of the church: the twelve delegate service to seven men full of the Spirit, with the laying on of hands",
+      "note": "Interpretive. A parallel of shared burden and shared Spirit (Num 11:14-17, 24-25) and of the laying on of hands on Joshua (Num 27:18-23). Acts does not cite those passages."
+    }
+  }
+}

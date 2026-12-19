@@ -1,0 +1,19 @@
+{
+  "book": "Phlm",
+  "typologies": [
+    {
+      "id": "phlm-pablo-garante",
+      "title": "Pablo como garante que asume la deuda",
+      "type": "Persona",
+      "passages": ["1:18-19"],
+      "antitype": "Cristo, que asume la deuda de los suyos y es nuestro garante (2 Cor 5:21; Heb 7:22)",
+      "note": "Lectura tipológica tradicional, no explícita en el NT: Pablo pide que cargue a su cuenta lo que Onésimo deba, paralelo al garante que paga por otro. El texto no lo presenta como tipo de Cristo."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["1:10-16"],
+      "reason": "Onésimo como figura de José (Gén 37-50) es una analogía sin apoyo en el texto; el libro trata una situación de esclavitud y reconciliación, no una tipología."
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "book": "1Kgs",
+  "typologies": [
+    {
+      "id": "1kgs-templo-salomon",
+      "title": "El templo de Salomón, morada de la gloria de Dios",
+      "type": "Lugar",
+      "passages": ["6:1", "8:10-11"],
+      "antitype": "Cristo, el verdadero templo cuyo cuerpo sería levantado (Jn 2:19-21); la Iglesia como morada de Dios (1 Cor 3:16; Ef 2:21-22)",
+      "note": "La gloria del SEÑOR llena la casa al ser dedicada. Juan 2:21 aplica explícitamente la imagen del templo al cuerpo de Jesús (enseñanza del NT). La extensión a la Iglesia como templo es tradición apoyada en Pablo."
+    },
+    {
+      "id": "1kgs-elias-precursor",
+      "title": "Elías, precursor del que vendría",
+      "type": "Persona",
+      "passages": ["17:1"],
+      "antitype": "Juan el Bautista, que vino con el espíritu y poder de Elías (Mt 11:14; Lc 1:17; Mt 17:12-13)",
+      "note": "Malaquías 4:5 anuncia el regreso de Elías antes del día del SEÑOR, y Jesús identifica a Juan con ese anuncio (enseñanza explícita del NT). Que el mismo Elías sea tipo de Cristo es una lectura tradicional."
+    },
+    {
+      "id": "1kgs-voz-apacible",
+      "title": "La voz apacible y delicada",
+      "type": "Evento",
+      "passages": ["19:11-13"],
+      "antitype": "La obra silenciosa y personal del Espíritu Santo, que convence y consuela más que el viento, el terremoto o el fuego",
+      "note": "Dios no está en el viento, el terremoto ni el fuego, sino en 'un silbo apacible'. La identificación con el Espíritu Santo es lectura tradicional; el NT no la hace de forma explícita en este pasaje."
+    },
+    {
+      "id": "1kgs-viuda-sarepta",
+      "title": "La viuda de Sarepta y la provisión que no se agota",
+      "type": "Persona",
+      "passages": ["17:8-16"],
+      "antitype": "La provisión abundante de Dios para los que confían en su palabra, también para los gentiles (Lc 4:25-26)",
+      "note": "Jesús menciona esta viuda en Nazaret para mostrar que Dios bendijo a una extranjera. La lectura como figura de la Iglesia que recibe sustento de la fe es tradicional; el NT solo la usa como ejemplo de la gracia a los gentiles."
+    },
+    {
+      "id": "1kgs-hijo-viuda-resucitado",
+      "title": "Elías resucita al hijo de la viuda de Sarepta y lo devuelve a su madre",
+      "type": "Evento",
+      "passages": ["17:17-24"],
+      "antitype": "Cristo, que resucita al hijo de la viuda de Naín y lo devuelve a su madre (Lc 7:11-15)",
+      "note": "Interpretativo. Elías toma al niño muerto, clama al SEÑOR y el niño revive (17:22); luego lo entrega a su madre (17:23). Lucas 7:11-17 narra un caso paralelo, y la gente concluye que 'un gran profeta' ha surgido (Lc 7:16); el paralelo con Elías es una lectura del propio texto lucano, no una cita del pasaje."
+    },
+    {
+      "id": "1kgs-salomon-rey-sabio",
+      "title": "Salomón, rey sabio que edifica la casa de Dios",
+      "type": "Persona",
+      "passages": ["3:12-13"],
+      "antitype": "Cristo, hijo de David, mayor que Salomón (Mt 12:42; Lc 11:31)",
+      "note": "Dios da a Salomón sabiduría como nadie antes ni después. Jesús dice que 'uno mayor que Salomón' está aquí (Mt 12:42)."
+    },
+    {
+      "id": "1kgs-sacrificios-dedicacion",
+      "title": "Los sacrificios de la dedicación del templo",
+      "type": "Institución",
+      "passages": ["8:62-64"],
+      "antitype": "Cristo, sacrificio único y suficiente (Heb 10:10-12)",
+      "note": "Salomón ofrece sacrificios innumerables en la dedicación. Hebreos contrasta esos sacrificios repetidos con la ofrenda única de Cristo."
+    },
+    {
+      "id": "1kgs-pan-agua-elias",
+      "title": "El pan cocido sobre brasas y el agua para el camino",
+      "type": "Objeto",
+      "passages": ["19:5-6"],
+      "antitype": "Cristo, el pan que sostiene al peregrino en el camino (Jn 6:33-35)",
+      "note": "Un ángel trae a Elías pan cocido sobre brasas y agua, y con esa fuerza camina cuarenta días hasta Horeb. Lectura tradicional; Juan 6 aplica el pan a Cristo."
+    },
+    {
+      "id": "1kgs-salomon-mula",
+      "title": "Salomón, ungido en Gihón y montado en la mula del rey",
+      "type": "Persona",
+      "passages": ["1:33-40"],
+      "antitype": "Cristo, rey ungido en Sion que entra montado en asno (Mt 21:5; Zac 9:9)",
+      "note": "Tradición cristiana. David manda que Salomón monte su propia mula y sea ungido en Gihón (1:33-39). Zacarías 9:9 anuncia al rey que llega montado en asno, y Mateo 21:5 lo aplica a Jesús. La identificación del animal y del gesto es interpretativa."
+    },
+    {
+      "id": "1kgs-salomon-paz",
+      "title": "Salomón, rey de paz, con paz por todas partes",
+      "type": "Persona",
+      "passages": ["4:24-25"],
+      "antitype": "Cristo, nuestra paz, que reina sobre los suyos en paz (Ef 2:14; Is 9:6)",
+      "note": "Tradición cristiana. El nombre Salomón se relaciona con shalom, 'paz'; el texto dice que Salomón tuvo paz por todos lados (4:24) y que cada uno vivía bajo su vid y su higuera (4:25). Efesios 2:14 llama a Cristo 'nuestra paz'. El paralelo es interpretativo."
+    },
+    {
+      "id": "1kgs-piedras-sin-ruido",
+      "title": "Piedras labradas fuera del templo, levantadas sin ruido de hierro",
+      "type": "Objeto",
+      "passages": ["6:7"],
+      "antitype": "Piedras vivas labradas y ensambladas en la casa de Dios, la Iglesia (1Pe 2:5; Ef 2:21-22)",
+      "note": "Tradición cristiana. Las piedras del templo se labran en la cantera y se levantan sin que se oiga herramienta de hierro (6:7). Pedro llama a los creyentes 'piedras vivas' de una casa espiritual (1Pe 2:5). Interpretativo."
+    },
+    {
+      "id": "1kgs-columnas-jaquin-boaz",
+      "title": "Las columnas de bronce Jaquín y Boaz a la entrada del templo",
+      "type": "Objeto",
+      "passages": ["7:15-22"],
+      "antitype": "La Iglesia, columna y baluarte de la verdad (1Ti 3:15; Gál 2:9)",
+      "note": "Tradición cristiana. Huram levanta dos columnas de bronce en el pórtico y las llama Jaquín y Boaz (7:21). Pablo llama 'columnas' a los líderes de la Iglesia (Gál 2:9), y 1 Timoteo 3:15 la llama 'columna y baluarte de la verdad'. El sentido de los nombres es interpretativo."
+    },
+    {
+      "id": "1kgs-reina-saba",
+      "title": "La reina de Sabá viene desde lejos a oír la sabiduría de Salomón",
+      "type": "Persona",
+      "passages": ["10:1-13"],
+      "antitype": "Los gentiles que vienen a oír a Cristo, mayor que Salomón (Mt 12:42; Mt 2:1-12)",
+      "note": "Tradición cristiana. La reina viene con una gran caravana a probar al rey con preguntas (10:1-2) y bendice al SEÑOR (10:9). Jesús dice que la reina del sur se levantará en el juicio y que aquí hay uno mayor que Salomón (Mt 12:42). El paralelo con los magos (Mt 2) es interpretativo."
+    },
+    {
+      "id": "1kgs-altar-doce-piedras",
+      "title": "Las doce piedras del altar que Elías reconstruye en el Carmelo",
+      "type": "Objeto",
+      "passages": ["18:31-32"],
+      "antitype": "La Iglesia edificada sobre doce fundamentos, los apóstoles (Ef 2:20; Ap 21:14)",
+      "note": "Tradición cristiana. Elías toma doce piedras, según las doce tribus de Jacob (18:31), y con ellas levanta el altar del SEÑOR. Efesios 2:20 habla de la Iglesia edificada sobre los apóstoles, y Apocalipsis 21:14 describe doce fundamentos. El paralelo es interpretativo."
+    },
+    {
+      "id": "1kgs-fuego-carmelo",
+      "title": "El fuego del SEÑOR consume el sacrificio empapado en agua",
+      "type": "Evento",
+      "passages": ["18:36-38"],
+      "antitype": "Cristo, sacrificio aceptado por Dios y consumido por el fuego divino (Heb 9:14)",
+      "note": "Lectura tradicional. El holocausto es empapado con agua (18:33-35) y el fuego del SEÑOR consume todo, hasta el agua de la zanja (18:38). Hebreos 9:14 habla de Cristo que se ofreció a Dios sin mancha. La lectura del fuego como aceptación es interpretativa."
+    },
+    {
+      "id": "1kgs-elias-horeb",
+      "title": "Elías, que camina cuarenta días y cuarenta noches hasta Horeb",
+      "type": "Persona",
+      "passages": ["19:8"],
+      "antitype": "Cristo, que ayuna cuarenta días (Mt 4:2) y aparece con Moisés y Elías en la transfiguración (Mt 17:3)",
+      "note": "Tradición cristiana. Fortalecido por el pan del ángel, Elías camina cuarenta días y cuarenta noches hasta Horeb (19:8). El número y el monte lo conectan con Moisés (Éx 34:28) y con Cristo, que ayuna cuarenta días (Mt 4:2). Interpretativo."
+    },
+    {
+      "id": "1kgs-eliseo-llamado",
+      "title": "Eliseo, llamado por el manto de Elías, que deja sus bueyes y lo sigue",
+      "type": "Persona",
+      "passages": ["19:19-21"],
+      "antitype": "Llamado a seguir a Cristo dejando todo, sin volver atrás (Mt 4:19-22; Lc 9:61-62)",
+      "note": "Tradición cristiana. Elías echa su manto sobre Eliseo (19:19); este deja los bueyes, quema el arado para cocinar y sigue a Elías (19:21). Jesús llama a sus discípulos dejando sus redes (Mt 4:19-22) y pide no mirar atrás (Lc 9:62). El paralelo es interpretativo."
+    },
+    {
+      "id": "1kgs-nabot",
+      "title": "Nabot, condenado por falsos testigos y apedreado fuera de la ciudad",
+      "type": "Persona",
+      "passages": ["21:8-14"],
+      "antitype": "Cristo, condenado por falsos testigos y llevado fuera de la puerta para morir (Mt 26:59-61; Heb 13:12)",
+      "note": "Tradición cristiana. Jezabel hace que dos hombres malvados testifiquen en falso contra Nabot (21:10, 13), y lo sacan fuera de la ciudad para apedrearlo (21:13). Mateo 26:59-61 narra los falsos testigos contra Jesús, y Hebreos 13:12 dice que padeció fuera de la puerta. El paralelo es interpretativo."
+    },
+    {
+      "id": "1kgs-micaias",
+      "title": "Micaías, profeta fiel golpeado en el rostro y encarcelado por decir la verdad",
+      "type": "Persona",
+      "passages": ["22:24-28"],
+      "antitype": "Cristo, el profeta que dice la verdad, golpeado en el rostro y encarcelado (Mt 26:67-68; Jn 1:11)",
+      "note": "Tradición cristiana. Sedequías le da una bofetada (22:24) y el rey manda encarcelarlo con pan y agua (22:27). Mateo 26:67-68 narra los golpes en el rostro contra Jesús. El paralelo se basa en el rechazo del profeta fiel; es interpretativo."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["4:1-6"],
+      "reason": "Es una lista de oficiales de la corte de Salomón, sin carácter tipológico."
+    },
+    {
+      "passages": ["22:34-38"],
+      "reason": "Narra la muerte de Acab y el lavado de su carro; es historia del juicio sobre el rey, no una tipología."
+    }
+  ]
+}

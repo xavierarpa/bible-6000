@@ -1,0 +1,51 @@
+{
+  "book": "Eccl",
+  "typologies": [
+    {
+      "id": "eccl-sabio-pobre",
+      "title": "El sabio pobre que libra a la ciudad",
+      "type": "Persona",
+      "passages": ["9:14-16"],
+      "antitype": "Cristo, el Sabio humilde que salva a su pueblo y es olvidado (Is 53:3; Lc 9:58)",
+      "note": "Lectura tradicional y de carácter secundario: un hombre pobre y sabio libra una ciudad pequeña, pero nadie lo recuerda. Ecclesiastes lo presenta como ejemplo de sabiduría despreciada; la conexión con Cristo es una aplicación cristiana, no el sentido primario del texto."
+    },
+    {
+      "id": "eccl-pastor-unico",
+      "title": "El único Pastor que da las palabras sabias",
+      "type": "Persona",
+      "passages": ["12:11"],
+      "antitype": "Cristo, el Buen Pastor, único Pastor de las ovejas (Jn 10:11; Heb 13:20; 1 P 5:4)",
+      "note": "Lectura tradicional de carácter secundario: el texto habla de un solo Pastor que da las palabras de los sabios, y el libro lo entiende como Dios. La tradición cristiana aplica esta figura a Cristo, el Pastor único."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["1:2-11", "12:8"],
+      "reason": "Reflexiones sapienciales sobre la vanidad y el ciclo de la vida; no son figuras de algo posterior."
+    },
+    {
+      "passages": ["3:1-8"],
+      "reason": "Enseñanza sobre el tiempo y las estaciones de la vida; sin relación tipológica."
+    },
+    {
+      "passages": ["12:13-14"],
+      "reason": "Conclusión práctica del libro (temer a Dios y guardar sus mandamientos); exhortación moral, no tipología."
+    },
+    {
+      "passages": ["3:11"],
+      "reason": "Afirmación sobre la eternidad puesta en el corazón humano. Es reflexión antropológica sin figura de una realidad posterior."
+    },
+    {
+      "passages": ["4:9-12"],
+      "reason": "Proverbio sobre la compañía y el cordón de tres dobleces. Aplicaciones como símbolo de la Trinidad o del matrimonio carecen de apoyo textual o neotestamentario."
+    },
+    {
+      "passages": ["7:20"],
+      "reason": "Afirmación de que no hay justo en la tierra. Romanos 3:10 usa una formulación paralela (Sal 14), pero es una doctrina del pecado, no una tipología."
+    },
+    {
+      "passages": ["12:1-7"],
+      "reason": "Alegoría sobre la vejez y el fin de la vida. Las lecturas alegóricas de estos versículos son arbitrarias y sin apoyo en el NT."
+    }
+  ]
+}

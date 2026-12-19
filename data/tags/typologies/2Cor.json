@@ -1,0 +1,75 @@
+{
+  "book": "2Cor",
+  "typologies": [
+    {
+      "id": "2cor-tablas-piedra-corazones",
+      "title": "Las tablas de piedra y las tablas de corazón",
+      "type": "Objeto",
+      "passages": ["3:3"],
+      "antitype": "La carta de Cristo escrita por el Espíritu del Dios vivo en tablas de corazones humanos (2 Cor 3:3)",
+      "note": "Pablo contrasta explícitamente no en tablas de piedra con en tablas de corazones humanos, con trasfondo de las tablas de la ley (Ex 31:18; 32:15-16). La relación con la ley escrita en el corazón (Jer 31:33; Ez 36:26) es interpretativa: 2 Cor 3:3 no cita esos textos."
+    },
+    {
+      "id": "2cor-eva-iglesia-desposada",
+      "title": "Eva engañada y la iglesia, virgen desposada con Cristo",
+      "type": "Persona",
+      "passages": ["11:2-3"],
+      "antitype": "La iglesia, presentada como virgen pura a un solo esposo, Cristo, expuesta como Eva a ser engañada por la astucia de la serpiente y apartada de la sencillez y pureza de su devoción (2 Cor 11:2-3)",
+      "note": "Anclaje explícito en Gen 3:13 (Eva fue engañada por la astucia de la serpiente). La comparación Eva-iglesia es interpretativa: Pablo usa a Eva como ejemplo de peligro, no como prefiguración directa de la iglesia."
+    },
+    {
+      "id": "2cor-velo-moises",
+      "title": "El velo de Moisés y el corazón cubierto",
+      "type": "Objeto",
+      "passages": ["3:13-16"],
+      "antitype": "El velo que el Señor quita al volverse a él, por la obra del Espíritu (2 Cor 3:17)",
+      "note": "Pablo toma el velo de Moisés (Ex 34:33-35) como símbolo de la mente endurecida de Israel ante la ley. La lectura del velo como tipo del Espíritu que lo quita es tradición paulina e interpretativa, no una correspondencia directa del texto de Éxodo."
+    },
+    {
+      "id": "2cor-templo-dios-vivo",
+      "title": "La iglesia, templo del Dios vivo",
+      "type": "Lugar",
+      "passages": ["6:16"],
+      "antitype": "La iglesia como templo del Dios vivo, morada de Dios en medio de su pueblo (2 Cor 6:16; 1 Cor 3:16)",
+      "note": "Pablo combina Lev 26:12 y Ez 37:27 para decir que la comunidad es el templo de Dios. Ver 1cor-templo-iglesia."
+    },
+    {
+      "id": "2cor-sacrificio-pecado",
+      "title": "Cristo hecho pecado por nosotros, ofrenda por el pecado",
+      "type": "Institución",
+      "passages": ["5:21"],
+      "antitype": "Cristo, sin pecado, hecho pecado por nosotros como sacrificio que quita el pecado (2 Cor 5:21; Heb 9:26)",
+      "note": "Trasfondo de la ofrenda por el pecado (Lev 4:1-35; 16:21-22). El paralelo es de sacrificio, no de cita textual."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["3:6"],
+      "reason": "Nuevo pacto de Jer 31:31-34 como cumplimiento profético de la promesa, no como tipo."
+    },
+    {
+      "passages": ["3:7-11"],
+      "reason": "Contraste a fortiori entre el ministerio de la letra y el del Espíritu; es argumento de mayor gloria, no una correspondencia tipológica estricta."
+    },
+    {
+      "passages": ["4:6"],
+      "reason": "Alusión a la luz de Gen 1:3; es eco temático, no tipo definido."
+    },
+    {
+      "passages": ["6:17-18"],
+      "reason": "Cita de Isa 52:11 y 2 Sam 7:14 sobre la separación y la filiación: son pasajes de promesa, no tipos."
+    },
+    {
+      "passages": ["8:15"],
+      "reason": "Cita de Ex 16:18 (el maná) como principio de equidad en la ofrenda; es aplicación moral, no tipología."
+    },
+    {
+      "passages": ["5:21"],
+      "reason": "Cristo como ofrenda por el pecado ya está en rom-ofrenda-por-pecado (Rom 8:3), donde el término es explícito; no se duplica."
+    },
+    {
+      "passages": ["6:16"],
+      "reason": "La iglesia como templo de Dios ya está en 1cor-templo-iglesia (1 Cor 3:16); no se duplica."
+    }
+  ]
+}

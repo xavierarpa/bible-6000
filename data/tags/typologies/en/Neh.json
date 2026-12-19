@@ -1,0 +1,44 @@
+{
+  "items": {
+    "neh-copero-intercesor": {
+      "title": "Nehemiah, the cupbearer who intercedes before the king",
+      "antitype": "Christ, who intercedes for his people before the Father (Heb 7:25; 1John 2:1)",
+      "note": "Typology from tradition, not explicit New Testament teaching. Nehemiah hears the cry of his people, prays, and, as cupbearer, has access to the king to obtain his favor. Hebrews and John present Christ as intercessor, but they do not cite Nehemiah."
+    },
+    "neh-muro-iglesia": {
+      "title": "The wall of Jerusalem, a figure of the church",
+      "antitype": "The church, built on Christ as the wall and foundation of God's people (Eph 2:19-22; 1Pet 2:5)",
+      "note": "Traditional reading. The wall is rebuilt with the hand of God upon the workers (2:18) and is completed in fifty-two days (6:15). Ephesians and Peter use the image of a spiritual building, but they do not cite Nehemiah's wall."
+    },
+    "neh-ley-espiritu": {
+      "title": "The reading and explanation of the Law",
+      "antitype": "The Holy Spirit, who teaches and makes the Word understood (John 14:26; 1Cor 2:12-13)",
+      "note": "Traditional reading. The Levites read the Law and explain it so that the people understand (8:8), and the prayer recalls that God gave his good Spirit to instruct them (9:20). The New Testament explicitly teaches that the Spirit guides understanding of the Scriptures; the link with this passage is interpretive."
+    },
+    "neh-puerta-ovejas": {
+      "title": "The Sheep Gate, consecrated for the people",
+      "antitype": "Christ, the gate through which the sheep enter (John 10:7-9)",
+      "note": "Eliashib and the priests rebuild the Sheep Gate and consecrate it. Traditional reading: the gate near the place of sacrifice suggests Christ, the Lamb and the gate."
+    },
+    "neh-fiesta-tabernaculos": {
+      "title": "The Feast of Booths restored",
+      "antitype": "Christ, who dwells among us and offers living water at the feast (John 1:14; John 7:37-38)",
+      "note": "The Feast of Booths is rediscovered and the people live in booths. Traditional reading: John presents Jesus at this feast (John 7:2, 37)."
+    },
+    "neh-jerusalen-ciudad-santa": {
+      "title": "Jerusalem, the holy city inhabited",
+      "antitype": "The new Jerusalem, the holy city that comes down from heaven (Rev 21:2; Heb 12:22)",
+      "note": "The leaders live in Jerusalem, the holy city, and the people cast lots to bring one out of every ten to the city. It is an announcement of the holy city of the New Testament."
+    },
+    "neh-maldicion-bendicion": {
+      "title": "The curse of Balaam turned into a blessing",
+      "antitype": "The curse of the law borne by Christ on the cross, so that the blessing of Abraham reaches the Gentiles (Gal 3:13-14)",
+      "note": "On reading the Law, the people recall that Balaam was hired to curse Israel, and that God turned the curse into a blessing (13:2; cf. Deut 23:5). Paul says that Christ redeemed us from the curse of the law and that the blessing of Abraham reaches the Gentiles (Gal 3:13-14). The connection between the two texts is traditional: Nehemiah does not mention the cross, and Paul does not cite this verse."
+    },
+    "neh-gobernador-renuncia": {
+      "title": "Nehemiah, governor who does not claim the support due to him",
+      "antitype": "Christ, who sets aside his rights and becomes a servant for his people (Phil 2:6-8)",
+      "note": "For twelve years Nehemiah does not eat the governor's allowance nor demand the burden that his predecessors imposed on the people (5:14-18). Traditional reading of renunciation out of love for the people; Philippians does not cite Nehemiah, and the application to Christ is interpretive."
+    }
+  }
+}

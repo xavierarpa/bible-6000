@@ -1,0 +1,479 @@
+{
+  "book": "Gen",
+  "prophecies": [
+    {
+      "id": "Gen-2-17",
+      "title": "Sentencia de muerte y maldición por la caída",
+      "summary": "Dios advierte que comer del árbol traerá la muerte y, tras la desobediencia, anuncia dolor en el parto, fatiga en el trabajo de una tierra maldita y el regreso del hombre al polvo.",
+      "passages": [
+        "2:17",
+        "3:14",
+        "3:16-19"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Gen 5:5",
+        "Rom 5:12"
+      ],
+      "note": "Se cumplió en la muerte de Adán y de toda su descendencia; la liberación futura de la creación (Rom 8:20-21) se registra en otros libros."
+    },
+    {
+      "id": "Gen-3-15",
+      "title": "La descendencia de la mujer aplastará a la serpiente",
+      "summary": "Dios pone enemistad entre la serpiente y la mujer y anuncia que un descendiente de ella le aplastará la cabeza, aunque será herido en el talón.",
+      "passages": [
+        "3:15"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "primera_venida",
+        "segunda_venida"
+      ],
+      "fulfillment": [
+        "Gal 4:4",
+        "Heb 2:14",
+        "1John 3:8"
+      ],
+      "note": "Protoevangelio: la herida al talón y la victoria decisiva se cumplieron en la cruz; la destrucción final de Satanás (Rom 16:20; Apoc 20:10) aún espera la consumación."
+    },
+    {
+      "id": "Gen-4-11",
+      "title": "Caín será errante y protegido",
+      "summary": "Dios anuncia a Caín que la tierra ya no le dará fruto y que andará fugitivo, pero lo marca para que nadie lo mate.",
+      "passages": [
+        "4:11-12",
+        "4:15"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Gen 4:16"
+      ]
+    },
+    {
+      "id": "Gen-6-3",
+      "title": "El diluvio y la salvación de Noé",
+      "summary": "Dios fija un plazo de ciento veinte años, anuncia que destruirá con un diluvio a todo ser viviente y promete preservar a Noé y a su familia en el arca.",
+      "passages": [
+        "6:3",
+        "6:7",
+        "6:13",
+        "6:17-18",
+        "7:4"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Gen 7:10-23",
+        "1Pet 3:20",
+        "2Pet 2:5"
+      ],
+      "note": "Los ciento veinte años se entienden como el plazo hasta el diluvio o, según otros, como el nuevo límite de la vida humana; en ambos casos se cumplió."
+    },
+    {
+      "id": "Gen-8-21",
+      "title": "Nunca más otro diluvio universal",
+      "summary": "Dios promete que mientras la tierra exista no volverá a destruir toda vida con un diluvio y que no cesarán las estaciones; el arco iris es la señal del pacto.",
+      "passages": [
+        "8:21-22",
+        "9:11-16"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "pacto"
+      ],
+      "note": "Promesa perpetua cumplida: desde No? no ha vuelto a haber un diluvio universal, y se seguir? cumpliendo mientras dure la tierra actual (2 Pe 3:6-7 anuncia un juicio futuro por fuego, no por agua)."
+    },
+    {
+      "id": "Gen-9-25",
+      "title": "Oráculo de Noé sobre Canaán, Sem y Jafet",
+      "summary": "Noé anuncia que Canaán será siervo de sus hermanos, que el Dios de Sem será bendito y que Jafet se extenderá y habitará en las tiendas de Sem.",
+      "passages": [
+        "9:25-27"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Josh 9:23",
+        "Judg 1:28",
+        "1Kgs 9:20-21"
+      ]
+    },
+    {
+      "id": "Gen-12-2",
+      "title": "Abraham será una gran nación de descendencia innumerable",
+      "summary": "Dios promete a Abraham, Isaac y Jacob una descendencia tan numerosa como el polvo, las estrellas y la arena, un pueblo grande del que saldrán reyes.",
+      "passages": [
+        "12:2",
+        "13:16",
+        "15:4-5",
+        "17:2",
+        "17:4-6",
+        "22:17",
+        "26:4",
+        "26:24",
+        "28:3",
+        "28:14",
+        "35:11",
+        "48:4"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "pacto"
+      ],
+      "fulfillment": [
+        "Gen 21:1-3",
+        "Exod 1:7",
+        "Deut 1:10",
+        "1Kgs 4:20",
+        "Heb 11:12"
+      ],
+      "note": "Israel llegó a ser una nación numerosa con reyes propios (David y su dinastía). La paternidad espiritual de muchas naciones (Rom 4:16-17) continúa por la fe."
+    },
+    {
+      "id": "Gen-12-3",
+      "title": "En Abraham serán benditas todas las familias de la tierra",
+      "summary": "Dios anuncia que por medio de Abraham y de su descendencia llegará la bendición a todas las naciones del mundo.",
+      "passages": [
+        "12:3",
+        "18:18",
+        "22:18",
+        "26:4",
+        "28:14"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "mesianica",
+        "primera_venida",
+        "pacto",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 3:25-26",
+        "Gal 3:8",
+        "Gal 3:16"
+      ],
+      "note": "Pablo identifica la descendencia con Cristo; la bendición se extiende hoy a las naciones por el evangelio y sigue en curso."
+    },
+    {
+      "id": "Gen-12-7",
+      "title": "La tierra de Canaán para la descendencia de Abraham",
+      "summary": "Dios promete dar a Abraham, Isaac, Jacob y a su descendencia la tierra de Canaán, desde el río de Egipto hasta el Éufrates, como posesión perpetua.",
+      "passages": [
+        "12:7",
+        "13:14-15",
+        "13:17",
+        "15:7",
+        "15:18-21",
+        "17:8",
+        "24:7",
+        "26:3",
+        "28:4",
+        "28:13",
+        "35:12"
+      ],
+      "status": "parcial",
+      "tags": [
+        "pacto",
+        "restauracion_israel",
+        "reino"
+      ],
+      "fulfillment": [
+        "Josh 21:43-45",
+        "1Kgs 4:21"
+      ],
+      "note": "Se cumplió en parte con la conquista y bajo Salomón; la posesión perpetua de todo el territorio se espera en el reino mesiánico (Ezeq 37:25; 47:13-21)."
+    },
+    {
+      "id": "Gen-15-13",
+      "title": "Cuatrocientos años de esclavitud y salida con riquezas",
+      "summary": "Dios revela a Abraham que su descendencia será oprimida en tierra ajena cuatrocientos años, que juzgará a esa nación y que volverán a Canaán en la cuarta generación, mientras él morirá en paz.",
+      "passages": [
+        "15:13-16"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "pacto",
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Gen 25:8",
+        "Exod 12:35-41",
+        "Acts 7:6-7"
+      ]
+    },
+    {
+      "id": "Gen-16-10",
+      "title": "Ismael: hijo, gran nación y doce príncipes",
+      "summary": "El ángel anuncia a Agar el nacimiento de Ismael, su carácter indómito y hostil, y Dios promete hacer de él una gran nación con doce príncipes.",
+      "passages": [
+        "16:10-12",
+        "17:20",
+        "21:13",
+        "21:18"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Gen 16:15",
+        "Gen 25:12-18"
+      ]
+    },
+    {
+      "id": "Gen-17-16",
+      "title": "Sara dará a luz a Isaac, heredero del pacto",
+      "summary": "Dios anuncia que Sara, ya anciana, tendrá un hijo llamado Isaac al año siguiente, con quien confirmará su pacto y por quien será contada la descendencia.",
+      "passages": [
+        "17:16-19",
+        "17:21",
+        "18:10",
+        "18:14",
+        "21:12"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "pacto"
+      ],
+      "fulfillment": [
+        "Gen 21:1-3",
+        "Rom 9:7-9"
+      ]
+    },
+    {
+      "id": "Gen-19-12",
+      "title": "Destrucción de Sodoma y escape de Lot",
+      "summary": "Los ángeles anuncian a Lot que Dios destruirá la ciudad y que debe huir; se le concede que la pequeña Zoar no será destruida.",
+      "passages": [
+        "19:12-15",
+        "19:21-22"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Gen 19:24-25",
+        "2Pet 2:6"
+      ]
+    },
+    {
+      "id": "Gen-22-8",
+      "title": "Dios proveerá el cordero",
+      "summary": "Abraham asegura a Isaac que Dios mismo proveerá el cordero para el holocausto y llama al lugar «el Señor proveerá».",
+      "passages": [
+        "22:8",
+        "22:14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Gen 22:13",
+        "John 1:29"
+      ],
+      "note": "Se cumplió de inmediato con el carnero; la tradición cristiana lo lee también como anticipo tipológico del Cordero de Dios en el mismo monte de Moriah."
+    },
+    {
+      "id": "Gen-25-23",
+      "title": "Dos naciones: el mayor servirá al menor",
+      "summary": "Dios revela a Rebeca que lleva dos pueblos en su vientre y que el mayor servirá al menor; Isaac confirma el dominio de Jacob y anuncia que Esaú vivirá de la espada y un día romperá el yugo.",
+      "passages": [
+        "25:23",
+        "27:27-29",
+        "27:37",
+        "27:39-40"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "2Sam 8:14",
+        "2Kgs 8:20-22",
+        "Rom 9:10-13",
+        "Heb 11:20"
+      ]
+    },
+    {
+      "id": "Gen-28-15",
+      "title": "Dios hará volver a Jacob a su tierra",
+      "summary": "En Betel Dios promete a Jacob guardarlo dondequiera que vaya y traerlo de regreso a la tierra; más tarde le manda volver con la promesa de su compañía.",
+      "passages": [
+        "28:15",
+        "31:3"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Gen 33:18",
+        "Gen 35:6"
+      ]
+    },
+    {
+      "id": "Gen-37-5",
+      "title": "Los sueños de José",
+      "summary": "José sueña que las gavillas de sus hermanos y luego el sol, la luna y once estrellas se inclinan ante él, anunciando que su familia se postrará ante él.",
+      "passages": [
+        "37:5-11"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Gen 42:6",
+        "Gen 43:26",
+        "Gen 44:14",
+        "Gen 50:18"
+      ]
+    },
+    {
+      "id": "Gen-40-12",
+      "title": "El copero restaurado y el panadero ejecutado",
+      "summary": "José interpreta que en tres días el copero volverá a su puesto y el panadero será ahorcado.",
+      "passages": [
+        "40:12-19"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Gen 40:20-22"
+      ]
+    },
+    {
+      "id": "Gen-41-25",
+      "title": "Siete años de abundancia y siete de hambre",
+      "summary": "José explica los sueños del faraón: vendrán siete años de abundancia seguidos de siete años de hambre severa; tras dos años de hambre anuncia que aún quedan cinco.",
+      "passages": [
+        "41:25-32",
+        "45:6",
+        "45:11"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Gen 41:47-57",
+        "Acts 7:11"
+      ]
+    },
+    {
+      "id": "Gen-46-3",
+      "title": "Dios acompañará a Jacob a Egipto",
+      "summary": "Dios promete a Jacob que en Egipto hará de él una gran nación, que lo hará subir de nuevo y que José le cerrará los ojos.",
+      "passages": [
+        "46:3-4"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "pacto"
+      ],
+      "fulfillment": [
+        "Gen 50:1",
+        "Gen 50:13",
+        "Exod 1:7"
+      ],
+      "note": "El regreso se cumplió en la sepultura de Jacob en Canaán y en el éxodo de sus descendientes."
+    },
+    {
+      "id": "Gen-48-19",
+      "title": "Efraín será mayor que Manasés",
+      "summary": "Jacob anuncia que Manasés será un pueblo grande, pero que su hermano menor Efraín será aún mayor y numeroso.",
+      "passages": [
+        "48:19-20"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Num 1:32-35",
+        "Deut 33:17"
+      ],
+      "note": "Efraín llegó a ser la tribu dominante del norte, hasta dar nombre al reino de Israel."
+    },
+    {
+      "id": "Gen-48-21",
+      "title": "Dios sacará a Israel de Egipto",
+      "summary": "Jacob y luego José, al morir, anuncian que Dios visitará a los israelitas y los hará subir a la tierra prometida; José pide que lleven sus huesos.",
+      "passages": [
+        "48:21",
+        "50:24-25"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "pacto"
+      ],
+      "fulfillment": [
+        "Exod 3:16-17",
+        "Exod 13:19",
+        "Josh 24:32",
+        "Heb 11:22"
+      ]
+    },
+    {
+      "id": "Gen-49-1",
+      "title": "Destino de las tribus de Israel",
+      "summary": "Jacob anuncia lo que sucederá a sus hijos: Rubén perderá la primacía, Simeón y Leví serán dispersados, y describe la suerte de Zabulón, Isacar, Dan, Gad, Aser, Neftalí, José y Benjamín.",
+      "passages": [
+        "49:1-7",
+        "49:13-27"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "1Chr 5:1-2",
+        "Josh 19:1-9",
+        "Josh 21:1-3",
+        "Judg 18:27-29",
+        "Judg 20:15-16"
+      ],
+      "note": "Las tribus de Leví (sin territorio propio) y Simeón (absorbida en Judá) quedaron dispersas; José recibió doble porción en Efraín y Manasés."
+    },
+    {
+      "id": "Gen-49-8",
+      "title": "El cetro de Judá hasta que venga Siloh",
+      "summary": "Jacob anuncia que Judá dominará a sus hermanos y que el cetro no se apartará de él hasta que venga aquel a quien pertenece y a quien obedecerán los pueblos.",
+      "passages": [
+        "49:8-12"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "primera_venida",
+        "segunda_venida",
+        "reino"
+      ],
+      "fulfillment": [
+        "2Sam 5:3",
+        "Heb 7:14",
+        "Rev 5:5"
+      ],
+      "note": "Se cumplió en la realeza davídica y en Jesús, el León de Judá; la obediencia plena de las naciones y la abundancia descrita se esperan en su reino tras la segunda venida."
+    }
+  ]
+}

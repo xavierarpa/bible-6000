@@ -1,0 +1,94 @@
+{
+  "items": {
+    "john-escalera-jacob": {
+      "title": "Jacob's ladder, a figure of the Son of Man",
+      "antitype": "Christ, the only mediator between God and men (1 Tim 2:5)",
+      "note": "Jesus applies to himself Jacob's vision (Gen 28:12), in which angels ascend and descend between heaven and earth. The connection with Gen 28 is explicit in John's own text."
+    },
+    "john-templo-cuerpo": {
+      "title": "The temple that is his body",
+      "antitype": "Christ, the dwelling place of God among men (John 1:14; Col 2:9); the church as the temple (1 Cor 3:16)",
+      "note": "John explicitly interprets the temple as his body (2:21). Solomon's temple already appears in 1kgs-templo-salomon, but here the type is applied to Christ."
+    },
+    "john-mar-caminar": {
+      "title": "Jesus walks on the sea",
+      "antitype": "Christ, who masters chaos and the threat of death (Job 9:8; Ps 77:19)",
+      "note": "The sea as a symbol of chaos and judgment is an interpretive tradition, and the parallel with Job 9:8 is an allusion, not a quotation. It overlaps with nah-senor-manda-sobre-el-mar (Nah 1:4); here the emphasis is Jesus walking on the sea."
+    },
+    "john-agua-viva-tabernaculos": {
+      "title": "The living water of the Feast of Tabernacles",
+      "antitype": "The Holy Spirit that believers will receive (John 7:39; Isa 44:3)",
+      "note": "The rite of pouring out water during the Feast of Tabernacles is a later tradition, not a command of Lev 23:33-43. John explicitly interprets it as the Spirit. It relates to isa-espiritu-derramado."
+    },
+    "john-vid-verdadera": {
+      "title": "The true vine",
+      "antitype": "Christ, the true vine; believers as branches that bear fruit (the church)",
+      "note": "The image of Israel as a vineyard (Ps 80:8-16; Isa 5:1-7; Jer 2:21) is the background of the text; Jesus presents himself as the true vine, in contrast to Israel. This is an OT type based on a recurring image, not a closed parallel."
+    },
+    "john-serpiente-levantada": {
+      "title": "The bronze serpent lifted up, a figure of the Son of Man",
+      "antitype": "Christ lifted up so that everyone who believes has eternal life (John 3:14-15; 12:32)",
+      "note": "Jesus explicitly compares his being lifted up with the serpent in the wilderness (Num 21:8-9). It is a type that Jesus himself applies."
+    },
+    "john-pan-vida-mana": {
+      "title": "The manna and the true bread from heaven",
+      "antitype": "Christ, the true bread that gives life to the world (John 6:32-35, 6:51)",
+      "note": "Jesus contrasts the manna (Exod 16) with himself, the bread that comes down from heaven. John presents it as a fulfilled type, not as a simple parallel."
+    },
+    "john-pozo-jacob": {
+      "title": "Jacob's well and the living water",
+      "antitype": "Christ, the source of water springing up to eternal life (John 4:14; 7:38-39)",
+      "note": "Jacob's well (Gen 29:2-10) is the background of the conversation with the Samaritan woman; the water of the cistern is set against the living water that Jesus gives."
+    },
+    "john-tabernaculo-verbo": {
+      "title": "The Word who dwelt among us, a figure of the tabernacle",
+      "antitype": "Christ, in whom God dwells with his people and his glory is manifested (John 1:14; Col 2:9)",
+      "note": "The Greek verb (eskēnōsen, 'pitched his tent among us') alludes to the tabernacle where the glory of God dwelt (Exod 40:34-35)."
+    },
+    "john-cordero-pascual": {
+      "title": "The Passover lamb, none of whose bones was broken",
+      "antitype": "Christ, the Passover lamb sacrificed, none of whose bones was broken (1 Cor 5:7; 1 Pet 1:19)",
+      "note": "John places the death of Jesus on the eve of the Passover (19:14, 19:31) and cites the rule of the lamb without a broken bone (Exod 12:46; Ps 34:20). See exod-cordero-pascua."
+    },
+    "john-buen-pastor": {
+      "title": "The good shepherd, a figure of the Davidic shepherd",
+      "antitype": "Christ, the good shepherd who lays down his life for the sheep (John 10:11; Heb 13:20)",
+      "note": "Ezekiel announces a shepherd from the house of David who will feed the sheep (Ezek 34:23-24). John applies this figure to Jesus."
+    },
+    "john-yo-soy-zarza": {
+      "title": "The 'I am' and the name revealed at the burning bush",
+      "antitype": "Christ, the eternal I AM, before Abraham (John 8:58)",
+      "note": "The phrase 'I am' alludes to the name God reveals to Moses at the burning bush (Exod 3:14). The allusion is explicit in the context of the dispute; the type concerns revelation and not only a formula."
+    },
+    "john-soplo-espiritu": {
+      "title": "The breath that gives new life",
+      "antitype": "The Holy Spirit that Christ gives to his disciples for the new creation (John 20:22; 3:8)",
+      "note": "Jesus breathes on the disciples as God breathed the breath of life into the first man (Gen 2:7) and as Ezek 37:9 announces for the Spirit. It is a parallel of imagery, traditional in interpretation."
+    },
+    "john-abraham-vio-mi-dia": {
+      "title": "Abraham, who saw the day of Christ",
+      "antitype": "Christ, the I AM whose day Abraham anticipated (John 8:56-58)",
+      "note": "Interpretive. The textual anchor is John 8:56 (he rejoiced that he would see my day). The specific reading with Gen 22 is tradition; John does not cite it."
+    },
+    "john-tunica-sin-costura": {
+      "title": "The seamless tunic, a figure of the high priest's garment",
+      "antitype": "Christ, the high priest whose tunic remains whole and is not divided (John 19:23-24)",
+      "note": "Interpretive and of patristic tradition. John says the tunic was woven in one piece; the reading as a priestly garment is not in John's text. The division of the garments fulfills Ps 22:18 (a quotation, not a type)."
+    },
+    "john-angeles-sobre-lugar-del-cuerpo": {
+      "title": "The two angels over the place of the body, a figure of the cherubim on the mercy seat",
+      "antitype": "The risen Christ: the place of death is left empty and God is present at the tomb (John 20:12)",
+      "note": "Interpretive. Exod 25:18-22 places two cherubim at the ends of the mercy seat, where God manifests himself. John places two angels in white where the body had been; the parallel is one of form and place, not of citation."
+    },
+    "john-lavatorio-sacerdotal": {
+      "title": "The washing of the feet, a figure of the priestly washing",
+      "antitype": "Christ, who purifies his own by washing their feet (John 13:8-10)",
+      "note": "Interpretive. Exod 30:17-21 prescribes that Aaron and his sons wash hands and feet before entering the tabernacle. John does not cite Exod 30; the link is the purification rite and the words 'you are clean' (13:10)."
+    },
+    "john-tinajas-purificacion": {
+      "title": "The stone jars for Jewish purification, turned into wine",
+      "antitype": "Christ, who gives the better wine: ritual purification gives way to the fullness he brings (John 2:9-11)",
+      "note": "Interpretive. John says the six stone jars were set there for the Jewish rites of purification (2:6) and that Jesus turns water into wine, which the master of the feast calls the best (2:10). The contrast with ritual purification is John's reading; he does not cite Num 19 or Lev 15."
+    }
+  }
+}

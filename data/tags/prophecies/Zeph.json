@@ -1,0 +1,77 @@
+{
+  "book": "Zeph",
+  "prophecies": [
+    {
+      "id": "Zeph-1-2",
+      "title": "El gran día del Señor sobre toda la tierra",
+      "summary": "Dios barrerá de la tierra a hombres y bestias; el día de su ira será de tinieblas y angustia, y el fuego de su celo consumirá el mundo.",
+      "passages": ["1:2-3", "1:14-18", "3:8"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "juicio_naciones"],
+      "note": "Tuvo un anticipo en la caída de Judá, pero su alcance universal apunta al día final del Señor."
+    },
+    {
+      "id": "Zeph-1-4",
+      "title": "Juicio sobre Judá y Jerusalén",
+      "summary": "Dios extenderá su mano contra Jerusalén: castigará a idólatras, príncipes y comerciantes, buscará a los indiferentes y sus casas quedarán desoladas.",
+      "passages": ["1:4-13", "2:1-2"],
+      "status": "cumplida",
+      "tags": ["juicio_israel"],
+      "fulfillment": ["2Kgs 25:1-12"],
+      "note": "Cumplido en la destrucción babilónica de Jerusalén (586 a. C.)."
+    },
+    {
+      "id": "Zeph-2-4",
+      "title": "Destrucción de Filistea",
+      "summary": "Gaza, Ascalón, Asdod y Ecrón serán arrasadas y su costa se convertirá en pastos para el remanente de Judá.",
+      "passages": ["2:4-7"],
+      "status": "cumplida",
+      "tags": ["juicio_naciones"],
+      "note": "Babilonia arruinó las ciudades filisteas y el pueblo filisteo desapareció; los asmoneos ocuparon después la costa. Algunos esperan una posesión plena futura por el remanente."
+    },
+    {
+      "id": "Zeph-2-8",
+      "title": "Moab y Amón como Sodoma y Gomorra",
+      "summary": "Por burlarse del pueblo de Dios, Moab y Amón quedarán como tierra desolada y el remanente de Israel los despojará.",
+      "passages": ["2:8-10"],
+      "status": "cumplida",
+      "tags": ["juicio_naciones"],
+      "note": "Ambos pueblos fueron sometidos por Babilonia y desaparecieron como naciones."
+    },
+    {
+      "id": "Zeph-2-11",
+      "title": "Las naciones adorarán al Señor con labios puros",
+      "summary": "Dios acabará con los dioses de la tierra; los pueblos de todas las costas lo adorarán y le servirán unánimes, trayéndole ofrendas desde lejos.",
+      "passages": ["2:11", "3:9-10"],
+      "status": "no_cumplida",
+      "tags": ["reino", "ultimos_tiempos"],
+      "note": "El evangelio ya alcanza a las naciones, pero la adoración universal y unánime corresponde al reino."
+    },
+    {
+      "id": "Zeph-2-12",
+      "title": "Juicio sobre Cus",
+      "summary": "Los etíopes también caerán a espada del Señor.",
+      "passages": ["2:12"],
+      "status": "cumplida",
+      "tags": ["juicio_naciones"],
+      "note": "Relacionado con la campaña de Nabucodonosor contra Egipto y sus aliados (Ezek 30:4-9)."
+    },
+    {
+      "id": "Zeph-2-13",
+      "title": "Nínive convertida en desierto",
+      "summary": "Dios destruirá Asiria y hará de la orgullosa Nínive una ruina habitada por animales.",
+      "passages": ["2:13-15"],
+      "status": "cumplida",
+      "tags": ["juicio_naciones"],
+      "note": "Nínive cayó en el 612 a. C. y quedó en ruinas."
+    },
+    {
+      "id": "Zeph-3-11",
+      "title": "El remanente humilde y el Rey en medio de Sion",
+      "summary": "Dios dejará un pueblo humilde y veraz, quitará su castigo, reinará en medio de Jerusalén con gozo y reunirá a los dispersos dándoles fama entre las naciones.",
+      "passages": ["3:11-20"],
+      "status": "no_cumplida",
+      "tags": ["restauracion_israel", "reino", "ultimos_tiempos"]
+    }
+  ]
+}

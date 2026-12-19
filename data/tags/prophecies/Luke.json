@@ -1,0 +1,562 @@
+{
+  "book": "Luke",
+  "prophecies": [
+    {
+      "id": "Luke-1-13",
+      "title": "Gabriel anuncia a Zacarías el nacimiento de Juan",
+      "summary": "El ángel anuncia que Elisabet dará a luz un hijo llamado Juan, lleno del Espíritu, que irá delante del Señor con el espíritu de Elías; Zacarías quedará mudo hasta que se cumpla.",
+      "passages": [
+        "1:13-20"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "primera_venida",
+        "personal"
+      ],
+      "fulfillment": [
+        "Luke 1:57-64",
+        "Luke 3:2-3"
+      ]
+    },
+    {
+      "id": "Luke-1-31",
+      "title": "Concepción y nacimiento de Jesús anunciados a María",
+      "summary": "Gabriel anuncia a María que concebirá por obra del Espíritu Santo y dará a luz un hijo al que llamará Jesús, el Hijo de Dios.",
+      "passages": [
+        "1:31",
+        "1:35"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Luke 2:6-7",
+        "Luke 2:21"
+      ]
+    },
+    {
+      "id": "Luke-1-32",
+      "title": "El trono de David y un reino sin fin",
+      "summary": "Gabriel anuncia que el hijo de María recibirá el trono de su padre David y reinará sobre la casa de Jacob para siempre.",
+      "passages": [
+        "1:32-33"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "reino",
+        "pacto",
+        "segunda_venida"
+      ],
+      "note": "Lectura futurista: el reinado sobre la casa de Jacob se establecerá en la segunda venida. Otros lo ven cumplido en la exaltación de Cristo (Acts 2:30-36)."
+    },
+    {
+      "id": "Luke-1-48",
+      "title": "Todas las generaciones la llamarán bienaventurada",
+      "summary": "María declara que desde ahora todas las generaciones la llamarán dichosa.",
+      "passages": [
+        "1:48"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "note": "Cumplida y se sigue cumpliendo: desde la iglesia primitiva hasta hoy, generaci?n tras generaci?n, los creyentes la llaman bienaventurada (cf. Luke 1:42; 11:27)."
+    },
+    {
+      "id": "Luke-1-68",
+      "title": "El cuerno de salvación y la liberación de los enemigos",
+      "summary": "Zacarías profetiza que Dios ha levantado un poderoso Salvador en la casa de David para librar a Israel de sus enemigos, cumpliendo el juramento hecho a Abraham.",
+      "passages": [
+        "1:68-75"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "pacto",
+        "restauracion_israel"
+      ],
+      "note": "La venida del Salvador ya se cumplió; la liberación nacional de Israel de sus enemigos queda pendiente para la segunda venida según la lectura futurista."
+    },
+    {
+      "id": "Luke-1-76",
+      "title": "Juan preparará el camino; la aurora nos visitará",
+      "summary": "Zacarías anuncia que su hijo será profeta del Altísimo y preparará el camino del Señor, y que la aurora de lo alto visitará a los que viven en tinieblas.",
+      "passages": [
+        "1:76-79"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "primera_venida",
+        "mesianica"
+      ],
+      "fulfillment": [
+        "Luke 3:2-6",
+        "Luke 3:21-22"
+      ]
+    },
+    {
+      "id": "Luke-2-10",
+      "title": "La señal a los pastores",
+      "summary": "El ángel anuncia a los pastores el nacimiento del Salvador en la ciudad de David y les da como señal un niño envuelto en pañales y acostado en un pesebre.",
+      "passages": [
+        "2:10-12"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Luke 2:16"
+      ]
+    },
+    {
+      "id": "Luke-2-26",
+      "title": "La profecía de Simeón",
+      "summary": "A Simeón se le revela que no morirá sin ver al Cristo; al verlo anuncia la luz para los gentiles, la caída y el levantamiento de muchos en Israel y la espada que atravesará el alma de María.",
+      "passages": [
+        "2:26",
+        "2:29-35"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida",
+        "personal"
+      ],
+      "fulfillment": [
+        "Luke 2:27-28",
+        "Acts 13:47-48",
+        "John 19:25"
+      ]
+    },
+    {
+      "id": "Luke-3-7",
+      "title": "La ira venidera y el fuego que quema la paja",
+      "summary": "Juan advierte de la ira venidera: el hacha está puesta a la raíz, y el que viene limpiará su era y quemará la paja en fuego que no se apaga.",
+      "passages": [
+        "3:7-9",
+        "3:17"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "juicio_israel",
+        "ultimos_tiempos"
+      ],
+      "note": "Algunos ven un cumplimiento parcial en el año 70; la separación final apunta al juicio final."
+    },
+    {
+      "id": "Luke-3-16",
+      "title": "El que viene bautizará con Espíritu Santo y fuego",
+      "summary": "Juan anuncia que viene uno más poderoso que bautizará con el Espíritu Santo y fuego.",
+      "passages": [
+        "3:16"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 2:1-4"
+      ]
+    },
+    {
+      "id": "Luke-5-10",
+      "title": "Desde ahora serás pescador de hombres",
+      "summary": "Tras la pesca milagrosa, Jesús anuncia a Simón que desde entonces pescará hombres.",
+      "passages": [
+        "5:10"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 2:41"
+      ]
+    },
+    {
+      "id": "Luke-5-35",
+      "title": "El esposo les será quitado",
+      "summary": "Jesús anuncia que vendrán días en que el esposo les será quitado y entonces ayunarán.",
+      "passages": [
+        "5:35"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Luke 23:46",
+        "Acts 13:2-3"
+      ]
+    },
+    {
+      "id": "Luke-9-22",
+      "title": "Pasión, muerte, resurrección y exaltación del Hijo del Hombre",
+      "summary": "Jesús anuncia reiteradamente que debe padecer, ser rechazado y entregado a los gentiles, morir en Jerusalén contado con los transgresores, resucitar al tercer día y sentarse a la diestra del poder de Dios.",
+      "passages": [
+        "9:22",
+        "9:44",
+        "12:50",
+        "13:32-33",
+        "17:25",
+        "18:31-33",
+        "22:37",
+        "22:69"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Luke 23:33-46",
+        "Luke 24:6-7",
+        "Acts 2:33",
+        "Acts 7:55-56"
+      ]
+    },
+    {
+      "id": "Luke-9-26",
+      "title": "La venida repentina del Hijo del Hombre",
+      "summary": "El Hijo del Hombre vendrá en su gloria a la hora que no se espera, como el relámpago y como en los días de Noé y de Lot; uno será tomado y otro dejado, y Dios hará justicia a sus escogidos.",
+      "passages": [
+        "9:26",
+        "12:35-48",
+        "17:22-37",
+        "18:7-8"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "ultimos_tiempos"
+      ],
+      "note": "Algunos futuristas ven en 17:34-35 el arrebatamiento; otros, el juicio en la venida."
+    },
+    {
+      "id": "Luke-9-27",
+      "title": "Algunos verán el reino de Dios",
+      "summary": "Jesús asegura que algunos de los presentes no morirán sin ver el reino de Dios.",
+      "passages": [
+        "9:27"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "reino"
+      ],
+      "fulfillment": [
+        "Luke 9:28-36"
+      ],
+      "note": "Lectura más común: cumplido en la transfiguración, narrada a continuación."
+    },
+    {
+      "id": "Luke-10-12",
+      "title": "El juicio sobre las ciudades incrédulas",
+      "summary": "En el día del juicio será más tolerable para Sodoma, Tiro y Sidón que para las ciudades que rechazaron a Jesús; Nínive y la reina del Sur condenarán a esta generación.",
+      "passages": [
+        "10:12-15",
+        "11:31-32"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "juicio_israel",
+        "juicio_naciones",
+        "ultimos_tiempos"
+      ]
+    },
+    {
+      "id": "Luke-11-49",
+      "title": "La destrucción de Jerusalén",
+      "summary": "Jesús anuncia que se demandará a esa generación la sangre de los profetas, que los enemigos sitiarán Jerusalén y no dejarán piedra sobre piedra, que el templo será derribado y que la ciudad será hollada por los gentiles.",
+      "passages": [
+        "11:49-51",
+        "19:41-44",
+        "21:5-6",
+        "21:20-24",
+        "23:28-31"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "note": "Cumplido en el asedio y destrucción de Jerusalén por Roma en el año 70 y la dispersión posterior. El fin de 'los tiempos de los gentiles' (21:24) queda pendiente y se asocia a la restauración de Israel."
+    },
+    {
+      "id": "Luke-12-11",
+      "title": "Persecución de los discípulos y ayuda del Espíritu",
+      "summary": "Los discípulos serán llevados ante sinagogas, reyes y gobernadores, entregados incluso por familiares, y el Espíritu Santo les enseñará qué decir.",
+      "passages": [
+        "12:11-12",
+        "21:12-19"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "iglesia",
+        "personal"
+      ],
+      "fulfillment": [
+        "Acts 4:1-21",
+        "Acts 5:17-41",
+        "Acts 12:1-4"
+      ]
+    },
+    {
+      "id": "Luke-13-18",
+      "title": "Crecimiento del reino: la mostaza y la levadura",
+      "summary": "El reino de Dios crecerá como un grano de mostaza hasta hacerse árbol y como la levadura hasta leudarlo todo.",
+      "passages": [
+        "13:18-21"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "reino",
+        "iglesia"
+      ],
+      "note": "Crecimiento en curso."
+    },
+    {
+      "id": "Luke-13-24",
+      "title": "La puerta cerrada y el banquete del reino",
+      "summary": "Cuando el dueño cierre la puerta, muchos quedarán fuera mientras gentes de oriente y occidente se sientan con los patriarcas en el reino; los primeros invitados no probarán la cena.",
+      "passages": [
+        "13:24-30",
+        "14:15-24"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "segunda_venida",
+        "juicio_israel"
+      ]
+    },
+    {
+      "id": "Luke-13-34",
+      "title": "No me veréis hasta que digáis: Bendito el que viene",
+      "summary": "Jesús lamenta sobre Jerusalén y anuncia que su casa queda desierta y que no lo verán hasta que lo reciban como el que viene en el nombre del Señor.",
+      "passages": [
+        "13:34-35"
+      ],
+      "status": "parcial",
+      "tags": [
+        "juicio_israel",
+        "restauracion_israel",
+        "segunda_venida"
+      ],
+      "note": "La desolación se cumplió en el año 70; el reconocimiento final de Israel está pendiente."
+    },
+    {
+      "id": "Luke-19-11",
+      "title": "El noble que va a recibir un reino y vuelve",
+      "summary": "En la parábola de las minas, un noble se va lejos para recibir un reino y volver; al regresar pide cuentas a sus siervos y castiga a los que no querían que reinara.",
+      "passages": [
+        "19:11-27"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "reino"
+      ]
+    },
+    {
+      "id": "Luke-19-30",
+      "title": "Hallarán un pollino atado",
+      "summary": "Jesús anuncia a dos discípulos que hallarán un pollino atado y qué responder si les preguntan.",
+      "passages": [
+        "19:30-31"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Luke 19:32-35"
+      ]
+    },
+    {
+      "id": "Luke-20-15",
+      "title": "La viña será dada a otros",
+      "summary": "En la parábola de los labradores, Jesús anuncia que el dueño destruirá a los labradores y dará la viña a otros, y que la piedra desechada aplastará a quien caiga sobre ella.",
+      "passages": [
+        "20:15-18"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "iglesia",
+        "mesianica"
+      ],
+      "fulfillment": [
+        "Acts 4:10-11",
+        "Acts 13:46"
+      ]
+    },
+    {
+      "id": "Luke-21-8",
+      "title": "Señales: engaños, guerras, terremotos",
+      "summary": "Vendrán muchos en nombre de Jesús, habrá guerras, terremotos, hambres, pestes y grandes señales del cielo, pero el fin no será inmediato.",
+      "passages": [
+        "21:8-11"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "ultimos_tiempos"
+      ]
+    },
+    {
+      "id": "Luke-21-25",
+      "title": "Señales cósmicas, la venida y la redención",
+      "summary": "Habrá señales en el sol, la luna y las estrellas y angustia entre las naciones; verán al Hijo del Hombre venir en una nube con poder, y la redención estará cerca, por lo que hay que velar.",
+      "passages": [
+        "21:25-36"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "ultimos_tiempos"
+      ]
+    },
+    {
+      "id": "Luke-22-10",
+      "title": "El hombre con el cántaro y el aposento alto",
+      "summary": "Jesús anuncia a Pedro y Juan que encontrarán a un hombre con un cántaro que los llevará a un aposento alto preparado.",
+      "passages": [
+        "22:10-12"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Luke 22:13"
+      ]
+    },
+    {
+      "id": "Luke-22-16",
+      "title": "Comerá y beberá de nuevo en el reino de Dios",
+      "summary": "Jesús declara que no volverá a comer la Pascua ni beber del fruto de la vid hasta que se cumpla en el reino de Dios.",
+      "passages": [
+        "22:16",
+        "22:18"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "segunda_venida"
+      ]
+    },
+    {
+      "id": "Luke-22-21",
+      "title": "La mano del que me entrega está conmigo en la mesa",
+      "summary": "Jesús anuncia que quien lo entregará está a la mesa con él, y pronuncia un ay sobre ese hombre.",
+      "passages": [
+        "22:21-22"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "primera_venida",
+        "personal"
+      ],
+      "fulfillment": [
+        "Luke 22:47-48"
+      ]
+    },
+    {
+      "id": "Luke-22-29",
+      "title": "Los apóstoles juzgarán a las doce tribus",
+      "summary": "Jesús asigna a los apóstoles un reino en el que comerán a su mesa y se sentarán en tronos para juzgar a las doce tribus de Israel.",
+      "passages": [
+        "22:29-30"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "restauracion_israel",
+        "segunda_venida"
+      ]
+    },
+    {
+      "id": "Luke-22-31",
+      "title": "Pedro será zarandeado y confirmará a sus hermanos",
+      "summary": "Jesús anuncia a Simón que Satanás lo zarandeará, pero que tras volver confirmará a sus hermanos.",
+      "passages": [
+        "22:31-32"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Acts 1:15",
+        "Acts 2:14"
+      ]
+    },
+    {
+      "id": "Luke-22-34",
+      "title": "Pedro lo negará tres veces",
+      "summary": "Jesús anuncia a Pedro que antes de que cante el gallo ese día negará tres veces conocerle.",
+      "passages": [
+        "22:34"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Luke 22:54-62"
+      ]
+    },
+    {
+      "id": "Luke-23-43",
+      "title": "Hoy estarás conmigo en el paraíso",
+      "summary": "Jesús promete al malhechor arrepentido que ese mismo día estará con él en el paraíso.",
+      "passages": [
+        "23:43"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "note": "Su cumplimiento no es observable en el relato; se da por cumplido el mismo día según la promesa."
+    },
+    {
+      "id": "Luke-24-46",
+      "title": "El arrepentimiento se predicará a todas las naciones",
+      "summary": "El Resucitado anuncia que en su nombre se predicará el arrepentimiento y el perdón de pecados a todas las naciones, comenzando por Jerusalén.",
+      "passages": [
+        "24:46-47"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 2:38-41",
+        "Acts 1:8"
+      ],
+      "note": "Comenzó en Pentecostés y continúa."
+    },
+    {
+      "id": "Luke-24-49",
+      "title": "La promesa del Padre: poder de lo alto",
+      "summary": "Jesús anuncia que enviará la promesa del Padre y que los discípulos serán revestidos de poder desde lo alto en Jerusalén.",
+      "passages": [
+        "24:49"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 2:1-4"
+      ]
+    }
+  ]
+}

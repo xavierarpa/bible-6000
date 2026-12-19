@@ -1,0 +1,34 @@
+{
+  "items": {
+    "ruth-booz-go-el": {
+      "title": "Boaz, the kinsman-redeemer (go'el)",
+      "antitype": "Christ, our redeemer, who redeems his bride with his own blood (Gal 4:4-5; Titus 2:14)",
+      "note": "Christian tradition. Boaz plays the role of the go'el, the close relative who redeems the inheritance and the widow. The NT does not explicitly apply Ruth 3–4 to Christ; the correspondence is interpretive, although the language of redemption does appear in Galatians and Titus."
+    },
+    "ruth-esposa-gentil": {
+      "title": "Ruth, the foreign wife welcomed by the redeemer",
+      "antitype": "The Church, also formed of Gentiles, united to Christ as his bride (Eph 2:11-22; Eph 5:25-32; Rev 19:7)",
+      "note": "Christian tradition. Ruth, a Moabite, enters the people of God and becomes the wife of the redeemer. Paul explains that the Gentiles are admitted into the family of God through the work of Christ (Eph 2:11-22), and the figure of the bride is explicitly used for the Church in Ephesians 5."
+    },
+    "ruth-linaje-mesianico": {
+      "title": "The line of David and of Christ",
+      "antitype": "Jesus Christ, son of David and son of Abraham (Matt 1:1-6, where Boaz, Obed, and Ruth appear)",
+      "note": "The book ends with the genealogy of David, and Matthew includes Boaz, Obed, and Ruth in the genealogy of Jesus (Matt 1:5-6). The typology points to the providence that carries the royal line to the Messiah; reading it as a figure is traditional and is not explained in the text of the New Testament."
+    },
+    "ruth-belen": {
+      "title": "Bethlehem, the town to which Naomi returns",
+      "antitype": "Christ, born in Bethlehem, the city of David (Matt 2:1-6; Mic 5:2; Luke 2:4-11)",
+      "note": "Christian tradition. Naomi and Ruth arrive in Bethlehem at the beginning of the barley harvest. The New Testament places the birth of Christ in Bethlehem (Matthew 2:5-6 quotes Micah 5:2), but does not relate that place to Ruth; the connection with Ruth is interpretive."
+    },
+    "ruth-cosecha-cebada": {
+      "title": "The arrival at the barley harvest, firstfruits of a new life",
+      "antitype": "Christ, the firstfruits of those who have fallen asleep, raised at the barley harvest (Lev 23:10-11; 1 Cor 15:20-23)",
+      "note": "Christian tradition. Naomi and Ruth arrive at the beginning of the barley harvest (1:22), and the harvest continues to the end of chapter 2 (2:23). In Leviticus 23:10-11 the sheaf of the firstfruits of the barley was presented the day after the Sabbath; Paul applies the firstfruits to the resurrection of Christ (1 Cor 15:20-23). The link is interpretive."
+    },
+    "ruth-sandalia-rescate": {
+      "title": "The custom of the sandal in redemption",
+      "antitype": "Christ, who fulfills the legal redemption of his people (Gal 4:4-5; Titus 2:14)",
+      "note": "Christian tradition. The text explains that removing the sandal sealed the right of redemption. The NT does not mention this custom; the correspondence with redemption is interpretive."
+    }
+  }
+}

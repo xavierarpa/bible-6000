@@ -1,0 +1,67 @@
+{
+  "book": "Hag",
+  "typologies": [
+    {
+      "id": "hag-zorobabel-sello",
+      "title": "Zorobabel, anillo de sellar escogido por Dios",
+            "type": "Persona",
+      "passages": ["2:23"],
+      "antitype": "Cristo, el descendiente de David escogido por Dios como sello de su autoridad (Lc 3:27; Heb 1:3)",
+      "note": "Dios declara que toma a Zorobabel como anillo de sellar, signo de elección y autoridad. Zorobabel, descendiente de David, prefigura al Hijo que el Padre sella y constituye heredero de todo."
+    },
+    {
+      "id": "hag-zorobabel-constructor",
+      "title": "Zorobabel, constructor del templo",
+            "type": "Persona",
+      "passages": ["2:4"],
+      "antitype": "Cristo, edificador del verdadero templo de Dios (Zac 6:12-13; Mt 16:18)",
+      "note": "Zorobabel recibe el encargo de terminar la casa de Dios. Zacarías anuncia que otro, el Renuevo, edificará el templo del Señor, y el Nuevo Testamento lo identifica con Cristo."
+    },
+    {
+      "id": "hag-gloria-segunda-casa",
+      "title": "La gloria postrera de la casa mayor que la primera",
+            "type": "Lugar",
+      "passages": ["2:7-9"],
+      "antitype": "Cristo, el deseado de las naciones, en quien habita la gloria de Dios (Jn 1:14; Jn 2:19-21; Lc 2:32)",
+      "note": "Dios promete que el deseado de todas las naciones llenará esta casa de gloria y dará paz en este lugar. Juan dice que el Verbo habitó entre nosotros y que Jesús hablaba del templo de su cuerpo."
+    },
+    {
+      "id": "hag-espiritu-permanece",
+      "title": "El Espíritu que permanece en medio del pueblo",
+      "type": "Espíritu Santo",
+      "passages": ["2:5"],
+      "antitype": "El Espíritu Santo que permanece con el pueblo de Dios (Jn 14:16-17; Hch 2:1-4)",
+      "note": "Dios recuerda al pueblo el pacto y dice que su Espíritu permanece entre ellos. Jesús promete otro Consolador que estará con los suyos para siempre."
+    },
+    {
+      "id": "hag-casa-espiritual",
+      "title": "Subir al monte y edificar la casa",
+            "type": "Lugar",
+      "passages": ["1:8"],
+      "antitype": "La iglesia, edificada como casa espiritual de piedras vivas (1 P 2:5; Ef 2:20-22)",
+      "note": "Dios manda al pueblo traer madera y edificar la casa para que él se complazca en ella. Pedro y Pablo describen a la iglesia como casa espiritual construida sobre Cristo."
+    },
+    {
+      "id": "hag-conmocion-cielos-tierra",
+      "title": "Conmover cielos y tierra para establecer lo inconmovible",
+      "type": "Evento",
+      "passages": ["2:6-7"],
+      "antitype": "El juicio final que sacude cielos y tierra y deja el reino inconmovible de Cristo (Heb 12:26-28)",
+      "note": "Dios anuncia que una vez más hará temblar cielos, tierra, mar y naciones, y que vendrá el deseado de todas las naciones. Hebreos cita este pasaje para contrastar lo que se mueve con lo que permanece."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["2:2-4"],
+      "reason": "Josué, sumo sacerdote, aparece junto a Zorobabel; su figura ya se trata en zech-josue-sumo-sacerdote-renuevo."
+    },
+    {
+      "passages": ["1:1-7", "1:9-11"],
+      "reason": "Reproche histórico y llamado a considerar los caminos del pueblo y la sequía; no presenta una figura de Cristo, la iglesia ni el Espíritu."
+    },
+    {
+      "passages": ["2:10-19"],
+      "reason": "Instrucción ritual sobre la santidad y la bendición material; es enseñanza sobre la pureza y la provisión de Dios sin figura directa."
+    }
+  ]
+}

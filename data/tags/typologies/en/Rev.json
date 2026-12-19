@@ -1,0 +1,394 @@
+{
+  "items": {
+    "rev-mar-de-vidrio-cantico-moises": {
+      "title": "The sea of glass and the song of Moses",
+      "antitype": "The victorious church singing the song of Moses and of the Lamb beside the sea, safe from judgment (Rev 15:3; Exod 15:1-18)",
+      "note": "The victors stand beside a sea mixed with fire and sing the song of Moses, the servant of God. Revelation explicitly quotes the song of Moses; the image of the sea as a place of deliverance and of the people singing after judgment on their enemies comes from Exodus 15."
+    },
+    "rev-reino-sacerdotes": {
+      "title": "A kingdom of priests for God",
+      "antitype": "The church, made a kingdom and priests for God (1 Pet 2:9; Rev 1:6; Rev 5:10)",
+      "note": "God calls Israel to be a kingdom of priests (Exod 19:6). Revelation applies the same condition to the redeemed, and Peter applies it to the church. The echo of Exodus 19:6 in Revelation is one of content, not a direct quotation."
+    },
+    "rev-alas-de-aguila": {
+      "title": "The woman who receives eagle's wings to flee to the wilderness",
+      "antitype": "God's people, sustained and protected in the wilderness far from the dragon (Exod 19:4; Rev 12:6)",
+      "note": "God reminds Israel that he carried them on eagles' wings to himself (Exod 19:4). Reading the exodus as the background of the woman's flight into the wilderness is traditional and rests on echoes of detail, not an explicit quotation."
+    },
+    "rev-dos-olivos-candelabros": {
+      "title": "The two olive trees and the two lampstands",
+      "antitype": "God's witnesses on the earth, the church giving testimony in the midst of the world (Rev 1:20; Zech 4:2-3, 11-14)",
+      "note": "Revelation identifies the two witnesses with the two olive trees and the two lampstands of Zechariah 4, which are explained as the two anointed ones beside the Lord of all the earth. John says the lampstands are the churches (Rev 1:20). Identifying the witnesses with Moses and Elijah is later tradition and is not in the text."
+    },
+    "rev-plagas-egipto": {
+      "title": "The plagues of Egypt and the bowls of judgment",
+      "antitype": "God's judgment on the enemies of his people with plagues similar to those of Egypt (Rev 16:2-21; Exod 7:17-21; 9:23-25)",
+      "note": "The bowls bring sores, blood in the sea and in the rivers, scorching heat, and hail, as in the plagues of Exodus. John calls them the last plagues (15:1)."
+    },
+    "rev-egipto-ciudad-espiritual": {
+      "title": "Egypt as a symbol of oppression",
+      "antitype": "The great city that oppresses the witnesses, spiritually called Sodom and Egypt (Rev 11:8; Exod 1:8-14)",
+      "note": "The place where the Lord was crucified is identified with Sodom and Egypt: oppression and rebellion against God."
+    },
+    "rev-babilonia-caida": {
+      "title": "Babylon, the fallen great city",
+      "antitype": "The eschatological Babylon, a symbol of the power that opposes God, which falls (Rev 14:8; 18:2; Isa 21:9; Jer 51:8)",
+      "note": "The announcement of Babylon's fall repeats the oracles of Isaiah and Jeremiah against historical Babylon."
+    },
+    "rev-cordero-pascual": {
+      "title": "The slain Lamb and the blood that saves",
+      "antitype": "Christ, the slain Lamb whose blood redeems his own (Rev 5:9; 12:11; Exod 12:3-13; 1Cor 5:7)",
+      "note": "John sees the Lamb as slain, and the conquerors overcome by the blood of the Lamb. The Passover of Exodus 12 is the background."
+    },
+    "rev-leon-de-juda": {
+      "title": "The Lion of the tribe of Judah",
+      "antitype": "Christ, the Lion of the tribe of Judah who conquers and opens the scroll (Rev 5:5; Gen 49:9-10)",
+      "note": "Jacob foretells that the scepter will not depart from Judah; John applies the title lion of Judah to Christ."
+    },
+    "rev-serpiente-antigua": {
+      "title": "The ancient serpent",
+      "antitype": "The devil, the ancient serpent who deceived the woman and is thrown out of heaven (Rev 12:9; 20:2; Gen 3:1-15)",
+      "note": "John identifies the dragon with the ancient serpent, the same enemy who deceived the first woman in Genesis 3."
+    },
+    "rev-jezabel": {
+      "title": "Jezebel, the woman who seduces the church",
+      "antitype": "The false prophetess who seduces God's servants into idolatry and immorality (Rev 2:20-23; 1Kgs 16:31; 2Kgs 9:22)",
+      "note": "Jezebel, wife of Ahab, introduced the worship of Baal into Israel. John uses her as a figure of idolatry within the church of Thyatira."
+    },
+    "rev-balaam": {
+      "title": "The teaching of Balaam",
+      "antitype": "Those who teach eating food sacrificed to idols and committing fornication, like Balaam (Rev 2:14; Num 22-24; Num 31:16)",
+      "note": "Balaam, who could not curse Israel, advised making the people stumble into idolatry and immorality (Num 31:16)."
+    },
+    "rev-dos-testigos-elias-moises": {
+      "title": "The two witnesses with the power of Moses and Elijah",
+      "antitype": "The two witnesses who give testimony with power to shut the sky and turn waters into blood (Rev 11:5-6; 1Kgs 17:1; Exod 7:17-20)",
+      "note": "The text does not name them. The power to shut the sky recalls Elijah (1Kgs 17:1), and the power to turn waters into blood and strike with plagues recalls Moses (Exod 7:17-20)."
+    },
+    "rev-paraiso-eden": {
+      "title": "God's paradise as the restored Eden",
+      "antitype": "The restored Eden, where the river of life and the tree of life are within reach of the redeemed (Rev 2:7; 22:1-2; Gen 2:8-10)",
+      "note": "Revelation uses the word paradise, as Gen 2:8 does in the LXX, for the place where God restores access to the tree of life."
+    },
+    "rev-arbol-vida": {
+      "title": "The tree of life in God's paradise",
+      "antitype": "The tree of life, restored for the victors in the city of God (Rev 2:7; 22:2, 22:14; Gen 2:9; 3:22-24)",
+      "note": "The tree of life of Eden, forbidden after the fall (Gen 3:22-24), returns in God's paradise for the victors. It repeats the type in Gen.json, here as an object."
+    },
+    "rev-rio-agua-de-vida": {
+      "title": "The river of the water of life",
+      "antitype": "The river of the water of life that flows from the throne of God and of the Lamb (Rev 22:1; Gen 2:10-14; Ezek 47:1-12)",
+      "note": "The river of Eden divides into four headwaters; the river of Revelation flows from the throne, as the river in Ezekiel's vision flows from the temple."
+    },
+    "rev-candelabro-de-oro": {
+      "title": "The golden lampstand with seven branches",
+      "antitype": "The church, bearing the light of Christ in the midst of the world (Rev 1:20; Exod 25:31-37; Zech 4:2)",
+      "note": "The lampstand of the tabernacle and the temple is the object John sees. He himself says the lampstands are the churches."
+    },
+    "rev-maná-escondido": {
+      "title": "The hidden manna",
+      "antitype": "The hidden food that Christ gives the victor (Rev 2:17; Exod 16:33-34; John 6:31-35)",
+      "note": "A jar of manna was kept before the testimony (Exod 16:33-34). John associates it with the food Christ gives to the victors."
+    },
+    "rev-arca-del-pacto": {
+      "title": "The ark of the covenant in the heavenly temple",
+      "antitype": "The ark of the covenant, sign of the covenant and of God's presence (Rev 11:19; Exod 25:10-22; 1Kgs 8:6)",
+      "note": "When God's temple in heaven opens, the ark of his covenant appears; in Israel it was in the Most Holy Place."
+    },
+    "rev-altar-incienso": {
+      "title": "The altar of incense and the prayers of the saints",
+      "antitype": "The prayers of the saints that rise before God from the heavenly altar (Rev 8:3-4; Exod 30:1-10)",
+      "note": "An angel offers incense at the golden altar before the throne, as in the worship of the tabernacle."
+    },
+    "rev-templo-celestial": {
+      "title": "The heavenly temple and the tabernacle of testimony",
+      "antitype": "God's sanctuary in heaven, where the redeemed serve him and from which the final plagues come out (Rev 7:15; 15:5-8; Exod 25:8-9; 40:34-35)",
+      "note": "The servants serve God in his temple (7:15), and in 15:5 the tabernacle of testimony is opened in heaven."
+    },
+    "rev-morada-de-dios": {
+      "title": "God's dwelling with humankind without a temple",
+      "antitype": "God himself dwells with his people, and there is no temple because he is the sanctuary (Rev 21:3, 21:22; Exod 25:8; Ezek 37:27)",
+      "note": "The tabernacle was God's dwelling with humans (Exod 25:8). In the new Jerusalem God's presence replaces the temple."
+    },
+    "rev-jerusalen-nueva": {
+      "title": "The new Jerusalem, the holy city of God",
+      "antitype": "The holy city coming down from heaven, the bride of the Lamb (Rev 21:2, 21:10; Isa 52:1)",
+      "note": "Jerusalem and Mount Zion are the place of God's presence and of hope; Revelation presents it as a city descending from heaven."
+    },
+    "rev-mar-ya-no-existe": {
+      "title": "The sea that is no more: the end of chaos and judgment",
+      "antitype": "The sea disappears in the new creation, when there is no longer chaos or separation from God (Rev 21:1; Gen 1:2; Isa 27:1; Exod 14:21-29)",
+      "note": "In the OT the sea is the place of chaos and judgment that God rules: the flood (Gen 6-8), the crossing of the Red Sea (Exod 14), and the sea monster defeated (Isa 27:1). In the new creation it no longer exists. This is a typology of the sea as a figure of judgment and chaos, not of the sea as a physical place."
+    },
+    "rev-boda-del-cordero": {
+      "title": "The Lamb's wedding and the wedding supper",
+      "antitype": "The church, the bride of the Lamb, at the final wedding (Rev 19:7-9; 21:9; Hos 2:19-20)",
+      "note": "The wedding reproduces the image of the marriage covenant in Hosea. The bride is the holy city of 21:9-10."
+    },
+    "rev-hijo-del-hombre": {
+      "title": "The glorified Son of Man seen by Daniel",
+      "antitype": "Christ, the Son of Man with white head and hair, eyes like fire and feet like bronze (Rev 1:13-16; 14:14; Dan 7:9, 13; 10:5-6)",
+      "note": "John sees someone like a son of man, as in Daniel 7:13. His hair white as wool recalls the Ancient of Days in Daniel 7:9, and the feet of burnished bronze come from Daniel's vision in 10:5-6."
+    },
+    "rev-espada-de-la-boca": {
+      "title": "The sword that comes out of the mouth",
+      "antitype": "Christ, whose word judges and strikes like a two-edged sword (Rev 1:16; 19:15; Isa 11:4; 49:2)",
+      "note": "The servant of Isaiah 49:2 has a mouth like a sharp sword, and the shoot of Isaiah 11:4 strikes the earth with the rod of his mouth. Revelation joins both features in the Christ who judges."
+    },
+    "rev-llave-de-david": {
+      "title": "The key of David",
+      "antitype": "Christ, who has the key of David: what he opens no one shuts (Rev 3:7; 1:18; Isa 22:20-22)",
+      "note": "Eliakim, steward of David's house, receives the key on his shoulder, and no one shuts what he opens (Isa 22:22). Revelation applies the key to Christ, who holds the keys of death and Hades (1:18)."
+    },
+    "rev-salmo-2-rey-ungido": {
+      "title": "The anointed king who rules with an iron rod",
+      "antitype": "Christ, the Son and king to whom God gives the nations, who rules with an iron rod and conquers the kings of the earth (Rev 2:27; 12:5; 16:14; 19:15, 19; Ps 2:2, 8-9; Ps 89:27)",
+      "note": "Psalm 2 presents the king of Zion, son of God, against whom the nations rebel and to whom God gives the nations. Revelation applies it to Christ. The “firstborn, ruler of the kings of the earth” (1:5) recalls Psalm 89:27. The messianic reading of the psalm is traditional."
+    },
+    "rev-siete-espiritus": {
+      "title": "The seven spirits of God",
+      "antitype": "The Holy Spirit in his fullness, sent to the whole earth from the throne of God (Rev 1:4; 4:5; 5:6; Zech 4:2, 10)",
+      "note": "The seven eyes of the Lord that roam the earth and the seven lamps of Zechariah 4 are the Spirit of God (Zech 4:10). Isaiah 11:2 describes the Spirit of the Lord in seven features; that traditional reading helps explain the number."
+    },
+    "rev-trono-ezequiel": {
+      "title": "The throne in Ezekiel's vision",
+      "antitype": "God's throne in heaven, surrounded by a rainbow and a sea of glass (Rev 4:2-6; Ezek 1:1, 22, 26-28; Exod 24:10)",
+      "note": "John sees a throne with a rainbow around it, as Ezekiel does (Ezek 1:26-28), and a sea like glass, like the crystal firmament of Ezekiel 1:22. Exodus 24:10 describes a pavement like sapphire beneath God's feet."
+    },
+    "rev-seres-vivientes-ezequiel": {
+      "title": "The four living creatures",
+      "antitype": "The four living creatures with the faces of a lion, calf, human, and eagle, full of eyes (Rev 4:6-8; Ezek 1:5-10; 10:14)",
+      "note": "In Ezekiel each creature has four faces; in Revelation each has one, but the four are the same as in Ezekiel 1:10."
+    },
+    "rev-serafines-isaias": {
+      "title": "The six-winged beings who proclaim God's holiness",
+      "antitype": "Six-winged beings who cry without ceasing: Holy, holy, holy (Rev 4:8; Isa 6:2-4)",
+      "note": "Isaiah sees six-winged seraphim in the temple crying “Holy, holy, holy,” and the house fills with smoke (Isa 6:2-4). Revelation places these beings before the throne with the same song and the same six wings."
+    },
+    "rev-rollo-ezequiel": {
+      "title": "The scroll written on both sides",
+      "antitype": "The book written inside and outside, sealed with seven seals, which only the Lamb can open (Rev 5:1-5; Ezek 2:9-10)",
+      "note": "Ezekiel receives a scroll written on the front and back, with laments, mourning, and woes (Ezek 2:9-10). Revelation describes a scroll written on both sides whose opening belongs to the Lamb."
+    },
+    "rev-rollo-dulce-como-miel": {
+      "title": "The scroll that is eaten and is sweet as honey",
+      "antitype": "The little scroll the prophet eats: sweet in the mouth and bitter in the stomach, with the command to prophesy again (Rev 10:8-11; Ezek 3:1-4)",
+      "note": "Ezekiel eats the scroll, which is sweet as honey in his mouth (Ezek 3:3), and receives the mission to speak to the peoples (Ezek 3:4). John repeats the action and the command: “you must prophesy again” (Rev 10:11)."
+    },
+    "rev-libro-sellado-daniel": {
+      "title": "Daniel's sealed book",
+      "antitype": "The words sealed until the time of the end and the words no longer sealed because the time is near (Rev 10:4; 22:10; Dan 8:26; 12:4, 9)",
+      "note": "Daniel is commanded to seal the book until the time of the end (Dan 12:4, 9). John seals what he heard from the seven thunders (10:4), and then receives the opposite command: not to seal the words of the prophecy (22:10)."
+    },
+    "rev-dragon-diez-cuernos": {
+      "title": "The ten-horned dragon that sweeps away the stars",
+      "antitype": "The dragon with seven heads and ten horns that drags a third of the stars (Rev 12:3-4; Dan 7:7; 8:10)",
+      "note": "Daniel's fourth beast has ten horns (Dan 7:7), and the little horn throws some of the stars to the ground (Dan 8:10). Revelation combines both features in the dragon that pursues the woman."
+    },
+    "rev-bestia-del-mar": {
+      "title": "The beast rising from the sea, like Daniel's beasts",
+      "antitype": "The sea beast with features of a leopard, bear, and lion and ten horns, a figure of power hostile to God and his people (Rev 13:1-2; 17:3; Dan 7:2-7, 21, 24)",
+      "note": "Daniel sees four beasts coming up from the sea stirred by four winds (Dan 7:2-3). John sees a single sea beast with Daniel's beasts: leopard, bear, and lion (Dan 7:4-6). Its ten horns are ten kings (Dan 7:24), and it makes war against the saints (Dan 7:21). The question “Who is like the beast?” (Rev 13:4) parodies “Who is like you, Lord?” from the song of Moses (Exod 15:11)."
+    },
+    "rev-falso-profeta": {
+      "title": "The false prophet who performs signs and deceives",
+      "antitype": "The false prophet who performs great signs, makes fire come down from heaven, and deceives the inhabitants of the earth (Rev 13:13-14; 19:20; Deut 13:1-3; Exod 7:11-12)",
+      "note": "Deuteronomy 13:1-3 warns about the prophet who performs signs and wonders to turn God's people away. Pharaoh's magicians imitated the plagues (Exod 7:11-12, 22). The fire coming down from heaven recalls Elijah, but here it is deception, not a sign from God (1Kgs 18:38)."
+    },
+    "rev-imagen-de-la-bestia": {
+      "title": "The image of the beast that speaks",
+      "antitype": "The image before which worship is demanded under penalty of death (Rev 13:14-15; 14:9-11; Dan 3:4-6, 15)",
+      "note": "Nebuchadnezzar sets up a statue that everyone must worship, under penalty of being thrown into the furnace of fire (Dan 3:4-6, 15). Revelation describes an image to which breath is given and which kills whoever does not worship it."
+    },
+    "rev-nombre-en-la-frente": {
+      "title": "The seal, the mark, and the name on the forehead",
+      "antitype": "The name of God and of the Lamb on the foreheads of his people, in contrast to the mark of the beast (Rev 7:3; 14:1; 22:4; 13:16; Exod 28:36-38; Ezek 9:4)",
+      "note": "The high priest's headband bore “Holy to the Lord” on the forehead (Exod 28:36-38). Ezekiel marks on the forehead those who lament (Ezek 9:4). The mark of the beast is a counterfeit of God's seal; Exodus 13:9, 16 and Deuteronomy 6:8 speak of signs on the hand and between the eyes."
+    },
+    "rev-abel-sangre-clama": {
+      "title": "The martyrs under the altar, whose blood cries out",
+      "antitype": "The martyrs whose blood cries out for justice from the altar, like the blood of Abel (Rev 6:9-11; Gen 4:10)",
+      "note": "The blood of Abel cries out from the ground (Gen 4:10). Those slain for the word of God cry out from under the altar (Rev 6:9-10). That Abel was the first martyr is tradition, not a datum of the text."
+    },
+    "rev-caballos-de-zacarias": {
+      "title": "The four horses of Zechariah's vision",
+      "antitype": "The white, red, black, and pale green horses that go out for judgment, war, and death (Rev 6:2-8; Zech 1:8; 6:2-3)",
+      "note": "Zechariah sees red, black, white, and dappled horses that roam the earth (Zech 6:2-3). Revelation gathers them into four horsemen. The colors white, red, and black match Zechariah; the pale green does not appear there. The meaning of the riders is Revelation's own (an interpretive reading)."
+    },
+    "rev-siete-trompetas-jericho": {
+      "title": "The seven trumpets of Jericho",
+      "antitype": "The seven trumpets that announce judgment on the earth (Rev 8:2, 6; 11:15; Josh 6:4-20; Num 10:2-10)",
+      "note": "Joshua circles Jericho with seven trumpets for seven days (Josh 6:4-20). Revelation uses seven trumpets in sequence; the parallel is one of structure and of the sound of judgment (an interpretive reading)."
+    },
+    "rev-trompetas-plagas-egipto": {
+      "title": "Hail, fire, and blood at the sounding of the trumpets",
+      "antitype": "Hail and fire mixed with blood, and the sea turned to blood, as in the plagues of Egypt (Rev 8:7-9; Exod 7:20-21; 9:23-25)",
+      "note": "The first trumpet brings hail and fire mixed with blood (Rev 8:7), like the hail mixed with fire of Exodus 9:24. The second turns the sea to blood (Rev 8:8), like the water of the Nile in Exodus 7:20-21."
+    },
+    "rev-mara-aguas-amargas": {
+      "title": "The bitter waters of Marah",
+      "antitype": "Bitter waters like wormwood that cause death (Rev 8:10-11; Exod 15:23-25)",
+      "note": "At Marah the water was bitter and they could not drink it (Exod 15:23). The echo is in the word “bitter” and in water that kills or cannot be drunk. The piece of wood that sweetens it does not appear in Revelation."
+    },
+    "rev-tinieblas-egipto": {
+      "title": "The darkness over the sun and the throne of the beast",
+      "antitype": "Darkness covering the sun, the day, and the kingdom of the beast, as the darkness over Egypt (Rev 8:12; 9:2; 16:10; Exod 10:21-23)",
+      "note": "Exodus 10:21-23 describes darkness that can be felt over Egypt, while the Israelites have light. The fourth trumpet darkens a third of the sun and of the day (Rev 8:12), and the fifth plunges the throne of the beast into darkness (Rev 16:10)."
+    },
+    "rev-langostas-egipto": {
+      "title": "The locusts that come out of the smoke of the pit",
+      "antitype": "Locusts that come out of smoke that darkens the sun and the air, like the locusts of Egypt (Rev 9:2-3, 7-10; Exod 10:12-15)",
+      "note": "Exodus 10:14-15 describes locusts that cover the land and darken it, leaving no greenery. John adds the smoke of a furnace and scorpion stings."
+    },
+    "rev-ranas-egipto": {
+      "title": "Frog-like spirits coming out of the dragon's mouth",
+      "antitype": "Unclean spirits like frogs that gather the kings for battle, like the plague of frogs in Egypt (Rev 16:13-14; Exod 8:2-7)",
+      "note": "In Exodus 8:2-7 the frogs come up and cover the land, and Egypt's magicians do the same with their enchantments. John sees three spirits like frogs coming out of the mouth of the dragon, of the beast, and of the false prophet."
+    },
+    "rev-eufrates-seco": {
+      "title": "The Euphrates that dries up to make way for the kings",
+      "antitype": "The Euphrates, the border of the promised land, which dries up to make way for an army (Rev 16:12; 9:14; Gen 15:18; Exod 14:21-22; Josh 3:17)",
+      "note": "The Euphrates is the boundary of the promised land (Gen 15:18). Just as the Red Sea and the Jordan dried up so that Israel could cross (Exod 14:21-22; Josh 3:17), the river dries up to open a path for the kings of the east. Reading the crossing as a new exodus is interpretive."
+    },
+    "rev-armagedon-megido": {
+      "title": "Armageddon, the hill of Megiddo",
+      "antitype": "Megiddo, the site of the decisive battle where the kings gather (Rev 16:16; Judg 5:19-20; 2Kgs 23:29-30)",
+      "note": "Megiddo was the scene of Deborah's victory over Sisera, in which the stars fought from heaven (Judg 5:19-20), and of the death of King Josiah (2Kgs 23:29-30). The name Armageddon (har Megiddo, hill of Megiddo) and the parallel with the stars are traditional."
+    },
+    "rev-copa-de-la-ira": {
+      "title": "The golden cup filled with God's wrath",
+      "antitype": "The cup of the wine of God's wrath, which Babylon and those who worship the beast drink (Rev 14:10; 16:19; 17:4; 18:6; Jer 25:15; 51:7; Ps 75:8)",
+      "note": "God gives the nations the cup of wrath (Jer 25:15), and Babylon is “a golden cup in the Lord's hand” that makes the earth drunk (Jer 51:7). Revelation joins the harlot's golden cup with the cup of wrath."
+    },
+    "rev-gran-ramera": {
+      "title": "The great harlot seated on many waters",
+      "antitype": "The harlot who seduces the nations, seated on many waters, who is stripped and burned (Rev 17:1-6, 15-16; Ezek 16:37-41; 23:25-29; Jer 51:13)",
+      "note": "Ezekiel describes Jerusalem and her sisters as harlots who prostitute themselves with empires, and who are stripped and burned (Ezek 16:37-41; 23:25-29). Jeremiah calls Babylon “she who dwells by many waters” (Jer 51:13)."
+    },
+    "rev-salid-de-babilonia": {
+      "title": "Come out of Babylon, my people",
+      "antitype": "The call to leave the city before judgment, like Lot's departure from Sodom (Rev 18:4; Gen 19:15-17; Isa 52:11; Jer 51:6, 45)",
+      "note": "Lot must leave Sodom without looking back (Gen 19:15-17). Isaiah and Jeremiah call the people to come out of Babylon (Isa 52:11; Jer 51:6, 45). Revelation takes up the call of Isaiah and Jeremiah, but does not name Lot: the connection with Lot is interpretive."
+    },
+    "rev-tiro-mercaderes": {
+      "title": "The merchants who weep over the commercial city",
+      "antitype": "The lament of merchants and sailors over the great rich city, with dust on their heads (Rev 18:11-19; Ezek 26:16-18; 27:12-36)",
+      "note": "Ezekiel sings the lament over Tyre: its list of merchandise (Ezek 27:12-24), the dust thrown on the heads (Ezek 27:30), and the princes of the sea who come down from their thrones (Ezek 26:16). Revelation reproduces the lament with cargoes and the people of the sea."
+    },
+    "rev-piedra-al-mar": {
+      "title": "The stone thrown into the sea: Babylon will not rise",
+      "antitype": "A great millstone thrown into the sea, a sign that the city will fall and never rise (Rev 18:21; Jer 51:63-64)",
+      "note": "Jeremiah ties a scroll to a stone and throws it into the Euphrates to declare that Babylon will sink and not rise (Jer 51:63-64). John makes the same gesture with a millstone."
+    },
+    "rev-jinete-caballo-blanco": {
+      "title": "The faithful and true rider on the white horse",
+      "antitype": "Christ, the faithful and true rider who judges, treads the winepress of wrath, and wears a robe dipped in blood (Rev 19:11-16; Isa 63:1-6; Ps 45:3-6; Gen 49:11)",
+      "note": "Isaiah 63:1-3 presents the one who comes from Edom with garments stained red, who treads the winepress alone. Psalm 45:4 describes the king who rides for truth and justice. Genesis 49:11 speaks of washing garments in the blood of the grape. Revelation ascribes these features to Christ."
+    },
+    "rev-cena-de-dios-aves": {
+      "title": "The great supper of God and the birds of prey",
+      "antitype": "God's supper at which the birds eat the flesh of defeated kings and captains (Rev 19:17-21; Ezek 39:17-20)",
+      "note": "Ezekiel calls the birds to God's supper to eat the flesh of Gog's warriors (Ezek 39:17-20). Revelation takes it up as “the great supper of God,” in contrast to the wedding supper of the Lamb (Rev 19:9)."
+    },
+    "rev-gog-magog": {
+      "title": "Gog and Magog, gathered against the camp of the saints",
+      "antitype": "Gog and Magog, gathered against the camp and the beloved city, consumed by fire from heaven (Rev 20:8-9; Ezek 38:2, 22; 39:1-6)",
+      "note": "Ezekiel prophesies against Gog of the land of Magog (Ezek 38:2), who is defeated with fire and brimstone from heaven (Ezek 38:22). Revelation places it at the end of the thousand years."
+    },
+    "rev-trono-blanco-juicio": {
+      "title": "The great white throne of judgment",
+      "antitype": "The judge's throne, with open books and the dead judged (Rev 20:11-12; Dan 7:9-10)",
+      "note": "Daniel sees thrones set in place and the Ancient of Days seated, dressed in white, with hair like wool, and the books opened (Dan 7:9-10). Revelation describes the white throne and the open books of the final judgment."
+    },
+    "rev-libro-de-la-vida": {
+      "title": "The book of life",
+      "antitype": "The book where the names of the redeemed have been written since the foundation of the world (Rev 3:5; 13:8; 20:12, 15; 21:27; Exod 32:32-33; Dan 12:1)",
+      "note": "Moses asks to be blotted out of the book that God has written if he does not forgive the people (Exod 32:32-33). Daniel announces that those written in the book will be saved (Dan 12:1). Revelation affirms that the faithful name will not be blotted out (Rev 3:5)."
+    },
+    "rev-santos-juicio-y-reino": {
+      "title": "The saints to whom judgment and the kingdom are given",
+      "antitype": "The saints who reign with Christ and receive judgment, the people of God in their victory (Rev 20:4-6; Dan 7:9, 18, 22, 27)",
+      "note": "In Daniel 7, judgment is given to the saints of the Most High, who receive the kingdom (Dan 7:22, 27). Reading the church in them is interpretive, but Daniel's text speaks of a holy people and not of an individual."
+    },
+    "rev-tiempo-tiempos-y-medio": {
+      "title": "A time, times, and half a time: forty-two months",
+      "antitype": "The period of oppression of three and a half years, with the woman's refuge in the wilderness (Rev 11:2-3; 12:6, 14; 13:5; Dan 7:25; 12:7)",
+      "note": "Daniel speaks of a time, times, and half a time during which the persecutor oppresses the saints (Dan 7:25; 12:7). Revelation expresses it as forty-two months (11:2; 13:5) or as 1,260 days (11:3; 12:6)."
+    },
+    "rev-miguel-y-el-dragon": {
+      "title": "Michael and his angels against the dragon",
+      "antitype": "Michael, prince of the angels, who fights against the dragon and throws him out of heaven (Rev 12:7-9; Dan 10:13, 21; 12:1)",
+      "note": "Daniel names Michael as the prince who defends the people (Dan 10:21; 12:1). Revelation presents him in combat against the dragon. The connection is one of name and function; the heavenly battle is specific to Revelation."
+    },
+    "rev-tierra-abre-la-boca": {
+      "title": "The earth that opens its mouth and swallows the river",
+      "antitype": "The earth that opens its mouth to swallow the flood hurled against the woman (Rev 12:15-16; Num 16:30-32; Exod 15:12)",
+      "note": "The earth opens and swallows Korah and his people (Num 16:30-32), and in the song of the sea the earth swallows the enemies (Exod 15:12). Jude mentions the rebellion of Korah (Jude 1:11)."
+    },
+    "rev-josue-sumo-sacerdote": {
+      "title": "The high priest in clean garments and the defeated accuser",
+      "antitype": "The priest whom God clothes in clean garments before the defeated accuser (Rev 3:4-5, 18; 12:10; Zech 3:1-5)",
+      "note": "In Zechariah 3, Satan accuses Joshua the high priest; the Lord rebukes him, removes his filthy clothes, and clothes him in festal garments (Zech 3:1-5). Revelation speaks of the white garments of those who have not soiled theirs (3:4-5) and of the accuser of the brothers who is thrown down (12:10)."
+    },
+    "rev-primicias-para-dios": {
+      "title": "The firstfruits for God and for the Lamb",
+      "antitype": "The redeemed as firstfruits offered to God and to the Lamb (Rev 14:4; Lev 23:9-11; 1Cor 15:20, 23)",
+      "note": "At the Feast of Firstfruits the first sheaf of the harvest was presented to the Lord (Lev 23:10-11). Linking that firstfruits with the resurrection of Christ (1Cor 15:20) is traditional."
+    },
+    "rev-fiesta-de-tabernaculos": {
+      "title": "The palms and the Feast of Booths",
+      "antitype": "The multitude with palms under God's tabernacle, as at the Feast of Booths (Rev 7:9, 15; Lev 23:40-43)",
+      "note": "At the Feast of Booths the people take palm branches and dwell in booths to remember the wilderness journey (Lev 23:40-43). Revelation sees the multitude with palms and God spreading his tabernacle over them."
+    },
+    "rev-monte-sion-cordero": {
+      "title": "Mount Zion, where the Lamb stands",
+      "antitype": "Mount Zion, where the Lamb is with the redeemed (Rev 14:1; Ps 2:6)",
+      "note": "In Psalm 2:6 God has set his king on Zion. Revelation places the Lamb on Mount Zion with the 144,000."
+    },
+    "rev-pastor-fuentes-de-agua": {
+      "title": "The shepherd who leads to springs of water",
+      "antitype": "The Lamb as shepherd who leads to springs of living waters and wipes away tears (Rev 7:16-17; Ps 23:1-2; Ezek 34:23)",
+      "note": "Ezekiel 34:23 promises a shepherd, “my servant David,” and Psalm 23 describes the Lord who leads to waters of rest. Revelation joins the two in the Lamb-shepherd."
+    },
+    "rev-teofania-sinai": {
+      "title": "Lightning, thunder, earthquake, and smoke as at Sinai",
+      "antitype": "Lightning, thunder, and earthquake as in God's presence at Sinai (Rev 4:5; 8:5; 11:19; 16:18; Exod 19:16-19)",
+      "note": "At Sinai there is thunder, lightning, a thick cloud, the sound of a trumpet, smoke, and earthquake when God descends (Exod 19:16-18). Revelation repeats the scene at moments of the revelation of the throne and of judgment."
+    },
+    "rev-testigos-resucitan": {
+      "title": "The dead witnesses who rise and ascend to heaven",
+      "antitype": "The two witnesses who rise by the breath of God and ascend in the cloud (Rev 11:11-12; Ezek 37:5-10; 2Kgs 2:11)",
+      "note": "Ezekiel sees dry bones that come to life when breath enters them and they stand on their feet (Ezek 37:5-10). Elijah ascends to heaven in a whirlwind (2Kgs 2:11). The two witnesses are presented with the powers of Moses and Elijah (11:5-6)."
+    },
+    "rev-cana-de-medir": {
+      "title": "The measuring reed for the temple and the city",
+      "antitype": "The measuring reed that measures the temple, the altar, and the new city (Rev 11:1; 21:15-17; Ezek 40:3-5; Zech 2:1-2)",
+      "note": "Ezekiel is taken to a man with a measuring reed who measures the wall and the temple (Ezek 40:3-5). Zechariah sees a man with a measuring line for Jerusalem (Zech 2:1-2)."
+    },
+    "rev-doce-puertas-de-las-tribus": {
+      "title": "The twelve gates with the names of the tribes",
+      "antitype": "The square city with twelve gates bearing the names of the tribes, three on each side (Rev 21:12-14, 16; Ezek 48:16, 30-35)",
+      "note": "Ezekiel's city has equal sides of 4,500 cubits and twelve gates bearing the names of the tribes of Israel, three on each side (Ezek 48:16, 30-35). Revelation reproduces the plan: twelve gates, three on each side, names of tribes, and a square city."
+    },
+    "rev-cubo-lugar-santisimo": {
+      "title": "The square city as the Most Holy Place",
+      "antitype": "The new Jerusalem is a perfect cube, like the Most Holy Place of the temple (Rev 21:16; 1Kgs 6:20)",
+      "note": "John says the city is “laid out as a square,” with equal length, width, and height (21:16). The comparison with the cube of the Most Holy Place (1Kgs 6:20) is interpretive; the text of Revelation does not mention it."
+    },
+    "rev-piedras-del-pectoral": {
+      "title": "The twelve stones of the breastpiece in the foundations",
+      "antitype": "The twelve precious stones of the city's foundations, like those of the high priest's breastpiece (Rev 21:19-20; Exod 28:17-20; 39:10-13)",
+      "note": "The high priest's breastpiece bore twelve precious stones (Exod 28:17-20). Many of the names of the foundation stones match that list, though not in the same order."
+    },
+    "rev-hijo-heredero": {
+      "title": "The victor, heir and child of God",
+      "antitype": "The victor who inherits all things and is a child of God (Rev 21:7; 2Sam 7:14)",
+      "note": "God promises David a descendant whose father he will be, and he will be a son (2Sam 7:14). Revelation applies the formula to the victors; its application to the new creation belongs to Revelation."
+    },
+    "rev-angeles-de-lino": {
+      "title": "The angels clothed in linen with golden belts",
+      "antitype": "The seven angels clothed in linen and girded with gold who pour out the bowls of wrath (Rev 15:6-7; Ezek 9:2-3, 11; Lev 16:4)",
+      "note": "Ezekiel sees a man clothed in linen with a scribe's inkhorn, beside six men with weapons of destruction (Ezek 9:1-3). Linen is priestly clothing (Lev 16:4). The connection with the angels of judgment is one of structure and clothing."
+    }
+  }
+}

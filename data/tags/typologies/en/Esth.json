@@ -1,0 +1,39 @@
+{
+  "items": {
+    "esth-ester-intercesora": {
+      "title": "Esther, an intercessor who risks her life",
+      "antitype": "The Church, a bride who intercedes before the King for her people, and Christ as mediator who presents himself before the Father (Heb 4:16; 1Tim 2:5)",
+      "note": "Traditional. Esther comes before the king without being called, risking her life (4:16), and her intercession saves her people. Christian tradition sees her as a figure of the Church and of intercession. The New Testament does not mention her. The book never names God; providence is perceived only in the events."
+    },
+    "esth-mardoqueo-libertador": {
+      "title": "Mordecai, the one who seeks the good of his people",
+      "antitype": "Christ, who seeks the good of his people and speaks peace to all (Isa 9:6; Acts 10:36; Heb 2:17)",
+      "note": "Traditional. Mordecai, of the tribe of Benjamin, is the one who brings deliverance to the Jews and is honored beside the king. His traits (seeking the good of his people and speaking peace) are applied to Christ, although the text does not present him as a prophecy. The book does not name God."
+    },
+    "esth-purim": {
+      "title": "The feast of Purim instituted to remember the deliverance",
+      "antitype": "The Lord's Supper as a memorial of the deliverance (Luke 22:19; 1Cor 11:24-26)",
+      "note": "The Jews institute the feast of Purim to remember the deliverance. Traditional reading: the commemorative feast foreshadows the memorial instituted by Christ. The book does not name God."
+    },
+    "esth-liberacion-judios": {
+      "title": "The victory of the Jews over their enemies",
+      "antitype": "The victory of Christ over his enemies and the deliverance of his own (Col 2:15; 1Cor 15:25-26)",
+      "note": "The Jews defeat their enemies on the day set for their destruction. Traditional reading of the deliverance as a figure of the victory of Christ."
+    },
+    "esth-aman-adversario": {
+      "title": "Haman, the enemy who seeks to destroy the people",
+      "antitype": "Satan, the adversary and accuser who seeks to destroy the elect (Rev 12:10; 1Pet 5:8)",
+      "note": "Haman the Agagite, enemy of the Jews (3:1), is called adversary and enemy (7:6). Traditional reading: his figure prefigures the enemy of God and of his people."
+    },
+    "esth-tercer-dia": {
+      "title": "Esther appears on the third day and obtains life",
+      "antitype": "Christ, who rises on the third day (1Cor 15:4; Luke 24:7)",
+      "note": "Esther presents herself before the king on the third day of fasting and is received with favor (5:2). Traditional reading: the third day and the life granted before the king point to the resurrection of Christ."
+    },
+    "esth-mardoqueo-exaltado": {
+      "title": "Mordecai, humiliated by Haman and exalted by the king",
+      "antitype": "Christ, humiliated and exalted by the Father (Phil 2:8-9)",
+      "note": "Mordecai is clothed in glory and paraded through the city after the humiliation that Haman had imposed on him. Traditional reading: the passage from humiliation to exaltation is applied to Christ."
+    }
+  }
+}

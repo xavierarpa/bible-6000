@@ -1,0 +1,655 @@
+{
+  "book": "Rev",
+  "typologies": [
+    {
+      "id": "rev-mar-de-vidrio-cantico-moises",
+      "title": "El mar de vidrio y el cántico de Moisés",
+      "type": "Objeto",
+      "passages": ["15:2-4"],
+      "antitype": "La iglesia victoriosa que canta el cántico de Moisés y del Cordero junto al mar, a salvo del juicio (Ap 15:3; Éx 15:1-18)",
+      "note": "Los vencedores están junto a un mar mezclado con fuego y cantan el cántico de Moisés, siervo de Dios. Apocalipsis cita explícitamente el cántico de Moisés; la imagen del mar como lugar de liberación y del pueblo que canta tras el juicio sobre los enemigos proviene de Éxodo 15."
+    },
+    {
+      "id": "rev-reino-sacerdotes",
+      "title": "Un reino de sacerdotes para Dios",
+      "type": "Institución",
+      "passages": ["1:6", "5:10", "20:6"],
+      "antitype": "La iglesia, hecha reino y sacerdotes para Dios (1 P 2:9; Ap 1:6; Ap 5:10)",
+      "note": "Dios llama a Israel a ser reino de sacerdotes (Éx 19:6). Apocalipsis aplica a los redimidos la misma condición, y Pedro la aplica a la iglesia. El eco de Éxodo 19:6 en Apocalipsis es de contenido, no una cita directa."
+    },
+    {
+      "id": "rev-alas-de-aguila",
+      "title": "La mujer que recibe alas de águila para huir al desierto",
+      "type": "Evento",
+      "passages": ["12:6", "12:14"],
+      "antitype": "El pueblo de Dios, sostenido y protegido en el desierto lejos del dragón (Éx 19:4; Ap 12:6)",
+      "note": "Dios recuerda a Israel que lo llevó sobre alas de águila hasta sí mismo (Éx 19:4). La lectura del éxodo como trasfondo de la huida de la mujer al desierto es tradicional y se apoya en el eco de los detalles, no en una cita explícita."
+    },
+    {
+      "id": "rev-dos-olivos-candelabros",
+      "title": "Los dos olivos y los dos candelabros",
+      "type": "Objeto",
+      "passages": ["11:3-4"],
+      "antitype": "Los testigos de Dios en la tierra, la iglesia que da testimonio en medio del mundo (Ap 1:20; Zac 4:2-3, 11-14)",
+      "note": "Apocalipsis identifica a los dos testigos con los dos olivos y los dos candelabros de Zacarías 4, que se explica como los dos ungidos junto al Señor de toda la tierra. Juan dice que los candelabros son las iglesias (Ap 1:20). La identificación de los testigos con Moisés y Elías es tradición posterior, no está en el texto."
+    },
+    {
+      "id": "rev-plagas-egipto",
+      "title": "Las plagas de Egipto y las copas del juicio",
+      "type": "Evento",
+      "passages": ["16:2-4", "16:8-9", "16:21"],
+      "antitype": "El juicio de Dios sobre los enemigos de su pueblo con plagas semejantes a las de Egipto (Ap 16:2-21; Éx 7:17-21; 9:23-25)",
+      "note": "Las copas traen úlcera, sangre en el mar y en los ríos, calor abrasador y granizo, como en las plagas de Éxodo. Juan las llama las últimas plagas (15:1)."
+    },
+    {
+      "id": "rev-egipto-ciudad-espiritual",
+      "title": "Egipto como símbolo de opresión",
+      "type": "Lugar",
+      "passages": ["11:8"],
+      "antitype": "La gran ciudad que oprime a los testigos, llamada espiritualmente Sodoma y Egipto (Ap 11:8; Éx 1:8-14)",
+      "note": "El lugar donde fue crucificado el Señor se identifica con Sodoma y Egipto: opresión y rebelión contra Dios."
+    },
+    {
+      "id": "rev-babilonia-caida",
+      "title": "Babilonia, la gran ciudad caída",
+      "type": "Lugar",
+      "passages": ["14:8", "18:2"],
+      "antitype": "La Babilonia escatológica, símbolo del poder que se opone a Dios, que cae (Ap 14:8; 18:2; Is 21:9; Jer 51:8)",
+      "note": "El anuncio de la caída de Babilonia reproduce los oráculos de Isaías y Jeremías contra la Babilonia histórica."
+    },
+    {
+      "id": "rev-cordero-pascual",
+      "title": "El Cordero inmolado y la sangre que salva",
+      "type": "Institución",
+      "passages": ["5:6", "5:9", "12:11"],
+      "antitype": "Cristo, el Cordero inmolado cuya sangre redime a los suyos (Ap 5:9; 12:11; Éx 12:3-13; 1 Cor 5:7)",
+      "note": "Juan ve al Cordero como inmolado, y los vencedores vencen por la sangre del Cordero. La Pascua de Éxodo 12 es el trasfondo."
+    },
+    {
+      "id": "rev-leon-de-juda",
+      "title": "El León de la tribu de Judá",
+      "type": "Persona",
+      "passages": ["5:5"],
+      "antitype": "Cristo, el León de la tribu de Judá que vence y abre el libro (Ap 5:5; Gn 49:9-10)",
+      "note": "Jacob anuncia que el cetro no se apartará de Judá; Juan aplica a Cristo el título de león de Judá."
+    },
+    {
+      "id": "rev-serpiente-antigua",
+      "title": "La serpiente antigua",
+      "type": "Persona",
+      "passages": ["12:9", "20:2"],
+      "antitype": "El diablo, la serpiente antigua que engañó a la mujer y es arrojada del cielo (Ap 12:9; 20:2; Gn 3:1-15)",
+      "note": "Juan identifica al dragón con la serpiente antigua, el mismo enemigo que engañó a la primera mujer en Génesis 3."
+    },
+    {
+      "id": "rev-jezabel",
+      "title": "Jezabel, la mujer que seduce a la iglesia",
+      "type": "Persona",
+      "passages": ["2:20"],
+      "antitype": "La falsa profetisa que seduce a los siervos de Dios a la idolatría y la inmoralidad (Ap 2:20-23; 1 R 16:31; 2 R 9:22)",
+      "note": "Jezabel, esposa de Acab, introdujo el culto a Baal en Israel. Juan la usa como figura de la idolatría dentro de la iglesia de Tiatira."
+    },
+    {
+      "id": "rev-balaam",
+      "title": "La doctrina de Balaam",
+      "type": "Persona",
+      "passages": ["2:14"],
+      "antitype": "Los que enseñan a comer lo sacrificado a los ídolos y a fornicar, como Balaam (Ap 2:14; Nm 22-24; Nm 31:16)",
+      "note": "Balaam, que no pudo maldecir a Israel, aconsejó hacer tropezar al pueblo con la idolatría y la inmoralidad (Nm 31:16)."
+    },
+    {
+      "id": "rev-dos-testigos-elias-moises",
+      "title": "Los dos testigos con poder de Moisés y Elías",
+      "type": "Persona",
+      "passages": ["11:5-6"],
+      "antitype": "Los dos testigos que dan testimonio con poder para cerrar el cielo y convertir las aguas en sangre (Ap 11:5-6; 1 R 17:1; Éx 7:17-20)",
+      "note": "El texto no los nombra. El poder de cerrar el cielo recuerda a Elías (1 R 17:1), y el de convertir las aguas en sangre y herir con plagas, a Moisés (Éx 7:17-20)."
+    },
+    {
+      "id": "rev-paraiso-eden",
+      "title": "El paraíso de Dios como Edén restaurado",
+      "type": "Lugar",
+      "passages": ["2:7", "22:1-2"],
+      "antitype": "El Edén restaurado, donde el río de vida y el árbol de vida están al alcance de los redimidos (Ap 2:7; 22:1-2; Gn 2:8-10)",
+      "note": "Apocalipsis usa la palabra paraíso, como Gn 2:8 de los LXX, para el lugar donde Dios restaura el acceso al árbol de la vida."
+    },
+    {
+      "id": "rev-arbol-vida",
+      "title": "El árbol de la vida en el paraíso de Dios",
+      "type": "Objeto",
+      "passages": ["2:7", "22:2", "22:14"],
+      "antitype": "El árbol de la vida, restaurado para los vencedores en la ciudad de Dios (Ap 2:7; 22:2, 22:14; Gn 2:9; 3:22-24)",
+      "note": "El árbol de la vida del Edén, vedado tras la caída (Gn 3:22-24), vuelve en el paraíso de Dios para los vencedores. Repite el tipo de Gen.json, aquí como objeto."
+    },
+    {
+      "id": "rev-rio-agua-de-vida",
+      "title": "El río de agua de vida",
+      "type": "Objeto",
+      "passages": ["22:1"],
+      "antitype": "El río de agua de vida que sale del trono de Dios y del Cordero (Ap 22:1; Gn 2:10-14; Ez 47:1-12)",
+      "note": "El río del Edén se divide en cuatro cabezas; el río de Apocalipsis sale del trono, como el río de la visión de Ezequiel sale del templo."
+    },
+    {
+      "id": "rev-candelabro-de-oro",
+      "title": "El candelabro de oro de siete brazos",
+      "type": "Objeto",
+      "passages": ["1:12-13", "1:20"],
+      "antitype": "La iglesia, portadora de la luz de Cristo en medio del mundo (Ap 1:20; Éx 25:31-37; Zac 4:2)",
+      "note": "El candelabro del tabernáculo y del templo es el objeto que Juan ve. Él mismo dice que los candelabros son las iglesias."
+    },
+    {
+      "id": "rev-maná-escondido",
+      "title": "El maná escondido",
+      "type": "Objeto",
+      "passages": ["2:17"],
+      "antitype": "El alimento escondido que Cristo da al vencedor (Ap 2:17; Éx 16:33-34; Jn 6:31-35)",
+      "note": "Una vasija de maná se guardó delante del testimonio (Éx 16:33-34). Juan lo asocia al alimento que Cristo da a los vencedores."
+    },
+    {
+      "id": "rev-arca-del-pacto",
+      "title": "El arca del pacto en el templo celestial",
+      "type": "Objeto",
+      "passages": ["11:19"],
+      "antitype": "El arca de la alianza, señal del pacto y de la presencia de Dios (Ap 11:19; Éx 25:10-22; 1 R 8:6)",
+      "note": "Al abrirse el templo de Dios en el cielo aparece el arca de su pacto, que en Israel estaba en el lugar santísimo."
+    },
+    {
+      "id": "rev-altar-incienso",
+      "title": "El altar del incienso y las oraciones de los santos",
+      "type": "Institución",
+      "passages": ["8:3-4"],
+      "antitype": "Las oraciones de los santos que suben ante Dios desde el altar celestial (Ap 8:3-4; Éx 30:1-10)",
+      "note": "Un ángel ofrece incienso en el altar de oro delante del trono, como en el culto del tabernáculo."
+    },
+    {
+      "id": "rev-templo-celestial",
+      "title": "El templo celestial y el tabernáculo del testimonio",
+      "type": "Institución",
+      "passages": ["7:15", "15:5-8"],
+      "antitype": "El santuario de Dios en el cielo, donde los redimidos le sirven y del que salen las plagas finales (Ap 7:15; 15:5-8; Éx 25:8-9; 40:34-35)",
+      "note": "Los siervos sirven a Dios en su templo (7:15), y en 15:5 se abre el tabernáculo del testimonio en el cielo."
+    },
+    {
+      "id": "rev-morada-de-dios",
+      "title": "La morada de Dios con los hombres sin templo",
+      "type": "Institución",
+      "passages": ["21:3", "21:22"],
+      "antitype": "Dios mismo habita con su pueblo, y no hay templo porque él es el santuario (Ap 21:3, 21:22; Éx 25:8; Ez 37:27)",
+      "note": "El tabernáculo era la morada de Dios con los hombres (Éx 25:8). En la nueva Jerusalén la presencia de Dios sustituye al templo."
+    },
+    {
+      "id": "rev-jerusalen-nueva",
+      "title": "La Jerusalén nueva, ciudad santa de Dios",
+      "type": "Lugar",
+      "passages": ["21:2", "21:10"],
+      "antitype": "La ciudad santa que baja del cielo, la esposa del Cordero (Ap 21:2, 21:10; Is 52:1)",
+      "note": "Jerusalén y el monte Sion son el lugar de la presencia de Dios y de la esperanza; Apocalipsis la presenta como ciudad que desciende del cielo."
+    },
+    {
+      "id": "rev-mar-ya-no-existe",
+      "title": "El mar que ya no existe: fin del caos y del juicio",
+      "type": "Lugar",
+      "passages": ["21:1"],
+      "antitype": "El mar desaparece en la nueva creación, cuando ya no hay caos ni separación de Dios (Ap 21:1; Gn 1:2; Is 27:1; Éx 14:21-29)",
+      "note": "El mar es en el AT el lugar del caos y del juicio que Dios domina: el diluvio (Gn 6-8), el cruce del mar Rojo (Éx 14) y el monstruo marino vencido (Is 27:1). En la nueva creación ya no existe. Es una tipología del mar como figura del juicio y del caos, no del mar como lugar físico."
+    },
+    {
+      "id": "rev-boda-del-cordero",
+      "title": "La boda del Cordero y la cena de las bodas",
+      "type": "Institución",
+      "passages": ["19:7-9", "21:9"],
+      "antitype": "La iglesia, esposa del Cordero, en la boda final (Ap 19:7-9; 21:9; Os 2:19-20)",
+      "note": "La boda reproduce la imagen del pacto matrimonial de Oseas. La novia es la ciudad santa de 21:9-10."
+    },
+    {
+      "id": "rev-hijo-del-hombre",
+      "title": "El Hijo del hombre glorioso visto por Daniel",
+      "type": "Cristo",
+      "passages": ["1:13-16", "14:14"],
+      "antitype": "Cristo, el Hijo del hombre con cabeza y cabello blancos, ojos de fuego y pies de bronce (Ap 1:13-16; 14:14; Dn 7:9, 13; 10:5-6)",
+      "note": "Juan ve a alguien semejante a un hijo de hombre, como en Daniel 7:13. Su cabello blanco como lana recuerda al Anciano de días de Daniel 7:9, y los pies de bronce bruñido vienen de la visión de Daniel 10:5-6."
+    },
+    {
+      "id": "rev-espada-de-la-boca",
+      "title": "La espada que sale de la boca",
+      "type": "Cristo",
+      "passages": ["1:16", "19:15"],
+      "antitype": "Cristo, cuya palabra juzga y hiere como espada de dos filos (Ap 1:16; 19:15; Is 11:4; 49:2)",
+      "note": "El siervo de Isaías 49:2 tiene la boca como espada afilada, y el renuevo de Isaías 11:4 hiere a la tierra con la vara de su boca. Apocalipsis une ambos rasgos en el Cristo juez."
+    },
+    {
+      "id": "rev-llave-de-david",
+      "title": "La llave de David",
+      "type": "Persona",
+      "passages": ["1:18", "3:7"],
+      "antitype": "Cristo, que tiene la llave de David: lo que él abre nadie lo cierra (Ap 3:7; 1:18; Is 22:20-22)",
+      "note": "Eliaquim, mayordomo de la casa de David, recibe la llave sobre el hombro y nadie cierra lo que él abre (Is 22:22). Apocalipsis aplica la llave a Cristo, que tiene las llaves de la muerte y del Hades (1:18)."
+    },
+    {
+      "id": "rev-salmo-2-rey-ungido",
+      "title": "El rey ungido que gobierna con vara de hierro",
+      "type": "Cristo",
+      "passages": ["1:5", "2:27", "12:5", "16:14", "19:15", "19:19"],
+      "antitype": "Cristo, el Hijo y rey al que Dios da las naciones, que gobierna con vara de hierro y vence a los reyes de la tierra (Ap 2:27; 12:5; 16:14; 19:15, 19; Sal 2:2, 8-9; Sal 89:27)",
+      "note": "El Salmo 2 presenta al rey de Sión, hijo de Dios, contra quien se rebelan las naciones y a quien Dios entrega las naciones. Apocalipsis lo aplica a Cristo. El «primogénito, soberano de los reyes de la tierra» (1:5) recuerda el Salmo 89:27. La lectura mesiánica del salmo es tradicional."
+    },
+    {
+      "id": "rev-siete-espiritus",
+      "title": "Los siete espíritus de Dios",
+      "type": "Espíritu Santo",
+      "passages": ["1:4", "4:5", "5:6"],
+      "antitype": "El Espíritu Santo en su plenitud, enviado a toda la tierra desde el trono de Dios (Ap 1:4; 4:5; 5:6; Zac 4:2, 10)",
+      "note": "Los siete ojos del Señor que recorren la tierra y las siete lámparas de Zacarías 4 son el Espíritu de Dios (Zac 4:10). Isaías 11:2 describe el Espíritu del Señor en siete rasgos; esa lectura tradicional ayuda a entender la cifra."
+    },
+    {
+      "id": "rev-trono-ezequiel",
+      "title": "El trono de la visión de Ezequiel",
+      "type": "Objeto",
+      "passages": ["4:2-6"],
+      "antitype": "El trono de Dios en el cielo, rodeado de arco iris y de un mar de cristal (Ap 4:2-6; Ez 1:1, 22, 26-28; Éx 24:10)",
+      "note": "Juan ve un trono con un arco iris alrededor, como Ezequiel (Ez 1:26-28), y un mar como de cristal, como el firmamento de cristal de Ezequiel 1:22. Éxodo 24:10 describe bajo los pies de Dios un pavimento como de zafiro."
+    },
+    {
+      "id": "rev-seres-vivientes-ezequiel",
+      "title": "Los cuatro seres vivientes",
+      "type": "Persona",
+      "passages": ["4:6-8"],
+      "antitype": "Los cuatro seres vivientes con rostro de león, becerro, hombre y águila, llenos de ojos (Ap 4:6-8; Ez 1:5-10; 10:14)",
+      "note": "En Ezequiel cada ser tiene cuatro rostros; en Apocalipsis cada uno tiene uno, pero los cuatro son los mismos de Ezequiel 1:10."
+    },
+    {
+      "id": "rev-serafines-isaias",
+      "title": "Los seres de seis alas que proclaman la santidad de Dios",
+      "type": "Persona",
+      "passages": ["4:8"],
+      "antitype": "Seres de seis alas que claman sin cesar: Santo, santo, santo (Ap 4:8; Is 6:2-4)",
+      "note": "Isaías ve serafines de seis alas en el templo que claman «Santo, santo, santo», y la casa se llena de humo (Is 6:2-4). Apocalipsis sitúa a estos seres ante el trono con el mismo canto y las mismas seis alas."
+    },
+    {
+      "id": "rev-rollo-ezequiel",
+      "title": "El rollo escrito por ambos lados",
+      "type": "Objeto",
+      "passages": ["5:1"],
+      "antitype": "El libro escrito por dentro y por fuera, sellado con siete sellos, que solo el Cordero puede abrir (Ap 5:1-5; Ez 2:9-10)",
+      "note": "Ezequiel recibe un rollo escrito por delante y por detrás, con lamentos, lamentaciones y ayes (Ez 2:9-10). Apocalipsis describe un rollo escrito por ambos lados cuya apertura compete al Cordero."
+    },
+    {
+      "id": "rev-rollo-dulce-como-miel",
+      "title": "El rollo que se come y es dulce como miel",
+      "type": "Objeto",
+      "passages": ["10:8-11"],
+      "antitype": "El pequeño rollo que el profeta come: dulce en la boca y amargo en el vientre, con el mandato de profetizar de nuevo (Ap 10:8-11; Ez 3:1-4)",
+      "note": "Ezequiel come el rollo, que es dulce como miel en su boca (Ez 3:3), y recibe la misión de hablar a los pueblos (Ez 3:4). Juan repite la acción y el mandato: «debes profetizar otra vez» (Ap 10:11)."
+    },
+    {
+      "id": "rev-libro-sellado-daniel",
+      "title": "El libro sellado de Daniel",
+      "type": "Objeto",
+      "passages": ["10:4", "22:10"],
+      "antitype": "Las palabras que se sellan hasta el tiempo del fin y las que ya no se sellan porque el tiempo está cerca (Ap 10:4; 22:10; Dn 8:26; 12:4, 9)",
+      "note": "A Daniel se le ordena sellar el libro hasta el tiempo del fin (Dn 12:4, 9). Juan sella lo que oyó de los siete truenos (10:4), y luego recibe la orden contraria: no sellar las palabras de la profecía (22:10)."
+    },
+    {
+      "id": "rev-dragon-diez-cuernos",
+      "title": "El dragón de diez cuernos que barre las estrellas",
+      "type": "Persona",
+      "passages": ["12:3-4"],
+      "antitype": "El dragón con siete cabezas y diez cuernos que arrastra la tercera parte de las estrellas (Ap 12:3-4; Dn 7:7; 8:10)",
+      "note": "La cuarta bestia de Daniel tiene diez cuernos (Dn 7:7), y el cuerno pequeño arroja a tierra parte de las estrellas (Dn 8:10). Apocalipsis une ambos rasgos en el dragón que persigue a la mujer."
+    },
+    {
+      "id": "rev-bestia-del-mar",
+      "title": "La bestia que sube del mar, como las de Daniel",
+      "type": "Persona",
+      "passages": ["13:1-2", "17:3"],
+      "antitype": "La bestia del mar con rasgos de leopardo, oso y león y diez cuernos, figura del poder hostil a Dios y a su pueblo (Ap 13:1-2; 17:3; Dn 7:2-7, 21, 24)",
+      "note": "Daniel ve cuatro bestias que suben del mar agitado por cuatro vientos (Dn 7:2-3). Juan ve una sola bestia del mar con las fieras de Daniel: leopardo, oso y león (Dn 7:4-6). Sus diez cuernos son diez reyes (Dn 7:24), y hace guerra contra los santos (Dn 7:21). La pregunta «¿quién es como la bestia?» (Ap 13:4) parodia «¿quién como tú, Señor?» del cántico de Moisés (Éx 15:11)."
+    },
+    {
+      "id": "rev-falso-profeta",
+      "title": "El falso profeta que hace señales y engaña",
+      "type": "Persona",
+      "passages": ["13:11-14", "19:20"],
+      "antitype": "El falso profeta que hace grandes señales, hace bajar fuego del cielo y engaña a los habitantes de la tierra (Ap 13:13-14; 19:20; Dt 13:1-3; Éx 7:11-12)",
+      "note": "Deuteronomio 13:1-3 advierte del profeta que hace señales y prodigios para apartar al pueblo de Dios. Los magos de Faraón imitaron las plagas (Éx 7:11-12, 22). El fuego que baja del cielo recuerda a Elías, pero aquí es engaño, no señal de Dios (1 R 18:38)."
+    },
+    {
+      "id": "rev-imagen-de-la-bestia",
+      "title": "La imagen de la bestia que habla",
+      "type": "Objeto",
+      "passages": ["13:14-15"],
+      "antitype": "La imagen ante la que se exige adoración bajo pena de muerte (Ap 13:14-15; 14:9-11; Dn 3:4-6, 15)",
+      "note": "Nabucodonosor levanta una estatua que todos deben adorar, bajo pena de ser arrojados al horno de fuego (Dn 3:4-6, 15). Apocalipsis describe una imagen a la que se da aliento y que mata a quien no la adora."
+    },
+    {
+      "id": "rev-nombre-en-la-frente",
+      "title": "El sello, la marca y el nombre en la frente",
+      "type": "Objeto",
+      "passages": ["7:3", "13:16", "14:1", "22:4"],
+      "antitype": "El nombre de Dios y del Cordero en la frente de los suyos, frente a la marca de la bestia (Ap 7:3; 14:1; 22:4; 13:16; Éx 28:36-38; Ez 9:4)",
+      "note": "La diadema del sumo sacerdote llevaba grabado «Santidad al Señor» sobre la frente (Éx 28:36-38). Ezequiel marca en la frente a los que se lamentan (Ez 9:4). La marca de la bestia es una falsificación del sello de Dios; Éxodo 13:9, 16 y Deuteronomio 6:8 hablan de señales en la mano y entre los ojos."
+    },
+    {
+      "id": "rev-abel-sangre-clama",
+      "title": "Los mártires bajo el altar, cuya sangre clama",
+      "type": "Persona",
+      "passages": ["6:9-11"],
+      "antitype": "Los mártires cuya sangre clama justicia desde el altar, como la sangre de Abel (Ap 6:9-11; Gn 4:10)",
+      "note": "La sangre de Abel clama desde la tierra (Gn 4:10). Los degollados por la palabra de Dios claman desde debajo del altar (Ap 6:9-10). Que Abel sea el primer mártir es tradición, no dato del texto."
+    },
+    {
+      "id": "rev-caballos-de-zacarias",
+      "title": "Los cuatro caballos de la visión de Zacarías",
+      "type": "Objeto",
+      "passages": ["6:2-8"],
+      "antitype": "Los caballos blanco, rojo, negro y verde pálido que salen a juicio, guerra y muerte (Ap 6:2-8; Zac 1:8; 6:2-3)",
+      "note": "Zacarías ve caballos rojos, negros, blancos y moteados que recorren la tierra (Zac 6:2-3). Apocalipsis los reúne en cuatro jinetes. Los colores blanco, rojo y negro coinciden con Zacarías; el verde pálido no aparece allí. El sentido de los jinetes es de Apocalipsis (lectura interpretativa)."
+    },
+    {
+      "id": "rev-siete-trompetas-jericho",
+      "title": "Las siete trompetas de Jericó",
+      "type": "Objeto",
+      "passages": ["8:2", "8:6", "11:15"],
+      "antitype": "Las siete trompetas que anuncian el juicio sobre la tierra (Ap 8:2, 6; 11:15; Jos 6:4-20; Nm 10:2-10)",
+      "note": "Josué rodea Jericó con siete trompetas durante siete días (Jos 6:4-20). Apocalipsis usa siete trompetas en serie; el paralelo es de estructura y de sonido de juicio (lectura interpretativa)."
+    },
+    {
+      "id": "rev-trompetas-plagas-egipto",
+      "title": "Granizo, fuego y sangre al sonar las trompetas",
+      "type": "Evento",
+      "passages": ["8:7-9"],
+      "antitype": "Granizo y fuego mezclados con sangre, y el mar convertido en sangre, como en las plagas de Egipto (Ap 8:7-9; Éx 7:20-21; 9:23-25)",
+      "note": "La primera trompeta trae granizo y fuego mezclados con sangre (Ap 8:7), como el granizo mezclado con fuego de Éxodo 9:24. La segunda convierte el mar en sangre (Ap 8:8), como el agua del Nilo en Éxodo 7:20-21."
+    },
+    {
+      "id": "rev-mara-aguas-amargas",
+      "title": "Las aguas amargas de Mara",
+      "type": "Lugar",
+      "passages": ["8:10-11"],
+      "antitype": "Aguas amargas como ajenjo que causan muerte (Ap 8:10-11; Éx 15:23-25)",
+      "note": "En Mara el agua era amarga y no podían beberla (Éx 15:23). El eco está en la palabra «amargo» y en el agua que mata o no se puede beber. El madero que la endulza no aparece en Apocalipsis."
+    },
+    {
+      "id": "rev-tinieblas-egipto",
+      "title": "Las tinieblas sobre el sol y el trono de la bestia",
+      "type": "Evento",
+      "passages": ["8:12", "9:2", "16:10"],
+      "antitype": "Oscuridad que cubre el sol, el día y el reino de la bestia, como las tinieblas sobre Egipto (Ap 8:12; 9:2; 16:10; Éx 10:21-23)",
+      "note": "Éxodo 10:21-23 describe tinieblas que se pueden palpar sobre Egipto, mientras los israelitas tienen luz. La cuarta trompeta oscurece la tercera parte del sol y del día (Ap 8:12), y la quinta sumerge en tinieblas el trono de la bestia (Ap 16:10)."
+    },
+    {
+      "id": "rev-langostas-egipto",
+      "title": "Las langostas que salen del humo del pozo",
+      "type": "Evento",
+      "passages": ["9:2-3", "9:7-10"],
+      "antitype": "Langostas que salen de un humo que oscurece el sol y el aire, como las langostas de Egipto (Ap 9:2-3, 7-10; Éx 10:12-15)",
+      "note": "Éxodo 10:14-15 describe langostas que cubren la tierra y la oscurecen, sin dejar verdor. Juan añade el humo de un horno y los aguijones de escorpión."
+    },
+    {
+      "id": "rev-ranas-egipto",
+      "title": "Espíritus como ranas que salen de la boca del dragón",
+      "type": "Evento",
+      "passages": ["16:13-14"],
+      "antitype": "Espíritus impuros como ranas que reúnen a los reyes para la batalla, como la plaga de ranas de Egipto (Ap 16:13-14; Éx 8:2-7)",
+      "note": "En Éxodo 8:2-7 las ranas suben y cubren la tierra, y los magos de Egipto hacen lo mismo con sus encantos. Juan ve tres espíritus semejantes a ranas que salen de la boca del dragón, de la bestia y del falso profeta."
+    },
+    {
+      "id": "rev-eufrates-seco",
+      "title": "El Éufrates que se seca para dar paso a los reyes",
+      "type": "Lugar",
+      "passages": ["9:14", "16:12"],
+      "antitype": "El Éufrates, frontera de la tierra prometida, que se seca para dar paso a un ejército (Ap 16:12; 9:14; Gn 15:18; Éx 14:21-22; Jos 3:17)",
+      "note": "El Éufrates es el límite de la tierra prometida (Gn 15:18). Como el mar Rojo y el Jordán se secaron para que Israel pasara (Éx 14:21-22; Jos 3:17), el río se seca para abrir camino a los reyes del oriente. Leer el paso como nuevo éxodo es interpretativo."
+    },
+    {
+      "id": "rev-armagedon-megido",
+      "title": "Armagedón, el monte de Megido",
+      "type": "Lugar",
+      "passages": ["16:16"],
+      "antitype": "Megido, lugar de la batalla decisiva donde se reúnen los reyes (Ap 16:16; Jue 5:19-20; 2 R 23:29-30)",
+      "note": "Megido fue escenario de la victoria de Débora sobre Sísara, en la que las estrellas pelearon desde el cielo (Jue 5:19-20), y de la muerte del rey Josías (2 R 23:29-30). El nombre Armagedón (har Megido, monte de Megido) y el paralelo de las estrellas son tradicionales."
+    },
+    {
+      "id": "rev-copa-de-la-ira",
+      "title": "La copa de oro llena de la ira de Dios",
+      "type": "Objeto",
+      "passages": ["14:10", "16:19", "17:4", "18:6"],
+      "antitype": "La copa del vino de la ira de Dios, que bebe Babilonia y los que adoran a la bestia (Ap 14:10; 16:19; 17:4; 18:6; Jer 25:15; 51:7; Sal 75:8)",
+      "note": "Dios da a las naciones la copa de la ira (Jer 25:15), y Babilonia es «copa de oro en la mano del Señor» que embriaga a la tierra (Jer 51:7). Apocalipsis une la copa de oro de la ramera con la copa de la ira."
+    },
+    {
+      "id": "rev-gran-ramera",
+      "title": "La gran ramera sentada sobre muchas aguas",
+      "type": "Persona",
+      "passages": ["17:1-6", "17:15-16"],
+      "antitype": "La ramera que seduce a las naciones, sentada sobre muchas aguas, y que es despojada y quemada (Ap 17:1-6, 15-16; Ez 16:37-41; 23:25-29; Jer 51:13)",
+      "note": "Ezequiel describe a Jerusalén y a sus hermanas como rameras que se prostituyen con los imperios, y son despojadas y quemadas (Ez 16:37-41; 23:25-29). Jeremías llama a Babilonia «la que habita junto a muchas aguas» (Jer 51:13)."
+    },
+    {
+      "id": "rev-salid-de-babilonia",
+      "title": "Salid de Babilonia, pueblo mío",
+      "type": "Evento",
+      "passages": ["18:4"],
+      "antitype": "El llamado a salir de la ciudad antes del juicio, como el de Lot al salir de Sodoma (Ap 18:4; Gn 19:15-17; Is 52:11; Jer 51:6, 45)",
+      "note": "Lot debe salir de Sodoma sin mirar atrás (Gn 19:15-17). Isaías y Jeremías llaman al pueblo a salir de Babilonia (Is 52:11; Jer 51:6, 45). Apocalipsis retoma el llamado de Isaías y Jeremías, pero no nombra a Lot: la relación con Lot es interpretativa."
+    },
+    {
+      "id": "rev-tiro-mercaderes",
+      "title": "Los mercaderes que lloran sobre la ciudad comercial",
+      "type": "Lugar",
+      "passages": ["18:11-19"],
+      "antitype": "El lamento de mercaderes y marineros sobre la gran ciudad rica, con polvo sobre la cabeza (Ap 18:11-19; Ez 26:16-18; 27:12-36)",
+      "note": "Ezequiel canta el lamento de Tiro: su lista de mercancías (Ez 27:12-24), el polvo echado sobre las cabezas (Ez 27:30) y los príncipes del mar que bajan de sus tronos (Ez 26:16). Apocalipsis reproduce el lamento con cargamentos y la gente del mar."
+    },
+    {
+      "id": "rev-piedra-al-mar",
+      "title": "La piedra arrojada al mar: Babilonia no se levantará",
+      "type": "Objeto",
+      "passages": ["18:21"],
+      "antitype": "Una gran piedra de molino arrojada al mar, signo de que la ciudad caerá para no levantarse (Ap 18:21; Jer 51:63-64)",
+      "note": "Jeremías ata un libro a una piedra y lo arroja al Éufrates para declarar que Babilonia se hundirá y no se levantará (Jer 51:63-64). Juan hace el mismo gesto con una piedra de molino."
+    },
+    {
+      "id": "rev-jinete-caballo-blanco",
+      "title": "El jinete fiel y verdadero del caballo blanco",
+      "type": "Cristo",
+      "passages": ["19:11-16"],
+      "antitype": "Cristo, el jinete fiel y verdadero que juzga, pisa el lagar de la ira y lleva vestidura empapada en sangre (Ap 19:11-16; Is 63:1-6; Sal 45:3-6; Gn 49:11)",
+      "note": "Isaías 63:1-3 presenta al que viene de Edom con vestidos teñidos de rojo y que pisa el lagar solo. El Salmo 45:4 describe al rey que cabalga por la verdad y la justicia. Génesis 49:11 habla de lavar las vestiduras en la sangre de la uva. Apocalipsis atribuye estos rasgos a Cristo."
+    },
+    {
+      "id": "rev-cena-de-dios-aves",
+      "title": "La gran cena de Dios y las aves carroñeras",
+      "type": "Evento",
+      "passages": ["19:17-18", "19:21"],
+      "antitype": "La cena de Dios en la que las aves comen la carne de reyes y capitanes derrotados (Ap 19:17-21; Ez 39:17-20)",
+      "note": "Ezequiel llama a las aves a la cena de Dios para comer la carne de los guerreros de Gog (Ez 39:17-20). Apocalipsis la recoge como «la gran cena de Dios», en contraste con la cena de las bodas del Cordero (Ap 19:9)."
+    },
+    {
+      "id": "rev-gog-magog",
+      "title": "Gog y Magog, reunidos contra el campamento de los santos",
+      "type": "Persona",
+      "passages": ["20:7-10"],
+      "antitype": "Gog y Magog, reunidos contra el campamento y la ciudad amada, consumidos por fuego del cielo (Ap 20:8-9; Ez 38:2, 22; 39:1-6)",
+      "note": "Ezequiel profetiza contra Gog de la tierra de Magog (Ez 38:2), que es derrotado con fuego y azufre desde el cielo (Ez 38:22). Apocalipsis lo sitúa al final de los mil años."
+    },
+    {
+      "id": "rev-trono-blanco-juicio",
+      "title": "El gran trono blanco del juicio",
+      "type": "Objeto",
+      "passages": ["20:11-12"],
+      "antitype": "El trono del juez, con libros abiertos y los muertos juzgados (Ap 20:11-12; Dn 7:9-10)",
+      "note": "Daniel ve tronos colocados y al Anciano de días sentado, vestido de blanco y con cabello como lana, y los libros abiertos (Dn 7:9-10). Apocalipsis describe el trono blanco y los libros abiertos del juicio final."
+    },
+    {
+      "id": "rev-libro-de-la-vida",
+      "title": "El libro de la vida",
+      "type": "Objeto",
+      "passages": ["3:5", "13:8", "20:12", "20:15"],
+      "antitype": "El libro donde están escritos los nombres de los redimidos desde la fundación del mundo (Ap 3:5; 13:8; 20:12, 15; 21:27; Éx 32:32-33; Dn 12:1)",
+      "note": "Moisés pide ser borrado del libro que Dios ha escrito si no perdona al pueblo (Éx 32:32-33). Daniel anuncia que los escritos en el libro serán salvos (Dn 12:1). Apocalipsis afirma que el nombre fiel no será borrado (Ap 3:5)."
+    },
+    {
+      "id": "rev-santos-juicio-y-reino",
+      "title": "Los santos a quienes se da el juicio y el reino",
+      "type": "Iglesia",
+      "passages": ["20:4-6"],
+      "antitype": "Los santos que reinan con Cristo y reciben el juicio, pueblo de Dios en su victoria (Ap 20:4-6; Dn 7:9, 18, 22, 27)",
+      "note": "En Daniel 7, el juicio se da a los santos del Altísimo, que reciben el reino (Dn 7:22, 27). Leer en ellos a la iglesia es interpretativo, pero el texto de Daniel habla de un pueblo santo y no de un individuo."
+    },
+    {
+      "id": "rev-tiempo-tiempos-y-medio",
+      "title": "Tiempo, tiempos y medio tiempo: cuarenta y dos meses",
+      "type": "Evento",
+      "passages": ["11:2-3", "12:6", "12:14", "13:5"],
+      "antitype": "El período de opresión de tres años y medio, con el refugio de la mujer en el desierto (Ap 11:2-3; 12:6, 14; 13:5; Dn 7:25; 12:7)",
+      "note": "Daniel habla de un tiempo, tiempos y medio tiempo en que el perseguidor oprime a los santos (Dn 7:25; 12:7). Apocalipsis lo expresa como cuarenta y dos meses (11:2; 13:5) o como 1260 días (11:3; 12:6)."
+    },
+    {
+      "id": "rev-miguel-y-el-dragon",
+      "title": "Miguel y sus ángeles contra el dragón",
+      "type": "Persona",
+      "passages": ["12:7-9"],
+      "antitype": "Miguel, príncipe de los ángeles, que combate contra el dragón y lo arroja del cielo (Ap 12:7-9; Dn 10:13, 21; 12:1)",
+      "note": "Daniel nombra a Miguel como príncipe que defiende al pueblo (Dn 10:21; 12:1). Apocalipsis lo presenta en combate contra el dragón. La conexión es de nombre y de función; la batalla celestial es propia de Apocalipsis."
+    },
+    {
+      "id": "rev-tierra-abre-la-boca",
+      "title": "La tierra que abre su boca y traga el río",
+      "type": "Evento",
+      "passages": ["12:15-16"],
+      "antitype": "La tierra que abre la boca para tragar la inundación lanzada contra la mujer (Ap 12:15-16; Nm 16:30-32; Éx 15:12)",
+      "note": "La tierra se abre y se traga a Coré y a su gente (Nm 16:30-32), y en el cántico del mar la tierra traga a los enemigos (Éx 15:12). Judas menciona la rebelión de Coré (Jud 1:11)."
+    },
+    {
+      "id": "rev-josue-sumo-sacerdote",
+      "title": "El sumo sacerdote con vestidos limpios y el acusador vencido",
+      "type": "Persona",
+      "passages": ["3:4-5", "3:18", "12:10"],
+      "antitype": "El sacerdote a quien Dios viste de vestiduras limpias frente al acusador vencido (Ap 3:4-5, 18; 12:10; Zac 3:1-5)",
+      "note": "En Zacarías 3, Satanás acusa a Josué, el sumo sacerdote; el Señor lo reprende, le quita la ropa sucia y lo viste con vestiduras de gala (Zac 3:1-5). Apocalipsis habla de las vestiduras blancas de quienes no se han manchado (3:4-5) y del acusador de los hermanos arrojado (12:10)."
+    },
+    {
+      "id": "rev-primicias-para-dios",
+      "title": "Las primicias para Dios y para el Cordero",
+      "type": "Institución",
+      "passages": ["14:4"],
+      "antitype": "Los redimidos como primicias ofrecidas a Dios y al Cordero (Ap 14:4; Lv 23:9-11; 1 Co 15:20, 23)",
+      "note": "En la fiesta de las primicias se presentaba al Señor la primera gavilla de la cosecha (Lv 23:10-11). Vincular esa primicia con la resurrección de Cristo (1 Co 15:20) es tradicional."
+    },
+    {
+      "id": "rev-fiesta-de-tabernaculos",
+      "title": "Las palmas y la fiesta de los tabernáculos",
+      "type": "Institución",
+      "passages": ["7:9", "7:15"],
+      "antitype": "La multitud con palmas bajo el tabernáculo de Dios, como en la fiesta de las cabañas (Ap 7:9, 15; Lv 23:40-43)",
+      "note": "En la fiesta de los tabernáculos el pueblo toma ramas de palmera y habita en cabañas para recordar la peregrinación (Lv 23:40-43). Apocalipsis ve a la multitud con palmas y a Dios extendiendo su tabernáculo sobre ellos."
+    },
+    {
+      "id": "rev-monte-sion-cordero",
+      "title": "El monte Sion, donde está el Cordero",
+      "type": "Lugar",
+      "passages": ["14:1"],
+      "antitype": "El monte Sion, donde el Cordero está con los redimidos (Ap 14:1; Sal 2:6)",
+      "note": "En el Salmo 2:6 Dios ha puesto a su rey sobre Sion. Apocalipsis sitúa al Cordero sobre el monte Sion con los 144.000."
+    },
+    {
+      "id": "rev-pastor-fuentes-de-agua",
+      "title": "El pastor que guía a las fuentes de agua",
+      "type": "Cristo",
+      "passages": ["7:16-17"],
+      "antitype": "El Cordero como pastor que conduce a fuentes de aguas vivas y enjuga las lágrimas (Ap 7:16-17; Sal 23:1-2; Ez 34:23)",
+      "note": "Ezequiel 34:23 anuncia un pastor «mi siervo David», y el Salmo 23 describe al Señor que lleva a aguas de reposo. Apocalipsis une ambos en el Cordero-pastor."
+    },
+    {
+      "id": "rev-teofania-sinai",
+      "title": "Relámpagos, truenos, terremoto y humo como en el Sinaí",
+      "type": "Evento",
+      "passages": ["4:5", "8:5", "11:19", "16:18"],
+      "antitype": "Relámpagos, truenos y terremoto como en la presencia de Dios en el Sinaí (Ap 4:5; 8:5; 11:19; 16:18; Éx 19:16-19)",
+      "note": "En el Sinaí hay truenos, relámpagos, nube espesa, sonido de trompeta, humo y terremoto cuando Dios desciende (Éx 19:16-18). Apocalipsis repite el cuadro en momentos de revelación del trono y de juicio."
+    },
+    {
+      "id": "rev-testigos-resucitan",
+      "title": "Los testigos muertos que resucitan y suben al cielo",
+      "type": "Evento",
+      "passages": ["11:9-12"],
+      "antitype": "Los dos testigos que resucitan por el aliento de Dios y suben en la nube (Ap 11:11-12; Ez 37:5-10; 2 R 2:11)",
+      "note": "Ezequiel ve huesos secos que reviven cuando el aliento entra en ellos y se ponen en pie (Ez 37:5-10). Elías sube al cielo en un torbellino (2 R 2:11). Los dos testigos son presentados con poderes de Moisés y Elías (11:5-6)."
+    },
+    {
+      "id": "rev-cana-de-medir",
+      "title": "La caña de medir el templo y la ciudad",
+      "type": "Objeto",
+      "passages": ["11:1", "21:15-17"],
+      "antitype": "La caña de medir que mide el templo, el altar y la ciudad nueva (Ap 11:1; 21:15-17; Ez 40:3-5; Zac 2:1-2)",
+      "note": "Ezequiel es llevado a un hombre con una caña de medir que mide el muro y el templo (Ez 40:3-5). Zacarías ve a un hombre con cordel para medir Jerusalén (Zac 2:1-2)."
+    },
+    {
+      "id": "rev-doce-puertas-de-las-tribus",
+      "title": "Las doce puertas con los nombres de las tribus",
+      "type": "Lugar",
+      "passages": ["21:12-14", "21:16"],
+      "antitype": "La ciudad cuadrada con doce puertas con los nombres de las tribus, tres por lado (Ap 21:12-14, 16; Ez 48:16, 30-35)",
+      "note": "La ciudad de Ezequiel tiene lados iguales de 4500 cañas y doce puertas con los nombres de las tribus de Israel, tres por lado (Ez 48:16, 30-35). Apocalipsis reproduce el plano: doce puertas, tres por lado, nombres de tribus y ciudad cuadrada."
+    },
+    {
+      "id": "rev-cubo-lugar-santisimo",
+      "title": "La ciudad cuadrada como el lugar santísimo",
+      "type": "Lugar",
+      "passages": ["21:16"],
+      "antitype": "La nueva Jerusalén es un cubo perfecto, como el lugar santísimo del templo (Ap 21:16; 1 R 6:20)",
+      "note": "Juan dice que la ciudad «está en cuadro», con longitud, anchura y altura iguales (21:16). La comparación con el cubo del lugar santísimo (1 R 6:20) es interpretativa; el texto de Apocalipsis no la menciona."
+    },
+    {
+      "id": "rev-piedras-del-pectoral",
+      "title": "Las doce piedras del pectoral en los cimientos",
+      "type": "Objeto",
+      "passages": ["21:19-20"],
+      "antitype": "Las doce piedras preciosas de los cimientos de la ciudad, como las del pectoral del sumo sacerdote (Ap 21:19-20; Éx 28:17-20; 39:10-13)",
+      "note": "El pectoral del sumo sacerdote llevaba doce piedras preciosas (Éx 28:17-20). Muchos nombres de piedras de los cimientos coinciden con esa lista, aunque no con el mismo orden."
+    },
+    {
+      "id": "rev-hijo-heredero",
+      "title": "El vencedor, heredero e hijo de Dios",
+      "type": "Persona",
+      "passages": ["21:7"],
+      "antitype": "El vencedor que hereda todas las cosas y es hijo de Dios (Ap 21:7; 2 S 7:14)",
+      "note": "Dios promete a David un descendiente al que será padre, y él será hijo (2 S 7:14). Apocalipsis aplica la fórmula a los vencedores; la aplicación a la nueva creación es de Apocalipsis."
+    },
+    {
+      "id": "rev-angeles-de-lino",
+      "title": "Los ángeles vestidos de lino con cinturones de oro",
+      "type": "Persona",
+      "passages": ["15:6-7"],
+      "antitype": "Los siete ángeles vestidos de lino y ceñidos de oro que derraman las copas de la ira (Ap 15:6-7; Ez 9:2-3, 11; Lv 16:4)",
+      "note": "Ezequiel ve a un hombre vestido de lino con un tintero de escriba, junto a seis hombres con armas de destrucción (Ez 9:1-3). El lino es vestidura sacerdotal (Lv 16:4). La conexión con los ángeles del juicio es de estructura y vestidura."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["12:1"],
+      "reason": "La mujer vestida de sol, con la luna y las doce estrellas (Gn 37:9-10) es un trasfondo que muchos comentaristas ven, pero el texto de Apocalipsis no la cita ni la identifica con José o su familia. Sin una señal textual clara no se incluye como tipología."
+    },
+    {
+      "passages": ["1:17", "22:16"],
+      "reason": "Yo soy el primero y el último (1:17) es una autodesignación divina, no una tipología. La estrella de la mañana (22:16) corresponde a Num 24:17, que ya se excluyó en Num.json por ser profecía y no tipología."
+          },
+          {
+            "passages": ["1:7"],
+            "reason": "Ver al que traspasaron y la venida con las nubes citan a Zacarías 12:10 y Daniel 7:13. Es profecía citada, no figura tipológica; mismo criterio que Num 24:17."
+          },
+          {
+            "passages": ["3:12"],
+            "reason": "La columna en el templo de mi Dios podría evocar las columnas Jaquín y Boaz (1 R 7:21), pero el texto no lo establece; no se incluye."
+          },
+          {
+            "passages": ["12:17"],
+            "reason": "La simiente de la mujer (Gn 3:15) es protoevangelio profético. El enemigo de la mujer ya queda cubierto por rev-serpiente-antigua."
+          },
+          {
+            "passages": ["21:24-26"],
+            "reason": "Las naciones que traen su gloria a la ciudad (Is 60:3-11) es profecía de restauración citada en contexto, no una figura tipológica."
+    }
+  ]
+}

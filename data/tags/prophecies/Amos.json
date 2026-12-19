@@ -1,0 +1,204 @@
+{
+  "book": "Amos",
+  "prophecies": [
+    {
+      "id": "Amos-1-3",
+      "title": "Juicio contra Damasco",
+      "summary": "Por su crueldad con Galaad, Dios enviará fuego sobre la casa de Hazael, romperá las puertas de Damasco y el pueblo de Aram será llevado cautivo a Kir.",
+      "passages": [
+        "1:3-5"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 16:9"
+      ],
+      "note": "Tiglat-pileser III tomó Damasco en 732 a. C. y deportó a sus habitantes a Kir."
+    },
+    {
+      "id": "Amos-1-6",
+      "title": "Juicio contra Gaza y las ciudades filisteas",
+      "summary": "Por entregar poblaciones enteras como esclavas a Edom, Gaza, Asdod, Ascalón y Ecrón serán destruidas y el resto de los filisteos perecerá.",
+      "passages": [
+        "1:6-8"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Las ciudades filisteas fueron arrasadas por Asiria y luego por Babilonia (604 a. C.); los filisteos desaparecieron como pueblo."
+    },
+    {
+      "id": "Amos-1-9",
+      "title": "Juicio contra Tiro",
+      "summary": "Por entregar cautivos a Edom y romper un pacto de hermanos, Dios enviará fuego sobre los muros y fortalezas de Tiro.",
+      "passages": [
+        "1:9-10"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Asediada por Nabucodonosor y destruida por Alejandro Magno en 332 a. C."
+    },
+    {
+      "id": "Amos-1-11",
+      "title": "Juicio contra Edom",
+      "summary": "Por perseguir con espada a su hermano sin compasión, Dios enviará fuego sobre Temán y las fortalezas de Bosra.",
+      "passages": [
+        "1:11-12"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Edom fue sometido por Babilonia y desplazado por los nabateos (siglos VI-IV a. C.)."
+    },
+    {
+      "id": "Amos-1-13",
+      "title": "Juicio contra Amón",
+      "summary": "Por su violencia contra las mujeres de Galaad, Rabá será incendiada en batalla y su rey irá al destierro con sus príncipes.",
+      "passages": [
+        "1:13-15"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones",
+        "exilio"
+      ],
+      "note": "Amón fue sometido por Asiria y conquistado por Babilonia hacia 582 a. C."
+    },
+    {
+      "id": "Amos-2-1",
+      "title": "Juicio contra Moab",
+      "summary": "Por quemar los huesos del rey de Edom, Moab morirá en medio del estruendo de la guerra y su gobernante será eliminado.",
+      "passages": [
+        "2:1-3"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Moab fue devastado por Asiria y conquistado por Babilonia hacia 582 a. C., y desapareció como nación."
+    },
+    {
+      "id": "Amos-2-4",
+      "title": "Juicio contra Judá",
+      "summary": "Por rechazar la ley del Señor y seguir las mentiras de sus padres, Dios enviará fuego sobre Judá que consumirá las fortalezas de Jerusalén.",
+      "passages": [
+        "2:4-5"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 25:8-10"
+      ]
+    },
+    {
+      "id": "Amos-2-13",
+      "title": "Caída y destierro del reino de Israel",
+      "summary": "Por su opresión de los pobres y su culto falso, Israel será aplastado por una nación enemiga: Samaria y los altares de Betel serán destruidos, la mayoría morirá y el resto irá al destierro más allá de Damasco; el día del Señor será para ellos oscuridad.",
+      "passages": [
+        "2:13-16",
+        "3:2",
+        "3:11-15",
+        "4:2-3",
+        "4:12",
+        "5:2-3",
+        "5:5-6",
+        "5:11",
+        "5:16-20",
+        "5:27",
+        "6:7-11",
+        "6:14",
+        "7:8",
+        "8:2-3",
+        "8:7-10",
+        "8:14",
+        "9:1-4",
+        "9:8-10"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 17:5-23",
+        "2Kgs 23:15-16",
+        "Acts 7:42-43"
+      ],
+      "note": "Cumplido en la conquista asiria de Samaria y el destierro de 722 a. C.; Josías destruyó después el altar de Betel. Algunos relacionan el sol que se pone a mediodía (8:9) con las tinieblas de la crucifixión."
+    },
+    {
+      "id": "Amos-7-9",
+      "title": "La espada contra la casa de Jeroboam",
+      "summary": "Dios se levantará con espada contra la dinastía de Jeroboam II.",
+      "passages": [
+        "7:9",
+        "7:11"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 15:8-10"
+      ],
+      "note": "Zacarías, hijo de Jeroboam II, fue asesinado por Salum tras seis meses de reinado, y así terminó la dinastía."
+    },
+    {
+      "id": "Amos-7-16",
+      "title": "Sentencia contra el sacerdote Amasías",
+      "summary": "Por prohibir a Amós profetizar, la familia de Amasías será deshonrada y muerta, su tierra repartida, y él morirá en tierra pagana cuando Israel vaya al destierro.",
+      "passages": [
+        "7:16-17"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "exilio"
+      ],
+      "note": "No hay registro bíblico del destino personal de Amasías; se considera cumplida junto con la deportación de Israel en 722 a. C."
+    },
+    {
+      "id": "Amos-8-11",
+      "title": "Hambre de oír la palabra del Señor",
+      "summary": "Vendrán días en que no habrá hambre de pan sino de oír la palabra de Dios, y la gente la buscará de mar a mar sin hallarla.",
+      "passages": [
+        "8:11-13"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "note": "Se aplica al destierro del reino del norte, privado de profetas; muchos lo ven también en los siglos sin profecía entre Malaquías y Juan el Bautista."
+    },
+    {
+      "id": "Amos-9-11",
+      "title": "Restauración del tabernáculo caído de David",
+      "summary": "Dios levantará la casa caída de David, las naciones que llevan su nombre serán incluidas, y traerá a Israel de la cautividad para plantarlo en su tierra con abundancia y sin ser arrancado jamás.",
+      "passages": [
+        "9:11-15"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "reino",
+        "restauracion_israel",
+        "iglesia",
+        "pacto"
+      ],
+      "fulfillment": [
+        "Acts 15:15-17"
+      ],
+      "note": "Santiago ve la entrada de los gentiles como parte de este plan, pero el reinado davídico restaurado y la plantación definitiva de Israel en su tierra esperan el reino milenial."
+    }
+  ]
+}

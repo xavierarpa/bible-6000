@@ -1,0 +1,67 @@
+{
+  "book": "Ruth",
+  "typologies": [
+    {
+      "id": "ruth-booz-go-el",
+      "title": "Booz, el pariente redentor (go'el)",
+      "type": "Persona",
+      "passages": ["2:20", "3:9", "3:12-13", "4:4-8"],
+      "antitype": "Cristo, nuestro redentor, que rescata a su esposa con su propia sangre (Gál 4:4-5; Tit 2:14)",
+      "note": "Tradición cristiana. Booz cumple el papel del go'el, el pariente cercano que rescata la heredad y a la viuda. El Nuevo Testamento no aplica explícitamente Rut 3–4 a Cristo; la correspondencia es interpretativa, aunque el lenguaje de la redención sí aparece en Gálatas y Tito."
+    },
+    {
+      "id": "ruth-esposa-gentil",
+      "title": "Rut, la esposa extranjera acogida por el redentor",
+      "type": "Persona",
+      "passages": ["1:16", "4:10", "4:13"],
+      "antitype": "La Iglesia, formada también de gentiles, unida a Cristo como esposa (Ef 2:11-22; Ef 5:25-32; Ap 19:7)",
+      "note": "Tradición cristiana. Rut, moabita, entra en el pueblo de Dios y se convierte en esposa del redentor. Pablo explica que los gentiles son admitidos en la familia de Dios por la obra de Cristo (Ef 2:11-22), y la figura de la esposa se usa explícitamente para la Iglesia en Efesios 5."
+    },
+    {
+      "id": "ruth-linaje-mesianico",
+      "title": "La línea de David y de Cristo",
+      "type": "Institución",
+      "passages": ["4:17-22"],
+      "antitype": "Jesucristo, hijo de David e hijo de Abraham (Mt 1:1-6, donde aparecen Booz, Obed y Rut)",
+      "note": "El libro termina con la genealogía de David, y Mateo incluye a Booz, Obed y Rut en la genealogía de Jesús (Mt 1:5-6). La tipología señala la providencia que lleva el linaje real hasta el Mesías; la lectura como figura es tradicional y no está explicada en el texto del Nuevo Testamento."
+    },
+    {
+      "id": "ruth-belen",
+      "title": "Belén, la ciudad donde regresa Noemí",
+      "type": "Lugar",
+      "passages": ["1:19", "1:22"],
+      "antitype": "Cristo, nacido en Belén, la ciudad de David (Mt 2:1-6; Mi 5:2; Lc 2:4-11)",
+      "note": "Tradición cristiana. Noemí y Rut llegan a Belén al comienzo de la siega de la cebada. El Nuevo Testamento sitúa en Belén el nacimiento de Cristo (Mateo 2:5-6 cita Miqueas 5:2), pero no relaciona ese lugar con Rut; la conexión con Rut es interpretativa."
+    },
+    {
+      "id": "ruth-cosecha-cebada",
+      "title": "La llegada en la siega de la cebada, primicias de una nueva vida",
+      "type": "Evento",
+      "passages": ["1:22", "2:23"],
+      "antitype": "Cristo, primicias de los que duermen, resucitado en la siega de la cebada (Lv 23:10-11; 1Co 15:20-23)",
+      "note": "Tradición cristiana. Noemí y Rut llegan al comienzo de la siega de la cebada (1:22), y la siega se prolonga hasta el final del capítulo 2 (2:23). En Levítico 23:10-11 la gavilla de las primicias de la cebada se presentaba el día siguiente al sábado; Pablo aplica las primicias a la resurrección de Cristo (1Co 15:20-23). El vínculo es interpretativo."
+    },
+    {
+      "id": "ruth-sandalia-rescate",
+      "title": "La costumbre de la sandalia en el rescate",
+      "type": "Institución",
+      "passages": ["4:7-8"],
+      "antitype": "Cristo, que cumple el rescate legal de su pueblo (Gál 4:4-5; Tit 2:14)",
+      "note": "Tradición cristiana. El texto explica que quitarse la sandalia sellaba el derecho de rescate. El NT no menciona esta costumbre; la correspondencia con la redención es interpretativa."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["2:12"],
+      "reason": "La imagen de Booz que pone a Rut bajo las alas de Dios es una metáfora de protección sin figura tipológica definida."
+    },
+    {
+      "passages": ["1:1-5"],
+      "reason": "Describe la muerte de la familia de Elimelec, un hecho histórico sin correspondencia tipológica explícita."
+    },
+    {
+      "passages": ["3:1-5"],
+      "reason": "Instrucciones de Noemí sobre la era, de sentido moral y cultural; no son una figura de Cristo ni de la Iglesia."
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "book": "Num",
+  "typologies": [
+    {
+      "id": "num-serpiente-bronce",
+      "title": "La serpiente de bronce levantada en el asta",
+      "type": "Objeto",
+      "passages": ["21:8-9"],
+      "antitype": "Cristo levantado en la cruz, para que quien cree tenga vida eterna (Jn 3:14-15)",
+      "note": "Quien miraba a la serpiente alzada quedaba con vida. Jesús aplica la imagen a su propia elevación."
+    },
+    {
+      "id": "num-roca-agua",
+      "title": "La roca y el pozo que dan agua en el desierto",
+      "type": "Objeto",
+      "passages": ["20:8", "20:11", "21:16-18"],
+      "antitype": "Cristo, la roca espiritual que acompañaba al pueblo y el agua viva que da (1 Cor 10:4; Jn 4:14)",
+      "note": "Pablo identifica la roca con Cristo. Moisés la golpea, pero Dios manda hablarle; la roca da agua para todos."
+    },
+    {
+      "id": "num-ciudades-refugio",
+      "title": "Las ciudades de refugio",
+      "type": "Lugar",
+      "passages": ["35:11-12", "35:25"],
+      "antitype": "Cristo, nuestro refugio al que huimos para asirnos de la esperanza (Heb 6:18)",
+      "note": "El homicida involuntario queda a salvo dentro de la ciudad hasta la muerte del sumo sacerdote."
+    },
+    {
+      "id": "num-vaca-roja",
+      "title": "La vaca roja y sus cenizas para la purificación",
+      "type": "Institución",
+      "passages": ["19:2-4", "19:9", "19:17"],
+      "antitype": "La sangre de Cristo, que purifica la conciencia de obras muertas (Heb 9:13-14)",
+      "note": "La vaca sin defecto es sacrificada fuera del campamento y sus cenizas purifican del contacto con la muerte."
+    },
+    {
+      "id": "num-josue",
+      "title": "Josué, sucesor de Moisés",
+      "type": "Persona",
+      "passages": ["27:16-18", "27:22-23"],
+      "antitype": "Jesús, el verdadero guía que introduce al pueblo en el reposo (Heb 4:8)",
+      "note": "Josué, lleno del Espíritu, lleva al pueblo a la tierra prometida. Su nombre hebreo es el mismo que Jesús."
+    },
+    {
+      "id": "num-setenta-ancianos",
+      "title": "El Espíritu puesto sobre los setenta ancianos",
+      "type": "Espíritu Santo",
+      "passages": ["11:16-17", "11:25"],
+      "antitype": "El Espíritu derramado sobre todo el pueblo de Dios (Hch 2:17-18)",
+      "note": "Dios toma del Espíritu que estaba sobre Moisés y lo pone en otros para que compartan la carga. Pentecostés anuncia el derramamiento universal."
+    },
+    {
+      "id": "num-nazareo",
+      "title": "El voto del nazareo, separado para Dios",
+      "type": "Institución",
+      "passages": ["6:2", "6:5-8"],
+      "antitype": "Cristo, santo, inocente, sin mancha y apartado de los pecadores (Heb 7:26)",
+      "note": "El nazareo se consagra a Dios y se mantiene apartado de la muerte. Cristo cumple esa separación de modo perfecto."
+    },
+    {
+      "id": "num-vara-aaron",
+      "title": "La vara de Aarón que reverdece",
+      "type": "Objeto",
+      "passages": ["17:8"],
+      "antitype": "Cristo, sumo sacerdote que vive para siempre (Heb 9:4; Heb 7:16, 7:24)",
+      "note": "La vara de Aarón florece y produce almendras, y Dios la guarda delante del testimonio como señal contra la rebeldía."
+    },
+    {
+      "id": "num-sacrificio-diario",
+      "title": "El holocausto diario",
+      "type": "Institución",
+      "passages": ["28:3-4"],
+      "antitype": "Cristo, sacrificio único que no se repite (Heb 10:11-12)",
+      "note": "Los sacrificios diarios se repiten sin fin. Hebreos los contrasta con el único sacrificio de Cristo."
+    },
+    {
+      "id": "num-arca-delante",
+      "title": "El arca que marcha delante del pueblo",
+      "type": "Objeto",
+      "passages": ["10:33-36"],
+      "antitype": "Cristo, que va delante de su pueblo y le busca reposo (Jn 10:4; Heb 6:19-20)",
+      "note": "El arca del pacto va delante de ellos para buscarles lugar de reposo."
+    },
+    {
+      "id": "num-pascua-segunda",
+      "title": "La Pascua celebrada un mes después",
+      "type": "Institución",
+      "passages": ["9:11-12"],
+      "antitype": "Cristo, la Pascua verdadera, de cuyo cuerpo no se quebró ningún hueso (Jn 19:36; 1 Cor 5:7)",
+      "note": "Quien no pudo celebrar la Pascua a tiempo la celebra después con la misma exigencia de no quebrar ningún hueso."
+    },
+    {
+      "id": "num-moises-fiel",
+      "title": "Moisés, fiel sobre la casa de Dios",
+      "type": "Persona",
+      "passages": ["12:7-8"],
+      "antitype": "Cristo, fiel como Hijo sobre la casa de Dios (Heb 3:2-6)",
+      "note": "Dios declara a Moisés fiel en toda su casa y habla con él cara a cara. Hebreos compara a Moisés con Cristo, que es fiel como Hijo sobre la casa, la cual somos nosotros."
+    },
+    {
+      "id": "num-racimo-eshcol",
+      "title": "El racimo de uvas del valle de Escol",
+      "type": "Objeto",
+      "passages": ["13:23-24"],
+      "antitype": "Cristo, la vid verdadera, de la que depende el fruto de sus sarmientos (Jn 15:1-5)",
+      "note": "Los espías cortan un racimo tan grande que se transporta en un palo entre dos hombres, y el fruto prueba la bondad de la tierra. La lectura como imagen de Cristo es tradicional e interpretativa."
+    },
+    {
+      "id": "num-aaron-entre-vivos-muertos",
+      "title": "Aarón con el incensario, entre los vivos y los muertos",
+      "type": "Persona",
+      "passages": ["16:46-48"],
+      "antitype": "Cristo, el sumo sacerdote que se pone entre Dios y el pueblo y detiene la muerte (Heb 7:25; 1 Jn 2:1-2)",
+      "note": "Aarón corre con el incensario al pueblo azotado por la plaga, hace expiación y se queda entre los vivos y los muertos hasta que la plaga cesa. La lectura como imagen de Cristo mediador es tradicional."
+    },
+    {
+      "id": "num-levitas-primogenitos",
+      "title": "Los levitas en lugar de los primogénitos",
+      "type": "Institución",
+      "passages": ["3:12-13", "3:45-47", "8:16-19", "18:15-16"],
+      "antitype": "Cristo, el primogénito que redime con su sangre a quienes pertenecen a Dios (Col 1:15; 1 P 1:18-19)",
+      "note": "Dios toma a los levitas en lugar de todo primogénito, porque los primogénitos le pertenecen desde la muerte de Egipto. El rescate de los primogénitos prefigura la redención pagada por otro."
+    },
+    {
+      "id": "num-trompetas-plata",
+      "title": "Las trompetas de plata que convocan a la asamblea",
+      "type": "Objeto",
+      "passages": ["10:2-3", "10:9-10"],
+      "antitype": "La trompeta final que convoca a los creyentes y la voz de Dios (1 Cor 15:52; 1 Ts 4:16)",
+      "note": "Las trompetas reúnen a la congregación, ponen en marcha a los campamentos y recuerdan a Dios en la batalla. El paralelo con la trompeta final es interpretativo."
+    },
+    {
+      "id": "num-bendicion-sacerdotal",
+      "title": "La bendición sacerdotal que pone el nombre de Dios sobre Israel",
+      "type": "Institución",
+      "passages": ["6:24-27"],
+      "antitype": "Cristo, en quien se cumple la bendición de Dios, que alza sus manos y bendice a los suyos (Lc 24:50; 2 Co 1:20)",
+      "note": "Los sacerdotes bendicen al pueblo y Dios dice que pondrá su nombre sobre ellos. La conexión con Cristo como bendición cumplida es tradicional."
+    },
+    {
+      "id": "num-aaron-sucesion",
+      "title": "Aarón muere y sus vestiduras pasan a Eleazar",
+      "type": "Persona",
+      "passages": ["20:25-28"],
+      "antitype": "Cristo, sacerdote para siempre que no transmite su oficio a otro (Heb 7:23-25)",
+      "note": "El sacerdocio aarónico pasa de padre a hijo porque la muerte lo impide. Hebreos contrasta esta sucesión con el sacerdocio permanente de Cristo, que vive siempre."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["12:6-8"],
+      "reason": "Es una teofanía sobre la forma en que Dios habla con Moisés, no una tipología."
+    },
+    {
+      "passages": ["24:15-24"],
+      "reason": "Son oráculos proféticos de Balaam, incluida la estrella que sale de Jacob; son profecía, no tipología."
+    }
+  ]
+}

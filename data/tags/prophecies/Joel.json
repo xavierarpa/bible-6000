@@ -1,0 +1,52 @@
+{
+  "book": "Joel",
+  "prophecies": [
+    {
+      "id": "Joel-1-15",
+      "title": "El día del Señor y el gran ejército invasor",
+      "summary": "El día del Señor está cerca: un ejército inmenso y nunca visto avanzará como fuego sobre la tierra, oscurecerá el cielo y hará temblar a las naciones.",
+      "passages": ["1:15", "2:1-11"],
+      "status": "no_cumplida",
+      "tags": ["juicio_israel", "ultimos_tiempos"],
+      "note": "La plaga de langostas descrita en el cap. 1 es un hecho presente para Joel y sirve de anticipo. El ejército de 2:1-11 se interpreta como invasión futura del día del Señor (cf. Ap 9:2-11); otros lo leen solo como la plaga de langostas o una invasión asiria o babilónica."
+    },
+    {
+      "id": "Joel-2-18",
+      "title": "Restauración de la tierra y de Sion",
+      "summary": "Dios se compadecerá de su pueblo, alejará al ejército del norte, devolverá las cosechas de los años perdidos y hará de Jerusalén un lugar santo y fértil que será habitado para siempre.",
+      "passages": ["2:18-27", "3:17-18", "3:20-21"],
+      "status": "no_cumplida",
+      "tags": ["restauracion_israel", "reino", "ultimos_tiempos"],
+      "note": "Pudo tener un primer cumplimiento con la recuperación de las cosechas tras la plaga, pero las promesas de que Israel nunca más será avergonzado y de que Jerusalén no volverá a ser invadida apuntan al reino futuro."
+    },
+    {
+      "id": "Joel-2-28",
+      "title": "Derramamiento del Espíritu sobre toda carne",
+      "summary": "Dios derramará su Espíritu sobre todo tipo de personas: hijos e hijas profetizarán, ancianos y jóvenes tendrán sueños y visiones, incluso los siervos.",
+      "passages": ["2:28-29"],
+      "status": "cumplida",
+      "tags": ["iglesia", "mesianica"],
+      "fulfillment": ["Acts 2:16-18"],
+      "note": "Pedro declara que Pentecostés es el cumplimiento de esta promesa. Muchos futuristas esperan además una plenitud para Israel al final de los tiempos (cf. Ez 39:29)."
+    },
+    {
+      "id": "Joel-2-30",
+      "title": "Señales cósmicas y juicio de las naciones en el valle de Josafat",
+      "summary": "Antes del gran día del Señor habrá prodigios en el cielo; Dios reunirá a todas las naciones en el valle de Josafat para juzgarlas por dispersar a Israel, rugirá desde Sion y salvará a quienes invoquen su nombre.",
+      "passages": ["2:30-3:3", "3:9-16", "3:19"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "juicio_naciones", "segunda_venida", "restauracion_israel"],
+      "fulfillment": ["Rom 10:13"],
+      "note": "Pablo aplica ya la promesa de salvación de 2:32 a todo el que invoca al Señor, pero las señales en el sol y la luna y el juicio de las naciones acompañan la segunda venida (Mt 24:29-30; Ap 14:14-20)."
+    },
+    {
+      "id": "Joel-3-4",
+      "title": "Retribución contra Tiro, Sidón y Filistea",
+      "summary": "Por saquear los tesoros de Dios y vender a los hijos de Judá a los griegos, Tiro, Sidón y Filistea recibirán su propio pago: sus hijos serán vendidos en manos de Judá.",
+      "passages": ["3:4-8"],
+      "status": "cumplida",
+      "tags": ["juicio_naciones"],
+      "note": "Se considera cumplida en la destrucción de Sidón por Artajerjes III (345 a. C.) y en la toma de Tiro y Gaza por Alejandro (332 a. C.), cuando miles de sus habitantes fueron vendidos como esclavos."
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "book": "Isa",
+  "typologies": [
+    {
+      "id": "isa-virgen-emanuel",
+      "title": "La virgen que concebirá al Emanuel",
+      "type": "Persona",
+      "passages": ["7:14"],
+      "antitype": "Cristo, nacido de la virgen María, Dios con nosotros (Mt 1:22-23)",
+      "note": "Isaías da a Acaz la señal de una virgen que concebirá; Mateo aplica el texto al nacimiento de Jesús."
+    },
+    {
+      "id": "isa-nino-consejero",
+      "title": "El niño que nos es dado",
+      "type": "Persona",
+      "passages": ["9:6-7"],
+      "antitype": "Cristo, el Hijo que reina para siempre sobre el trono de David (Lc 1:32-33)",
+      "note": "El niño es llamado Consejero, Dios Fuerte y Príncipe de paz, títulos que apuntan a una figura divina y real."
+    },
+    {
+      "id": "isa-renuevo-raiz-jesse",
+      "title": "El renuevo del tronco de Isaí",
+      "type": "Persona",
+      "passages": ["11:1-2", "11:10"],
+      "antitype": "Cristo, descendiente de Isaí sobre quien reposa el Espíritu (Rom 15:12; Ap 5:5)",
+      "note": "Un retoño brota del tronco de Isaí y sobre él reposa el Espíritu del Señor. Pablo cita la raíz de Isaí como esperanza de los gentiles."
+    },
+    {
+      "id": "isa-piedra-angular",
+      "title": "La piedra probada, cimiento de Sión",
+      "type": "Objeto",
+      "passages": ["28:16"],
+      "antitype": "Cristo, la piedra angular escogida y preciosa (1 Pe 2:6; Rom 9:33)",
+      "note": "Dios pone en Sión una piedra probada y firme sobre la cual nadie será avergonzado. Pedro y Pablo la aplican a Cristo."
+    },
+    {
+      "id": "isa-siervo-sufriente",
+      "title": "El siervo despreciado y herido por nuestras rebeliones",
+      "type": "Persona",
+      "passages": ["53:3-5", "53:7", "53:12"],
+      "antitype": "Cristo, que lleva el pecado de muchos y se entrega como cordero (Hch 8:32-35; 1 Pe 2:22-25)",
+      "note": "El siervo es despreciado, herido por nuestras transgresiones y no abre su boca como cordero. Felipe anuncia a Jesús a partir de este pasaje."
+    },
+    {
+      "id": "isa-luz-naciones",
+      "title": "El siervo, luz para las naciones",
+      "type": "Persona",
+      "passages": ["42:6", "49:6"],
+      "antitype": "Cristo, luz de los gentiles y salvación hasta lo último de la tierra (Lc 2:32; Hch 13:47)",
+      "note": "El siervo es puesto como pacto para el pueblo y luz de las naciones. Simeón y Pablo lo aplican a Cristo y a su obra."
+    },
+    {
+      "id": "isa-espiritu-derramado",
+      "title": "El agua y el Espíritu derramados sobre la sed",
+      "type": "Objeto",
+      "passages": ["44:3"],
+      "antitype": "El Espíritu Santo derramado sobre el pueblo de Dios (Jn 7:37-39; Hch 2:17)",
+      "note": "Dios promete derramar agua sobre la tierra sedienta y su Espíritu sobre la descendencia. Juan relaciona los ríos de agua viva con el Espíritu."
+    },
+    {
+      "id": "isa-mujer-estril",
+      "title": "La estéril que da a luz muchos hijos",
+      "type": "Lugar",
+      "passages": ["54:1"],
+      "antitype": "La Jerusalén de arriba, madre de todos los creyentes (Gál 4:26-27)",
+      "note": "Pablo cita la exhortación a la estéril para describir la Jerusalén celestial, madre de los hijos de la promesa."
+    },
+    {
+      "id": "isa-monte-casa-jehova",
+      "title": "El monte de la casa de Jehová, afirmado sobre los montes",
+      "type": "Lugar",
+      "passages": ["2:2-3"],
+      "antitype": "La Sión celestial, a la que acuden los pueblos (Heb 12:22; Ap 21:2)",
+      "note": "Isaías anuncia que el monte del templo será exaltado y los pueblos correrán a él. Hebreos describe la Sión celestial como destino del pueblo de Dios."
+    },
+    {
+      "id": "isa-piedra-de-tropiezo",
+      "title": "Piedra de tropiezo y roca de caída",
+      "type": "Objeto",
+      "passages": ["8:14"],
+      "antitype": "Cristo, piedra de tropiezo para los incrédulos y piedra angular para los creyentes (Rom 9:33; 1 Pe 2:8)",
+      "note": "Dios será santuario, pero también piedra de tropiezo para las dos casas de Israel. Pedro y Pablo aplican la imagen a Cristo."
+    },
+    {
+      "id": "isa-gran-luz",
+      "title": "El pueblo que anda en tinieblas y ve una gran luz",
+      "type": "Objeto",
+      "passages": ["9:1-2"],
+      "antitype": "Cristo, la luz que brilla sobre Galilea y sobre los que están en tinieblas (Mt 4:15-16; Jn 8:12)",
+      "note": "Mateo cita este pasaje al ubicar el ministerio de Jesús en Galilea de los gentiles."
+    },
+    {
+      "id": "isa-llave-de-david",
+      "title": "La llave de la casa de David puesta sobre el hombro",
+      "type": "Objeto",
+      "passages": ["22:22"],
+      "antitype": "Cristo, que tiene la llave de David: abre y nadie cierra (Ap 3:7)",
+      "note": "Apocalipsis atribuye a Cristo la llave de David. La autoridad sobre la casa real se transfiere a quien es su heredero."
+    },
+    {
+      "id": "isa-banquete-muerte-destruida",
+      "title": "El banquete de manjares y la muerte destruida",
+      "type": "Institución",
+      "passages": ["25:6-8"],
+      "antitype": "El banquete mesiánico y la muerte vencida (Ap 19:9; 1 Cor 15:54)",
+      "note": "Dios prepara un banquete para todos los pueblos y destruye la muerte. Pablo cita el versículo 8 en su enseñanza sobre la resurrección."
+    },
+    {
+      "id": "isa-ojos-ciegos-abiertos",
+      "title": "Los ojos de los ciegos abiertos y los cojos que saltan",
+      "type": "Evento",
+      "passages": ["35:5-6"],
+      "antitype": "Las señales mesiánicas de Cristo, que sana a ciegos, cojos y sordos (Mt 11:4-5; Lc 7:22)",
+      "note": "Jesús responde a Juan el Bautista con estas señales del tiempo de salvación que describe Isaías."
+    },
+    {
+      "id": "isa-pastor-rebano",
+      "title": "El pastor que apacienta a su rebaño y lleva a los corderos en su seno",
+      "type": "Persona",
+      "passages": ["40:11"],
+      "antitype": "Cristo, el buen pastor que da la vida por sus ovejas (Jn 10:11; 1 Pe 2:25)",
+      "note": "Dios viene como pastor que recoge a los corderos. Jesús se presenta como el buen pastor."
+    },
+    {
+      "id": "isa-siervo-sobre-quien-reposa-espiritu",
+      "title": "El siervo escogido sobre quien reposa el Espíritu",
+      "type": "Persona",
+      "passages": ["42:1-4"],
+      "antitype": "Cristo, el siervo escogido sobre quien reposa el Espíritu, que no quiebra la caña cascada (Mt 12:18-21)",
+      "note": "Mateo cita este pasaje para mostrar que Jesús practica el retiro y la mansedumbre del siervo, y que anuncia juicio a los gentiles."
+    },
+    {
+      "id": "isa-nuevo-exodo",
+      "title": "El nuevo éxodo y el camino en el desierto",
+      "type": "Evento",
+      "passages": ["43:16-19"],
+      "antitype": "El éxodo de Cristo a Jerusalén y la nueva creación (Lc 9:31; Ap 21:1)",
+      "note": "Isaías anuncia una liberación mayor que la de Egipto. Lucas usa la palabra 'éxodo' para la muerte de Jesús en Jerusalén."
+    },
+    {
+      "id": "isa-salida-de-babilonia",
+      "title": "La salida de Babilonia",
+      "type": "Evento",
+      "passages": ["48:20-21"],
+      "antitype": "La salida del pueblo de Dios de la gran Babilonia (Ap 18:4)",
+      "note": "Dios manda al pueblo salir de Babilonia. Apocalipsis llama a su pueblo a salir de la ciudad que se opone a Dios."
+    },
+    {
+      "id": "isa-pies-del-mensajero",
+      "title": "Los pies del mensajero que anuncia la paz y las buenas nuevas",
+      "type": "Persona",
+      "passages": ["52:7"],
+      "antitype": "Los mensajeros del evangelio que anuncian la paz (Rom 10:15)",
+      "note": "Pablo cita este versículo para hablar de la necesidad de enviados que anuncien el evangelio."
+    },
+    {
+      "id": "isa-siervo-exaltado",
+      "title": "El siervo exaltado que asombra a muchas naciones",
+      "type": "Persona",
+      "passages": ["52:13-15"],
+      "antitype": "Cristo, exaltado y anunciado a los que no habían oído (Rom 15:21; Hch 2:33)",
+      "note": "Pablo cita el versículo 15 para justificar su ministerio a los gentiles. Hechos aplica la exaltación a Cristo resucitado."
+    },
+    {
+      "id": "isa-aguas-para-sedientos",
+      "title": "Las aguas para los sedientos",
+      "type": "Objeto",
+      "passages": ["55:1"],
+      "antitype": "Cristo, el agua viva que sacia la sed para siempre (Jn 7:37-38)",
+      "note": "Dios invita a los sedientos a venir a las aguas sin dinero. Jesús invita a los sedientos a venir a él en la fiesta de los tabernáculos."
+    },
+    {
+      "id": "isa-misericordias-de-david",
+      "title": "Las misericordias firmes de David",
+      "type": "Persona",
+      "passages": ["55:3"],
+      "antitype": "El pacto eterno cumplido en la resurrección de Cristo, hijo de David (Hch 13:34)",
+      "note": "Pablo cita el versículo para mostrar que Dios cumple en Cristo las misericordias prometidas a David."
+    },
+    {
+      "id": "isa-casa-de-oracion",
+      "title": "La casa de oración para todos los pueblos",
+      "type": "Institución",
+      "passages": ["56:7"],
+      "antitype": "El templo como casa de oración para las naciones, cumplido en la nueva comunidad (Mt 21:13; Mc 11:17)",
+      "note": "Jesús cita este versículo al purificar el templo, denunciando que el lugar de oración para los gentiles se había convertido en cueva de ladrones."
+    },
+    {
+      "id": "isa-redentor-a-sion",
+      "title": "El Redentor que viene a Sión",
+      "type": "Persona",
+      "passages": ["59:20"],
+      "antitype": "Cristo, el Redentor que viene a Sión y aparta la impiedad de Jacob (Rom 11:26)",
+      "note": "Pablo cita este versículo para explicar la salvación de Israel en el plan de Dios."
+    },
+    {
+      "id": "isa-ungido-buenas-nuevas",
+      "title": "El ungido por el Espíritu para anunciar buenas nuevas",
+      "type": "Persona",
+      "passages": ["61:1-2"],
+      "antitype": "Cristo, ungido por el Espíritu para proclamar el año agradable del Señor (Lc 4:18-19)",
+      "note": "Jesús lee este pasaje en la sinagoga de Nazaret y declara que se cumple en él."
+    },
+    {
+      "id": "isa-lagar-vestiduras-teñidas",
+      "title": "El que pisa solo el lagar, con vestiduras teñidas",
+      "type": "Persona",
+      "passages": ["63:1-3"],
+      "antitype": "Cristo, que pisa el lagar del juicio con vestidura teñida en sangre (Ap 19:13-15)",
+      "note": "Apocalipsis retoma la imagen del juez que pisa el lagar con vestidura teñida. Lectura tipológica de tradición apocalíptica."
+    },
+    {
+      "id": "isa-cielos-nuevos",
+      "title": "Nuevos cielos y nueva tierra",
+      "type": "Evento",
+      "passages": ["65:17"],
+      "antitype": "La nueva creación en la que habita la justicia (Ap 21:1; 2 Pe 3:13)",
+      "note": "Isaías anuncia una creación nueva. Apocalipsis y Pedro lo aplican al estado final del pueblo de Dios."
+    },
+    {
+      "id": "isa-nube-de-dia-y-fuego-de-noche",
+      "title": "La nube de día y el fuego de noche sobre Sión",
+      "type": "Objeto",
+      "passages": ["4:5-6"],
+      "antitype": "La presencia de Dios que habita con su pueblo, cumplida en Cristo, que habitó entre nosotros (Jn 1:14)",
+      "note": "Lectura de tradición: la nube y el fuego que cubren la gloria y dan sombra recuerdan la columna del éxodo (Ex 13:21) y la gloria sobre el tabernáculo (Ex 40:34-38)."
+    },
+    {
+      "id": "isa-yo-y-los-hijos",
+      "title": "El que confía en el Señor y los hijos que Dios le ha dado",
+      "type": "Persona",
+      "passages": ["8:17-18"],
+      "antitype": "Cristo y los hijos que el Padre le dio, la comunidad de los creyentes (Heb 2:13)",
+      "note": "Hebreos cita Isaías 8:17-18 y pone estas palabras en boca de Cristo, que llama hermanos a los creyentes."
+    },
+    {
+      "id": "isa-sion-madre-que-da-a-luz",
+      "title": "Sión que da a luz a sus hijos antes de sentir los dolores",
+      "type": "Iglesia",
+      "passages": ["66:7-8"],
+      "antitype": "La Iglesia, madre que da a luz hijos para Dios, figura de la mujer que da a luz un hijo varón (Ap 12:1-5)",
+      "note": "Lectura interpretativa: Apocalipsis 12 describe a una mujer en dolores de parto que da a luz un hijo varón; la conexión con Isaías 66 es de tradición."
+    },
+    {
+      "id": "isa-rey-justo-refugio",
+      "title": "El rey que reina con justicia, refugio como sombra de gran roca",
+      "type": "Persona",
+      "passages": ["32:1-2"],
+      "antitype": "Cristo, Rey de justicia que da refugio a su pueblo (Ap 19:11)",
+      "note": "Lectura de tradición mesiánica: el texto describe un rey ideal que protege como refugio y roca; el Nuevo Testamento no lo cita directamente."
+    },
+    {
+      "id": "isa-resto-que-vuelve",
+      "title": "El resto que queda y vuelve",
+      "type": "Iglesia",
+      "passages": ["1:9", "10:21-22"],
+      "antitype": "La Iglesia como remanente escogido por gracia (Ro 9:27-29; 11:5)",
+      "note": "Pablo cita Isaías 1:9 y 10:22 para hablar del remanente salvado según la elección de Dios."
+    },
+    {
+      "id": "isa-ofrenda-por-la-culpa",
+      "title": "El alma entregada como ofrenda por la culpa",
+      "type": "Institución",
+      "passages": ["53:10"],
+      "antitype": "Cristo, que se entrega como sacrificio por el pecado (He 9:26; 1 P 2:24)",
+      "note": "Isaías emplea el término de la ofrenda por la culpa de Levítico 5-7; la lectura sacrificial de Cristo procede del Nuevo Testamento."
+    },
+    {
+      "id": "isa-paso-del-mar",
+      "title": "El camino abierto en el mar para los redimidos",
+      "type": "Evento",
+      "passages": ["51:9-10"],
+      "antitype": "El paso del mar Rojo como figura del bautismo y de la redención en Cristo (1 Co 10:1-2)",
+      "note": "Lectura tipológica: Pablo ve en el cruce del mar una figura del bautismo; Isaías alude al mismo acontecimiento del éxodo."
+    },
+    {
+      "id": "isa-eden-restaurado",
+      "title": "El desierto convertido en Edén, jardín del Señor",
+      "type": "Lugar",
+      "passages": ["51:3"],
+      "antitype": "El paraíso restaurado en la nueva creación, con el árbol de la vida (Ap 2:7; 22:1-2)",
+      "note": "Lectura de tradición: el Edén restaurado se cumple en el paraíso de Dios al final de la historia."
+    },
+    {
+      "id": "isa-resurreccion-muertos",
+      "title": "Los muertos vivirán y sus cuerpos se levantarán",
+      "type": "Evento",
+      "passages": ["26:19"],
+      "antitype": "La resurrección de Cristo y de los creyentes (Mt 27:52-53; 1 Co 15:20)",
+      "note": "Isaías anuncia la resurrección de los cuerpos; Mateo describe a los muertos que salen de sus sepulcros tras la muerte de Jesús."
+    },
+    {
+      "id": "isa-paz-a-lejanos-y-cercanos",
+      "title": "Paz para los lejanos y para los cercanos",
+      "type": "Evento",
+      "passages": ["57:19"],
+      "antitype": "Cristo, nuestra paz, que anunció la paz a los que estaban lejos y a los cercanos (Ef 2:13-17)",
+      "note": "Pablo cita este versículo para explicar que Cristo reconcilia a judíos y gentiles en un solo pueblo."
+    },
+    {
+      "id": "isa-oro-e-incienso-de-saba",
+      "title": "Las naciones que traen oro e incienso a la luz de Sión",
+      "type": "Evento",
+      "passages": ["60:3-6"],
+      "antitype": "La adoración de los magos, que traen oro e incienso al Rey recién nacido (Mt 2:1-11)",
+      "note": "Lectura de tradición: la visita de los magos se ha leído desde antiguo a la luz de este pasaje; el Nuevo Testamento no lo cita."
+    },
+    {
+      "id": "isa-sacerdotes-del-senor",
+      "title": "Los redimidos llamados sacerdotes y pueblo santo",
+      "type": "Iglesia",
+      "passages": ["61:6", "62:12"],
+      "antitype": "La Iglesia, linaje escogido, sacerdocio real y pueblo santo (1 P 2:9; Ap 1:6)",
+      "note": "Lectura de tradición: Pedro aplica a los creyentes los títulos de pueblo santo y sacerdocio que Isaías dio al pueblo redimido."
+    },
+    {
+      "id": "isa-esposa-de-sion",
+      "title": "La esposa desamparada que el Señor vuelve a desposar",
+      "type": "Iglesia",
+      "passages": ["54:5-6", "61:10", "62:4-5"],
+      "antitype": "La Iglesia, esposa del Cordero, vestida de lino fino (Ef 5:25-27; Ap 19:7-8)",
+      "note": "Lectura de tradición nupcial: la imagen de Sión como esposa de Dios se aplica a Cristo y a su Iglesia en el Nuevo Testamento."
+    },
+    {
+      "id": "isa-rescate-por-tu-vida",
+      "title": "Egipto y Cus dados como rescate por Israel",
+      "type": "Evento",
+      "passages": ["43:3-4"],
+      "antitype": "Cristo, que da su vida en rescate por muchos (Mt 20:28)",
+      "note": "Lectura interpretativa: el sustituto que se entrega por la vida del pueblo prefigura el rescate de Cristo; la relación con Mateo es temática, no citada."
+    },
+    {
+      "id": "isa-camino-de-santidad",
+      "title": "El camino de santidad por el que caminan los redimidos",
+      "type": "Lugar",
+      "passages": ["35:8"],
+      "antitype": "Cristo, el camino (Jn 14:6), y el nombre 'el Camino' de la Iglesia primitiva (Hch 9:2)",
+      "note": "Lectura de tradición: el camino de santidad anticipa el camino que Cristo abre hacia Dios."
+    },
+    {
+      "id": "isa-reina-babilonia",
+      "title": "La reina de los reinos que se cree inmune al luto",
+      "type": "Lugar",
+      "passages": ["47:7-9"],
+      "antitype": "Babilonia, que se dice reina y no verá luto, juzgada en un solo día (Ap 18:7-8)",
+      "note": "Apocalipsis 18:7-8 reproduce las palabras de Isaías 47:7-9 sobre la ciudad que se gloría en su soberbia."
+    },
+    {
+      "id": "isa-siervo-espalda-herida",
+      "title": "El siervo que ofrece la espalda a los que lo hieren",
+      "type": "Persona",
+      "passages": ["50:6-7"],
+      "antitype": "Cristo, azotado y escarnecido sin resistencia (Mt 26:67; 27:26-30)",
+      "note": "Pertenece al tercer cántico del siervo; el Nuevo Testamento narra los golpes y escupitajos sufridos por Jesús."
+    },
+    {
+      "id": "isa-tiempo-de-favor",
+      "title": "El tiempo aceptable y el día de salvación",
+      "type": "Evento",
+      "passages": ["49:8"],
+      "antitype": "El tiempo de gracia inaugurado en Cristo, 'ahora es el día de salvación' (2 Co 6:2)",
+      "note": "Pablo cita Isaías 49:8 para afirmar que el tiempo de salvación ha llegado con el evangelio."
+    },
+    {
+      "id": "isa-rodilla-ante-el-nombre",
+      "title": "Toda rodilla se doblará ante el Señor",
+      "type": "Evento",
+      "passages": ["45:22-24"],
+      "antitype": "Jesús, ante cuyo nombre se dobla toda rodilla (Flp 2:10-11)",
+      "note": "Pablo aplica a Cristo la confesión universal de Isaías 45:23 en el himno de Filipenses."
+    },
+    {
+      "id": "isa-angel-de-su-presencia",
+      "title": "El ángel de su presencia que los salvó",
+      "type": "Persona",
+      "passages": ["63:9"],
+      "antitype": "Cristo preexistente, ángel de la presencia de Dios que salva a su pueblo (lectura patrística)",
+      "note": "Lectura de tradición cristiana temprana: el ángel de la presencia se identifica con el Hijo preexistente; el Nuevo Testamento no lo cita directamente."
+    },
+    {
+      "id": "isa-armadura-del-guerrero",
+      "title": "El Señor se viste de justicia y de salvación como guerrero",
+      "type": "Objeto",
+      "passages": ["59:17"],
+      "antitype": "La armadura de Dios que protege a los creyentes: coraza de justicia y yelmo de salvación (Ef 6:14-17; 1 Ts 5:8)",
+      "note": "Lectura de alusión: Isaías describe a Dios vestido de coraza y yelmo; Pablo usa las mismas piezas para la armadura del creyente. No hay cita directa de Isaías 59:17."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["5:1-7"],
+      "reason": "Es una parábola de la viña sobre el juicio a Israel; la imagen de la vid aparece en Jn 15, pero no hay una correspondencia tipológica establecida en el pasaje."
+    },
+    {
+      "passages": ["40:3"],
+      "reason": "Es una profecía del precursor (Juan el Bautista) que se cumple directamente, no una figura de un tipo."
+    },
+    {
+      "passages": ["45:1"],
+      "reason": "Ciro es llamado 'mi ungido' por su función política, pero no se le aplica como figura de Cristo en el Nuevo Testamento."
+    },
+    {
+      "passages": ["6:9-10"],
+      "reason": "Juan (12:40) y Hechos (28:26-27) citan este pasaje para explicar la incredulidad de Israel. Es una cita de juicio, no una figura tipológica."
+    },
+    {
+      "passages": ["28:11-12"],
+      "reason": "Pablo (1 Co 14:21) lo cita sobre el don de lenguas como señal para los incrédulos. Es una aplicación, no una tipología."
+    },
+    {
+      "passages": ["29:13"],
+      "reason": "Jesús (Mt 15:8-9) cita este versículo contra la hipocresía religiosa. Es una denuncia moral, no una tipología."
+    },
+    {
+      "passages": ["66:1"],
+      "reason": "Esteban (Hch 7:49) cita este versículo contra la idea de que Dios habite en un templo. Es una cita polémica, no una tipología del templo."
+    }
+  ]
+}

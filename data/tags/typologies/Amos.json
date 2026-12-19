@@ -1,0 +1,71 @@
+{
+  "book": "Amos",
+  "typologies": [
+    {
+      "id": "amos-pastor-de-tecoa",
+      "title": "El pastor de Tecoa llamado a profetizar",
+      "type": "Persona",
+      "passages": ["1:1", "7:14-15"],
+      "antitype": "Cristo, el buen pastor que da su vida por las ovejas y es enviado al pueblo (Jn 10:11; Heb 13:20)",
+      "note": "Amós se presenta como pastor de Tecoa a quien Dios tomó de detrás del rebaño para hablar a Israel. La imagen del pastor enviado a su pueblo prefigura a Cristo, el gran pastor de las ovejas."
+    },
+    {
+      "id": "amos-tabernaculo-de-david-caido",
+      "title": "El tabernáculo de David caído y levantado",
+      "type": "Institución",
+      "passages": ["9:11-12"],
+      "antitype": "Cristo, el Hijo de David que restaura el reino y lo abre a los gentiles (Hch 15:16-17)",
+      "note": "Amós anuncia que Dios levantará el tabernáculo caído de David para que posean los restos de Edom y todas las naciones. Santiago cita este pasaje en el concilio de Jerusalén como cumplido en la reunión de los gentiles con Cristo."
+    },
+    {
+      "id": "amos-sol-al-mediodia",
+      "title": "El sol que se pone al mediodía",
+      "type": "Evento",
+      "passages": ["8:9"],
+      "antitype": "Las tinieblas al mediodía durante la crucifixión del Señor (Mt 27:45; Lc 23:44-45)",
+      "note": "Amós describe el día en que Dios hará que el sol se ponga al mediodía y la tierra se oscurezca en día claro, como señal de juicio. Los evangelios sitúan tinieblas al mediodía en la cruz, lectura tipológica que los comentaristas consideran menos firme que las anteriores."
+    },
+    {
+      "id": "amos-intercesion-profetica",
+      "title": "El profeta que intercede por el pueblo",
+      "type": "Persona",
+      "passages": ["7:2-3"],
+      "antitype": "Cristo, que vive siempre para interceder por los que se acercan a Dios (Heb 7:25; Ro 8:34)",
+      "note": "Amós ruega que el Señor perdone a Jacob, y el Señor se arrepiente. El intercesor que se pone en la brecha prefigura a Cristo, que intercede por nosotros."
+    },
+    {
+      "id": "amos-fiestas-sombra",
+      "title": "Fiestas, sacrificios y ofrendas que el Señor no acepta sin justicia",
+      "type": "Institución",
+      "passages": ["5:21-22"],
+      "antitype": "Las fiestas y sacrificios como sombra de lo que había de venir, cuyo cuerpo es Cristo (Col 2:16-17; Heb 10:1)",
+      "note": "Dios aborrece las fiestas y no huele las ofrendas de Israel. Pablo enseña que las fiestas, las lunas y los sábados eran sombra de lo venidero, y       La realidad es Cristo. El texto de Amós denuncia el culto vacío sin justicia; la lectura de las fiestas como sombra es del Nuevo Testamento."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["3:7"],
+      "reason": "Afirmación general de que Dios revela sus designios a los profetas. La figura del profeta semejante a Moisés, que lleva a Cristo, ya está tratada en Oseas 12:13 (hos-profeta-moises); se omite para no duplicar el concepto."
+    },
+    {
+      "passages": ["1:2"],
+      "reason": "Imagen del rugido del Señor desde Sion como anuncio de juicio sobre las naciones. Es un recurso profético de advertencia sin paralelo tipológico directo en el Nuevo Testamento."
+    },
+    {
+      "passages": ["4:1-3"],
+      "reason": "Denuncia de la opresión de los pobres por las mujeres ricas de Samaria. Es crítica social local, sin tipo bíblico identificable."
+    },
+    {
+      "passages": ["5:18-20"],
+      "reason": "Advertencia sobre el día de Jehová como tinieblas y no luz. Aunque anticipa el juicio escatológico, no ofrece una figura tipológica concreta que se cumpla en un personaje o institución del Nuevo Testamento."
+    },
+    {
+      "passages": ["6:4-7"],
+      "reason": "Descripción del lujo de los príncipes de Israel y de su despreocupación. Es denuncia moral directa, sin correspondencia tipológica."
+    },
+    {
+      "passages": ["8:1-2"],
+      "reason": "Visión de la canasta de fruta madura (qayits), cuyo juego de palabras con el fin (qets) es el punto central. El recurso es literario y no tiene paralelo tipológico en el Nuevo Testamento."
+    }
+  ]
+}

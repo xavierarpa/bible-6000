@@ -1,0 +1,1515 @@
+{
+  "book": "Isa",
+  "prophecies": [
+    {
+      "id": "Isa-1-24",
+      "title": "Purificación de Jerusalén y restauración como Ciudad de Justicia",
+      "summary": "Dios fundirá la escoria de Jerusalén, destruirá a los rebeldes y le devolverá jueces fieles, de modo que será llamada Ciudad de Justicia.",
+      "passages": [
+        "1:24-31"
+      ],
+      "status": "parcial",
+      "tags": [
+        "juicio_israel",
+        "restauracion_israel",
+        "reino"
+      ],
+      "note": "La purga se cumplió con la caída de Jerusalén y el exilio (586 a. C.); la Jerusalén plenamente justa y fiel se espera para el reino mesiánico."
+    },
+    {
+      "id": "Isa-2-2",
+      "title": "El monte de la casa del Señor exaltado en los últimos días",
+      "summary": "En los postreros días el monte del templo será el principal de los montes; las naciones subirán a aprender la ley del Señor y no habrá más guerra.",
+      "passages": [
+        "2:2-4"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "reino"
+      ],
+      "note": "Paralelo casi idéntico en Miq 4:1-3. Se espera para el reino milenial tras la segunda venida."
+    },
+    {
+      "id": "Isa-2-10",
+      "title": "El día del Señor contra todo lo altivo",
+      "summary": "Vendrá un día en que el Señor se levantará para sacudir la tierra; los soberbios serán humillados, huirán a las cuevas y arrojarán sus ídolos.",
+      "passages": [
+        "2:10-21"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "juicio_naciones",
+        "segunda_venida"
+      ],
+      "note": "Ap 6:15-16 retoma la imagen de los hombres escondiéndose en las peñas ante la ira del Cordero."
+    },
+    {
+      "id": "Isa-3-1",
+      "title": "Jerusalén despojada de sustento y de líderes",
+      "summary": "El Señor quitará a Judá el pan, el agua, los guerreros y los gobernantes; reinará el caos, las altivas hijas de Sion serán humilladas y los hombres caerán a espada.",
+      "passages": [
+        "3:1-4:1"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 24:14-16",
+        "2Kgs 25:1-21"
+      ],
+      "note": "Se cumplió con las deportaciones y la destrucción de Jerusalén por Babilonia (597-586 a. C.)."
+    },
+    {
+      "id": "Isa-4-2",
+      "title": "El Renuevo del Señor y Sion purificada",
+      "summary": "Aquel día el Renuevo del Señor será glorioso, el remanente de Sion será llamado santo y la gloria de Dios cubrirá el monte como nube y fuego.",
+      "passages": [
+        "4:2-6"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "mesianica",
+        "reino",
+        "restauracion_israel"
+      ],
+      "note": "El Renuevo es título mesiánico (Jer 23:5; Zac 3:8). La Sion purificada bajo la gloria visible corresponde al reino futuro."
+    },
+    {
+      "id": "Isa-5-1",
+      "title": "La canción de la viña: la viña será arrasada",
+      "summary": "La viña del Señor, que es Israel y Judá, dio uvas agrias; Dios le quitará la cerca, la dejará pisotear y la convertirá en desierto.",
+      "passages": [
+        "5:1-7"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 17:5-6",
+        "2Kgs 25:9-10"
+      ],
+      "note": "Jesús retoma la parábola de la viña en Mt 21:33-41."
+    },
+    {
+      "id": "Isa-5-8",
+      "title": "Ayes sobre Judá: exilio y ejército de naciones lejanas",
+      "summary": "Por su codicia, embriaguez e injusticia, las casas quedarán desiertas, el pueblo irá cautivo y Dios llamará a una nación lejana que vendrá veloz y rugiente.",
+      "passages": [
+        "5:8-30"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 18:13",
+        "2Kgs 24:14-16",
+        "2Kgs 25:11"
+      ],
+      "note": "Cumplido con las invasiones asiria y babilónica y el exilio de Judá."
+    },
+    {
+      "id": "Isa-6-9",
+      "title": "Endurecimiento del pueblo hasta la desolación",
+      "summary": "Isaías es enviado a un pueblo que oirá sin entender; el juicio durará hasta que las ciudades queden vacías y el pueblo sea llevado lejos, quedando solo un tocón santo.",
+      "passages": [
+        "6:9-13"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 25:21",
+        "Matt 13:14-15",
+        "John 12:39-41",
+        "Acts 28:25-27"
+      ],
+      "note": "El exilio cumplió la desolación anunciada; Jesús y Pablo aplican el endurecimiento a la incredulidad de su generación."
+    },
+    {
+      "id": "Isa-7-7",
+      "title": "Fracasa el complot de Aram e Israel; Efraín será destrozado",
+      "summary": "El plan de Rezín y Peca contra Judá no prosperará, y en sesenta y cinco años Efraín dejará de ser pueblo.",
+      "passages": [
+        "7:7-9"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones",
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 16:9",
+        "2Kgs 17:6",
+        "2Kgs 17:24",
+        "Ezra 4:2"
+      ],
+      "note": "Damasco cayó en 732 a. C., Samaria en 722 a. C., y la repoblación con extranjeros (hacia 670 a. C.) completó el plazo."
+    },
+    {
+      "id": "Isa-7-14",
+      "title": "La virgen concebirá: Emanuel",
+      "summary": "Como señal a la casa de David, una virgen dará a luz un hijo llamado Emanuel; antes de que el niño sepa elegir, la tierra de los dos reyes temidos quedará abandonada.",
+      "passages": [
+        "7:14-16"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 1:22-23",
+        "2Kgs 15:29-30",
+        "2Kgs 16:9"
+      ],
+      "note": "Mateo ve el cumplimiento pleno en el nacimiento virginal de Jesús; la caída de Aram e Israel cumplió el plazo cercano de la señal."
+    },
+    {
+      "id": "Isa-7-17",
+      "title": "Asiria inundará Judá",
+      "summary": "El Señor traerá al rey de Asiria como navaja alquilada y como río desbordado que cubrirá Judá hasta el cuello; la tierra quedará llena de espinos, aunque los planes de las naciones contra el pueblo de Emanuel fracasarán.",
+      "passages": [
+        "7:17-25",
+        "8:5-10"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Chr 28:20",
+        "2Kgs 18:13"
+      ],
+      "note": "Asiria oprimió a Acaz y Senaquerib invadió Judá en 701 a. C., pero Jerusalén no cayó."
+    },
+    {
+      "id": "Isa-8-1",
+      "title": "Maher-salal-hasbaz: saqueo de Damasco y Samaria",
+      "summary": "Antes de que el hijo del profeta sepa decir papá o mamá, el rey de Asiria se llevará las riquezas de Damasco y el botín de Samaria.",
+      "passages": [
+        "8:1-4"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "juicio_naciones",
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 15:29",
+        "2Kgs 16:9"
+      ]
+    },
+    {
+      "id": "Isa-8-14",
+      "title": "El Señor, piedra de tropiezo para Israel",
+      "summary": "El Señor será santuario para unos, pero piedra de tropiezo y roca de escándalo para ambas casas de Israel; muchos tropezarán y caerán.",
+      "passages": [
+        "8:14-15"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Rom 9:32-33",
+        "1Pet 2:7-8"
+      ],
+      "note": "Pablo y Pedro aplican el texto al rechazo de Cristo por gran parte de Israel."
+    },
+    {
+      "id": "Isa-9-1",
+      "title": "Una gran luz en Galilea de los gentiles",
+      "summary": "La tierra de Zabulón y Neftalí, humillada antes, será honrada: el pueblo que andaba en tinieblas verá una gran luz.",
+      "passages": [
+        "9:1-2"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 4:13-16"
+      ]
+    },
+    {
+      "id": "Isa-9-3",
+      "title": "Un niño nacido que reinará en el trono de David",
+      "summary": "Nacerá un niño llamado Admirable Consejero, Dios Fuerte, Padre Eterno, Príncipe de Paz; romperá el yugo del opresor y su reino sobre el trono de David no tendrá fin.",
+      "passages": [
+        "9:3-7"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "primera_venida",
+        "segunda_venida",
+        "reino"
+      ],
+      "fulfillment": [
+        "Luke 1:31-33",
+        "Luke 2:11"
+      ],
+      "note": "El nacimiento se cumplió en Jesús; el gobierno de paz sin fin sobre el trono de David se espera para su regreso."
+    },
+    {
+      "id": "Isa-9-8",
+      "title": "La mano extendida contra Efraín",
+      "summary": "Por su orgullo y maldad, Dios cortará cabeza y cola de Israel; enemigos y guerra civil lo devorarán, y los opresores acabarán cautivos o muertos.",
+      "passages": [
+        "9:8-10:4"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 15:29",
+        "2Kgs 17:5-6",
+        "2Kgs 17:18"
+      ]
+    },
+    {
+      "id": "Isa-10-5",
+      "title": "Asiria, vara de la ira, será quebrantada",
+      "summary": "Dios usará a Asiria para castigar a su pueblo, pero luego castigará su arrogancia: su ejército será consumido en un día ante Jerusalén, el yugo será quitado de Judá y el destructor será destruido.",
+      "passages": [
+        "10:5-19",
+        "10:24-34",
+        "14:24-27",
+        "17:12-14",
+        "30:27-33",
+        "31:4-9",
+        "33:1-12"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Isa 37:36-38",
+        "2Kgs 19:35-37",
+        "Nah 3:7"
+      ],
+      "note": "El ángel del Señor destruyó al ejército de Senaquerib en 701 a. C. y Nínive cayó en 612 a. C. Se agrupan aquí los anuncios repetidos de la caída de Asiria; algunos ven en 17:12-14 y 33:1-12 también un eco escatológico."
+    },
+    {
+      "id": "Isa-10-20",
+      "title": "Un remanente volverá al Dios fuerte",
+      "summary": "Aunque Israel sea como la arena del mar, solo un remanente volverá y se apoyará de verdad en el Señor.",
+      "passages": [
+        "10:20-23"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "restauracion_israel"
+      ],
+      "fulfillment": [
+        "Rom 9:27-28",
+        "Rom 11:5"
+      ],
+      "note": "Hubo un remanente tras Asiria y Babilonia; Pablo aplica el texto al remanente judío que cree en Cristo, proceso aún en curso."
+    },
+    {
+      "id": "Isa-11-1",
+      "title": "El vástago de Isaí lleno del Espíritu",
+      "summary": "Del tronco de Isaí brotará un vástago sobre quien reposará el Espíritu del Señor con sabiduría, consejo, poder y temor de Dios.",
+      "passages": [
+        "11:1-3"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 3:16-17",
+        "Acts 13:22-23"
+      ]
+    },
+    {
+      "id": "Isa-11-4",
+      "title": "Juicio justo del Mesías y paz en el monte santo",
+      "summary": "El Mesías juzgará con justicia a los pobres, herirá la tierra con la vara de su boca y matará al impío; el lobo y el cordero convivirán y la tierra estará llena del conocimiento del Señor.",
+      "passages": [
+        "11:4-9"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "mesianica",
+        "segunda_venida",
+        "reino"
+      ],
+      "note": "2 Tes 2:8 aplica 11:4 a la destrucción del inicuo en la venida de Cristo; la paz de la creación corresponde al reino."
+    },
+    {
+      "id": "Isa-11-10",
+      "title": "La raíz de Isaí, estandarte para las naciones",
+      "summary": "La raíz de Isaí se alzará como bandera para los pueblos y las naciones lo buscarán.",
+      "passages": [
+        "11:10"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "mesianica",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Rom 15:12"
+      ],
+      "note": "Pablo lo ve cumpliéndose en la fe de los gentiles; la gloria de su lugar de reposo se completará en el reino."
+    },
+    {
+      "id": "Isa-11-11",
+      "title": "Segundo regreso del remanente y cántico de salvación",
+      "summary": "Por segunda vez el Señor recogerá a los dispersos de Israel y Judá desde los cuatro confines, reconciliará a Efraín y Judá, abrirá un camino como en el éxodo, y su pueblo cantará su salvación.",
+      "passages": [
+        "11:11-12:6"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "reino",
+        "ultimos_tiempos"
+      ],
+      "note": "La vuelta de Babilonia fue parcial; la reunión mundial y la reconciliación plena de las tribus se esperan en el reino."
+    },
+    {
+      "id": "Isa-13-1",
+      "title": "Carga contra Babilonia: los medos la derribarán",
+      "summary": "Dios levantará a los medos contra Babilonia, que será derribada como Sodoma y quedará deshabitada; su rey arrogante bajará al Seol y su descendencia será cortada.",
+      "passages": [
+        "13:1-8",
+        "13:14-22",
+        "14:3-23"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Dan 5:28-31"
+      ],
+      "note": "Babilonia cayó ante medos y persas en 539 a. C. y quedó en ruinas gradualmente. 14:12-15 se lee a menudo también como alusión a la caída de Satanás; algunos futuristas esperan una Babilonia final (Ap 18)."
+    },
+    {
+      "id": "Isa-13-9",
+      "title": "El día del Señor: oscuridad cósmica y castigo del mundo",
+      "summary": "El día del Señor llegará con ira: el sol, la luna y las estrellas se oscurecerán, los cielos temblarán y el mundo será castigado por su maldad.",
+      "passages": [
+        "13:9-13"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "juicio_naciones"
+      ],
+      "note": "Jesús usa el mismo lenguaje para las señales previas a su venida (Mt 24:29)."
+    },
+    {
+      "id": "Isa-14-1",
+      "title": "Israel restablecido en su tierra",
+      "summary": "El Señor tendrá compasión de Jacob, volverá a escoger a Israel y lo asentará en su tierra; las naciones lo acompañarán y gobernará sobre sus opresores.",
+      "passages": [
+        "14:1-2"
+      ],
+      "status": "parcial",
+      "tags": [
+        "restauracion_israel"
+      ],
+      "note": "El regreso bajo Ciro (Esd 1) fue un cumplimiento parcial; el dominio sobre los antiguos opresores se espera en el reino."
+    },
+    {
+      "id": "Isa-14-28",
+      "title": "Carga contra Filistea",
+      "summary": "Filistea no debe alegrarse por la caída de quien la hería: de la raíz saldrá una víbora y un humo vendrá del norte para destruirla.",
+      "passages": [
+        "14:28-32"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "2Kgs 18:8"
+      ],
+      "note": "Ezequías y los reyes asirios (Sargón en 711 a. C., Senaquerib en 701 a. C.) devastaron Filistea."
+    },
+    {
+      "id": "Isa-15-1",
+      "title": "Carga contra Moab",
+      "summary": "Las ciudades de Moab serán destruidas en una noche y su pueblo huirá entre lamentos; en tres años su gloria será despreciada y quedará un resto pequeño.",
+      "passages": [
+        "15:1-16:3",
+        "16:6-14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Moab fue asolado por las campañas asirias de fines del siglo VIII a. C. y luego desapareció como nación."
+    },
+    {
+      "id": "Isa-16-4",
+      "title": "Un trono de justicia en la tienda de David",
+      "summary": "Cuando cese el opresor, se establecerá en misericordia un trono en la tienda de David, ocupado por un juez fiel que busca la justicia.",
+      "passages": [
+        "16:4-5"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "mesianica",
+        "reino"
+      ],
+      "note": "Anuncio mesiánico insertado en el oráculo contra Moab; su gobierno pleno se espera en el reino."
+    },
+    {
+      "id": "Isa-17-1",
+      "title": "Damasco en ruinas y Efraín debilitado",
+      "summary": "Damasco dejará de ser ciudad y la gloria de Jacob menguará como un campo segado; solo quedarán rebuscos, y algunos volverán sus ojos a su Hacedor.",
+      "passages": [
+        "17:1-11"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones",
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 16:9",
+        "2Kgs 17:6",
+        "2Chr 30:10-11"
+      ]
+    },
+    {
+      "id": "Isa-18-1",
+      "title": "Mensaje a Cus: Dios podará al invasor",
+      "summary": "Dios observará en calma y, antes de la cosecha, cortará los sarmientos del enemigo, dejándolos a las aves y las fieras.",
+      "passages": [
+        "18:1-6"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "2Kgs 19:9",
+        "2Kgs 19:35"
+      ],
+      "note": "Se entiende comúnmente como la derrota de Asiria en 701 a. C., cuando Cus (Tirhaca) buscaba alianzas."
+    },
+    {
+      "id": "Isa-18-7",
+      "title": "Cus traerá ofrendas al monte Sion",
+      "summary": "En aquel tiempo, el pueblo alto y temido de Cus llevará presentes al Señor en el monte Sion.",
+      "passages": [
+        "18:7"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino"
+      ],
+      "note": "El eunuco etíope (Hch 8:27) es un anticipo; la ofrenda de las naciones en Sion se espera en el reino (Sof 3:10)."
+    },
+    {
+      "id": "Isa-19-1",
+      "title": "Carga contra Egipto: guerra civil y un señor cruel",
+      "summary": "Egipto caerá en guerra civil, será entregado a un rey duro, el Nilo se secará y sus sabios quedarán confundidos.",
+      "passages": [
+        "19:1-15"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Cumplido en las luchas internas y la conquista asiria de Egipto (Esarhadón 671 a. C., Asurbanipal 663 a. C.)."
+    },
+    {
+      "id": "Isa-19-16",
+      "title": "Egipto y Asiria adorarán junto con Israel",
+      "summary": "Egipto temerá a Judá, conocerá al Señor y levantará altar a su nombre; habrá una calzada de Egipto a Asiria y ambos, con Israel, serán bendición en la tierra.",
+      "passages": [
+        "19:16-25"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "ultimos_tiempos"
+      ],
+      "note": "Hubo comunidades judías y luego cristianas en Egipto, pero la adoración unida de Egipto, Asiria e Israel se espera en el reino."
+    },
+    {
+      "id": "Isa-20-1",
+      "title": "Isaías descalzo: cautiverio de Egipto y Cus",
+      "summary": "Como Isaías anduvo desnudo y descalzo tres años, así el rey de Asiria llevará cautivos a egipcios y cusitas, avergonzando a quienes confiaban en ellos.",
+      "passages": [
+        "20:1-6"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones",
+        "personal"
+      ],
+      "fulfillment": [
+        "Nah 3:8-10"
+      ],
+      "note": "Asiria conquistó Egipto y saqueó Tebas (663 a. C.)."
+    },
+    {
+      "id": "Isa-21-1",
+      "title": "¡Cayó Babilonia! Visión del desierto del mar",
+      "summary": "Elam y Media subirán contra Babilonia mientras sus príncipes banquetean; el centinela anunciará que Babilonia ha caído y sus ídolos están rotos.",
+      "passages": [
+        "21:1-10"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Dan 5:1-4",
+        "Dan 5:30-31"
+      ],
+      "note": "Babilonia cayó en 539 a. C. durante el banquete de Belsasar. Ap 14:8 y 18:2 retoman el grito."
+    },
+    {
+      "id": "Isa-21-11",
+      "title": "Oráculos sobre Duma y Arabia",
+      "summary": "Edom pregunta por el fin de la noche y recibe respuesta ambigua; en un año, como cuenta un jornalero, la gloria de Cedar se acabará.",
+      "passages": [
+        "21:11-17"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Las tribus árabes de Cedar fueron castigadas por las campañas asirias (Sargón y Senaquerib)."
+    },
+    {
+      "id": "Isa-22-1",
+      "title": "El Valle de la Visión: Jerusalén sitiada",
+      "summary": "Jerusalén se divierte en vez de arrepentirse; vendrá un día de asedio en que sus jefes huirán y serán capturados, y su pecado no será perdonado.",
+      "passages": [
+        "22:1-14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 25:4-7"
+      ],
+      "note": "Refleja el asedio de 701 a. C. y se cumplió plenamente en 586 a. C., cuando Sedequías y sus jefes huyeron y fueron apresados."
+    },
+    {
+      "id": "Isa-22-15",
+      "title": "Sebna destituido y Eliaquim con la llave de David",
+      "summary": "El mayordomo Sebna será arrojado de su cargo y Eliaquim recibirá su autoridad y la llave de la casa de David, aunque también ese clavo terminará cediendo.",
+      "passages": [
+        "22:15-25"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Isa 36:3",
+        "2Kgs 18:18"
+      ],
+      "note": "Eliaquim aparece después como mayordomo y Sebna como escriba. Ap 3:7 aplica la llave de David a Cristo."
+    },
+    {
+      "id": "Isa-23-1",
+      "title": "Carga contra Tiro",
+      "summary": "Tiro, la gran mercader, será devastada; quedará olvidada setenta años y después volverá a su comercio, cuyas ganancias serán consagradas al Señor.",
+      "passages": [
+        "23:1-18"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Ezek 26:7-14"
+      ],
+      "note": "Tiro fue asediada por Asiria y Nabucodonosor y arrasada por Alejandro (332 a. C.). Su recuperación posterior y la iglesia de Tiro (Hch 21:3-6) se ven como cumplimiento de 23:15-18; algunos lo sitúan en el reino."
+    },
+    {
+      "id": "Isa-24-1",
+      "title": "Juicio universal y reinado del Señor en Sion",
+      "summary": "El Señor devastará la tierra por haber roto el pacto eterno; quedarán pocos, la tierra se tambaleará, los poderes celestes y los reyes serán encerrados y el Señor reinará gloriosamente en Sion.",
+      "passages": [
+        "24:1-23"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "juicio_naciones",
+        "segunda_venida",
+        "reino"
+      ],
+      "note": "El encierro de los poderes y su castigo tras muchos días se relaciona con Ap 19:19-20:3."
+    },
+    {
+      "id": "Isa-25-6",
+      "title": "Banquete en el monte y la muerte sorbida para siempre",
+      "summary": "En el monte de Sion el Señor dará un banquete a todos los pueblos, destruirá la muerte, enjugará toda lágrima y humillará a Moab; Judá cantará de su ciudad fuerte.",
+      "passages": [
+        "25:6-12",
+        "26:1-6"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "ultimos_tiempos"
+      ],
+      "note": "1 Cor 15:54 sitúa la victoria sobre la muerte en la resurrección; Ap 21:4 retoma las lágrimas enjugadas."
+    },
+    {
+      "id": "Isa-26-19",
+      "title": "Resurrección de los muertos y castigo de Leviatán",
+      "summary": "Los muertos del Señor resucitarán; su pueblo se esconderá mientras pasa la ira, Dios castigará a los habitantes de la tierra y matará al dragón Leviatán.",
+      "passages": [
+        "26:19-27:1"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "segunda_venida"
+      ],
+      "note": "Paralelo con Dan 12:2 y con el juicio de la serpiente antigua en Ap 20:2."
+    },
+    {
+      "id": "Isa-27-2",
+      "title": "La viña fructífera: perdón de Jacob y gran trompeta",
+      "summary": "Israel echará raíces y llenará el mundo de fruto; su culpa será expiada cuando destruya sus altares idólatras, y al sonar una gran trompeta los dispersos volverán a adorar en Jerusalén.",
+      "passages": [
+        "27:2-13"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "ultimos_tiempos"
+      ],
+      "note": "Pablo cita 27:9 para la salvación futura de Israel (Rom 11:26-27); la trompeta recuerda Mt 24:31."
+    },
+    {
+      "id": "Isa-28-1",
+      "title": "La corona de los ebrios de Efraín será pisoteada",
+      "summary": "Samaria, corona orgullosa de Efraín, será derribada por un poderoso enviado de Dios y devorada como breva temprana; para el remanente el Señor será corona de gloria.",
+      "passages": [
+        "28:1-6"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 17:5-6",
+        "2Kgs 18:9-11"
+      ]
+    },
+    {
+      "id": "Isa-28-7",
+      "title": "Pacto con la muerte anulado",
+      "summary": "A los líderes burlones de Jerusalén Dios les hablará por lenguas extranjeras; su pacto con la muerte será anulado y el azote invasor los arrastrará.",
+      "passages": [
+        "28:7-15",
+        "28:17-22"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 18:13",
+        "2Kgs 25:1-11"
+      ],
+      "note": "Cumplido en las invasiones asiria y babilónica; 1 Cor 14:21 aplica 28:11-12 a las lenguas como señal."
+    },
+    {
+      "id": "Isa-28-16",
+      "title": "La piedra angular puesta en Sion",
+      "summary": "Dios pone en Sion una piedra probada, angular y preciosa; quien crea en ella no será avergonzado.",
+      "passages": [
+        "28:16"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Rom 9:33",
+        "1Pet 2:6",
+        "Eph 2:20"
+      ]
+    },
+    {
+      "id": "Isa-29-1",
+      "title": "Ariel sitiada y liberada de repente",
+      "summary": "Jerusalén será cercada y humillada hasta el polvo, pero de repente el Señor la visitará y la multitud de naciones que la atacan se desvanecerá como un sueño.",
+      "passages": [
+        "29:1-8"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "2Kgs 19:32-36"
+      ],
+      "note": "Cumplido en el asedio de Senaquerib (701 a. C.); algunos ven además un eco del ataque final de las naciones contra Jerusalén (Zac 12; 14)."
+    },
+    {
+      "id": "Isa-29-9",
+      "title": "Ceguera espiritual y sabiduría de los sabios anulada",
+      "summary": "Dios derramará sobre el pueblo un sueño profundo; la visión será como libro sellado y, porque lo honran solo de labios, la sabiduría de sus sabios perecerá.",
+      "passages": [
+        "29:9-14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "Matt 15:7-9",
+        "Mark 7:6-7",
+        "Rom 11:8",
+        "1Cor 1:19"
+      ]
+    },
+    {
+      "id": "Isa-29-17",
+      "title": "Los sordos oirán y Jacob no será avergonzado",
+      "summary": "En poco tiempo el Líbano será un vergel, los sordos oirán, los ciegos verán, los opresores desaparecerán y Jacob santificará el nombre del Señor sin vergüenza.",
+      "passages": [
+        "29:17-24"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "mesianica",
+        "reino"
+      ],
+      "note": "Las curaciones de Jesús anticipan esta promesa (Mt 11:5); la restauración plena de Jacob se espera en el reino."
+    },
+    {
+      "id": "Isa-30-1",
+      "title": "La alianza con Egipto será vergüenza",
+      "summary": "Los que bajan a Egipto buscando protección sin consultar a Dios serán avergonzados; Egipto no ayudará, y Judá huirá ante sus perseguidores hasta quedar como mástil solitario.",
+      "passages": [
+        "30:1-17",
+        "31:1-3"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 18:13",
+        "2Kgs 18:21"
+      ],
+      "note": "Egipto no pudo socorrer a Judá frente a Senaquerib en 701 a. C."
+    },
+    {
+      "id": "Isa-30-18",
+      "title": "Gracia para Sion: el Maestro visible y abundancia",
+      "summary": "El Señor tendrá piedad de Sion: no llorará más, verá a su Maestro, desechará sus ídolos y la tierra dará abundancia, con la luz del sol siete veces mayor.",
+      "passages": [
+        "30:18-26"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "reino"
+      ]
+    },
+    {
+      "id": "Isa-32-1",
+      "title": "Un rey reinará con justicia y el Espíritu será derramado",
+      "summary": "Un rey gobernará con justicia y sus príncipes con rectitud; cuando el Espíritu sea derramado de lo alto, el desierto será vergel y el pueblo vivirá en paz segura.",
+      "passages": [
+        "32:1-8",
+        "32:15-20"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "reino",
+        "restauracion_israel"
+      ],
+      "note": "El derramamiento del Espíritu comenzó en Pentecostés, pero el reinado justo y la paz de Israel en su tierra se esperan en el reino."
+    },
+    {
+      "id": "Isa-32-9",
+      "title": "Las mujeres confiadas: la tierra quedará desolada",
+      "summary": "En poco más de un año las mujeres despreocupadas temblarán; fallará la cosecha, la ciudad será abandonada y el palacio quedará desierto.",
+      "passages": [
+        "32:9-14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 18:13",
+        "2Kgs 25:9-10"
+      ],
+      "note": "La invasión de 701 a. C. arrasó Judá; la desolación de Jerusalén llegó en 586 a. C."
+    },
+    {
+      "id": "Isa-33-13",
+      "title": "Verán al Rey en su hermosura",
+      "summary": "El justo habitará en las alturas; los ojos del pueblo verán al Rey en su hermosura y a Jerusalén como morada tranquila donde nadie estará enfermo y el pecado será perdonado.",
+      "passages": [
+        "33:13-24"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "mesianica",
+        "reino",
+        "restauracion_israel"
+      ]
+    },
+    {
+      "id": "Isa-34-1",
+      "title": "Día de venganza sobre las naciones y Edom",
+      "summary": "El Señor descargará su ira sobre todas las naciones, los cielos se enrollarán como un rollo y Edom será convertido en desolación perpetua habitada por fieras.",
+      "passages": [
+        "34:1-17"
+      ],
+      "status": "parcial",
+      "tags": [
+        "ultimos_tiempos",
+        "juicio_naciones"
+      ],
+      "note": "Edom fue arruinado históricamente (Mal 1:3-4), pero el juicio cósmico sobre todas las naciones corresponde al fin (Ap 6:13-14)."
+    },
+    {
+      "id": "Isa-35-1",
+      "title": "El desierto florecerá y los redimidos volverán a Sion",
+      "summary": "Dios vendrá a salvar a su pueblo: los ciegos verán, los cojos saltarán, brotarán aguas en el desierto y los redimidos irán a Sion por el Camino de Santidad con alegría eterna.",
+      "passages": [
+        "35:1-10"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "restauracion_israel",
+        "mesianica"
+      ],
+      "note": "Jesús señala sus milagros como anticipo (Mt 11:5); la transformación de la tierra y el regreso con gozo eterno se esperan en el reino."
+    },
+    {
+      "id": "Isa-37-6",
+      "title": "Senaquerib no entrará en Jerusalén y morirá a espada",
+      "summary": "El rey de Asiria oirá un rumor, volverá por donde vino sin disparar una flecha contra Jerusalén y caerá a espada en su tierra; como señal, en tres años Judá volverá a sembrar y cosechar.",
+      "passages": [
+        "37:6-7",
+        "37:21-35"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Isa 37:36-38",
+        "2Kgs 19:35-37",
+        "2Chr 32:21"
+      ]
+    },
+    {
+      "id": "Isa-38-5",
+      "title": "Quince años más para Ezequías",
+      "summary": "Dios oye la oración de Ezequías: le añadirá quince años, librará a Jerusalén de Asiria y, como señal, hará retroceder diez gradas la sombra.",
+      "passages": [
+        "38:5-8"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Isa 38:8",
+        "2Kgs 20:9-11",
+        "2Kgs 20:21"
+      ],
+      "note": "El anuncio previo de muerte (38:1) fue revocado tras la oración y no se cuenta como profecía separada."
+    },
+    {
+      "id": "Isa-39-5",
+      "title": "Los tesoros y descendientes de Ezequías irán a Babilonia",
+      "summary": "Todo lo guardado en el palacio será llevado a Babilonia y algunos descendientes de Ezequías servirán como eunucos en el palacio de su rey.",
+      "passages": [
+        "39:5-7"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "exilio",
+        "juicio_israel",
+        "personal"
+      ],
+      "fulfillment": [
+        "2Kgs 24:13",
+        "2Kgs 25:13-15",
+        "Dan 1:3-6"
+      ]
+    },
+    {
+      "id": "Isa-40-1",
+      "title": "Consolad a mi pueblo: la voz en el desierto",
+      "summary": "Jerusalén será consolada y su pecado perdonado; una voz clamará que se prepare en el desierto camino al Señor, y su gloria será revelada a toda carne.",
+      "passages": [
+        "40:1-5"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 3:1-3",
+        "Mark 1:2-4",
+        "Luke 3:4-6",
+        "John 1:23"
+      ],
+      "note": "Juan el Bautista fue la voz que preparó el camino de Jesús; la manifestación universal de la gloria tendrá su plenitud en el regreso de Cristo."
+    },
+    {
+      "id": "Isa-40-9",
+      "title": "Aquí está vuestro Dios: viene con poder y como pastor",
+      "summary": "Sion anunciará a Judá que su Dios viene con poder, trayendo su recompensa, y que apacentará a su rebaño como un pastor.",
+      "passages": [
+        "40:9-11"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "mesianica",
+        "segunda_venida"
+      ],
+      "note": "Jesús se presenta como el buen pastor (Jn 10:11); la venida con recompensa se asocia a su regreso (Ap 22:12)."
+    },
+    {
+      "id": "Isa-41-2",
+      "title": "Ciro, el ungido que liberará a los cautivos",
+      "summary": "Dios levantará desde el oriente a Ciro, a quien llama por nombre: someterá naciones, abrirá puertas de bronce, hará caer a Babilonia, liberará a los exiliados y ordenará reconstruir Jerusalén y el templo.",
+      "passages": [
+        "41:2-4",
+        "41:25-27",
+        "44:24-45:7",
+        "45:13",
+        "46:11",
+        "48:14-15"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "restauracion_israel",
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "2Chr 36:22-23",
+        "Ezra 1:1-4",
+        "Ezra 6:3-5"
+      ],
+      "note": "Ciro conquistó Babilonia en 539 a. C. y decretó el regreso de los judíos y la reconstrucción del templo."
+    },
+    {
+      "id": "Isa-41-8",
+      "title": "Israel, siervo escogido, será sostenido",
+      "summary": "Dios no desechará a Israel su siervo: sus enemigos desaparecerán, lo hará trillo que desmenuce montes y convertirá el desierto en manantiales y bosques.",
+      "passages": [
+        "41:8-20"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "reino"
+      ]
+    },
+    {
+      "id": "Isa-42-1",
+      "title": "Primer cántico del Siervo: justicia y luz para las naciones",
+      "summary": "El Siervo escogido, sobre quien Dios pone su Espíritu, traerá justicia a las naciones con mansedumbre, será pacto del pueblo y luz de los gentiles, y abrirá los ojos de los ciegos.",
+      "passages": [
+        "42:1-9"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "mesianica",
+        "primera_venida",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Matt 3:16-17",
+        "Matt 12:15-21",
+        "Luke 2:32"
+      ],
+      "note": "Mateo lo aplica al ministerio de Jesús; la luz a las naciones continúa con el evangelio, y el establecimiento pleno de la justicia en la tierra llegará en su reino."
+    },
+    {
+      "id": "Isa-42-10",
+      "title": "El Señor sale como guerrero",
+      "summary": "Toda la tierra cantará un cántico nuevo cuando el Señor salga como guerrero contra sus enemigos, asole montes y guíe a los ciegos por caminos nuevos.",
+      "passages": [
+        "42:10-17"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "juicio_naciones"
+      ]
+    },
+    {
+      "id": "Isa-43-1",
+      "title": "Reunión de los hijos de Israel desde los cuatro puntos",
+      "summary": "Dios redimió a Jacob y estará con él en el agua y el fuego; traerá a sus hijos del oriente, occidente, norte y sur.",
+      "passages": [
+        "43:1-7"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel"
+      ],
+      "note": "El regreso de Babilonia fue solo desde el oriente; la reunión desde los cuatro puntos cardinales se espera en el futuro."
+    },
+    {
+      "id": "Isa-43-14",
+      "title": "Humillación de Babilonia, hija de los caldeos",
+      "summary": "Por amor a Israel Dios enviará contra Babilonia: sus dioses Bel y Nebo irán al cautiverio, y la reina de los reinos, confiada en sus hechizos, perderá hijos y poder en un solo día.",
+      "passages": [
+        "43:14-15",
+        "46:1-2",
+        "47:1-15"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Dan 5:28-31"
+      ],
+      "note": "Babilonia cayó ante Ciro en 539 a. C.; Ap 18:7-8 retoma el lenguaje de 47:7-9 para la Babilonia final."
+    },
+    {
+      "id": "Isa-43-16",
+      "title": "Un nuevo éxodo: salir de Babilonia",
+      "summary": "Dios hará algo nuevo: abrirá camino en el desierto y ríos en la soledad; su pueblo saldrá de Babilonia con alegría y sin prisa, guiado y protegido por el Señor.",
+      "passages": [
+        "43:16-21",
+        "48:20-21",
+        "52:11-12",
+        "55:12-13"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "restauracion_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "Ezra 1:5-11",
+        "Ezra 2:1",
+        "Ezra 8:31-32"
+      ],
+      "note": "Cumplido en el regreso tras el decreto de Ciro; el lenguaje de transformación del desierto se usa también para la redención final (2 Cor 6:17 cita 52:11)."
+    },
+    {
+      "id": "Isa-44-1",
+      "title": "El Espíritu derramado sobre la descendencia de Jacob",
+      "summary": "Dios derramará agua sobre la tierra sedienta y su Espíritu sobre los descendientes de Jacob; muchos se llamarán del Señor y tomarán el nombre de Israel.",
+      "passages": [
+        "44:1-5"
+      ],
+      "status": "parcial",
+      "tags": [
+        "restauracion_israel"
+      ],
+      "note": "Pentecostés fue un primer cumplimiento (Hch 2:17-18); el derramamiento sobre la nación de Israel se asocia a su restauración futura (Ez 39:29; Zac 12:10)."
+    },
+    {
+      "id": "Isa-45-14",
+      "title": "Toda rodilla se doblará ante el Señor",
+      "summary": "Las naciones vendrán a Israel confesando que solo en él está Dios; Israel será salvo con salvación eterna, y Dios jura que toda rodilla se doblará y toda lengua le jurará lealtad.",
+      "passages": [
+        "45:14-17",
+        "45:22-25"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "ultimos_tiempos",
+        "restauracion_israel"
+      ],
+      "note": "Pablo aplica el juramento al juicio final y al señorío de Cristo (Rom 14:11; Fil 2:10-11)."
+    },
+    {
+      "id": "Isa-49-1",
+      "title": "Segundo cántico del Siervo: luz de las naciones",
+      "summary": "El Siervo, llamado desde el vientre, parece trabajar en vano, pero Dios lo pondrá por luz de las naciones para que su salvación llegue hasta los confines de la tierra; reyes se postrarán ante él.",
+      "passages": [
+        "49:1-7"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "mesianica",
+        "primera_venida",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Luke 2:30-32",
+        "Acts 13:46-47",
+        "Acts 26:23"
+      ],
+      "note": "La misión a los gentiles está en curso; la restauración de las tribus y el homenaje de los reyes se completarán en su regreso."
+    },
+    {
+      "id": "Isa-49-8",
+      "title": "Restauración de Sion: hijos traídos por las naciones",
+      "summary": "En el día de salvación los cautivos saldrán y volverán de lejos; Sion, que se creía olvidada, se verá llena de hijos traídos por las naciones y sus opresores serán vencidos.",
+      "passages": [
+        "49:8-26"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "reino"
+      ],
+      "note": "2 Cor 6:2 aplica 49:8 al tiempo presente de salvación; la repoblación de Sion con ayuda de reyes se espera en el reino."
+    },
+    {
+      "id": "Isa-50-4",
+      "title": "Tercer cántico del Siervo: la espalda a los que golpean",
+      "summary": "El Siervo obediente entregará su espalda a los que lo golpean y su rostro a los que lo escupen, pero con el rostro firme sabe que Dios lo vindicará.",
+      "passages": [
+        "50:4-9"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 26:67",
+        "Matt 27:26-30",
+        "Luke 9:51"
+      ]
+    },
+    {
+      "id": "Isa-51-1",
+      "title": "Consuelo de Sion y regreso de los redimidos",
+      "summary": "El Señor hará del desierto de Sion un Edén; su justicia será luz para las naciones, los cielos se desvanecerán pero su salvación será eterna, y los redimidos volverán a Sion cantando.",
+      "passages": [
+        "51:1-16"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "reino",
+        "ultimos_tiempos"
+      ],
+      "note": "51:11 repite 35:10. El desvanecimiento de los cielos se relaciona con 2 Pe 3:10-13."
+    },
+    {
+      "id": "Isa-51-17",
+      "title": "Jerusalén, despierta: fin de la copa de ira y regreso del Señor",
+      "summary": "Jerusalén no volverá a beber la copa de la ira, que pasará a sus opresores; se vestirá de gloria, los impuros no entrarán en ella y sus centinelas verán al Señor volver a Sion.",
+      "passages": [
+        "51:17-52:10"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "segunda_venida",
+        "reino"
+      ],
+      "note": "Pablo aplica 52:7 a los predicadores del evangelio (Rom 10:15); el regreso visible del Señor a Sion y la Jerusalén nunca más profanada son futuros."
+    },
+    {
+      "id": "Isa-52-13",
+      "title": "El Siervo sufriente",
+      "summary": "El Siervo, desfigurado y despreciado, cargará con los pecados de muchos, será herido por nuestras rebeliones, callará como cordero, morirá con los transgresores, será sepultado con un rico y después será exaltado y justificará a muchos.",
+      "passages": [
+        "52:13-53:12"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 8:16-17",
+        "Matt 27:57-60",
+        "Luke 22:37",
+        "John 12:37-38",
+        "Acts 8:32-35",
+        "Rom 15:21",
+        "1Pet 2:22-25"
+      ],
+      "note": "Cumplido en la pasión, muerte, sepultura, resurrección y exaltación de Jesús."
+    },
+    {
+      "id": "Isa-54-1",
+      "title": "La estéril se regocija: pacto de paz inquebrantable",
+      "summary": "Sion, como esposa abandonada, será recibida con compasión eterna; tendrá más hijos que nunca, un pacto de paz que no se romperá y una ciudad edificada con piedras preciosas.",
+      "passages": [
+        "54:1-17"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "pacto",
+        "reino"
+      ],
+      "note": "Gál 4:27 aplica 54:1 a la Jerusalén de arriba y Jn 6:45 cita 54:13; la ciudad enjoyada recuerda Ap 21:18-21."
+    },
+    {
+      "id": "Isa-55-3",
+      "title": "Pacto eterno: las misericordias firmes de David",
+      "summary": "Dios hará un pacto eterno conforme a su fidelidad prometida a David; su elegido será testigo y príncipe de los pueblos y naciones desconocidas correrán a Israel.",
+      "passages": [
+        "55:3-5"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "pacto",
+        "mesianica",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 13:34"
+      ],
+      "note": "Pablo vincula estas misericordias con la resurrección de Cristo; la llegada de las naciones continúa con el evangelio."
+    },
+    {
+      "id": "Isa-56-1",
+      "title": "Casa de oración para todas las naciones",
+      "summary": "Extranjeros y eunucos que se unan al Señor tendrán nombre eterno en su casa; Dios los llevará a su monte santo y reunirá a otros además de los dispersos de Israel.",
+      "passages": [
+        "56:1-8"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "iglesia",
+        "reino"
+      ],
+      "fulfillment": [
+        "Mark 11:17",
+        "Acts 8:27-39",
+        "John 10:16"
+      ],
+      "note": "La inclusión de gentiles y eunucos está en curso; en la lectura futurista el culto en el monte santo se completa en el reino."
+    },
+    {
+      "id": "Isa-57-14",
+      "title": "Paz a los de lejos y a los de cerca",
+      "summary": "El Santo que habita en lo alto restaurará al humilde, sanará a su pueblo y anunciará paz al que está lejos y al que está cerca.",
+      "passages": [
+        "57:14-19"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "iglesia",
+        "restauracion_israel"
+      ],
+      "fulfillment": [
+        "Eph 2:17"
+      ],
+      "note": "Efesios aplica 57:19 a la paz que Cristo anuncia a gentiles y judíos, proceso aún en curso."
+    },
+    {
+      "id": "Isa-59-15",
+      "title": "El Redentor vendrá a Sion",
+      "summary": "Al no haber quien interceda, el Señor actuará con su propio brazo, pagará a sus enemigos, vendrá como Redentor a los de Jacob que se arrepientan y su Espíritu no se apartará de ellos.",
+      "passages": [
+        "59:15-21"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "restauracion_israel",
+        "pacto"
+      ],
+      "note": "Pablo cita 59:20-21 para la salvación futura de todo Israel (Rom 11:26-27)."
+    },
+    {
+      "id": "Isa-60-1",
+      "title": "Levántate, resplandece: la gloria de Sion",
+      "summary": "La gloria del Señor brillará sobre Sion; naciones y reyes vendrán a su luz trayendo a sus hijos y sus riquezas, y el Señor será su luz eterna en paz y justicia.",
+      "passages": [
+        "60:1-22"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "restauracion_israel"
+      ],
+      "note": "Los magos con oro e incienso (Mt 2:11) son un anticipo; Ap 21:23-26 retoma la luz eterna y las puertas abiertas."
+    },
+    {
+      "id": "Isa-61-1",
+      "title": "El Ungido anuncia buenas nuevas",
+      "summary": "El Espíritu del Señor está sobre el Ungido para dar buenas noticias a los pobres, vendar a los quebrantados y proclamar libertad a los cautivos.",
+      "passages": [
+        "61:1"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Luke 4:16-21"
+      ],
+      "note": "Jesús leyó el pasaje en Nazaret hasta el año de gracia (61:2a) y declaró que se cumplía ese día."
+    },
+    {
+      "id": "Isa-61-2",
+      "title": "Día de venganza y doble porción para Sion",
+      "summary": "Tras el año de gracia vendrá el día de la venganza de Dios; los afligidos de Sion serán consolados, reedificarán las ruinas, serán llamados sacerdotes del Señor y recibirán un pacto eterno.",
+      "passages": [
+        "61:2-11"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "restauracion_israel",
+        "reino",
+        "pacto"
+      ],
+      "note": "Jesús se detuvo antes de leer el día de venganza (Lc 4:19), que se asocia a su segunda venida."
+    },
+    {
+      "id": "Isa-62-1",
+      "title": "Nuevo nombre para Sion: viene tu Salvador",
+      "summary": "Dios no callará hasta que Jerusalén brille; recibirá un nombre nuevo, ya no será Desamparada, y se anunciará a Sion que llega su Salvador con su recompensa.",
+      "passages": [
+        "62:1-12"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "segunda_venida",
+        "reino"
+      ],
+      "note": "Mt 21:5 combina 62:11 con Zac 9:9 en la entrada triunfal, anticipo de la venida con recompensa (Ap 22:12)."
+    },
+    {
+      "id": "Isa-63-1",
+      "title": "El que viene de Edom pisa el lagar",
+      "summary": "El Señor llega de Bosra con vestidos teñidos de rojo: ha pisado solo el lagar de las naciones en el día de su venganza.",
+      "passages": [
+        "63:1-6"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "juicio_naciones"
+      ],
+      "note": "Ap 19:13-15 y 14:19-20 retoman la imagen del lagar en la venida de Cristo."
+    },
+    {
+      "id": "Isa-65-1",
+      "title": "Hallado por los que no le buscaban",
+      "summary": "Dios se dejará encontrar por una nación que no invocaba su nombre, mientras extiende sus manos todo el día a un pueblo rebelde.",
+      "passages": [
+        "65:1-2"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Rom 10:20-21"
+      ],
+      "note": "Pablo lo aplica a la conversión de los gentiles frente a la incredulidad de Israel."
+    },
+    {
+      "id": "Isa-65-6",
+      "title": "Retribución de los rebeldes y herencia de los siervos",
+      "summary": "Dios dará su paga a los idólatras, pero no destruirá a todos: sus escogidos heredarán sus montes y se alegrarán mientras los rebeldes pasan hambre y vergüenza.",
+      "passages": [
+        "65:6-16"
+      ],
+      "status": "parcial",
+      "tags": [
+        "juicio_israel",
+        "restauracion_israel"
+      ],
+      "note": "Hubo retribución histórica en el exilio y en el 70 d. C.; la herencia plena de los siervos en la tierra se espera en el reino."
+    },
+    {
+      "id": "Isa-65-17",
+      "title": "Cielos nuevos y tierra nueva",
+      "summary": "Dios creará cielos nuevos y tierra nueva y una Jerusalén de alegría: no habrá llanto, la vida será larga, el trabajo dará fruto y el lobo y el cordero comerán juntos.",
+      "passages": [
+        "65:17-25"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "reino"
+      ],
+      "note": "2 Pe 3:13 y Ap 21:1 retoman la promesa; muchos futuristas ven en 65:20-25 rasgos del reino milenial que preparan la nueva creación."
+    },
+    {
+      "id": "Isa-66-3",
+      "title": "El Señor viene con fuego a juzgar a toda carne",
+      "summary": "Dios castigará a quienes le rinden culto hipócrita y avergonzará a los que persiguen a sus fieles; vendrá con fuego y espada a juzgar a toda carne, y los rebeldes sufrirán un castigo sin fin.",
+      "passages": [
+        "66:3-6",
+        "66:15-17",
+        "66:24"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "juicio_naciones",
+        "juicio_israel"
+      ],
+      "note": "Jesús usa 66:24 para describir el infierno (Mc 9:48) y 2 Tes 1:7-8 la venida en llama de fuego."
+    },
+    {
+      "id": "Isa-66-7",
+      "title": "Sion da a luz en un día",
+      "summary": "Sion dará a luz a sus hijos de repente, como nación nacida en un día; Jerusalén será consolada con paz como un río y la riqueza de las naciones.",
+      "passages": [
+        "66:7-14"
+      ],
+      "status": "dudosa",
+      "tags": [
+        "restauracion_israel",
+        "reino"
+      ],
+      "note": "Algunos ven un anticipo en el restablecimiento del Estado de Israel (1948); la paz y el consuelo plenos de Jerusalén se esperan en el reino."
+    },
+    {
+      "id": "Isa-66-18",
+      "title": "Reunión de las naciones y adoración universal",
+      "summary": "Dios reunirá a todas las naciones para ver su gloria, enviará mensajeros a pueblos lejanos, traerán a los hermanos dispersos a Jerusalén, y toda carne vendrá a adorarle mientras duren los cielos nuevos y la tierra nueva.",
+      "passages": [
+        "66:18-23"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "reino",
+        "restauracion_israel"
+      ],
+      "note": "La misión a las naciones es un anticipo; la reunión final de Israel y la adoración de toda carne son futuras."
+    }
+  ]
+}

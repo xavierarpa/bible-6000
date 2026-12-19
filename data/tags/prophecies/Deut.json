@@ -1,0 +1,275 @@
+{
+  "book": "Deut",
+  "prophecies": [
+    {
+      "id": "Deut-1-35",
+      "title": "La generación incrédula no verá la tierra; sus hijos sí",
+      "summary": "Tras la rebelión de Cades-barnea, Dios jura que ninguno de aquella generación verá la buena tierra, salvo Caleb, y que serán los hijos pequeños, de los que temían que fueran presa, quienes entrarán y la poseerán.",
+      "passages": [
+        "1:35-36",
+        "1:39"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "Deut 2:14-15",
+        "Num 26:64-65",
+        "Josh 14:13-14"
+      ]
+    },
+    {
+      "id": "Deut-1-37",
+      "title": "Moisés no cruzará el Jordán; Josué introducirá al pueblo",
+      "summary": "Dios anuncia repetidamente que Moisés verá la tierra desde lejos pero morirá en Moab sin entrar, y que Josué cruzará delante del pueblo y le hará heredar la tierra.",
+      "passages": [
+        "1:37-38",
+        "3:27-28",
+        "4:21-22",
+        "31:2-3",
+        "31:7-8",
+        "31:14",
+        "31:23",
+        "32:48-52",
+        "34:4"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Deut 34:5",
+        "Josh 1:1-2",
+        "Josh 3:7"
+      ]
+    },
+    {
+      "id": "Deut-2-24",
+      "title": "Sehón y Og entregados en manos de Israel",
+      "summary": "Dios declara que ha entregado a Sehón, rey de Hesbón, y luego a Og, rey de Basán, con sus tierras, y que desde ese día infundirá temor de Israel en los pueblos.",
+      "passages": [
+        "2:24-25",
+        "2:31",
+        "3:2"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Deut 2:32-36",
+        "Deut 3:3-7",
+        "Josh 2:9-11"
+      ]
+    },
+    {
+      "id": "Deut-3-21",
+      "title": "Dios expulsará a las naciones de Canaán delante de Israel",
+      "summary": "Como hizo con Sehón y Og, el Señor irá delante de Israel como fuego consumidor, enviará el avispón, entregará a los reyes de las siete naciones y las desalojará poco a poco hasta dar a Israel la tierra prometida.",
+      "passages": [
+        "3:21-22",
+        "7:1-2",
+        "7:17-24",
+        "9:1-3",
+        "11:23-25",
+        "12:29",
+        "19:1",
+        "31:3-6"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones",
+        "pacto"
+      ],
+      "fulfillment": [
+        "Josh 10:40-42",
+        "Josh 11:23",
+        "Josh 21:43-45"
+      ],
+      "note": "La expulsión gradual (7:22) explica que algunos pueblos permanecieran tiempo después (Josh 13:1; Judg 1)."
+    },
+    {
+      "id": "Deut-4-25",
+      "title": "Destrucción y dispersión de Israel entre las naciones",
+      "summary": "Si tras largo tiempo en la tierra Israel cae en la idolatría, será desarraigado de ella y esparcido por todas las naciones: plagas, derrota, asedio con hambre extrema, un pueblo lejano de lengua extraña, servidumbre, pocos supervivientes y una vida sin reposo entre los pueblos; las naciones preguntarán por qué la tierra quedó asolada.",
+      "passages": [
+        "4:25-28",
+        "28:15-68",
+        "29:22-28"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 6:28-29",
+        "2Kgs 17:6-7",
+        "2Kgs 25:8-11",
+        "Lam 4:10"
+      ],
+      "note": "Formulado como advertencia condicional, pero el propio texto (31:16-29) da por cierto que ocurrirá. Se cumplió en las deportaciones asiria y babilónica y de nuevo en la destrucción de Jerusalén por Roma (70 d.C.) y la dispersión posterior."
+    },
+    {
+      "id": "Deut-4-29",
+      "title": "En los últimos días Israel volverá al Señor y será reunido",
+      "summary": "Desde la dispersión, cuando Israel busque al Señor de todo corazón, en los últimos días volverá a él; Dios, fiel a su pacto, lo reunirá desde los confines de la tierra, lo devolverá a la tierra de sus padres, circuncidará su corazón y hará recaer las maldiciones sobre sus enemigos.",
+      "passages": [
+        "4:29-31",
+        "30:1-10"
+      ],
+      "status": "parcial",
+      "tags": [
+        "restauracion_israel",
+        "pacto",
+        "ultimos_tiempos"
+      ],
+      "fulfillment": [
+        "Ezra 1:1-5",
+        "Neh 1:8-9"
+      ],
+      "note": "Hubo un retorno parcial tras Babilonia, pero la reunión desde todas las naciones junto con la circuncisión del corazón de todo el pueblo (30:6) aguarda la conversión nacional de Israel (Rom 11:26-27)."
+    },
+    {
+      "id": "Deut-12-5",
+      "title": "El lugar que el Señor escogerá para su Nombre",
+      "summary": "Moisés anuncia que, una vez dado el reposo en la tierra, Dios escogerá entre las tribus un lugar donde hacer habitar su Nombre, al que Israel llevará sus sacrificios, diezmos y fiestas.",
+      "passages": [
+        "12:5",
+        "12:10-11",
+        "12:14",
+        "12:18",
+        "12:21",
+        "12:26",
+        "14:23-25",
+        "15:20",
+        "16:2",
+        "16:6-7",
+        "16:11",
+        "16:15-16",
+        "17:8-10",
+        "18:6",
+        "26:2",
+        "31:11"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "pacto"
+      ],
+      "fulfillment": [
+        "1Kgs 8:16-20",
+        "1Kgs 9:3",
+        "2Chr 6:5-6",
+        "2Chr 7:12"
+      ],
+      "note": "Caso límite: se incluye porque anuncia una elección futura de Dios, aunque el contexto es legislativo. Se cumplió de forma provisional en Silo y definitiva en Jerusalén con el templo de Salomón."
+    },
+    {
+      "id": "Deut-17-14",
+      "title": "Israel pedirá un rey como las naciones",
+      "summary": "Moisés prevé que, ya asentado en la tierra, el pueblo pedirá un rey como los pueblos vecinos, y establece que debe ser el que Dios escoja, de entre sus hermanos.",
+      "passages": [
+        "17:14-15"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "1Sam 8:4-5",
+        "1Sam 10:24"
+      ],
+      "note": "Caso límite: las normas sobre el rey (17:16-20) son ley y no se cuentan como profecía; sí lo es la previsión de que Israel pedirá rey."
+    },
+    {
+      "id": "Deut-18-15",
+      "title": "Un profeta como Moisés",
+      "summary": "Dios levantará de entre los hermanos de Israel un profeta como Moisés, pondrá sus palabras en su boca y pedirá cuentas a quien no lo escuche.",
+      "passages": [
+        "18:15-19"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "John 6:14",
+        "Acts 3:22-26",
+        "Acts 7:37"
+      ],
+      "note": "El epílogo del libro (34:10-12) constata que ese profeta aún no había surgido; el Nuevo Testamento lo identifica con Jesús."
+    },
+    {
+      "id": "Deut-31-16",
+      "title": "Apostasía de Israel tras la muerte de Moisés",
+      "summary": "Dios revela a Moisés que, después de su muerte y una vez saciado en la tierra, el pueblo se prostituirá tras dioses ajenos y romperá el pacto; entonces Dios esconderá su rostro, vendrán males sobre ellos y el cántico de Moisés testificará en su contra.",
+      "passages": [
+        "31:16-21",
+        "31:27-29"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "Judg 2:10-15",
+        "2Kgs 17:7-18"
+      ]
+    },
+    {
+      "id": "Deut-32-19",
+      "title": "Dios esconderá su rostro y provocará a celos a Israel con un pueblo que no es pueblo",
+      "summary": "En el cántico de Moisés, Dios anuncia que, por la idolatría de su pueblo, esconderá de ellos su rostro, amontonará males sobre ellos con hambre, plaga, fieras y espada, y los provocará a celos con una nación sin entendimiento.",
+      "passages": [
+        "32:19-35"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Rom 10:19",
+        "Rom 11:11"
+      ],
+      "note": "Pablo aplica 32:21 a la inclusión de los gentiles en la iglesia, que provoca a celos a Israel; ese efecto sigue en curso hasta la restauración de Israel."
+    },
+    {
+      "id": "Deut-32-36",
+      "title": "El Señor vindicará a su pueblo y se vengará de sus enemigos",
+      "summary": "Cuando a su pueblo no le quede fuerza, el Señor lo vindicará, mostrará que no hay dios fuera de él, empuñará su espada para dar el pago a sus adversarios, vengará la sangre de sus siervos y hará expiación por su tierra y su pueblo, mientras las naciones se alegran con Israel.",
+      "passages": [
+        "32:36-43"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "juicio_naciones",
+        "restauracion_israel",
+        "segunda_venida",
+        "ultimos_tiempos"
+      ],
+      "note": "Rom 15:10 cita 32:43 sobre los gentiles que se alegran con Israel y Heb 1:6 lo aplica a Cristo; la venganza final y la purificación de la tierra y del pueblo se esperan en la segunda venida (Rev 6:10; Rev 19:2)."
+    },
+    {
+      "id": "Deut-33-6",
+      "title": "Bendición profética de Moisés sobre las tribus",
+      "summary": "Antes de morir Moisés bendice a cada tribu: Rubén sobrevivirá, Judá será ayudado contra sus enemigos, Leví enseñará la ley y servirá en el altar, Benjamín habitará seguro junto al Señor, José tendrá tierra fértil y fuerza numerosa, Zabulón e Isacar se beneficiarán del mar, Gad tendrá amplio territorio, Dan saltará desde Basán, Neftalí poseerá el mar y el sur y Aser prosperará; Israel habitará confiado y sus enemigos se le someterán.",
+      "passages": [
+        "33:6-29"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Josh 13:24-28",
+        "Josh 19:32-39",
+        "Judg 18:27-29",
+        "1Chr 5:18-22"
+      ],
+      "note": "Varias bendiciones tienen forma de deseo u oración; se agrupan como una sola unidad. La seguridad plena de Israel (33:28-29) tendrá su consumación en el reino futuro."
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "book": "Lam",
+  "typologies": [
+    {
+      "id": "lam-ciudad-viuda",
+      "title": "Jerusalén, la ciudad viuda",
+      "type": "Lugar",
+      "passages": ["1:1"],
+      "antitype": "La Iglesia, esposa del Cordero, que desciende del cielo como ciudad preparada (Ap 21:2)",
+      "note": "Jerusalén aparece como una mujer que ha perdido a su esposo y a sus hijos. La novia que Juan ve descender de Dios es la ciudad ya renovada."
+    },
+    {
+      "id": "lam-dolor-como-el-mio",
+      "title": "Dolor sin igual que pasa a la vista",
+      "type": "Persona",
+      "passages": ["1:12"],
+      "antitype": "Cristo, varón de dolores, cuyo sufrimiento en la cruz pasa ante los ojos de los que lo miran (Is 53:3; Mt 27:39)",
+      "note": "La ciudad llama a los que pasan por el camino a mirar si hay dolor como el suyo. La tradición cristiana aplica esta pregunta al sufrimiento del Siervo."
+    },
+    {
+      "id": "lam-consolador-lejos",
+      "title": "El consolador que está lejos",
+      "type": "Persona",
+      "passages": ["1:16"],
+      "antitype": "El Espíritu Santo, el Consolador (Paráclito) que Cristo envía a su pueblo (Jn 14:16-17, 26)",
+      "note": "Sion llora porque el consolador se ha alejado. Jesús promete otro Consolador que permanecerá con los suyos."
+    },
+    {
+      "id": "lam-mejilla-al-que-hiere",
+      "title": "El varón que pone la mejilla al que lo hiere",
+      "type": "Persona",
+      "passages": ["3:30"],
+      "antitype": "Cristo, que no resiste al mal y se entrega con paciencia a los golpes y al escarnio (Is 50:6; Mt 26:67)",
+      "note": "El capítulo 3 habla de un varón que sufre en silencio y acepta la humillación. Los relatos de la pasión muestran a Jesús en esa misma actitud."
+    },
+    {
+      "id": "lam-ungido-preso",
+      "title": "El ungido de Jehová preso en sus hoyos",
+      "type": "Persona",
+      "passages": ["4:20"],
+      "antitype": "Cristo, el Ungido (Mesías), entregado y apresado, que muere y es sepultado (Lc 4:18; Mt 26:47-50)",
+      "note": "Lamentaciones llama al rey 'el ungido de Jehová', aliento de nuestra vida, preso en los hoyos de sus enemigos. El título 'Ungido' es el mismo que se aplica a Jesús como Cristo."
+    },
+    {
+      "id": "lam-piedras-del-santuario",
+      "title": "Las piedras del santuario derramadas",
+      "type": "Objeto",
+      "passages": ["4:1-2"],
+      "antitype": "Los creyentes como piedras vivas, edificados en casa espiritual y sacerdocio santo (1 Pe 2:4-5)",
+      "note": "Los hijos de Sion, que deberían ser piedras preciosas del santuario, son tenidos como vasijas de barro. Pedro aplica la imagen de piedras a la comunidad de creyentes."
+    },
+    {
+      "id": "lam-varon-que-ve-aflicion",
+      "title": "El varón que ha visto aflicción",
+      "type": "Persona",
+      "passages": ["3:1"],
+      "antitype": "Cristo, varón de dolores experimentado en quebranto (Is 53:3; Heb 4:15)",
+      "note": "El que habla en el capítulo 3 se presenta como varón que ha visto la aflicción bajo la vara de Dios. La carta a los Hebreos presenta a Cristo como quien fue probado en todo según nuestra semejanza."
+    },
+    {
+      "id": "lam-cisterna-piedra",
+      "title": "Echado en la cisterna con piedra encima",
+      "type": "Persona",
+      "passages": ["3:53-55"],
+      "antitype": "Cristo, sepultado en un sepulcro cerrado con una piedra (Mt 27:60; Jn 11:38)",
+      "note": "El varón es echado vivo en un foso y sobre él se pone una piedra. Jeremías pasó por una experiencia semejante (Jer 38:6), y el sepulcro de Cristo quedó cerrado con una gran piedra."
+    },
+    {
+      "id": "lam-templo-derribado",
+      "title": "El tabernáculo y el templo derribados",
+      "type": "Institución",
+      "passages": ["2:6-7"],
+      "antitype": "El templo que Cristo habla de su cuerpo, destruido y levantado en tres días (Jn 2:19-21)",
+      "note": "Jehová derriba su tabernáculo como un huerto y hace cesar las fiestas y el día de reposo en Sion. Jesús anuncia que el templo es su cuerpo, destruido y reedificado."
+    },
+    {
+      "id": "lam-cautiverio-judea",
+      "title": "Judá en cautiverio",
+      "type": "Evento",
+      "passages": ["1:3"],
+      "antitype": "Cristo que proclama libertad a los cautivos y libra de la servidumbre del pecado (Lc 4:18; Jn 8:36)",
+      "note": "Judá va al cautiverio por causa de su aflicción y de la grande servidumbre. Jesús aplica a sí mismo el anuncio de libertad a los cautivos de Isaías 61. Lamentaciones no menciona liberación: la correspondencia con Cristo es interpretativa."
+    },
+    {
+      "id": "lam-burla-del-pueblo",
+      "title": "El varón escarnecido por su pueblo",
+      "type": "Persona",
+      "passages": ["3:14", "3:63"],
+      "antitype": "Cristo, objeto de burla de los que pasaban y de los principales en la cruz (Mt 27:39-41; Mc 15:29-31)",
+      "note": "El varón es blanco de la burla de todo su pueblo, que se mofa de él en canciones. Los evangelios describen a los transeúntes y a los principales sacerdotes burlándose de Jesús en la cruz; el paralelo con el escarnio del justo es tipológico."
+    },
+    {
+      "id": "lam-ajenjo-y-hiel",
+      "title": "Ajenjo y hiel como bebida amarga",
+      "type": "Objeto",
+      "passages": ["3:15", "3:19"],
+      "antitype": "Cristo, a quien dieron a beber vino mezclado con hiel y vinagre en la cruz (Mt 27:34, 48; Sal 69:21)",
+      "note": "El varón dice estar saturado de ajenjo y hiel. Mateo narra que a Jesús le ofrecieron vino mezclado con hiel, y el Salmo 69, que el NT aplica a la pasión, menciona hiel y vinagre. La correspondencia verbal es clara; la lectura tipológica de Lamentaciones es tradicional."
+    },
+    {
+      "id": "lam-aborrecido-sin-causa",
+      "title": "Perseguido sin causa como un ave",
+      "type": "Persona",
+      "passages": ["3:52"],
+      "antitype": "Cristo, aborrecido sin causa por los suyos (Jn 15:25; Sal 69:4)",
+      "note": "Los enemigos cazan al varón sin motivo. Juan cita la expresión 'sin causa me aborrecieron' para describir el odio contra Jesús. La conexión es verbal e interpretativa."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["3:22-24"],
+      "reason": "Es una confesión de la misericordia de Dios que se renueva cada mañana, sin una figura, sombra o correspondencia tipológica con una persona o un evento posterior."
+    },
+    {
+      "passages": ["4:21-22"],
+      "reason": "Es una profecía de juicio contra Edom y el fin del castigo de Sion, un anuncio histórico y no una tipología."
+    },
+    {
+      "passages": ["4:6"],
+      "reason": "Compara el castigo de Jerusalén con el de Sodoma. Es una comparación de juicio, sin una correspondencia tipológica establecida en el Nuevo Testamento para este versículo."
+    },
+    {
+      "passages": ["5:21"],
+      "reason": "Es una oración de restauración del pueblo, sin una correspondencia tipológica explícita en el Nuevo Testamento."
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "book": "2Kgs",
+  "prophecies": [
+    {
+      "id": "2Kgs-1-3",
+      "title": "Ocozías no se levantará de su lecho",
+      "summary": "Por consultar a Baal-zebub, Elías anuncia al rey Ocozías que no se levantará de la cama en que yace y que morirá.",
+      "passages": ["1:3-4", "1:6", "1:16"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["2Kgs 1:17"]
+    },
+    {
+      "id": "2Kgs-2-3",
+      "title": "Elías será arrebatado y Eliseo recibirá su espíritu",
+      "summary": "Los hijos de los profetas saben que el Señor tomará a Elías ese día, y Elías promete a Eliseo la doble porción si lo ve partir.",
+      "passages": ["2:3", "2:5", "2:9-10"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["2Kgs 2:11-15"]
+    },
+    {
+      "id": "2Kgs-2-21",
+      "title": "Saneamiento de las aguas de Jericó",
+      "summary": "Eliseo declara de parte del Señor que las aguas de Jericó quedan sanadas y que ya no causarán muerte ni esterilidad.",
+      "passages": ["2:21"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["2Kgs 2:22"],
+      "note": "Se incluye por su anuncio de un efecto permanente; el texto afirma que perdura hasta el día del narrador."
+    },
+    {
+      "id": "2Kgs-3-16",
+      "title": "Agua en el desierto y victoria sobre Moab",
+      "summary": "Eliseo anuncia que, sin viento ni lluvia, el valle se llenará de agua y que Dios entregará a Moab en manos de los reyes aliados.",
+      "passages": ["3:16-19"],
+      "status": "cumplida",
+      "tags": ["juicio_naciones", "personal"],
+      "fulfillment": ["2Kgs 3:20-25"]
+    },
+    {
+      "id": "2Kgs-4-16",
+      "title": "Un hijo para la sunamita",
+      "summary": "Eliseo anuncia a la mujer de Sunem, que no tenía hijos, que al cabo de un año abrazará a un hijo.",
+      "passages": ["4:16"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["2Kgs 4:17"]
+    },
+    {
+      "id": "2Kgs-4-43",
+      "title": "Comerán y sobrará",
+      "summary": "Eliseo anuncia que veinte panes de cebada alimentarán a cien hombres y que aún sobrará.",
+      "passages": ["4:43"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["2Kgs 4:44"]
+    },
+    {
+      "id": "2Kgs-5-10",
+      "title": "Naamán quedará limpio en el Jordán",
+      "summary": "Eliseo manda decir a Naamán que, si se lava siete veces en el Jordán, su carne será restaurada y quedará limpio.",
+      "passages": ["5:10"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["2Kgs 5:14"]
+    },
+    {
+      "id": "2Kgs-5-27",
+      "title": "La lepra de Naamán sobre Giezi",
+      "summary": "Eliseo sentencia que la lepra de Naamán se pegará a Giezi y a su descendencia por su codicia y su mentira.",
+      "passages": ["5:27"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["2Kgs 5:27"],
+      "note": "El cumplimiento sobre Giezi es inmediato; la extensión a su descendencia no se narra."
+    },
+    {
+      "id": "2Kgs-7-1",
+      "title": "Abundancia en Samaria y muerte del oficial incrédulo",
+      "summary": "En pleno asedio, Eliseo anuncia que al día siguiente la harina y la cebada se venderán baratas en la puerta de Samaria, y que el oficial que dudó lo verá pero no comerá de ello.",
+      "passages": ["7:1-2"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["2Kgs 7:16-20"]
+    },
+    {
+      "id": "2Kgs-8-1",
+      "title": "Siete años de hambre",
+      "summary": "Eliseo advierte a la sunamita que el Señor ha decretado un hambre de siete años sobre la tierra y que se vaya a vivir fuera.",
+      "passages": ["8:1"],
+      "status": "cumplida",
+      "tags": ["personal", "juicio_israel"],
+      "fulfillment": ["2Kgs 8:2-3"]
+    },
+    {
+      "id": "2Kgs-8-10",
+      "title": "Muerte de Ben-adad y reinado cruel de Hazael",
+      "summary": "Eliseo revela a Hazael que Ben-adad morirá, que él será rey de Aram y que causará grandes estragos a Israel.",
+      "passages": ["8:10-13"],
+      "status": "cumplida",
+      "tags": ["personal", "juicio_israel"],
+      "fulfillment": ["2Kgs 8:15", "2Kgs 10:32-33", "2Kgs 13:3", "2Kgs 13:22"]
+    },
+    {
+      "id": "2Kgs-9-6",
+      "title": "Jehú exterminará la casa de Acab",
+      "summary": "Al ungir a Jehú, un joven profeta anuncia que la casa de Acab perecerá entera y que los perros comerán a Jezabel en Jezreel sin que nadie la sepulte; Jehú recuerda también el oráculo sobre la parcela de Nabot.",
+      "passages": ["9:6-10", "9:25-26"],
+      "status": "cumplida",
+      "tags": ["personal", "juicio_israel"],
+      "fulfillment": ["2Kgs 9:24-26", "2Kgs 9:33-37", "2Kgs 10:10-11", "2Kgs 10:17"],
+      "note": "Retoma el anuncio de Elías en 1 Re 21:21-24."
+    },
+    {
+      "id": "2Kgs-10-30",
+      "title": "Cuatro generaciones de Jehú en el trono",
+      "summary": "Dios promete a Jehú que sus descendientes se sentarán en el trono de Israel hasta la cuarta generación.",
+      "passages": ["10:30"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["2Kgs 15:8-12"]
+    },
+    {
+      "id": "2Kgs-13-17",
+      "title": "Las flechas de victoria sobre Aram",
+      "summary": "Eliseo moribundo anuncia a Joás la victoria sobre Aram en Afec, pero, como golpeó el suelo solo tres veces, lo derrotará solo tres veces.",
+      "passages": ["13:17-19"],
+      "status": "cumplida",
+      "tags": ["juicio_naciones", "personal"],
+      "fulfillment": ["2Kgs 13:25"]
+    },
+    {
+      "id": "2Kgs-14-25",
+      "title": "Jonás anuncia la restauración de las fronteras de Israel",
+      "summary": "El profeta Jonás hijo de Amitai había anunciado que Jeroboam II recuperaría los límites de Israel desde Hamat hasta el mar del Arabá.",
+      "passages": ["14:25"],
+      "status": "cumplida",
+      "tags": ["personal", "restauracion_israel"],
+      "fulfillment": ["2Kgs 14:25-28"],
+      "note": "El oráculo de Jonás solo se conoce por esta referencia, por eso se registra aunque el versículo es a la vez nota de cumplimiento."
+    },
+    {
+      "id": "2Kgs-19-6",
+      "title": "Retirada y muerte de Senaquerib",
+      "summary": "Isaías anuncia que el rey de Asiria oirá un rumor y volverá a su tierra, donde caerá a espada; Dios le pondrá su garfio, lo hará volver por donde vino y no entrará en Jerusalén ni le lanzará una flecha.",
+      "passages": ["19:6-7", "19:20-28", "19:32-34"],
+      "status": "cumplida",
+      "tags": ["juicio_naciones"],
+      "fulfillment": ["2Kgs 19:35-37"]
+    },
+    {
+      "id": "2Kgs-19-29",
+      "title": "Señal de las cosechas y remanente de Judá",
+      "summary": "Isaías da a Ezequías una señal: dos años se comerá lo que brote solo y al tercero se sembrará; el remanente de Judá volverá a echar raíces y dar fruto.",
+      "passages": ["19:29-31"],
+      "status": "cumplida",
+      "tags": ["restauracion_israel"],
+      "fulfillment": ["2Kgs 19:35-36"],
+      "note": "Se cumplió con la recuperación de Judá tras la retirada asiria; algunos ven en el remanente un eco de la restauración futura."
+    },
+    {
+      "id": "2Kgs-20-5",
+      "title": "Curación de Ezequías y quince años más",
+      "summary": "Tras anunciarle la muerte, Isaías comunica a Ezequías que Dios lo sanará, que subirá al templo al tercer día y vivirá quince años más, con la señal de la sombra que retrocede.",
+      "passages": ["20:5-6", "20:9"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["2Kgs 20:7", "2Kgs 20:11"]
+    },
+    {
+      "id": "2Kgs-20-16",
+      "title": "Los tesoros y descendientes de Ezequías irán a Babilonia",
+      "summary": "Isaías anuncia que todo lo acumulado en el palacio será llevado a Babilonia y que algunos descendientes de Ezequías serán eunucos en el palacio de su rey.",
+      "passages": ["20:16-18"],
+      "status": "cumplida",
+      "tags": ["juicio_israel", "exilio"],
+      "fulfillment": ["2Kgs 24:13-15", "2Kgs 25:13-15", "Dan 1:3-6"]
+    },
+    {
+      "id": "2Kgs-21-10",
+      "title": "Destrucción de Jerusalén y destierro de Judá",
+      "summary": "Por los pecados de Manasés, los profetas anuncian que Dios limpiará Jerusalén como un plato vuelto del revés, abandonará al remanente de su heredad y rechazará la ciudad y el templo, como hizo con Samaria; Hulda lo confirma a Josías.",
+      "passages": ["21:10-15", "22:15-17", "23:26-27"],
+      "status": "cumplida",
+      "tags": ["juicio_israel", "exilio"],
+      "fulfillment": ["2Kgs 24:2-4", "2Kgs 24:10-16", "2Kgs 25:1-21"]
+    },
+    {
+      "id": "2Kgs-22-18",
+      "title": "Josías no verá la calamidad",
+      "summary": "Hulda anuncia que, por haberse humillado, Josías será reunido con sus padres en paz y sus ojos no verán el desastre sobre Jerusalén.",
+      "passages": ["22:18-20"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["2Kgs 23:29-30"],
+      "note": "Josías murió en batalla en Meguido, pero antes de la invasión babilónica; la paz prometida se entiende como ser librado de ver la caída de Jerusalén."
+    }
+  ]
+}

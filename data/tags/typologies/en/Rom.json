@@ -1,0 +1,34 @@
+{
+  "items": {
+    "rom-isaac-hijos-promesa": {
+      "title": "Isaac, child of the promise",
+      "antitype": "The children of the promise, the people of God according to the promise (Rom 9:8; Gal 4:28)",
+      "note": "Paul quotes Gen 21:12 ('through Isaac your offspring shall be named'). The parallel with the children of the promise comes from the text of Romans. It is distinguished from gen-isaac-ofrecido, which deals with the sacrifice."
+    },
+    "rom-olivo-injertado": {
+      "title": "Israel's olive tree and the grafted branches",
+      "antitype": "The people of God, with Jews and Gentiles grafted in by faith into the holy root",
+      "note": "The olive as an image of Israel comes from the OT (Jer 11:16-17; Hos 14:6). Paul applies it here; the identification of the root with the patriarchs is inferred from the context."
+    },
+    "rom-propiciatorio-cristo": {
+      "title": "Christ, the mercy seat in his blood",
+      "antitype": "Christ, offered as propitiation through faith in his blood",
+      "note": "Paul uses hilastērion, the LXX term for the mercy seat (Exod 25:22) and for the Day of Atonement (Lev 16). It shares the figure of exod-propiciatorio, but here it is applied to Christ. The lexical link is solid; the reading of the type belongs to theological tradition."
+    },
+    "rom-adan-cabeza": {
+      "title": "Adam, a figure of the one who was to come",
+      "antitype": "Christ, the last Adam, head of a new humanity through justification (Rom 5:14-19; 1 Cor 15:45)",
+      "note": "Paul calls Adam 'a figure (typos) of the one who was to come' (Rom 5:14). The core of the type is the contrast between the trespass of one and the grace of God in Christ (Gen 2-3)."
+    },
+    "rom-resto-elias": {
+      "title": "The seven thousand who did not bow the knee",
+      "antitype": "The remnant of grace, chosen by grace in the present time (Rom 11:5)",
+      "note": "Paul quotes God's answer to Elijah (1 Kgs 19:10, 18): seven thousand remain who did not bow down to Baal. The faithful remnant is a figure of the community chosen by grace."
+    },
+    "rom-ofrenda-por-pecado": {
+      "title": "Christ sent as an offering for sin",
+      "antitype": "Christ, sent in the likeness of sinful flesh as an offering for sin, who condemns sin in the flesh (Rom 8:3; cf. 2 Cor 5:21)",
+      "note": "The Greek peri hamartias is the technical LXX term for the sin offering (Lev 4-5). The lexical link is textual; reading the rite of Lev 4-5 as a figure of Christ is a traditional reading, not a direct citation by Paul."
+    }
+  }
+}

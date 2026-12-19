@@ -1,0 +1,211 @@
+{
+  "book": "Matt",
+  "typologies": [
+    {
+      "id": "matt-salomon-mayor",
+      "title": "Uno mayor que Salomón",
+            "type": "Persona",
+      "passages": ["12:42"],
+      "antitype": "Cristo, Hijo de David y sabiduría de Dios (1 Cor 1:24; Col 2:3)",
+      "note": "Jesús se compara con Salomón, el rey sabio que construyó el templo (1 Re 3-10). Lectura tipológica apoyada en el propio texto de Mateo."
+    },
+    {
+      "id": "matt-templo-tres-dias",
+      "title": "Destruid este templo y en tres días lo levantaré",
+            "type": "Lugar",
+      "passages": ["26:61", "27:40"],
+      "antitype": "Cristo, el templo verdadero cuyo cuerpo es levantado al tercer día (Jn 2:19-21)",
+      "note": "Mateo recoge la acusación sobre el templo. El evangelio de Juan explica que Jesús hablaba de su cuerpo; Mateo no lo aclara en este pasaje."
+    },
+    {
+      "id": "matt-sangre-pacto",
+      "title": "La sangre del pacto",
+            "type": "Institución",
+      "passages": ["26:27-28"],
+      "antitype": "La sangre de Cristo, que ratifica el nuevo pacto para el perdón (Heb 9:20; Jer 31:31-34)",
+      "note": "Jesús dice que su sangre es 'la sangre del pacto', la misma expresión de Éxodo 24:8, cuando Moisés roció al pueblo con la sangre del pacto del Sinaí."
+    },
+    {
+      "id": "matt-abel-justo",
+      "title": "La sangre del justo Abel",
+            "type": "Persona",
+      "passages": ["23:35"],
+      "antitype": "Cristo, el justo muerto por el pueblo (Heb 12:24)",
+      "note": "Jesús menciona a Abel como primer justo asesinado. Hebreos contrasta la sangre de Cristo con la de Abel. Abel no es aquí una tipología explícita del Mesías."
+    },
+    {
+      "id": "matt-paloma-espiritu",
+      "title": "La paloma que desciende sobre Jesús",
+            "type": "Objeto",
+      "passages": ["3:16"],
+      "antitype": "El Espíritu Santo que desciende y reposa sobre el Hijo (Jn 1:32-33)",
+      "note": "Lectura tradicional. Génesis 8:8-11 presenta una paloma que no encuentra reposo y regresa con una hoja de olivo, señal de que las aguas han bajado. La relación con el Espíritu y su reposo es interpretativa."
+    },
+    {
+      "id": "matt-mar-calma",
+      "title": "Jesús y el mar: poder sobre la tempestad",
+            "type": "Evento",
+      "passages": ["8:24-27", "14:25-31"],
+      "antitype": "Cristo, Señor sobre las aguas y la tempestad (Mc 4:39; Jn 6:19-21)",
+      "note": "Jesús calma el mar y camina sobre él, y la barca es sacudida por el viento. El mar como símbolo de caos y de juicio es una lectura interpretativa. Pedro, que empieza a hundirse, muestra que la fe es lo que sostiene."
+    },
+    {
+      "id": "matt-transfiguracion",
+      "title": "Moisés y Elías en el monte de la transfiguración",
+      "type": "Persona",
+      "passages": ["17:3-5"],
+      "antitype": "Cristo, a quien la ley y los profetas dan testimonio, y a quien el Padre manda escuchar (Lc 24:27; Jn 1:45)",
+      "note": "Moisés y Elías conversan con Jesús en el monte, y la voz del cielo manda escuchar al Hijo, eco de la promesa de un profeta semejante a Moisés (Dt 18:15). Mateo no cita Deuteronomio aquí."
+    },
+    {
+      "id": "matt-mayor-que-templo",
+      "title": "Uno mayor que el templo",
+      "type": "Lugar",
+      "passages": ["12:6"],
+      "antitype": "Cristo, mayor que el templo, en quien habita la presencia de Dios (Jn 1:14; Jn 2:19-21)",
+      "note": "Jesús afirma que aquí hay uno mayor que el templo, en el contexto de la discusión sobre el sábado y el culto."
+    },
+    {
+      "id": "matt-sabado-senor",
+      "title": "El Hijo del hombre, Señor del sábado",
+      "type": "Institución",
+      "passages": ["12:8"],
+      "antitype": "Cristo, Señor del reposo, en quien el sábado halla su cumplimiento (Heb 4:9-10; Col 2:16-17)",
+      "note": "Jesús responde a los fariseos sobre el sábado después de mostrar que el templo y los sacerdotes lo trascienden (Mt 12:5-6)."
+    },
+    {
+      "id": "matt-doce-tribus-nuevo-israel",
+      "title": "Los doce que juzgan a las doce tribus de Israel",
+      "type": "Iglesia",
+      "passages": ["19:28"],
+      "antitype": "La iglesia, nuevo Israel, cuyos doce apóstoles tienen parte en el juicio y en el reino (Ap 21:12-14; Lc 22:30)",
+      "note": "Jesús promete a los doce que se sentarán en tronos para juzgar a las doce tribus de Israel. Ver el pueblo de Dios como nuevo Israel es lectura tradicional; Apocalipsis une las doce tribus y los doce apóstoles en la ciudad."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["1:20", "2:13-14"],
+      "reason": "Lectura tradicional que Mateo no aplica a José; la comparación con Génesis 37-50 es débil y no está en el texto del evangelio."
+    },
+    {
+      "passages": ["2:2"],
+      "reason": "La estrella de los magos puede relacionarse con Números 24:17, pero Mateo no cita ese pasaje y el texto no la presenta como tipo."
+    },
+    {
+      "passages": ["2:19-21"],
+      "reason": "El paralelo de Herodes con Faraón y la salvación del niño como la de Moisés (Éx 2; 4:19) es tradicional; Mateo no lo aplica explícitamente."
+    },
+    {
+      "passages": ["5:1-2"],
+      "reason": "Paralelo interpretativo entre el sermón del monte y el Sinaí; Mateo no lo señala y la lectura sería forzada."
+    },
+    {
+      "passages": ["8:17"],
+      "reason": "Cita de Isaías 53:4 que cumple la profecía; es profecía cumplida más que tipología."
+    },
+    {
+      "passages": ["9:36"],
+      "reason": "Imagen de las ovejas sin pastor; metáfora pastoral sin figura de tipo clara."
+    },
+    {
+      "passages": ["11:10", "11:14", "17:12-13"],
+      "reason": "Juan como mensajero y como Elías (Mal 3:1; Mal 4:5) ya tratados en mal-mensajero-del-pacto y mal-elias-que-vendra."
+    },
+    {
+      "passages": ["12:3-4"],
+      "reason": "David come los panes de la proposición (1 Sam 21:6) en un argumento de Jesús; es ejemplo, no tipología."
+    },
+    {
+      "passages": ["19:4-5"],
+      "reason": "Génesis 2:24 aplicado al matrimonio; Pablo lo aplica a Cristo y la iglesia (Ef 5:31-32), pero Mateo lo usa como enseñanza sobre el matrimonio."
+    },
+    {
+      "passages": ["21:12-13"],
+      "reason": "Purificación del templo con citas de Isaías 56:7 y Jeremías 7:11; es acción profética, y la tipología del templo se trata en matt-templo-tres-dias."
+    },
+    {
+      "passages": ["21:33-41"],
+      "reason": "Parábola de la viña, que remite a Isaías 5:1-7; es profecía de juicio, no tipología de Cristo."
+    },
+    {
+      "passages": ["21:42"],
+      "reason": "La piedra desechada ya está en ps-piedra-angular e isa-piedra-angular."
+    },
+    {
+      "passages": ["22:32"],
+      "reason": "Éxodo 3:6 usado como argumento sobre la resurrección; no es tipología de Cristo."
+    },
+    {
+      "passages": ["27:9-10"],
+      "reason": "Cumplimiento del pasaje de los treinta siclos de plata (Zac 11:12-13), tratado como profecía cumplida en la exclusión de zech."
+    },
+    {
+      "passages": ["4:1-11"],
+      "reason": "Las cuarenta jornadas de Jesús en el desierto como recapitulación de Israel ya están en deut-cuarenta-anos."
+    },
+    {
+      "passages": ["2:15"],
+      "reason": "La salida a Egipto (Os 11:1) ya está tratada en hos-llamado-de-egipto."
+    },
+    {
+      "passages": ["2:17-18"],
+      "reason": "El llanto de Raquel ya está en jer-raquel-llorando."
+    },
+    {
+      "passages": ["2:6"],
+      "reason": "Belén como lugar de nacimiento (Miq 5:2) ya está en mic-belen-nacimiento."
+    },
+    {
+      "passages": ["12:39-40"],
+      "reason": "La señal de Jonás ya está en jonah-vientre-del-pez."
+    },
+    {
+      "passages": ["21:5"],
+      "reason": "El rey humilde sobre el asno (Zac 9:9) ya está en zech-rey-humilde-asno."
+    },
+    {
+      "passages": ["26:31"],
+      "reason": "El pastor herido (Zac 13:7) ya está en zech-pastor-herido."
+    },
+    {
+      "passages": ["1:23"],
+      "reason": "La virgen y Emanuel (Is 7:14) ya está en isa-virgen-emanuel."
+    },
+    {
+      "passages": ["27:46"],
+      "reason": "El clamor del Salmo 22 ya está en ps-abandonado."
+    },
+    {
+      "passages": ["27:51"],
+      "reason": "El velo rasgado ya está en exod-velo, con la lectura de Hebreos 10:19-20."
+    },
+    {
+      "passages": ["4:4"],
+      "reason": "El pan del cielo (Deut 8:3) ya está en exod-maná."
+    },
+    {
+      "passages": ["26:17-19"],
+      "reason": "La Pascua y el cordero ya están en exod-cordero-pascua."
+    },
+    {
+      "passages": ["16:18"],
+      "reason": "La piedra ya está en isa-piedra-angular y ps-piedra-angular."
+    },
+    {
+      "passages": ["22:44"],
+      "reason": "Cita directa del Salmo 110:1, ya tratado en ps-melquisedec."
+    },
+    {
+      "passages": ["24:37-39"],
+      "reason": "Los días de Noé son una comparación del juicio, no una tipología clara."
+          },
+          {
+            "passages": ["16:19"],
+            "reason": "Las llaves de David (Is 22:22) ya están en isa-llave-de-david (Ap 3:7); las llaves dadas a Pedro no añaden figura del AT propia."
+          },
+          {
+            "passages": ["23:35"],
+            "reason": "Zacarías muerto entre el templo y el altar (2 Cr 24:20-22) ya está en 2chr-zacarias-martir; el versículo se trata allí."
+    }
+  ]
+}

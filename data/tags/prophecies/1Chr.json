@@ -1,0 +1,99 @@
+{
+  "book": "1Chr",
+  "prophecies": [
+    {
+      "id": "1Chr-11-2",
+      "title": "David pastoreará a Israel",
+      "summary": "Las tribus recuerdan que el Señor había dicho a David que él apacentaría a su pueblo Israel y sería su príncipe, como anunció por medio de Samuel.",
+      "passages": [
+        "11:2"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "reino"
+      ],
+      "fulfillment": [
+        "1Chr 11:3",
+        "1Chr 12:23"
+      ],
+      "note": "Se registra porque el anuncio divino se cita aquí, igual que en el pasaje paralelo de 2 Samuel."
+    },
+    {
+      "id": "1Chr-14-10",
+      "title": "Victorias de David sobre los filisteos",
+      "summary": "Dios responde a David que entregará a los filisteos en su mano y, en la segunda incursión, que saldrá delante de él cuando oiga el ruido de pasos en las copas de las balsameras.",
+      "passages": [
+        "14:10",
+        "14:14-15"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones",
+        "personal"
+      ],
+      "fulfillment": [
+        "1Chr 14:11",
+        "1Chr 14:16"
+      ]
+    },
+    {
+      "id": "1Chr-16-31",
+      "title": "El Señor viene a juzgar la tierra",
+      "summary": "El salmo de David al traer el arca anuncia que las naciones proclamarán el reinado del Señor y que la creación entera se alegrará porque él viene a juzgar la tierra.",
+      "passages": [
+        "16:31-33"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "reino",
+        "ultimos_tiempos"
+      ],
+      "note": "Paralelo de Sal 96:10-13. La venida del Señor para juzgar al mundo con justicia se entiende como la segunda venida de Cristo (Hch 17:31)."
+    },
+    {
+      "id": "1Chr-17-4",
+      "title": "El hijo de David edificará la casa de Dios",
+      "summary": "Dios dice a David por medio de Natán que no será él quien le edifique casa, sino un hijo suyo, hombre de paz llamado Salomón, en cuyos días dará reposo a Israel.",
+      "passages": [
+        "17:4",
+        "22:8-9",
+        "28:3",
+        "28:6"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "pacto",
+        "personal"
+      ],
+      "fulfillment": [
+        "1Chr 29:23",
+        "2Chr 5:1",
+        "2Chr 6:10"
+      ]
+    },
+    {
+      "id": "1Chr-17-7",
+      "title": "Pacto davídico: casa y trono eternos",
+      "summary": "Dios promete a David engrandecer su nombre, plantar a Israel en un lugar seguro, edificarle una casa y levantar a un descendiente cuyo trono y reino establecerá para siempre, siendo para él Padre.",
+      "passages": [
+        "17:7-14",
+        "22:10",
+        "28:7"
+      ],
+      "status": "parcial",
+      "tags": [
+        "pacto",
+        "mesianica",
+        "reino",
+        "restauracion_israel"
+      ],
+      "fulfillment": [
+        "Luke 1:32-33",
+        "Heb 1:5"
+      ],
+      "note": "Se cumplió en parte en Salomón y su dinastía; en sentido pleno apunta a Cristo, Hijo de David e Hijo de Dios (Heb 1:5). El reinado eterno visible y el reposo definitivo de Israel en su tierra esperan la segunda venida."
+    }
+  ]
+}

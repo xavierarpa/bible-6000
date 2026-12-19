@@ -1,0 +1,59 @@
+{
+  "book": "1Pet",
+  "typologies": [
+    {
+      "id": "1pet-noe-bautismo",
+      "title": "Noé y el arca salvada por agua, figura del bautismo",
+      "type": "Evento",
+      "passages": ["3:20-21"],
+      "antitype": "El bautismo, que salva por la resurrección de Jesucristo (1 Pe 3:21; Rom 6:3-4)",
+      "note": "Pedro dice que pocas personas, ocho almas, fueron salvadas por el agua en el arca, y que el agua 'simboliza' el bautismo que salva ahora. El diluvio y el arca ya aparecen en Gn 6-8, pero aquí la correspondencia con el bautismo es explícita y la hace el propio Pedro."
+    },
+    {
+      "id": "1pet-sacerdocio-real",
+      "title": "Sacerdocio real y pueblo santo",
+      "type": "Institución",
+      "passages": ["2:5", "2:9"],
+      "antitype": "La iglesia como sacerdocio santo que ofrece sacrificios espirituales por medio de Cristo (Ap 1:6; Heb 13:15)",
+      "note": "Pedro toma las categorías del sacerdocio y del pueblo de Éx 19:6 y las aplica a los creyentes. Es una transferencia de la función sacerdotal a la iglesia, no un rito concreto."
+    },
+    {
+      "id": "1pet-sangre-rociada",
+      "title": "Ser rociados con la sangre",
+      "type": "Objeto",
+      "passages": ["1:2"],
+      "antitype": "La sangre de Jesucristo, que purifica y da obediencia a los elegidos (Heb 9:19-22; 1 Jn 1:7)",
+      "note": "Alude a la aspersión de la sangre del pacto (Éx 24:8) y de la sangre expiatoria. Pedro une la obediencia con la purificación por la sangre de Jesucristo."
+          },
+          {
+            "id": "1pet-casa-espiritual",
+            "title": "El templo de piedras vivas, casa espiritual de Dios",
+            "type": "Lugar",
+            "passages": ["2:5"],
+            "antitype": "La iglesia como casa espiritual edificada sobre Cristo, la piedra viva (1 Pe 2:4-5; Ef 2:21-22)",
+            "note": "Pedro describe a los creyentes como piedras vivas edificadas en una casa espiritual, con la imagen del templo como lugar de la presencia de Dios. Es una metáfora que el propio Pedro aplica a la comunidad, no un rito ni un edificio concreto."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["1:19-20"],
+      "reason": "El cordero sin mancha como figura de Cristo ya está en exod-cordero-pascua y lev-cordero-sin-defecto."
+    },
+    {
+      "passages": ["2:4-8"],
+      "reason": "La piedra escogida y desechada ya está tratada en isa-piedra-angular, ps-piedra-angular y dan-piedra-cortada."
+    },
+    {
+      "passages": ["2:10"],
+      "reason": "El pueblo que antes no era pueblo (Os 2:23) ya aparece en hos-pueblo-no-mi-pueblo. El sacerdocio y el pueblo escogido de Éx 19:5-6 se tratan en 1pet-sacerdocio-real."
+    },
+    {
+      "passages": ["2:21-25"],
+      "reason": "El sufrimiento del Siervo que lleva nuestros pecados (Is 53) ya está en isa-siervo-sufriente. Aquí Pedro lo usa como ejemplo de conducta, no como nueva tipología."
+    },
+    {
+      "passages": ["3:5-6"],
+      "reason": "Sara aparece como ejemplo de esposa que obedece a su marido. Es una aplicación ética, no una figura de Cristo ni de la iglesia."
+    }
+  ]
+}

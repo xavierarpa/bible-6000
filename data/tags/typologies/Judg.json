@@ -1,0 +1,143 @@
+{
+  "book": "Judg",
+  "typologies": [
+    {
+      "id": "judg-otniel",
+      "title": "Otniel, libertador lleno del Espíritu",
+      "type": "Persona",
+      "passages": ["3:9-10"],
+      "antitype": "Jesús, ungido con el Espíritu para liberar (Lc 4:18; Hch 10:38)",
+      "note": "Tipología de tradición, no enseñada explícitamente en el NT. Otniel es el primer juez: Dios levanta a un libertador y el Espíritu del Señor viene sobre él. El paralelo con Jesús ungido por el Espíritu es una lectura cristiana, no una cita directa."
+    },
+    {
+      "id": "judg-vellon-gedeon",
+      "title": "El vellón de Gedeón, húmedo en medio de la sequedad",
+      "type": "Objeto",
+      "passages": ["6:36-40"],
+      "antitype": "El rocío del Espíritu sobre una tierra seca (Ps 72:6 como resonancia del Antiguo Testamento)",
+      "note": "Tipología de tradición, sin base directa en el NT. Gedeón pide que solo el vellón quede mojado y luego que solo el suelo quede mojado; la lectura de la gracia que desciende sobre una tierra seca es interpretativa y debe presentarse como tal."
+    },
+    {
+      "id": "judg-sansón-nazareo",
+      "title": "Sansón, nazareo que inicia la liberación",
+      "type": "Persona",
+      "passages": ["13:5", "15:14-15"],
+      "antitype": "Jesús, concebido por obra del Espíritu para salvar a su pueblo (Lc 1:31-35; Mt 1:21)",
+      "note": "Tipología de tradición. El ángel anuncia que el niño 'comenzará a librar a Israel', y luego el Espíritu del Señor viene sobre Sansón con poder. Hebreos 11:32 nombra a Sansón solo entre los héroes de la fe, sin tipología explícita."
+    },
+    {
+      "id": "judg-sansón-muerte",
+      "title": "La muerte de Sansón, que vence más que en vida",
+      "type": "Evento",
+      "passages": ["16:30"],
+      "antitype": "La cruz como victoria sobre los poderes enemigos (Col 2:15)",
+      "note": "Tipología de tradición, más débil que las anteriores. Sansón mata a más enemigos en su muerte que en su vida. Colosenses 2:15 habla de Cristo que despoja a los poderes en la cruz, pero no menciona a Sansón."
+    },
+    {
+      "id": "judg-gedeon-llamado",
+      "title": "Gedeón, llamado por el SEÑOR que va con él",
+      "type": "Persona",
+      "passages": ["6:12-16"],
+      "antitype": "Cristo, enviado por el Padre y acompañado por él en su obra (Jn 8:29); Gedeón aparece entre los héroes de la fe (Heb 11:32)",
+      "note": "Tradición cristiana. El ángel le dice 'El SEÑOR está contigo, varón esforzado' y Dios le promete la victoria sobre Madián."
+    },
+    {
+      "id": "judg-altar-jehova-paz",
+      "title": "El altar 'El SEÑOR es paz'",
+      "type": "Objeto",
+      "passages": ["6:24"],
+      "antitype": "Cristo, nuestra paz, que nos reconcilia con Dios (Ef 2:14; Ro 5:1)",
+      "note": "Gedeón levanta un altar y le da ese nombre. La aplicación a Cristo es de tradición; el NT no menciona este altar."
+    },
+    {
+      "id": "judg-victoria-trescientos",
+      "title": "La victoria con trescientos hombres",
+      "type": "Evento",
+      "passages": ["7:7", "7:22"],
+      "antitype": "La victoria de Cristo por el poder de Dios y no por la fuerza humana (2 Co 12:9)",
+      "note": "Dios reduce el ejército a trescientos hombres para que la victoria sea obra suya, y el enemigo se destruye a sí mismo (7:22). Lectura tradicional."
+    },
+    {
+      "id": "judg-angel-manoa",
+      "title": "El ángel del SEÑOR que se revela a Manoa",
+      "type": "Cristo",
+      "passages": ["13:18-20"],
+      "antitype": "Cristo preexistente, cuyo nombre es 'Admirable' (Is 9:6) y que asciende en la llama del sacrificio (Hch 1:9)",
+      "note": "Lectura cristiana tradicional de las cristofanías del ángel del SEÑOR. Ante la pregunta por su nombre responde que es 'inescrutable' (13:18), palabra hebrea emparentada con la de Is 9:6, y asciende en la llama del altar (13:20). La identificación con Cristo es interpretativa; el NT no la cita."
+    },
+    {
+      "id": "judg-ehud-espada",
+      "title": "Ehud, que hiere al rey con una espada de dos filos y dice traer un mensaje de Dios",
+      "type": "Persona",
+      "passages": ["3:15-22"],
+      "antitype": "Cristo, libertador que hiere al enemigo con la Palabra de Dios, espada de dos filos (Heb 4:12; Ap 19:15)",
+      "note": "Tradición cristiana. Ehud, zurdo, lleva una espada de dos filos de un codo (3:16) y dice al rey que trae un mensaje de Dios (3:20). Hebreos 4:12 llama a la Palabra 'más cortante que toda espada de dos filos'. La correspondencia es interpretativa."
+    },
+    {
+      "id": "judg-jefte-rechazado",
+      "title": "Jefté, hijo rechazado por sus hermanos que vuelve a librar a su pueblo",
+      "type": "Persona",
+      "passages": ["11:1-11"],
+      "antitype": "Cristo, rechazado por los suyos y que después los libra y es su cabeza (Jn 1:11; Is 53:3)",
+      "note": "Tradición cristiana. Sus hermanos lo expulsan de la casa paterna (11:2), y cuando Galaad lo necesita lo nombran jefe (11:11). El paralelo con el Mesías rechazado es de tradición; el NT solo nombra a Jefté en Heb 11:32."
+    },
+    {
+      "id": "judg-samson-entregado",
+      "title": "Sansón atado y entregado a los filisteos por los de Judá",
+      "type": "Persona",
+      "passages": ["15:9-13"],
+      "antitype": "Cristo, entregado por los suyos a sus enemigos sin resistirse (Jn 18:12; Mt 27:2)",
+      "note": "Tradición cristiana. Los hombres de Judá atan a Sansón con cuerdas nuevas para entregarlo a los filisteos (15:11-13), y él se deja atar. La semejanza es parcial: Sansón es liberado por el Espíritu del SEÑOR (15:14)."
+    },
+    {
+      "id": "judg-leon-panal",
+      "title": "El león muerto por Sansón y el panal de miel en su cadáver",
+      "type": "Evento",
+      "passages": ["14:5-9", "14:14"],
+      "antitype": "Cristo, que vence al león rugiente y de cuya muerte brota vida y dulzura (1Pe 5:8; 1Co 15:54-57)",
+      "note": "Tradición cristiana. Sansón despedaza un león con la fuerza del Espíritu (14:6) y después encuentra miel en su cadáver (14:8-9). Su acertijo habla de lo que sale del que come y de lo dulce que sale del fuerte (14:14). La relación con la muerte de Cristo que da vida es interpretativa."
+    },
+    {
+      "id": "judg-agua-lehi",
+      "title": "El agua que brota de la cavidad de Lehi para Sansón sediento",
+      "type": "Objeto",
+      "passages": ["15:18-19"],
+      "antitype": "Cristo, la roca espiritual que da agua de vida (1Co 10:4; Jn 7:37-38)",
+      "note": "Tradición cristiana. Sansón clama al SEÑOR, y Dios abre la cavidad de Lehi para que brote agua (15:19). Pablo aplica a Cristo la roca que daba agua en el desierto (1Co 10:4). El vínculo con Lehi es interpretativo."
+    },
+    {
+      "id": "judg-puertas-gaza",
+      "title": "Sansón se levanta a medianoche y se lleva las puertas de Gaza",
+      "type": "Evento",
+      "passages": ["16:1-3"],
+      "antitype": "Cristo, que se levanta de noche y vence las puertas de la muerte (Mt 16:18; 1Co 15:4)",
+      "note": "Lectura patrística tradicional. Sus enemigos esperan al amanecer para matarlo (16:2), pero a medianoche arranca las puertas de la ciudad y las sube al monte frente a Hebrón (16:3). Mateo 16:18 habla de las puertas del Hades. El vínculo es interpretativo."
+    },
+    {
+      "id": "judg-vasijas-gedeon",
+      "title": "Los cántaros rotos de Gedeón que dejan ver la luz de las antorchas",
+      "type": "Objeto",
+      "passages": ["7:16-20"],
+      "antitype": "La Iglesia, vasija de barro que guarda el tesoro y deja ver la luz de Dios (2Co 4:6-7)",
+      "note": "Tradición cristiana. Cada soldado lleva un cántaro con una antorcha dentro, y al romperlos la luz aparece (7:16-20). Pablo llama 'vasijas de barro' a los creyentes que guardan el tesoro de la luz de Dios (2Co 4:6-7). La correspondencia es interpretativa."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["21:25"],
+      "reason": "Es la frase final sobre la falta de rey en Israel; no es una figura por sí misma. La monarquía como tipo se trata en 1 Samuel 9:16 y en 2 Samuel 7."
+    },
+    {
+      "passages": ["4:21"],
+      "reason": "Jael mata a Sísara con una estaca de tienda; es un episodio de violencia sin tipología establecida."
+    },
+    {
+      "passages": ["11:30-31", "11:34-39"],
+      "reason": "El voto de Jefté y el sacrificio de su hija son un relato de juicio sobre un voto imprudente, no una figura de Cristo; aplicarlo como tipología no tiene base en el texto ni en el NT."
+    },
+    {
+      "passages": ["9:15"],
+      "reason": "La zarza de la parábola de Jotam es una sátira contra la monarquía de Abimelec, no una figura de un libertador o del Mesías."
+    }
+  ]
+}

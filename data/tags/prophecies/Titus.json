@@ -1,0 +1,14 @@
+{
+  "book": "Titus",
+  "prophecies": [
+    {
+      "id": "Titus-2-13",
+      "title": "La esperanza bienaventurada y la manifestación gloriosa",
+      "summary": "Los creyentes viven aguardando la esperanza bienaventurada y la manifestación gloriosa de nuestro gran Dios y Salvador Jesucristo.",
+      "passages": ["2:13"],
+      "status": "puede_cumplirse",
+      "tags": ["segunda_venida", "iglesia"],
+      "note": "En el marco pretribulacional la 'esperanza bienaventurada' es el arrebatamiento inminente, seguido más tarde de la manifestación en gloria."
+    }
+  ]
+}

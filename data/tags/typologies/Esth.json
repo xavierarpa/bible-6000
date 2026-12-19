@@ -1,0 +1,75 @@
+{
+  "book": "Esth",
+  "typologies": [
+    {
+      "id": "esth-ester-intercesora",
+      "title": "Ester, intercesora que arriesga su vida",
+      "type": "Persona",
+      "passages": ["4:14", "4:16", "5:2", "7:3", "8:3"],
+      "antitype": "La Iglesia, esposa que intercede ante el Rey por su pueblo, y Cristo como mediador que se presenta ante el Padre (Heb 4:16; 1 Tim 2:5)",
+      "note": "Tradicional. Ester se presenta ante el rey sin ser llamada, arriesgando la vida (4:16), y su intercesión salva a su pueblo. La tradición cristiana la ve como figura de la Iglesia y de la intercesión. El Nuevo Testamento no la menciona. El libro nunca nombra a Dios; la providencia se percibe solo en los acontecimientos."
+    },
+    {
+      "id": "esth-mardoqueo-libertador",
+      "title": "Mardoqueo, el que busca el bien de su pueblo",
+      "type": "Persona",
+      "passages": ["4:8", "10:3"],
+      "antitype": "Cristo, que busca el bien de su pueblo y habla paz a todos (Is 9:6; Hech 10:36; Heb 2:17)",
+      "note": "Tradicional. Mardoqueo, de la tribu de Benjamín, es el que trae la liberación a los judíos y es honrado junto al rey. Sus rasgos (buscar el bien de su pueblo y hablar paz) se aplican a Cristo, aunque el texto no lo presenta como profecía. El libro no nombra a Dios."
+    },
+    {
+      "id": "esth-purim",
+      "title": "La fiesta de Purim instituida para recordar la liberación",
+      "type": "Institución",
+      "passages": ["9:26-28"],
+      "antitype": "La cena del Señor como memoria de la liberación (Lc 22:19; 1 Cor 11:24-26)",
+      "note": "Los judíos instituyen la fiesta de Purim para recordar la liberación. Lectura tradicional: la fiesta conmemorativa prefigura la memoria instituida por Cristo. El libro no nombra a Dios."
+    },
+    {
+      "id": "esth-liberacion-judios",
+      "title": "La victoria de los judíos sobre sus enemigos",
+      "type": "Evento",
+      "passages": ["9:1-5"],
+      "antitype": "La victoria de Cristo sobre sus enemigos y la liberación de los suyos (Col 2:15; 1 Cor 15:25-26)",
+      "note": "Los judíos vencen a sus enemigos el día previsto para su destrucción. Lectura tradicional de la liberación como figura de la victoria de Cristo."
+    },
+    {
+      "id": "esth-aman-adversario",
+      "title": "Amán, el enemigo que busca destruir al pueblo",
+      "type": "Persona",
+      "passages": ["3:1", "7:6"],
+      "antitype": "Satanás, el adversario y acusador que busca destruir a los escogidos (Ap 12:10; 1 Pe 5:8)",
+      "note": "Amán agagueo, enemigo de los judíos (3:1), es llamado adversario y enemigo (7:6). Lectura tradicional: su figura prefigura al enemigo de Dios y de su pueblo."
+    },
+    {
+      "id": "esth-tercer-dia",
+      "title": "Ester se presenta al tercer día y obtiene la vida",
+      "type": "Evento",
+      "passages": ["5:1"],
+      "antitype": "Cristo, que resucita al tercer día (1 Cor 15:4; Lc 24:7)",
+      "note": "Ester se presenta ante el rey al tercer día de ayuno y es recibida con favor (5:2). Lectura tradicional: el tercer día y la vida concedida ante el rey apuntan a la resurrección de Cristo."
+    },
+    {
+      "id": "esth-mardoqueo-exaltado",
+      "title": "Mardoqueo, humillado por Amán y exaltado por el rey",
+      "type": "Persona",
+      "passages": ["6:11"],
+      "antitype": "Cristo, humillado y exaltado por el Padre (Fil 2:8-9)",
+      "note": "Mardoqueo es vestido de gloria y paseado por la ciudad tras la humillación que le impuso Amán. Lectura tradicional: el paso de la humillación a la exaltación se aplica a Cristo."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["1:1-22"],
+      "reason": "Relato histórico del banquete del rey Asuero y la deposición de Vasti; no contiene una figura tipológica."
+    },
+    {
+      "passages": ["3:2-15"],
+      "reason": "Historia del ascenso de Amán y del decreto contra los judíos; es narrativa histórica sin valor tipológico explícito."
+    },
+    {
+      "passages": ["2:1-23"],
+      "reason": "Elección de Ester como reina y descubrimiento del complot contra el rey; marco narrativo sin figura tipológica."
+    }
+  ]
+}

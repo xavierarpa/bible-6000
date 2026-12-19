@@ -1,0 +1,80 @@
+{
+  "book": "Josh",
+  "prophecies": [
+    {
+      "id": "Josh-1-2",
+      "title": "Josué introducirá a Israel en la tierra prometida",
+      "summary": "Dios promete a Josué que hará cruzar al pueblo el Jordán, que le dará todo lugar que pise su pie dentro de los límites anunciados y que nadie podrá resistirle mientras viva.",
+      "passages": ["1:2-6"],
+      "status": "cumplida",
+      "tags": ["pacto", "personal"],
+      "fulfillment": ["Josh 21:43-45", "Josh 23:14"],
+      "note": "La promesa personal a Josué se cumplió en la conquista y el reparto. Los límites máximos (hasta el Éufrates) se alcanzaron bajo David y Salomón (1Kgs 4:21); la posesión plena y permanente de la tierra prometida a Abraham se espera aún en el marco futurista, pero se trata en los textos del pacto abrahámico."
+    },
+    {
+      "id": "Josh-3-5",
+      "title": "Las aguas del Jordán se detendrán",
+      "summary": "Dios anuncia que ese día comenzará a engrandecer a Josué ante Israel y que, cuando los sacerdotes con el arca pisen el Jordán, las aguas se cortarán y quedarán detenidas en un montón.",
+      "passages": ["3:5-13"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["Josh 3:14-17", "Josh 4:14"]
+    },
+    {
+      "id": "Josh-6-2",
+      "title": "Caída de los muros de Jericó",
+      "summary": "Dios entrega Jericó en manos de Josué y anuncia que, tras rodear la ciudad siete días y al toque de las trompetas y el grito del pueblo, la muralla se derrumbará.",
+      "passages": ["6:2-5"],
+      "status": "cumplida",
+      "tags": [],
+      "fulfillment": ["Josh 6:20-21"]
+    },
+    {
+      "id": "Josh-6-26",
+      "title": "Maldición sobre quien reconstruya Jericó",
+      "summary": "Josué pronuncia que quien reedifique Jericó pondrá sus cimientos a costa de su primogénito y sus puertas a costa de su hijo menor.",
+      "passages": ["6:26"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["1Kgs 16:34"],
+      "note": "Se cumplió unos cinco siglos después en Hiel de Betel, en tiempos de Acab, y el texto de Reyes lo presenta expresamente como cumplimiento de la palabra dada por medio de Josué."
+    },
+    {
+      "id": "Josh-8-1",
+      "title": "Hai será entregada a Josué",
+      "summary": "Tras el pecado de Acán, Dios anima a Josué y le asegura que el rey de Hai, su pueblo y su tierra quedan entregados en su mano; luego le ordena extender la jabalina hacia la ciudad como señal.",
+      "passages": ["8:1-2", "8:18"],
+      "status": "cumplida",
+      "tags": [],
+      "fulfillment": ["Josh 8:19-29"]
+    },
+    {
+      "id": "Josh-10-8",
+      "title": "Victoria sobre la coalición de los cinco reyes",
+      "summary": "Dios dice a Josué que no tema a los reyes amorreos aliados, porque los ha entregado en su mano y ninguno podrá resistirle; Josué repite la promesa al pueblo durante la persecución.",
+      "passages": ["10:8", "10:19", "10:25"],
+      "status": "cumplida",
+      "tags": [],
+      "fulfillment": ["Josh 10:10-14", "Josh 10:26-27", "Josh 10:40-42"]
+    },
+    {
+      "id": "Josh-11-6",
+      "title": "Derrota de los reyes del norte en Merom",
+      "summary": "Dios anuncia que al día siguiente, a esa misma hora, entregará muertos ante Israel a los reyes confederados del norte, y manda desjarretar sus caballos y quemar sus carros.",
+      "passages": ["11:6"],
+      "status": "cumplida",
+      "tags": [],
+      "fulfillment": ["Josh 11:7-9"]
+    },
+    {
+      "id": "Josh-23-12",
+      "title": "Israel será lazo de las naciones y perecerá de la tierra",
+      "summary": "Josué advierte, y luego reitera ante la asamblea de Siquem, que si Israel se une a las naciones restantes y sirve a otros dioses, Dios dejará de expulsarlas, le serán trampa y azote, y el pueblo será destruido de la buena tierra recibida; añade que el pueblo no podrá servir al Señor por sí mismo.",
+      "passages": ["23:12-16", "24:19-20"],
+      "status": "cumplida",
+      "tags": ["juicio_israel", "exilio"],
+      "fulfillment": ["Judg 2:1-3", "Judg 2:20-23", "2Kgs 17:6-23", "2Kgs 25:1-21"],
+      "note": "Aunque formulado como advertencia, el texto anuncia con certeza el mal que vendrá si se apartan y lo confirma en 24:19-20; se cumplió primero en el período de los jueces y definitivamente en los exilios asirio y babilónico."
+    }
+  ]
+}

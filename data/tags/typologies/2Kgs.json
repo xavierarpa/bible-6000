@@ -1,0 +1,143 @@
+{
+  "book": "2Kgs",
+  "typologies": [
+    {
+      "id": "2kgs-ascension-elias",
+      "title": "La ascensión de Elías al cielo",
+      "type": "Evento",
+      "passages": ["2:1", "2:11-12"],
+      "antitype": "La ascensión de Cristo al cielo (Hch 1:9-11; Lc 24:51), tipo de la ascensión de Cristo según la tradición cristiana",
+      "note": "Elías es llevado al cielo en un torbellino y su sucesor recibe su manto. El paralelo con la ascensión de Cristo es una lectura tradicional; el Nuevo Testamento no lo establece como tipo explícito. Malaquías 4:5 y Mateo 17:10-13 relacionan a Elías con la venida del Mesías, pero no con su ascensión."
+    },
+    {
+      "id": "2kgs-doble-porcion",
+      "title": "La doble porción del Espíritu",
+      "type": "Evento",
+      "passages": ["2:9-10", "2:11-12", "2:14"],
+      "antitype": "El Espíritu dado sin medida a Cristo y, por medio de él, a la Iglesia (Jn 3:34; Jn 1:16; Hch 2:1-4)",
+      "note": "Eliseo pide una doble porción del espíritu de Elías y lo recibe al ver su partida. Lectura tradicional: el Espíritu que Cristo derrama sobre la Iglesia supera al que recibieron los profetas. El texto del Nuevo Testamento no cita este pasaje."
+    },
+    {
+      "id": "2kgs-pan-profeta",
+      "title": "El pan del hombre de Dios para cien hombres",
+      "type": "Objeto",
+      "passages": ["4:42-44"],
+      "antitype": "Cristo, que multiplica el pan y sobra alimento para la multitud (Jn 6:9-13; Mt 14:19-21)",
+      "note": "Con veinte panes de cebada, Eliseo alimenta a cien hombres y sobra comida, como 'conforme a la palabra del Señor'. Los Evangelios narran la multiplicación de los panes, pero ninguno cita este pasaje; el paralelo es una lectura tradicional."
+    },
+    {
+      "id": "2kgs-naaman",
+      "title": "La sanidad de Naamán, gracia para el gentil",
+      "type": "Persona",
+      "passages": ["5:1-14"],
+      "antitype": "La gracia de Dios que se extiende a los gentiles y a la Iglesia (Lc 4:27; Hch 10:45; Ef 2:11-13)",
+      "note": "Naamán, general sirio y extranjero, es limpiado de la lepra al obedecer la palabra del profeta. Jesús cita explícitamente este hecho (Lc 4:27) para mostrar que Dios ofrece su gracia también a los gentiles."
+    },
+    {
+      "id": "2kgs-sunamita-hijo",
+      "title": "Eliseo devuelve la vida al hijo de la sunamita",
+      "type": "Evento",
+      "passages": ["4:32-35"],
+      "antitype": "Cristo, que resucita al hijo de la viuda de Naín (Lc 7:11-15) y es la resurrección y la vida (Jn 11:25)",
+      "note": "Eliseo se tiende sobre el niño muerto, ora y el niño vuelve a la vida. Paralelo de tradición con los milagros de Cristo. Lucas 4:27 recuerda a Eliseo, pero solo por la curación de Naamán; Hebreos 11:35 alude a mujeres que recobraron a sus muertos, sin citar el pasaje."
+    },
+    {
+      "id": "2kgs-lavado-jordan",
+      "title": "El lavado en el Jordán que limpia la lepra",
+      "type": "Evento",
+      "passages": ["5:10", "5:14"],
+      "antitype": "El bautismo, lavado que limpia del pecado (Tit 3:5; Ef 5:26)",
+      "note": "Naamán obedece y se lava siete veces en el Jordán, y su carne queda limpia. Lectura de tipo bautismal de tradición cristiana."
+    },
+    {
+      "id": "2kgs-exilio-babilonia",
+      "title": "El cautiverio de Judá en Babilonia",
+      "type": "Evento",
+      "passages": ["25:21"],
+      "antitype": "Cristo, que proclama libertad a los cautivos (Lc 4:18; Ef 4:8)",
+      "note": "El libro termina con Judá llevado cautivo de su tierra. El texto presenta el exilio solo como juicio; la figura de liberación es interpretativa y débil. Lucas 4:18 cita a Isaías sobre la libertad de los cautivos, sin relación directa con este versículo."
+    },
+    {
+      "id": "2kgs-sal-manantial",
+      "title": "Eliseo sana el manantial de Jericó echando sal en el agua",
+      "type": "Objeto",
+      "passages": ["2:19-22"],
+      "antitype": "Cristo, el manantial que da agua de vida eterna y sana lo que estaba amargo (Jn 4:14; Jn 7:38)",
+      "note": "Tradición cristiana. Eliseo pide un cuenco nuevo con sal y la echa en el manantial, y las aguas quedan sanas (2:20-22). La relación entre la sal, el agua y Cristo es interpretativa; Jesús habla de un agua que brota para vida eterna (Jn 4:14)."
+    },
+    {
+      "id": "2kgs-hacha-madero",
+      "title": "La estaca que hace flotar el hierro del hacha en el Jordán",
+      "type": "Objeto",
+      "passages": ["6:1-7"],
+      "antitype": "El madero de la cruz que levanta lo caído (Jn 12:32)",
+      "note": "Lectura patrística tradicional. Se hunde en el Jordán el hacha de hierro, prestada; Eliseo corta una estaca, la arroja al agua y el hierro flota (6:6). Muchos Padres leen el madero que recupera lo perdido como figura de la cruz. Interpretativo."
+    },
+    {
+      "id": "2kgs-eliseo-enemigos-alimentados",
+      "title": "Eliseo manda alimentar a los arameos capturados y los devuelve a su señor",
+      "type": "Persona",
+      "passages": ["6:21-23"],
+      "antitype": "Cristo, que trata a sus enemigos con misericordia y los reconcilia (Ro 5:10; Ro 12:20)",
+      "note": "Lectura de tradición. Eliseo ordena dar de comer y de beber a los enemigos capturados y los devuelve a su amo (6:22-23). Pablo cita Proverbios 25:21 en Romanos 12:20 para la misma actitud, y Romanos 5:10 habla de la reconciliación de los enemigos por Cristo. Interpretativo."
+    },
+    {
+      "id": "2kgs-leprosos-buenas-nuevas",
+      "title": "Cuatro leprosos a la puerta de Samaria que traen buenas nuevas",
+      "type": "Persona",
+      "passages": ["7:3-11"],
+      "antitype": "Cristo, excluido fuera de la puerta, que trae la buena nueva de salvación (Heb 13:12; Is 52:7; Lc 4:18)",
+      "note": "Lectura de tradición. Los leprosos, excluidos de la ciudad (7:3), descubren el campamento vacío y se dicen que ese es un día de buenas noticias (7:9). Hebreos 13:12 habla de Jesús que padeció fuera de la puerta, e Isaías 52:7 habla de los pies del que trae buenas nuevas. El paralelo es interpretativo."
+    },
+    {
+      "id": "2kgs-joas-escondido",
+      "title": "Joás, niño escondido de la matanza real y coronado rey",
+      "type": "Persona",
+      "passages": ["11:1-3", "11:12"],
+      "antitype": "Cristo, preservado de la matanza de los príncipes y ungido rey (Mt 2:13-16; Lc 1:32-33)",
+      "note": "Tradición cristiana. Josaba salva a Joás de la matanza de Atalía (11:2) y lo esconde seis años en el templo (11:3). Después el sacerdote lo corona y lo unge (11:12). El paralelo con la huida de Cristo ante Herodes es interpretativo; Mateo narra la matanza de los niños (Mt 2:16)."
+    },
+    {
+      "id": "2kgs-serpiente-bronce",
+      "title": "La serpiente de bronce de Moisés, Nehustán",
+      "type": "Objeto",
+      "passages": ["18:4"],
+      "antitype": "Cristo levantado en alto para que todo el que mira viva (Jn 3:14-15; Nm 21:8-9)",
+      "note": "Tipo explícito del Nuevo Testamento (Jn 3:14-15). El propio texto dice que Moisés hizo la serpiente de bronce (18:4; cf. Nm 21:8-9) y que Ezequías la destruyó porque se le quemaba incienso. Juan 3:14-15 usa la serpiente levantada como figura de Cristo. La figura es el objeto de Moisés, no el culto idolátrico posterior."
+    },
+    {
+      "id": "2kgs-ezequias-tercer-dia",
+      "title": "Ezequías, sanado de una enfermedad mortal con la señal del tercer día",
+      "type": "Persona",
+      "passages": ["20:5", "20:8"],
+      "antitype": "Cristo, que resucita al tercer día (Os 6:2; 1Co 15:4)",
+      "note": "Lectura de tradición. Isaías anuncia a Ezequías que subirá al templo al tercer día (20:5) y el rey pide una señal de ese día (20:8); la curación se da en 20:7. Oseas 6:2 habla de ser restaurados al tercer día, y Pablo recuerda la resurrección al tercer día (1Co 15:4). El paralelo es interpretativo."
+    },
+    {
+      "id": "2kgs-pascua-josias",
+      "title": "La Pascua que Josías celebra conforme al libro de la alianza",
+      "type": "Institución",
+      "passages": ["23:21-23"],
+      "antitype": "Cristo, nuestra Pascua sacrificada (1Co 5:7; Jn 1:29)",
+      "note": "Josías manda celebrar la Pascua como está escrito (23:21), una Pascua que no se había guardado desde los días de los jueces (23:22). Pablo llama a Cristo 'nuestra Pascua' (1Co 5:7); el episodio de Josías no es citado, y el texto habla de la Pascua en su sentido histórico."
+    },
+    {
+      "id": "2kgs-huesos-eliseo",
+      "title": "Un muerto revive al tocar los huesos de Eliseo",
+      "type": "Objeto",
+      "passages": ["13:20-21"],
+      "antitype": "Cristo, cuya muerte y resurrección dan vida a los muertos (1Co 15:22; Jn 11:25)",
+      "note": "Lectura interpretativa. Un hombre enterrado a toda prisa toca los huesos de Eliseo y revive (13:21). El texto no relaciona este hecho con Cristo, y ningún pasaje del Nuevo Testamento lo cita; el paralelo se toma de la vida que brota de la muerte."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["2:23-24"],
+      "reason": "Es un episodio de juicio sobre los jóvenes burlones de Betel, sin relación tipológica con Cristo ni con la Iglesia."
+    },
+    {
+      "passages": ["25:27-30"],
+      "reason": "Es el cierre histórico del reino de Judá: Joaquín es liberado de la prisión en Babilonia. Es narrativa histórica sin tipología establecida."
+    }
+  ]
+}

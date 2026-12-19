@@ -1,0 +1,375 @@
+{
+  "book": "Zech",
+  "prophecies": [
+    {
+      "id": "Zech-1-14",
+      "title": "El templo será reedificado y Sion consolada",
+      "summary": "Dios vuelve a Jerusalén con misericordia: su casa será reconstruida, la ciudad medida de nuevo y sus ciudades rebosarán de bienes.",
+      "passages": [
+        "1:14-17"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "restauracion_israel"
+      ],
+      "fulfillment": [
+        "Ezra 6:14-15"
+      ],
+      "note": "El templo se terminó en el 516 a. C. y Jerusalén se repobló en tiempos de Nehemías."
+    },
+    {
+      "id": "Zech-1-18",
+      "title": "Los cuatro cuernos y los cuatro artesanos",
+      "summary": "Los poderes que dispersaron a Judá e Israel serán aterrorizados y derribados por los instrumentos de juicio que Dios envía.",
+      "passages": [
+        "1:18-21"
+      ],
+      "status": "dudosa",
+      "tags": [
+        "juicio_naciones",
+        "ultimos_tiempos"
+      ],
+      "note": "Muchos identifican los cuernos con los cuatro imperios de Daniel; el derribo del último espera el reino del Mesías. Otros lo ven cumplido en los imperios ya caídos."
+    },
+    {
+      "id": "Zech-2-1",
+      "title": "Jerusalén sin muros, con el Señor como muro de fuego",
+      "summary": "Jerusalén estará tan poblada que no cabrá en murallas; el Señor será su muro de fuego y la gloria en medio de ella.",
+      "passages": [
+        "2:1-5"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "reino"
+      ]
+    },
+    {
+      "id": "Zech-2-6",
+      "title": "Juicio sobre las naciones que saquearon a Sion",
+      "summary": "Los exiliados deben huir de Babilonia, porque Dios agitará su mano sobre los pueblos que despojaron a su pueblo y serán botín de sus siervos.",
+      "passages": [
+        "2:6-9"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Babilonia fue sometida y saqueada por Persia (Darío aplastó sus rebeliones en 521 y 482 a. C.)."
+    },
+    {
+      "id": "Zech-2-10",
+      "title": "El Señor habitará en medio de Sion y muchas naciones se unirán",
+      "summary": "El Señor vendrá a morar en Sion; muchas naciones serán su pueblo y Él volverá a escoger Jerusalén como su porción en la tierra santa.",
+      "passages": [
+        "2:10-13"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "mesianica",
+        "reino",
+        "segunda_venida"
+      ],
+      "note": "La encarnación y la inclusión de los gentiles son un anticipo (John 1:14); la morada del Señor en Jerusalén con Judá restaurada es futura."
+    },
+    {
+      "id": "Zech-3-8",
+      "title": "El Renuevo, sacerdote y rey",
+      "summary": "Dios traerá a su siervo el Renuevo, quitará en un solo día la iniquidad de la tierra; el Renuevo edificará el templo y reinará como sacerdote en su trono.",
+      "passages": [
+        "3:8-10",
+        "6:12-13",
+        "6:15"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "primera_venida",
+        "segunda_venida",
+        "reino"
+      ],
+      "fulfillment": [
+        "Heb 7:1-3",
+        "Heb 8:1"
+      ],
+      "note": "Cristo vino como Renuevo y sacerdote; la purificación de la tierra en un día, el templo y el reinado con paz bajo la vid y la higuera están pendientes."
+    },
+    {
+      "id": "Zech-4-6",
+      "title": "Zorobabel terminará el templo",
+      "summary": "No con fuerza ni poder sino con el Espíritu: el obstáculo se allanará ante Zorobabel, y quien puso los cimientos colocará la piedra final.",
+      "passages": [
+        "4:6-10"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Ezra 6:14-15"
+      ]
+    },
+    {
+      "id": "Zech-5-1",
+      "title": "La maldad expulsada de la tierra hacia Sinar",
+      "summary": "Un rollo de maldición destruirá a ladrones y perjuros, y la maldad, encerrada en una medida, será llevada a Sinar donde se le edificará casa.",
+      "passages": [
+        "5:1-11"
+      ],
+      "status": "dudosa",
+      "tags": [
+        "ultimos_tiempos",
+        "restauracion_israel"
+      ],
+      "note": "Lectura futurista: purificación de Israel y concentración final del mal en Babilonia (Rev 17-18). Otros lo ven cumplido en la comunidad posexílica."
+    },
+    {
+      "id": "Zech-8-2",
+      "title": "El Señor vuelve a Sion: la Ciudad de la Verdad",
+      "summary": "Dios morará en Jerusalén, llena de ancianos y niños; reunirá a su pueblo de oriente y occidente, lo bendecirá y convertirá sus ayunos en fiestas.",
+      "passages": [
+        "8:2-8",
+        "8:11-15",
+        "8:19"
+      ],
+      "status": "parcial",
+      "tags": [
+        "restauracion_israel",
+        "reino"
+      ],
+      "note": "La bendición sobre la comunidad del templo reconstruido fue un cumplimiento inicial; la morada plena de Dios y la reunión de Judá e Israel están pendientes."
+    },
+    {
+      "id": "Zech-8-20",
+      "title": "Las naciones buscarán al Señor en Jerusalén",
+      "summary": "Pueblos y naciones fuertes irán a Jerusalén a buscar al Señor; diez hombres de cada lengua se asirán del manto de un judío.",
+      "passages": [
+        "8:20-23"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "ultimos_tiempos"
+      ]
+    },
+    {
+      "id": "Zech-9-1",
+      "title": "Juicio sobre Siria, Tiro y Filistea",
+      "summary": "La palabra del Señor cae sobre Hadrac, Damasco, Hamat, Tiro, Sidón y las ciudades filisteas: Tiro será quemada y Filistea humillada, y un resto se unirá a Judá.",
+      "passages": [
+        "9:1-7"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Alejandro Magno recorrió esta ruta en el 333-332 a. C., destruyó Tiro y sitió Gaza."
+    },
+    {
+      "id": "Zech-9-8",
+      "title": "Paz universal y dominio del Rey",
+      "summary": "Dios guardará su casa para que ningún opresor vuelva a pasar; quitará los carros de guerra y el Rey anunciará paz con un dominio de mar a mar.",
+      "passages": [
+        "9:8",
+        "9:10"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "segunda_venida",
+        "reino"
+      ],
+      "note": "Jerusalén fue preservada ante Alejandro, pero la promesa de que ningún opresor vuelva y el dominio universal esperan la segunda venida."
+    },
+    {
+      "id": "Zech-9-9",
+      "title": "Tu Rey viene montado en un asno",
+      "summary": "Sion debe alegrarse: su Rey justo y salvador llega humilde, montado en un pollino.",
+      "passages": [
+        "9:9"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 21:1-11",
+        "John 12:12-16"
+      ]
+    },
+    {
+      "id": "Zech-9-11",
+      "title": "Liberación de los cautivos y victoria sobre Grecia",
+      "summary": "Por la sangre del pacto Dios liberará a los prisioneros y usará a Judá y Efraín como arma contra los hijos de Grecia.",
+      "passages": [
+        "9:11-15"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "restauracion_israel",
+        "juicio_naciones"
+      ],
+      "note": "Cumplido en las victorias macabeas sobre los seléucidas (167-164 a. C.). Algunos ven además un eco en la batalla final."
+    },
+    {
+      "id": "Zech-9-16",
+      "title": "Judá y José restaurados y reunidos",
+      "summary": "Dios salvará a su rebaño, castigará a los malos pastores, sacará de Judá la piedra angular y el gobernante, y reunirá a Efraín desde Egipto y Asiria hasta llenar la tierra.",
+      "passages": [
+        "9:16-17",
+        "10:3-12"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "mesianica",
+        "ultimos_tiempos"
+      ],
+      "note": "La piedra angular de Judá apunta al Mesías (Heb 7:14; Eph 2:20); la reunión completa de las tribus del norte sigue pendiente."
+    },
+    {
+      "id": "Zech-11-1",
+      "title": "Devastación del país y del rebaño destinado a la matanza",
+      "summary": "El fuego consumirá Líbano y Basán y Dios ya no tendrá compasión: entregará al pueblo en manos de su prójimo y de su rey, que asolarán la tierra.",
+      "passages": [
+        "11:1-6"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "note": "Comúnmente aplicado a la destrucción romana de Jerusalén en el 70 d. C., tras el rechazo del Pastor y la declaración de no tener más rey que César (John 19:15)."
+    },
+    {
+      "id": "Zech-11-7",
+      "title": "El buen pastor rechazado por treinta piezas de plata",
+      "summary": "El pastor rompe sus cayados Gracia y Unión; su salario es tasado en treinta monedas de plata, que se arrojan al alfarero en la casa del Señor.",
+      "passages": [
+        "11:7-14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 26:14-15",
+        "Matt 27:3-10"
+      ]
+    },
+    {
+      "id": "Zech-11-15",
+      "title": "El pastor inútil",
+      "summary": "Dios levantará un pastor insensato que devorará al rebaño; la espada herirá su brazo y su ojo derecho.",
+      "passages": [
+        "11:15-17"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "personal"
+      ],
+      "note": "La interpretación futurista lo identifica con el anticristo, aceptado por Israel tras rechazar al buen Pastor (John 5:43)."
+    },
+    {
+      "id": "Zech-12-2",
+      "title": "Asedio final de Jerusalén y destrucción de las naciones",
+      "summary": "Todas las naciones se reunirán contra Jerusalén; la ciudad sufrirá, pero será piedra pesada para ellas y Dios destruirá a los invasores con pánico y plaga.",
+      "passages": [
+        "12:2-9",
+        "14:1-2",
+        "14:12-15"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "juicio_naciones",
+        "segunda_venida"
+      ],
+      "note": "Se relaciona con Armagedón (Rev 16:14-16; 19:19-21)."
+    },
+    {
+      "id": "Zech-12-10",
+      "title": "Mirarán al que traspasaron",
+      "summary": "Dios derramará espíritu de gracia sobre Jerusalén: mirarán al que traspasaron y harán duelo por Él; se abrirá una fuente para limpiar su pecado y se quitarán ídolos y falsos profetas.",
+      "passages": [
+        "12:10-13:6"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "segunda_venida",
+        "restauracion_israel"
+      ],
+      "fulfillment": [
+        "John 19:34-37",
+        "Rev 1:7"
+      ],
+      "note": "La traspasación se cumplió en la cruz; el duelo nacional y la purificación de Israel ocurrirán en la segunda venida."
+    },
+    {
+      "id": "Zech-13-7",
+      "title": "Hiere al Pastor y se dispersarán las ovejas",
+      "summary": "La espada de Dios se levanta contra su Pastor, su compañero; al herirlo, el rebaño se dispersa.",
+      "passages": [
+        "13:7"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 26:31",
+        "Mark 14:27",
+        "Matt 26:56"
+      ]
+    },
+    {
+      "id": "Zech-13-8",
+      "title": "Un tercio refinado por el fuego",
+      "summary": "Dos tercios de la tierra perecerán y el tercio restante será probado como plata y oro; invocarán a Dios y Él los llamará su pueblo.",
+      "passages": [
+        "13:8-9"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "restauracion_israel"
+      ],
+      "note": "Se entiende como la purificación de Israel durante la tribulación; algunos ven un anticipo en el 70 d. C."
+    },
+    {
+      "id": "Zech-14-3",
+      "title": "Los pies del Señor sobre el monte de los Olivos",
+      "summary": "El Señor saldrá a pelear contra las naciones; sus pies se posarán sobre el monte de los Olivos, que se partirá en dos, y vendrá con todos sus santos.",
+      "passages": [
+        "14:3-5"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "ultimos_tiempos"
+      ],
+      "fulfillment": [
+        "Acts 1:11-12",
+        "Rev 19:11-16"
+      ]
+    },
+    {
+      "id": "Zech-14-6",
+      "title": "El Señor rey sobre toda la tierra",
+      "summary": "Habrá un día único con luz al atardecer, aguas vivas saldrán de Jerusalén, el Señor reinará sobre toda la tierra y las naciones subirán cada año a celebrar la fiesta de los Tabernáculos en santidad.",
+      "passages": [
+        "14:6-11",
+        "14:16-21"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "ultimos_tiempos"
+      ]
+    }
+  ]
+}

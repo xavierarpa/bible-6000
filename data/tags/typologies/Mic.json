@@ -1,0 +1,147 @@
+{
+  "book": "Mic",
+  "typologies": [
+    {
+      "id": "mic-belen-nacimiento",
+      "title": "Belén, la ciudad del nacimiento del Gobernante",
+      "type": "Lugar",
+      "passages": ["5:2"],
+      "antitype": "Jesucristo, nacido en Belén de Judea (Mt 2:6; Lc 2:4-7)",
+      "note": "Miqueas anuncia que de la pequeña Belén saldrá el que gobernará en Israel, cuyo origen es desde la eternidad. Mateo cita este pasaje para ubicar el nacimiento de Jesús."
+    },
+    {
+      "id": "mic-pastor-fuerza-de-jehova",
+      "title": "El pastor que apacienta con la fuerza de Jehová",
+      "type": "Persona",
+      "passages": ["5:4"],
+      "antitype": "Cristo, el buen pastor que da su vida por las ovejas (Jn 10:11; Heb 13:20)",
+      "note": "El gobernante venidero pastoreará a su rebaño con la fortaleza y el nombre del Señor. Jesús se presenta como el buen pastor que cuida y da la vida por sus ovejas."
+    },
+    {
+      "id": "mic-monte-casa-de-jehova",
+      "title": "El monte de la casa de Jehová, exaltado sobre los montes",
+      "type": "Lugar",
+      "passages": ["4:1-2"],
+      "antitype": "La iglesia, congregada en la ciudad del Dios vivo, a la que acuden los pueblos (Heb 12:22; Ap 21:2-3)",
+      "note": "En los últimos días el monte de la casa del Señor será exaltado y los pueblos subirán a él para aprender de sus caminos. Los autores del Nuevo Testamento ven en la reunión del pueblo de Dios una realización de esta visión."
+    },
+    {
+      "id": "mic-espadas-en-arados",
+      "title": "Las espadas convertidas en arados",
+      "type": "Objeto",
+      "passages": ["4:3"],
+      "antitype": "Cristo, Príncipe de paz, que derriba el muro de enemistad y hace un solo pueblo (Is 9:6; Ef 2:14-16)",
+      "note": "Dios juzgará entre los pueblos y las naciones convertirán sus armas en herramientas de labranza. Pablo muestra que Cristo es nuestra paz y el que une a judíos y gentiles en un solo cuerpo."
+    },
+    {
+      "id": "mic-pecados-echados-al-mar",
+      "title": "Los pecados arrojados a lo profundo del mar",
+      "type": "Evento",
+      "passages": ["7:18-19"],
+      "antitype": "Cristo, cuyo sacrificio quita el pecado del mundo (Jn 1:29; Heb 9:26)",
+      "note": "Dios perdona la iniquidad y arroja todos los pecados a lo profundo del mar. El perdón de Dios se hace efectivo en la obra redentora de Cristo, que quita el pecado una vez para siempre."
+    },
+    {
+      "id": "mic-miqueas-lleno-del-espiritu",
+      "title": "El profeta lleno del Espíritu de Jehová",
+      "type": "Persona",
+      "passages": ["3:8"],
+      "antitype": "Los discípulos llenos del Espíritu que anuncian la palabra de Dios con valor y poder (Hch 1:8; Hch 4:31)",
+      "note": "Miqueas declara que está lleno del poder del Espíritu del Señor, de justicia y de valor. Jesús y los apóstoles reciben el Espíritu para proclamar la palabra con poder; la lectura tipológica aquí es menos establecida que las anteriores."
+    },
+    {
+      "id": "mic-juez-herido-en-la-mejilla",
+      "title": "El juez de Israel herido con vara en la mejilla",
+      "type": "Persona",
+      "passages": ["5:1"],
+      "antitype": "Cristo, el Juez de Israel, golpeado en el rostro y escarnecido antes de su pasión (Mt 26:67-68; Mt 27:30; Jn 18:22)",
+      "note": "Miqueas describe al juez de Israel herido con vara en la mejilla, en medio del sitio de Jerusalén. La lectura de este pasaje como anuncio de los golpes sufridos por Cristo proviene de la tradición cristiana; el Nuevo Testamento no cita Miqueas 5:1."
+    },
+    {
+      "id": "mic-madre-de-parto-del-gobernante",
+      "title": "La que está de parto, de la cual nacerá el gobernante",
+      "type": "Persona",
+      "passages": ["5:3"],
+      "antitype": "María, madre del Mesías, que da a luz al Hijo de Dios en Belén (Lc 2:6-7; Gá 4:4)",
+      "note": "Miqueas anuncia que Israel quedará entregada hasta que la que está de parto dé a luz. La identificación de la mujer con María es interpretación tradicional que sigue el hilo de Belén y del nacimiento del gobernante."
+    },
+    {
+      "id": "mic-torre-del-rebano",
+      "title": "La torre del rebaño, fortaleza de la hija de Sion",
+      "type": "Lugar",
+      "passages": ["4:8"],
+      "antitype": "Cristo, el Pastor-Rey que reúne a su rebaño en Sion (Jn 10:11; 1 P 5:4)",
+      "note": "Miqueas llama a Sion torre del rebaño y fortaleza de la hija de Sion. La lectura mesiánica de esta torre se apoya en la tradición judía (Migdal-Eder en Génesis 35:21, según los targumes) y en la imagen del pastor; es una lectura tradicional, no una cita del Nuevo Testamento."
+    },
+    {
+      "id": "mic-ley-sale-de-sion",
+      "title": "La ley que sale de Sion y la palabra de Jehová desde Jerusalén",
+      "type": "Institución",
+      "passages": ["4:2"],
+      "antitype": "El evangelio de arrepentimiento y perdón predicado desde Jerusalén a todas las naciones (Lc 24:47; Hch 1:8)",
+      "note": "Miqueas anuncia que de Sion saldrá la ley y de Jerusalén la palabra de Jehová para los pueblos. Lucas presenta la predicación apostólica que parte de Jerusalén hacia todas las naciones."
+    },
+    {
+      "id": "mic-trilla-de-las-naciones",
+      "title": "Las naciones reunidas como gavillas en la era para la trilla",
+      "type": "Evento",
+      "passages": ["4:12-13"],
+      "antitype": "El juicio final, en que el Señor separa a los pueblos como el aventador separa el trigo (Mt 3:12; Ap 14:14-16)",
+      "note": "Dios reúne a las naciones como gavillas en la era para que la hija de Sion las trille. El Nuevo Testamento usa la imagen de la era y del aventar para el juicio de Cristo; la conexión con Miqueas es interpretativa."
+    },
+    {
+      "id": "mic-nuevo-exodo-maravillas",
+      "title": "Maravillas como en los días de la salida de Egipto",
+      "type": "Evento",
+      "passages": ["7:15"],
+      "antitype": "La muerte y resurrección de Cristo, el éxodo que cumple la liberación de su pueblo (Lc 9:31; 1 Co 5:7)",
+      "note": "Miqueas promete a Dios mostrar maravillas como cuando Israel salió de Egipto. Lucas llama éxodo (exodos) a la partida de Jesús que iba a cumplirse en Jerusalén; la lectura del nuevo éxodo en Cristo es tradicional y se apoya en ese vocabulario."
+    },
+    {
+      "id": "mic-pacto-juramento-a-los-padres",
+      "title": "El juramento hecho a Abraham y a los padres",
+      "type": "Institución",
+      "passages": ["7:20"],
+      "antitype": "Cristo, en quien se cumple la misericordia y el juramento hecho a Abraham (Lc 1:72-73; Gá 3:16)",
+      "note": "Miqueas termina prometiendo fidelidad a Jacob y misericordia a Abraham, como lo juró a los padres. Zacarías (Lc 1:72-73) recuerda el juramento a Abraham en el nacimiento del Mesías, y Pablo identifica a la simiente de Abraham con Cristo."
+    },
+    {
+      "id": "mic-el-que-abre-camino",
+      "title": "El que abre camino y va delante del pueblo, su Rey",
+      "type": "Persona",
+      "passages": ["2:12-13"],
+      "antitype": "Cristo, el precursor que abre camino y entra delante de su pueblo (Heb 6:20; Heb 10:19-20)",
+      "note": "Miqueas anuncia que el Señor reunirá al remanente de Jacob y que el que abre el camino irá delante de ellos, con su Rey al frente. La lectura de Cristo como quien abre camino es de la tradición cristiana; el Nuevo Testamento no cita Miqueas 2:13 directamente."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["1:2-4"],
+      "reason": "Teofanía de juicio contra Samaria y Jerusalén, de carácter histórico y sin correspondencia tipológica directa."
+    },
+    {
+      "passages": ["3:5-7"],
+      "reason": "Denuncia de falsos profetas; es un contraste moral, no una figura de Cristo ni de la iglesia."
+    },
+    {
+      "passages": ["6:8"],
+      "reason": "Enseñanza ética sobre practicar la justicia y el amor; es mandamiento para el pueblo, no tipo profético."
+    },
+    {
+      "passages": ["7:6"],
+      "reason": "Descripción de la corrupción social; Jesús la cita en Mt 10:35-36 como aplicación a la división familiar, no como tipo."
+    },
+    {
+      "passages": ["6:6-7"],
+      "reason": "Los holocaustos, becerros y aceite se presentan como ofrendas insuficientes frente a la justicia y la misericordia que Dios pide. Es un contraste profético con el culto, no una figura que el Nuevo Testamento retome directamente."
+    },
+    {
+      "passages": ["5:7-8"],
+      "reason": "El remanente de Jacob como rocío entre los pueblos. El tema del remanente se trata con más claridad en Sofonías 3:12-13 y Romanos 11:5, por lo que aquí no se propone un tipo separado."
+    },
+    {
+      "passages": ["3:12"],
+      "reason": "Anuncio de que Sion será arada y el monte del templo quedará en ruinas. Es un juicio histórico sobre Jerusalén; la destrucción del templo se trata en el Nuevo Testamento como cumplimiento de juicio, sin un tipo específico de este versículo."
+    }
+  ]
+}

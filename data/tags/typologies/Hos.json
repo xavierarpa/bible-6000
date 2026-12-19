@@ -1,0 +1,127 @@
+{
+  "book": "Hos",
+  "typologies": [
+    {
+      "id": "hos-llamado-de-egipto",
+      "title": "Hijo llamado de Egipto",
+      "type": "Persona",
+      "passages": ["11:1"],
+      "antitype": "Cristo, el Hijo de Dios llamado de Egipto en su niñez (Mt 2:15)",
+      "note": "Oseas recuerda la salida de Israel de Egipto como acto del amor de Dios hacia su hijo. Mateo aplica el versículo a la huida de Jesús a Egipto, presentándolo como el Hijo que recapitula la historia de Israel."
+    },
+    {
+      "id": "hos-tercer-dia",
+      "title": "Revivir al tercer día",
+      "type": "Evento",
+      "passages": ["6:2"],
+      "antitype": "La resurrección de Cristo al tercer día (1 Co 15:4)",
+      "note": "El pueblo confía en que Dios los restaurará después de dos días y los levantará al tercero. Pablo declara que Cristo resucitó al tercer día conforme a las Escrituras."
+    },
+    {
+      "id": "hos-esposa-redimida",
+      "title": "Oseas recupera a su esposa infiel",
+      "type": "Persona",
+      "passages": ["3:1-5"],
+      "antitype": "Cristo que ama y redime a su esposa, la iglesia, aun cuando le ha sido infiel (Ef 5:25-27)",
+      "note": "El profeta compra de nuevo a su esposa adúltera para restaurar la relación. La imagen del amor fiel que redime a una esposa infiel se aplica a Cristo y su iglesia."
+    },
+    {
+      "id": "hos-victoria-sobre-la-muerte",
+      "title": "Rescate del poder del seol y de la muerte",
+      "type": "Evento",
+      "passages": ["13:14"],
+      "antitype": "Cristo, que destruye la muerte y su aguijón mediante la resurrección (1 Co 15:54-57)",
+      "note": "Dios promete rescatar a su pueblo del poder del seol y de la muerte. Pablo cita el versículo para proclamar la victoria final sobre la muerte en Cristo."
+    },
+    {
+      "id": "hos-pueblo-no-mi-pueblo",
+      "title": "Del 'no mi pueblo' al 'pueblo mío'",
+      "type": "Persona",
+      "passages": ["2:23"],
+      "antitype": "La iglesia formada por judíos y gentiles, llamada pueblo de Dios (Ro 9:25-26; 1 P 2:10)",
+      "note": "Dios promete llamar pueblo suyo a quienes no eran su pueblo. Pablo y Pedro aplican esta promesa a la iglesia reunida entre judíos y gentiles."
+    },
+    {
+      "id": "hos-un-caudillo-unico",
+      "title": "Un solo pueblo con un solo caudillo",
+      "type": "Persona",
+      "passages": ["1:10-11"],
+      "antitype": "Cristo, que reúne en un solo pueblo a judíos y gentiles y es la cabeza de la iglesia (Jn 11:52; Ef 2:14-16; Ro 9:26)",
+      "note": "Israel y Judá se reúnen y nombran para sí un solo caudillo. Pablo cita la promesa de los hijos del Dios viviente para incluir a los gentiles."
+    },
+    {
+      "id": "hos-valle-de-acor-puerta",
+      "title": "El valle de Acor, puerta de esperanza",
+      "type": "Lugar",
+      "passages": ["2:15"],
+      "antitype": "Cristo, la puerta por la que se entra a la salvación y a la esperanza (Jn 10:9)",
+      "note": "El valle de la aflicción (Acor) se vuelve puerta de esperanza. Jesús se presenta como la puerta por la que el rebaño entra y halla pasto."
+    },
+    {
+      "id": "hos-desposorio-eterno",
+      "title": "El desposorio para siempre en justicia y misericordia",
+      "type": "Institución",
+      "passages": ["2:18-20"],
+      "antitype": "El pacto nuevo y el desposorio de Cristo con su iglesia (Ef 5:25-27; Ap 19:7)",
+      "note": "Dios hace pacto de paz y se desposa con su pueblo para siempre. El pacto y el matrimonio se aplican en el Nuevo Testamento a la unión de Cristo con su iglesia."
+    },
+    {
+      "id": "hos-sin-sacrificio-efod",
+      "title": "Israel sin sacrificio, sin efod y sin príncipe",
+      "type": "Institución",
+      "passages": ["3:4"],
+      "antitype": "Cristo, el sacrificio único y el sacerdote eterno que hace cesar el antiguo culto (Heb 9:11-12; 10:12)",
+      "note": "Oseas describe un tiempo sin sacrificio, sin efod y sin terafines. La carta a los Hebreos muestra que el sacrificio y el sacerdocio del antiguo pacto son sombra de Cristo."
+    },
+    {
+      "id": "hos-profeta-moises",
+      "title": "Un profeta sacó a Israel y por profeta fue guardado",
+      "type": "Persona",
+      "passages": ["12:13"],
+      "antitype": "Cristo, el profeta semejante a Moisés que Dios levantará (Dt 18:15; Hch 3:22-23)",
+      "note": "Oseas recuerda que Jehová sacó a Israel de Egipto por medio de un profeta. Pedro aplica a Cristo la promesa de un profeta como Moisés."
+    },
+    {
+      "id": "hos-david-rey-final",
+      "title": "Buscarán a David su rey",
+      "type": "Persona",
+      "passages": ["3:5"],
+      "antitype": "Cristo, el Hijo de David que reina sobre su pueblo (Lc 1:32-33; Ap 22:16)",
+      "note": "Después de los días sin rey, Israel volverá a buscar a Jehová y a David su rey. El Nuevo Testamento presenta a Jesús como el heredero del trono de David."
+    },
+    {
+      "id": "hos-vid-verdadera",
+      "title": "Israel, viña que debía dar fruto para Dios",
+      "type": "Objeto",
+      "passages": ["9:10", "10:1", "14:8"],
+      "antitype": "Cristo, la vid verdadera, y los creyentes como sarmientos que dan fruto permaneciendo en él (Jn 15:1-5)",
+      "note": "Dios halló a Israel como uvas en el desierto y lo describe como viña frondosa; en 14:8 declara que el fruto viene de él. Jesús se identifica como la vid verdadera y afirma que sin él nada pueden hacer."
+    },
+    {
+      "id": "hos-yugo-quitado",
+      "title": "El que quita el yugo y da de comer",
+      "type": "Persona",
+      "passages": ["11:4"],
+      "antitype": "Cristo, que quita el yugo pesado y da descanso a los cansados (Mt 11:28-30)",
+      "note": "Dios enseña a Efraín a andar, lo guía con cuerdas de amor, le quita el yugo del cuello y se inclina a darle de comer. Jesús invita a los cansados a tomar su yugo, que es fácil, y promete descanso. La conexión por el yugo es interpretativa."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["6:3"],
+      "reason": "Imagen de la lluvia temprana y tardía; el mismo concepto (Espíritu como lluvia) está tratado con texto explícito en Joel 2:23 (joel-lluvia-temprana-tardia), por lo que no se duplica aquí."
+    },
+    {
+      "passages": ["1:2-9"],
+      "reason": "Relato del matrimonio de Oseas y de los nombres simbólicos de sus hijos. Es una señal profética dirigida a Israel en su tiempo, sin un paralelo tipológico claro en el Nuevo Testamento."
+    },
+    {
+      "passages": ["4:1-19"],
+      "reason": "Acusación contra Israel por sus pecados. Es un texto de juicio y denuncia, sin tipo cristológico o eclesiológico identificable."
+    },
+    {
+      "passages": ["6:6"],
+      "reason": "Jesús cita este versículo en Mt 9:13 y Mt 12:7 como principio ético sobre la misericordia. Es una cita de enseñanza, no una figura tipológica."
+    }
+  ]
+}

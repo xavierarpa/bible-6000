@@ -1,0 +1,22 @@
+{
+  "book": "1Thess",
+  "typologies": [],
+  "excluded": [
+    {
+      "passages": ["4:16-17"],
+      "reason": "La trompeta de Dios y la subida de los creyentes al encuentro del Señor no se presentan aquí como tipo de un hecho anterior. La conexión con Elías (2 Re 2), ya citada como tipo en 2Kgs.json, es tradición y no se establece en el texto."
+    },
+    {
+      "passages": ["5:8"],
+      "reason": "La coraza y el yelmo son una metáfora de la armadura espiritual, tomada de Isaías 59:17 y Efesios 6:14-17. Es una imagen moral, no una tipología."
+    },
+    {
+      "passages": ["1:10"],
+      "reason": "La liberación de la ira venidera no se vincula a ningún episodio del Antiguo Testamento en este pasaje (por ejemplo, Noé o el éxodo). Sería una lectura sin apoyo textual."
+    },
+    {
+      "passages": ["5:19"],
+      "reason": "La exhortación a no apagar el Espíritu usa una imagen de fuego, pero no hay un tipo del Antiguo Testamento declarado en la epístola. Un vínculo con el fuego del altar (Lv 6:12-13) sería demasiado débil."
+    }
+  ]
+}

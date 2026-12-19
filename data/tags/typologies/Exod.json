@@ -1,0 +1,263 @@
+{
+  "book": "Exod",
+  "typologies": [
+    {
+      "id": "exod-cordero-pascua",
+      "title": "El cordero de la Pascua",
+      "type": "Institución",
+      "passages": ["12:3-7", "12:13", "12:22-23", "12:46"],
+      "antitype": "Cristo, nuestro cordero pascual (1 Cor 5:7; Jn 1:29; Jn 19:36; 1 Pe 1:19)",
+      "note": "Sin defecto, con la sangre en los dinteles y sin quebrar sus huesos. Juan aplica el hueso no roto a Jesús."
+    },
+    {
+      "id": "exod-mar-rojo",
+      "title": "El paso por el mar Rojo",
+      "type": "Evento",
+      "passages": ["14:22"],
+      "antitype": "El bautismo, pasar por las aguas y quedar bajo Moisés (1 Cor 10:1-2)",
+      "note": "Pablo llama 'bautizados en Moisés' a los israelitas que cruzaron el mar."
+    },
+    {
+      "id": "exod-maná",
+      "title": "El maná, pan del cielo",
+      "type": "Objeto",
+      "passages": ["16:15", "16:33-35"],
+      "antitype": "Cristo, el pan verdadero que baja del cielo (Jn 6:31-35)",
+      "note": "El pueblo come maná durante cuarenta años. Jesús dice que él es el pan de vida que da vida eterna."
+    },
+    {
+      "id": "exod-roca-herida",
+      "title": "La roca herida que da agua",
+      "type": "Objeto",
+      "passages": ["17:6", "33:21-22"],
+      "antitype": "Cristo, la roca espiritual que los seguía (1 Cor 10:4)",
+      "note": "Pablo identifica la roca con Cristo. La roca es herida una vez y da agua para todos."
+    },
+    {
+      "id": "exod-tabernaculo",
+      "title": "El tabernáculo, morada de Dios entre el pueblo",
+      "type": "Institución",
+      "passages": ["25:8", "29:45-46", "40:34-35"],
+      "antitype": "Cristo, en quien Dios habita entre nosotros (Jn 1:14; Heb 8:2, 8:5)",
+      "note": "El tabernáculo es 'copia y sombra' de las cosas celestiales (Heb 8:5)."
+    },
+    {
+      "id": "exod-propiciatorio",
+      "title": "El propiciatorio, lugar del encuentro",
+      "type": "Objeto",
+      "passages": ["25:22"],
+      "antitype": "Cristo como propiciación por nuestros pecados (Rom 3:25; Heb 9:5)",
+      "note": "Dios se encuentra con Moisés sobre el propiciatorio, entre los querubines."
+    },
+    {
+      "id": "exod-velo",
+      "title": "El velo que separa el lugar santísimo",
+      "type": "Objeto",
+      "passages": ["26:33"],
+      "antitype": "La carne de Cristo, que abre el camino al santuario (Heb 10:19-20)",
+      "note": "El velo rasgado en la muerte de Jesús (Mt 27:51) se interpreta como su cuerpo entregado."
+    },
+    {
+      "id": "exod-aaron-sacerdote",
+      "title": "Aarón y sus hijos como sacerdotes",
+      "type": "Institución",
+      "passages": ["28:1"],
+      "antitype": "Cristo, sumo sacerdote según el orden de Melquisedec (Heb 5:4-5; Heb 7)",
+      "note": "El sacerdocio de Aarón es llamado por Dios; Cristo lo cumple de manera perfecta."
+    },
+    {
+      "id": "exod-moises-mediador",
+      "title": "Moisés, libertador y mediador",
+      "type": "Persona",
+      "passages": ["3:10"],
+      "antitype": "Cristo, el libertador mayor, Hijo sobre la casa y mediador del nuevo pacto (Hch 7:35-37; Heb 3:5-6)",
+      "note": "Dios envía a Moisés para sacar a su pueblo de Egipto. Hebreos lo presenta como siervo fiel, mientras Cristo es el Hijo."
+    },
+    {
+      "id": "exod-exodo",
+      "title": "El éxodo, salida de la servidumbre",
+      "type": "Evento",
+      "passages": ["14:30"],
+      "antitype": "La redención en Cristo y la salida de la servidumbre del pecado; su 'éxodo' en Jerusalén (Lc 9:31; Col 1:13-14)",
+      "note": "Ese día Dios salva a Israel de Egipto. Lucas dice que Jesús habló de su partida, que iba a cumplir en Jerusalén."
+    },
+    {
+      "id": "exod-egipto",
+      "title": "Egipto, casa de servidumbre",
+      "type": "Lugar",
+      "passages": ["13:3"],
+      "antitype": "El mundo bajo el pecado, del que Dios saca a los suyos (Ap 11:8)",
+      "note": "Israel sale de la casa de servidumbre. Apocalipsis llama espiritualmente Egipto a la gran ciudad que se opone a Dios."
+    },
+    {
+      "id": "exod-sinai",
+      "title": "El monte Sinaí, de fuego y temor",
+      "type": "Lugar",
+      "passages": ["19:18-20"],
+      "antitype": "El monte Sión y la Jerusalén celestial, en contraste con el Sinaí (Heb 12:18-24)",
+      "note": "El Sinaí es el monte de la ley, con fuego y temblor. Hebreos lo contrasta con el monte Sión, al que se llega por Cristo."
+    },
+    {
+      "id": "exod-pueblo-sacerdotal",
+      "title": "Israel, reino de sacerdotes y nación santa",
+      "type": "Persona",
+      "passages": ["19:5-6"],
+      "antitype": "La iglesia, linaje escogido, real sacerdocio y nación santa (1 Pe 2:9-10; Ap 1:6)",
+      "note": "Dios llama a Israel a ser un pueblo especial y reino de sacerdotes. Pedro aplica estas palabras a la iglesia."
+    },
+    {
+      "id": "exod-arca-pacto",
+      "title": "El arca del pacto",
+      "type": "Objeto",
+      "passages": ["25:10-11"],
+      "antitype": "Cristo, en quien se cumple el pacto de Dios con su pueblo (Heb 9:4; Heb 8:6)",
+      "note": "El arca guarda el testimonio y es cubierta por el propiciatorio."
+    },
+    {
+      "id": "exod-candelabro",
+      "title": "El candelabro de oro",
+      "type": "Objeto",
+      "passages": ["25:31-32"],
+      "antitype": "Cristo, luz del mundo (Jn 8:12; Ap 1:12-13)",
+      "note": "Un candelabro de oro macizo con siete lámparas alumbra el santuario."
+    },
+    {
+      "id": "exod-pan-proposicion",
+      "title": "El pan de la proposición",
+      "type": "Objeto",
+      "passages": ["25:30"],
+      "antitype": "Cristo, pan de la presencia y pan de vida (Jn 6:35; Heb 9:2)",
+      "note": "Los panes se ponen siempre delante de Dios sobre la mesa del santuario."
+    },
+    {
+      "id": "exod-bezaleel",
+      "title": "Bezaleel, lleno del Espíritu para la obra del santuario",
+      "type": "Persona",
+      "passages": ["31:2-3"],
+      "antitype": "El Espíritu que da dones para edificar la morada de Dios, la iglesia (1 Cor 12:4-11; Ef 2:21-22)",
+      "note": "Dios llena a Bezaleel del Espíritu para edificar el santuario. Ef 2:22 llama a la iglesia morada de Dios en el Espíritu."
+          },
+          {
+            "id": "exod-israel-hijo-llamado-egipto",
+            "title": "Israel, hijo primogénito llamado de Egipto",
+            "type": "Persona",
+            "passages": ["4:22-23"],
+            "antitype": "Cristo, el Hijo llamado de Egipto (Mt 2:15, citando Os 11:1)",
+            "note": "Dios llama a Israel 'mi hijo primogénito' y lo saca de Egipto. Mateo aplica a Jesús la salida de Egipto; el vínculo con Os 11:1 es una lectura de Mateo sobre el texto."
+          },
+          {
+            "id": "exod-rescate-censo",
+            "title": "El rescate de la vida por medio del medio siclo",
+            "type": "Institución",
+            "passages": ["30:12-16", "13:13-15"],
+            "antitype": "Cristo, que da su vida en rescate por muchos (Mt 20:28; 1 Tim 2:6)",
+            "note": "Cada varón paga un rescate 'para hacer expiación por vuestras vidas'. El ofrecimiento sustituye la vida del que lo paga."
+          },
+          {
+            "id": "exod-pascua-panes-sin-levadura",
+            "title": "La fiesta de los panes sin levadura",
+            "type": "Institución",
+            "passages": ["12:15-20"],
+            "antitype": "Cristo, nuestra Pascua, y la vida de sinceridad y verdad sin levadura (1 Cor 5:7-8)",
+            "note": "Pablo usa la quita de la levadura de la fiesta para exhortar a la iglesia a vivir como panes sin levadura, porque Cristo ya fue sacrificado."
+          },
+          {
+            "id": "exod-sangre-del-pacto",
+            "title": "La sangre del pacto rociada sobre el pueblo",
+            "type": "Institución",
+            "passages": ["24:6-8"],
+            "antitype": "Cristo, cuya sangre sella el nuevo pacto (Mt 26:28; Heb 9:18-20)",
+            "note": "Moisés rocía la sangre del pacto sobre el altar y el pueblo. Jesús la llama 'mi sangre del pacto', y Hebreos cita este rito."
+          },
+          {
+            "id": "exod-altar-incienso",
+            "title": "El altar del incienso, oración continua ante Dios",
+            "type": "Objeto",
+            "passages": ["30:1-8"],
+            "antitype": "Cristo, que intercede siempre por los suyos (Heb 7:25), y las oraciones de los santos (Ap 8:3-4)",
+            "note": "El incienso sube cada mañana y cada tarde ante el velo. El vínculo con Ap 8:3-4 es una lectura interpretativa."
+          },
+          {
+            "id": "exod-pectoral-nombres",
+            "title": "El pectoral con los nombres de las tribus sobre el corazón del sumo sacerdote",
+            "type": "Objeto",
+            "passages": ["28:29-30"],
+            "antitype": "Cristo, que lleva los nombres de su pueblo ante Dios y vive para interceder (Heb 7:25; Rom 8:34)",
+            "note": "Aarón lleva los nombres de Israel sobre su corazón al entrar en el santuario. El sumo sacerdote representa al pueblo delante de Dios."
+          },
+          {
+            "id": "exod-lamina-santidad",
+            "title": "La lámina 'Santo a Jehová' sobre la frente de Aarón",
+            "type": "Objeto",
+            "passages": ["28:36-38"],
+            "antitype": "Cristo, que lleva la iniquidad de su pueblo para que sus ofrendas sean aceptas (Is 53:11; 1 Pe 2:24)",
+            "note": "Aarón lleva sobre la frente la inscripción de santidad y así 'carga con la iniquidad' de las cosas santas. Es un vínculo interpretativo, no citado por el NT."
+          },
+          {
+            "id": "exod-tablas-piedra",
+            "title": "Las tablas de piedra escritas por el dedo de Dios",
+            "type": "Objeto",
+            "passages": ["31:18"],
+            "antitype": "La ley escrita en el corazón por el Espíritu, en tablas de carne (2 Cor 3:3; Heb 8:10)",
+            "note": "La ley está escrita en piedra. Pablo contrasta las tablas de piedra con el Espíritu que escribe en los corazones de carne."
+          },
+          {
+            "id": "exod-rostro-radiante-moises",
+            "title": "El rostro radiante de Moisés y el velo",
+            "type": "Persona",
+            "passages": ["34:33-35"],
+            "antitype": "La gloria de Dios en el rostro de Cristo, sin velo para los creyentes (2 Cor 3:12-18; 2 Cor 4:6)",
+            "note": "Moisés se cubre el rostro con un velo porque la gloria de Dios lo ilumina. Pablo dice que ese velo se quita en Cristo."
+          },
+          {
+            "id": "exod-nube-guia",
+            "title": "La columna de nube y de fuego que guía al pueblo",
+            "type": "Objeto",
+            "passages": ["13:21-22"],
+            "antitype": "Cristo, guía y presencia de Dios con su pueblo en el camino (1 Cor 10:1-4; Jn 8:12)",
+            "note": "De día una nube y de noche una columna de fuego guían a Israel. Pablo menciona la nube en 1 Cor 10:1; la relación con Cristo es una lectura tradicional."
+          },
+          {
+            "id": "exod-aceite-unción",
+            "title": "El aceite de la unción santa",
+            "type": "Objeto",
+            "passages": ["30:25-30"],
+            "antitype": "La unción del Espíritu Santo sobre Cristo, el Ungido, y sobre los suyos (Hch 10:38; 1 Jn 2:27)",
+            "note": "El aceite consagra el tabernáculo y a los sacerdotes. Pedro dice que Dios ungió a Jesús con el Espíritu Santo; la relación con el aceite es una lectura tradicional."
+                },
+                {
+                  "id": "exod-fuente-bronce",
+                  "title": "La fuente de bronce para el lavamiento de manos y pies",
+                  "type": "Objeto",
+                  "passages": ["30:18-21"],
+                  "antitype": "El lavamiento regenerador del agua y la palabra (Tit 3:5; Ef 5:26)",
+                  "note": "Aarón y sus hijos se lavan manos y pies antes de entrar al santuario 'para no morir'. El vínculo con el bautismo es interpretativo, aunque Pablo y Tito hablan de lavamiento."
+    },
+    {
+      "id": "exod-moises-intercesion",
+      "title": "Moisés ora por el pueblo pecador y se ofrece a ser borrado",
+      "type": "Persona",
+      "passages": ["32:30-32"],
+      "antitype": "Cristo, que se ofrece para hacer expiación por los pecados del pueblo (Heb 7:25; Rom 8:34)",
+      "note": "Moisés sube a interceder por el pecado del becerro de oro y pide ser borrado del libro si Dios no perdona. Es una figura de intercesión; la lectura como sustitución llevada a Cristo es interpretativa."
+    },
+    {
+      "id": "exod-moises-infante-salvado",
+      "title": "Moisés niño, salvado de la orden de matar a los varones",
+      "type": "Persona",
+      "passages": ["1:22", "2:1-10"],
+      "antitype": "Cristo, niño librado de la matanza de los niños ordenada por el rey (Mt 2:13-18)",
+      "note": "El faraón ordena echar al Nilo a los varones hebreos; Moisés sobrevive en una cesta. Mateo narra la huida de Jesús a Egipto, pero no cita a Moisés; el paralelo es una lectura tradicional."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["33:20-23"],
+      "reason": "Es una teofanía sobre la imposibilidad de ver el rostro de Dios, no una tipología."
+    },
+    {
+      "passages": ["15:25"],
+      "reason": "El árbol que endulza las aguas amargas es una lectura tradicional de la cruz; el texto no la aplica así."
+    }
+  ]
+}

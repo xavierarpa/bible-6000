@@ -1,0 +1,23 @@
+{
+  "book": "2Thess",
+  "prophecies": [
+    {
+      "id": "2Thess-1-5",
+      "title": "Revelación de Jesús desde el cielo en llama de fuego",
+      "summary": "El Señor Jesús se manifestará desde el cielo con sus ángeles poderosos, en fuego ardiente, para dar descanso a los afligidos y castigar con destrucción eterna a los que no conocen a Dios ni obedecen el evangelio, y será glorificado en sus santos.",
+      "passages": ["1:5-10"],
+      "status": "no_cumplida",
+      "tags": ["segunda_venida", "ultimos_tiempos", "juicio_naciones"],
+      "note": "Describe la segunda venida en gloria, posterior a la tribulación."
+    },
+    {
+      "id": "2Thess-2-1",
+      "title": "La apostasía y el hombre de pecado",
+      "summary": "El día del Señor no llegará sin que antes venga la apostasía y se manifieste el hombre de iniquidad, que se sentará en el templo de Dios haciéndose pasar por Dios; ahora algo lo detiene, pero cuando el que lo retiene sea quitado se revelará con señales y prodigios engañosos, y el Señor Jesús lo destruirá con el resplandor de su venida.",
+      "passages": ["2:1-12"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "segunda_venida", "juicio_naciones"],
+      "note": "En el marco futurista el hombre de pecado es el anticristo de la tribulación y el que lo detiene se suele identificar con el Espíritu Santo obrando por la iglesia, quitado en el arrebatamiento (la 'reunión con él' de 2:1). Interpretaciones preteristas lo aplicaron a figuras del siglo I."
+    }
+  ]
+}

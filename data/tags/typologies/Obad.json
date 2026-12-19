@@ -1,0 +1,35 @@
+{
+  "book": "Obad",
+  "typologies": [
+    {
+      "id": "obad-monte-sion-santo",
+      "title": "El monte Sion, lugar de salvación y santidad",
+      "type": "Lugar",
+      "passages": ["1:17"],
+      "antitype": "La iglesia, la asamblea de los redimidos reunida en el monte Sion, la Jerusalén celestial (Heb 12:22-24; Ap 14:1)",
+      "note": "Abdías anuncia que en el monte Sion habrá salvación y santidad, mientras Edom es juzgado. El Nuevo Testamento presenta a la iglesia como el pueblo que se ha acercado al monte Sion, en contraste con el juicio sobre los enemigos de Dios."
+    },
+    {
+      "id": "obad-libertadores-reinan-sion",
+      "title": "Los libertadores que suben al monte Sion y reinan",
+      "type": "Persona",
+      "passages": ["1:21"],
+      "antitype": "Cristo, el Libertador que reina desde Sion y cuyo reino no tendrá fin (Lc 1:32-33; Ap 11:15)",
+      "note": "Los libertadores suben a Sion para gobernar sobre el monte de Esaú, y el reino es de Jehová. Muchos intérpretes cristianos ven en esta victoria y reinado la obra del Mesías, aunque el texto original se refiere a una liberación histórica de Israel."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["1:1-4"],
+      "reason": "Introducción profética y sentencia contra la soberbia de Edom, con su nido entre las estrellas. Es un oráculo de juicio histórico sin un tipo neotestamentario identificable."
+    },
+    {
+      "passages": ["1:10-14"],
+      "reason": "Acusación contra Edom por la violencia contra su hermano Jacob. Esaú aparece en Hebreos 12:16 y Romanos 9 en otros contextos; aquí el texto describe un pecado concreto de un pueblo, no una figura tipológica."
+    },
+    {
+      "passages": ["1:18-20"],
+      "reason": "Imágenes de fuego, hojarasca y posesión de tierras por el remanente de Israel. Las lecturas alegóricas, como el fuego como Espíritu Santo, carecen de base clara en el texto y en el Nuevo Testamento."
+    }
+  ]
+}

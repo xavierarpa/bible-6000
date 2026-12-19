@@ -1,0 +1,70 @@
+{
+  "book": "Judg",
+  "prophecies": [
+    {
+      "id": "Judg-1-2",
+      "title": "Judá subirá primero y recibirá la tierra",
+      "summary": "Consultado sobre quién debe atacar primero a los cananeos, el Señor responde que Judá subirá y que ha entregado la tierra en su mano.",
+      "passages": ["1:2"],
+      "status": "cumplida",
+      "tags": [],
+      "fulfillment": ["Judg 1:4-19"]
+    },
+    {
+      "id": "Judg-2-1",
+      "title": "Las naciones quedarán como espinas y trampa para Israel",
+      "summary": "El Ángel del Señor declara en Boquim, y Dios lo confirma después, que por la desobediencia del pueblo ya no expulsará a las naciones restantes: serán como espinas en sus costados, sus dioses les serán lazo, y quedarán para probar a Israel.",
+      "passages": ["2:1-3", "2:20-22"],
+      "status": "cumplida",
+      "tags": ["juicio_israel"],
+      "fulfillment": ["Judg 3:1-6"]
+    },
+    {
+      "id": "Judg-4-6",
+      "title": "Sísara será entregado, y en mano de una mujer",
+      "summary": "La profetisa Débora transmite a Barac la orden de reunir tropas en el Tabor porque Dios le entregará a Sísara y su ejército; ante su vacilación anuncia que la gloria no será suya, pues Sísara caerá en manos de una mujer.",
+      "passages": ["4:6-9", "4:14"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["Judg 4:15-22"]
+    },
+    {
+      "id": "Judg-6-14",
+      "title": "Gedeón derrotará a Madián",
+      "summary": "Dios envía a Gedeón asegurándole que vencerá a los madianitas como a un solo hombre; después promete salvar con los trescientos y lo confirma con el sueño del pan de cebada que un madianita relata e interpreta en el campamento enemigo.",
+      "passages": ["6:14-16", "7:7-9", "7:13-14"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["Judg 7:19-25", "Judg 8:10-12"]
+    },
+    {
+      "id": "Judg-9-7",
+      "title": "Fábula y maldición de Jotam contra Abimelec y Siquem",
+      "summary": "Desde el monte Gerizim, Jotam narra la parábola de los árboles que eligen por rey a la zarza y anuncia que, si Siquem obró con mala fe, saldrá fuego de Abimelec que consuma a los de Siquem y fuego de Siquem que consuma a Abimelec.",
+      "passages": ["9:7-20"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["Judg 9:23-57"],
+      "note": "El propio relato presenta la destrucción mutua de Abimelec y Siquem como cumplimiento de la maldición de Jotam (9:56-57)."
+    },
+    {
+      "id": "Judg-13-3",
+      "title": "Anuncio del nacimiento de Sansón",
+      "summary": "El Ángel del Señor anuncia a la esposa estéril de Manoa que concebirá un hijo nazareo desde el vientre, quien comenzará a librar a Israel de los filisteos.",
+      "passages": ["13:3-7"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["Judg 13:24", "Judg 15:14-20", "Judg 16:30"],
+      "note": "El anuncio se repite a Manoa en 13:9-14; la liberación solo comenzó con Sansón y se completó bajo Samuel y David."
+    },
+    {
+      "id": "Judg-20-28",
+      "title": "Benjamín será entregado al día siguiente",
+      "summary": "Tras dos derrotas, Israel consulta de nuevo y el Señor responde que suban, porque al día siguiente entregará a Benjamín en su mano.",
+      "passages": ["20:28"],
+      "status": "cumplida",
+      "tags": [],
+      "fulfillment": ["Judg 20:35-48"]
+    }
+  ]
+}

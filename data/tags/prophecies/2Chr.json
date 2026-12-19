@@ -1,0 +1,269 @@
+{
+  "book": "2Chr",
+  "prophecies": [
+    {
+      "id": "2Chr-1-11",
+      "title": "Sabiduría y riquezas para Salomón",
+      "summary": "Porque Salomón pidió sabiduría y no bienes ni larga vida, Dios le concede sabiduría y conocimiento, y además riquezas y honra como ningún rey antes ni después de él.",
+      "passages": [
+        "1:11-12"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "2Chr 9:22-23"
+      ]
+    },
+    {
+      "id": "2Chr-6-16",
+      "title": "Nunca faltará varón en el trono de David",
+      "summary": "Dios había prometido a David que no le faltaría un descendiente sentado en el trono de Israel, y lo confirma a Salomón si anda en sus caminos.",
+      "passages": [
+        "6:16",
+        "7:17-18"
+      ],
+      "status": "parcial",
+      "tags": [
+        "pacto",
+        "mesianica",
+        "reino"
+      ],
+      "fulfillment": [
+        "Luke 1:32-33"
+      ],
+      "note": "La dinastía se interrumpió con el exilio, pero la promesa se mantiene en Cristo, Hijo de David; su reinado visible sobre Israel aguarda la segunda venida."
+    },
+    {
+      "id": "2Chr-7-19",
+      "title": "Desarraigo de Israel y templo en ruinas",
+      "summary": "Si Israel abandona al Señor y sirve a otros dioses, él lo arrancará de la tierra, desechará el templo y lo convertirá en un montón de escombros que asombrará a los que pasen.",
+      "passages": [
+        "7:19-22"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Chr 36:17-20"
+      ]
+    },
+    {
+      "id": "2Chr-12-5",
+      "title": "Judá sometida a Sisac, pero no destruida",
+      "summary": "Semaías anuncia que Dios ha entregado a Roboam en manos de Sisac; al humillarse ellos, promete que no serán destruidos, aunque quedarán como siervos del rey de Egipto.",
+      "passages": [
+        "12:5",
+        "12:7-8"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Chr 12:9-12"
+      ]
+    },
+    {
+      "id": "2Chr-15-1",
+      "title": "Azarías anima a Asa: su obra tendrá recompensa",
+      "summary": "Azarías hijo de Oded asegura a Asa que el Señor estará con Judá mientras lo busquen y que su esfuerzo será recompensado.",
+      "passages": [
+        "15:1-2",
+        "15:7"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "2Chr 15:15",
+        "2Chr 15:19"
+      ],
+      "note": "Promesa condicionada que se cumplió con el reposo que Dios dio a Judá tras la reforma de Asa."
+    },
+    {
+      "id": "2Chr-16-7",
+      "title": "Asa tendrá guerras desde ahora",
+      "summary": "El vidente Hanani reprocha a Asa haber confiado en el rey de Aram y le anuncia que en adelante tendrá guerras.",
+      "passages": [
+        "16:7-9"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "personal"
+      ],
+      "fulfillment": [
+        "1Kgs 15:16",
+        "1Kgs 15:32"
+      ]
+    },
+    {
+      "id": "2Chr-18-16",
+      "title": "Muerte de Acab en Ramot de Galaad",
+      "summary": "Micaías ve a Israel disperso como ovejas sin pastor y revela que Dios ha decretado el mal contra Acab, que no volverá en paz; también anuncia a Sedequías que tendrá que esconderse.",
+      "passages": [
+        "18:16",
+        "18:18-22",
+        "18:24",
+        "18:27"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "personal"
+      ],
+      "fulfillment": [
+        "2Chr 18:33-34",
+        "1Kgs 22:37-38"
+      ]
+    },
+    {
+      "id": "2Chr-20-14",
+      "title": "Victoria sin combatir sobre Amón, Moab y Seir",
+      "summary": "Jahaziel anuncia a Josafat que la batalla es de Dios: al día siguiente encontrarán al enemigo en la subida de Sis y verán la salvación del Señor sin tener que pelear.",
+      "passages": [
+        "20:14-17"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "2Chr 20:22-24"
+      ]
+    },
+    {
+      "id": "2Chr-20-37",
+      "title": "Las naves de Josafat serán destruidas",
+      "summary": "Eliezer profetiza que, por haberse aliado Josafat con Ocozías, el Señor destruirá sus obras; las naves se rompen y no llegan a Tarsis.",
+      "passages": [
+        "20:37"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "2Chr 20:37",
+        "1Kgs 22:48"
+      ]
+    },
+    {
+      "id": "2Chr-21-12",
+      "title": "Carta de Elías contra Joram",
+      "summary": "Elías anuncia por carta que Dios herirá al pueblo, a los hijos, a las mujeres y los bienes de Joram, y que él sufrirá una enfermedad de las entrañas hasta morir.",
+      "passages": [
+        "21:12-15"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "personal"
+      ],
+      "fulfillment": [
+        "2Chr 21:16-19"
+      ]
+    },
+    {
+      "id": "2Chr-24-20",
+      "title": "Dios abandona a Judá y pide cuentas a Joás",
+      "summary": "Zacarías hijo de Joiada declara que, por haber dejado al Señor, Dios los ha dejado; al morir apedreado pide que el Señor lo vea y lo demande.",
+      "passages": [
+        "24:20",
+        "24:22"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "personal"
+      ],
+      "fulfillment": [
+        "2Chr 24:23-25"
+      ]
+    },
+    {
+      "id": "2Chr-25-7",
+      "title": "Amasías vencerá sin el ejército de Israel",
+      "summary": "Un varón de Dios advierte a Amasías que no lleve consigo las tropas de Efraín, pues Dios lo haría caer, y le asegura que el Señor puede darle mucho más que lo que pagó.",
+      "passages": [
+        "25:7-9"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "2Chr 25:11-12"
+      ]
+    },
+    {
+      "id": "2Chr-25-15",
+      "title": "Dios ha decidido destruir a Amasías",
+      "summary": "Un profeta anuncia a Amasías que, por buscar a los dioses de Edom y rechazar el consejo, Dios ha determinado destruirlo.",
+      "passages": [
+        "25:15-16"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "personal"
+      ],
+      "fulfillment": [
+        "2Chr 25:20-23",
+        "2Chr 25:27"
+      ]
+    },
+    {
+      "id": "2Chr-34-23",
+      "title": "Calamidad sobre Jerusalén según el libro de la ley",
+      "summary": "La profetisa Hulda anuncia que Dios traerá sobre Jerusalén y sus habitantes todas las maldiciones del libro hallado, y que su ira no se apagará.",
+      "passages": [
+        "34:23-25"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Chr 36:17-20"
+      ]
+    },
+    {
+      "id": "2Chr-34-26",
+      "title": "Josías no verá el desastre",
+      "summary": "Porque Josías se humilló al oír la ley, Hulda le anuncia que será reunido con sus padres antes de que llegue la calamidad sobre Jerusalén.",
+      "passages": [
+        "34:26-28"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "2Chr 35:24"
+      ],
+      "note": "Aunque Josías murió en batalla, fue sepultado en paz con sus padres antes de la destrucción de Jerusalén."
+    },
+    {
+      "id": "2Chr-35-21",
+      "title": "Advertencia de Dios a Josías por boca de Necao",
+      "summary": "El faraón Necao advierte a Josías que no se oponga a Dios, que lo envía, o será destruido; el texto afirma que esas palabras venían de la boca de Dios.",
+      "passages": [
+        "35:21-22"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "2Chr 35:23-24"
+      ]
+    }
+  ]
+}

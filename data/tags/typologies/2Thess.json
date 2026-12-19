@@ -1,0 +1,19 @@
+{
+  "book": "2Thess",
+  "typologies": [
+    {
+      "id": "2thess-antioco-hombre-inicuo",
+      "title": "Antíoco IV como figura del hombre de iniquidad",
+      "type": "Persona",
+      "passages": ["2:3-4"],
+      "antitype": "El hombre de iniquidad, que se exalta sobre todo dios y se sienta en el templo de Dios (2 Tes 2:3-4)",
+      "note": "Antíoco IV profanó el templo y se proclamó dios (Dn 11:36-37). Pablo no cita a Daniel ni nombra a Antíoco; la lectura de Antíoco como tipo del anticristo es tradicional."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["2:8"],
+      "reason": "Que el Señor matará al inicuo con el aliento de su boca cita la imagen de Isaías 11:4. Es una profecía que se cumple en el juicio final, no una tipología de un hecho anterior."
+    }
+  ]
+}

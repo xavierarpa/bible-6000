@@ -1,0 +1,50 @@
+{
+  "book": "1Thess",
+  "prophecies": [
+    {
+      "id": "1Thess-1-10",
+      "title": "El Señor descenderá y arrebatará a los suyos",
+      "summary": "Los creyentes esperan del cielo a Jesús, que los libra de la ira venidera: el Señor descenderá con voz de mando y trompeta de Dios, los muertos en Cristo resucitarán primero, y los vivos serán arrebatados con ellos en las nubes para recibirle en el aire.",
+      "passages": ["1:10", "2:19", "4:13-18", "5:9-10", "5:23"],
+      "status": "puede_cumplirse",
+      "tags": ["iglesia", "segunda_venida", "ultimos_tiempos"],
+      "note": "En el marco futurista pretribulacional el arrebatamiento es inminente y libra a la iglesia de la ira del día del Señor. Otras posturas lo sitúan a mitad o al final de la tribulación, junto con la venida en gloria."
+    },
+    {
+      "id": "1Thess-2-15",
+      "title": "La ira ha llegado sobre los que impiden el evangelio",
+      "summary": "Los judíos que mataron al Señor y a los profetas e impiden predicar a los gentiles colman la medida de sus pecados, y la ira ha venido sobre ellos hasta el extremo.",
+      "passages": ["2:15-16"],
+      "status": "cumplida",
+      "tags": ["juicio_israel"],
+      "note": "Muchos ven aquí un anuncio de la destrucción de Jerusalén en 70 d. C. (comparar Mat 23:32-38); otros lo refieren a calamidades ya ocurridas hacia el 49 d. C. Es un caso límite entre declaración y predicción."
+    },
+    {
+      "id": "1Thess-3-3",
+      "title": "Pablo anunció que sufrirían persecución",
+      "summary": "Estando en Tesalónica, Pablo advertía de antemano que pasarían por tribulaciones, y así sucedió.",
+      "passages": ["3:3-4"],
+      "status": "cumplida",
+      "tags": ["iglesia", "personal"],
+      "fulfillment": ["Acts 17:5-9", "1Thess 2:14"]
+    },
+    {
+      "id": "1Thess-3-13",
+      "title": "La venida de Jesús con todos sus santos",
+      "summary": "Pablo ora para que los creyentes sean hallados irreprensibles en la venida de nuestro Señor Jesús con todos sus santos.",
+      "passages": ["3:13"],
+      "status": "no_cumplida",
+      "tags": ["segunda_venida", "ultimos_tiempos"],
+      "note": "La venida con los santos se identifica con la segunda venida en gloria (Zac 14:5; Jud 14), posterior al arrebatamiento y a la tribulación."
+    },
+    {
+      "id": "1Thess-5-1",
+      "title": "El día del Señor vendrá como ladrón",
+      "summary": "El día del Señor llegará como ladrón en la noche: cuando digan 'paz y seguridad' vendrá sobre ellos destrucción repentina, como los dolores de la mujer encinta, y no escaparán.",
+      "passages": ["5:1-4"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "juicio_naciones"],
+      "note": "El día del Señor abarca los juicios de la tribulación y la venida de Cristo; en el marco pretribulacional sigue al arrebatamiento (5:9)."
+    }
+  ]
+}

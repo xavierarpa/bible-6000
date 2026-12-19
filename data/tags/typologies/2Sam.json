@@ -1,0 +1,159 @@
+{
+  "book": "2Sam",
+  "typologies": [
+    {
+      "id": "2sam-pastor-rey",
+      "title": "David, pastor y rey de Israel",
+      "type": "Persona",
+      "passages": ["5:2"],
+      "antitype": "Cristo, el buen pastor que conduce a su pueblo (Jn 10:11; Heb 13:20; 1 Pe 5:4)",
+      "note": "Dios dice a David: 'Tú pastorearás a mi pueblo Israel' (5:2). Tradición cristiana; el NT aplica el oficio de pastor a Cristo de forma explícita (Jn 10:11)."
+    },
+    {
+      "id": "2sam-pacto-davidico",
+      "title": "El pacto davídico: una casa y un trono eternos",
+      "type": "Institución",
+      "passages": ["7:12-16"],
+      "antitype": "Cristo, descendiente de David, cuyo reino no tendrá fin (Lc 1:32-33; Hch 13:22-23; Rom 1:3; Heb 1:5)",
+      "note": "La promesa de un descendiente cuyo trono será estable para siempre (7:13, 16) se aplica explícitamente a Cristo en el NT (Hch 2:30; Heb 1:5). La promesa tiene un cumplimiento inmediato en Salomón, que construye el templo; el sentido pleno se ve en Cristo."
+    },
+    {
+      "id": "2sam-rey-rechazado",
+      "title": "El rey rechazado que cruza el Cedrón",
+      "type": "Evento",
+      "passages": ["15:23-30"],
+      "antitype": "Cristo, el Rey rechazado por los suyos que pasa el Cedrón hacia la cruz (Jn 1:11; Jn 18:1)",
+      "note": "David sale de Jerusalén, cruza el valle del Cedrón llorando y sube al monte de los Olivos con la cabeza cubierta y descalzo. Paralelo tradicional con Cristo, rechazado por su pueblo (Jn 18:1); el NT no lo afirma de forma explícita."
+    },
+    {
+      "id": "2sam-rey-justo",
+      "title": "El gobernante justo como la luz de la mañana",
+      "type": "Persona",
+      "passages": ["23:3-4"],
+      "antitype": "Cristo, el Justo que gobierna con temor de Dios y trae vida (2 Cor 4:6; Apo 22:16)",
+      "note": "Las últimas palabras de David describen al gobernante justo como luz del amanecer. Lectura tradicional y de tono mesiánico; el NT llama a Cristo 'el lucero de la mañana' (Apo 22:16), pero no cita este pasaje."
+    },
+    {
+      "id": "2sam-pastor-intercesor",
+      "title": "El pastor que peca e intercede por las ovejas",
+      "type": "Persona",
+      "passages": ["24:17", "24:24-25"],
+      "antitype": "Cristo, el pastor que se ofrece por las ovejas y detiene el juicio (Jn 10:11; Heb 7:25; 1 Jn 2:2)",
+      "note": "David confiesa: 'Yo, el pastor, he pecado; estas ovejas, ¿qué han hecho?' y pide que el castigo caiga sobre él. Luego compra la era de Arauna y ofrece un sacrificio que detiene la plaga. Lectura tradicional; el NT presenta a Cristo como el sacrificio que cubre el pecado del pueblo (1 Jn 2:2)."
+    },
+    {
+      "id": "2sam-sion-ciudad-david",
+      "title": "Sion, la fortaleza y ciudad de David",
+      "type": "Lugar",
+      "passages": ["5:7", "5:9"],
+      "antitype": "Cristo, rey instalado en Sion (Sal 2:6); la Jerusalén celestial, monte Sion (Heb 12:22)",
+      "note": "David toma la fortaleza de Sion y la convierte en su ciudad. El Salmo 2:6 habla del rey puesto en Sion, y Hebreos 12:22 habla del monte Sion como la ciudad del Dios vivo."
+    },
+    {
+      "id": "2sam-arca-sion",
+      "title": "El arca llevada a Jerusalén",
+      "type": "Objeto",
+      "passages": ["6:12", "6:17"],
+      "antitype": "Cristo, en quien Dios habita con su pueblo (Jn 1:14; Ap 21:3)",
+      "note": "David traslada el arca a la ciudad de David con gozo y sacrificios, y la instala en una tienda. Lectura tradicional; Juan 1:14 usa el lenguaje de la morada de Dios entre los hombres."
+    },
+    {
+      "id": "2sam-era-arauna",
+      "title": "La era de Arauna, lugar del altar",
+      "type": "Lugar",
+      "passages": ["24:18", "24:25"],
+      "antitype": "Cristo, el lugar del sacrificio que cubre el pecado (1 Jn 2:2); el monte donde se edifica el templo",
+      "note": "Dios manda a David levantar un altar en la era de Arauna, y allí se detiene la plaga. Segunda de Crónicas 3:1 identifica ese lugar con el monte Moriah, donde Salomón construye el templo."
+    },
+    {
+      "id": "2sam-david-rey-sacerdote",
+      "title": "David danza con el efod de lino y bendice al pueblo en el nombre del SEÑOR",
+      "type": "Persona",
+      "passages": ["6:14-19"],
+      "antitype": "Cristo, rey y sacerdote que bendice al pueblo en nombre del SEÑOR (Heb 7:1-3; Zac 6:13)",
+      "note": "Lectura tradicional. David, que es rey, lleva el efod de lino de los sacerdotes (6:14), ofrece sacrificios (6:17) y bendice al pueblo en el nombre del SEÑOR (6:18). Hebreos 7 presenta a Cristo como sacerdote según Melquisedec, rey y sacerdote; Zacarías 6:13 anuncia un sacerdote sobre su trono. El paralelo es interpretativo."
+    },
+    {
+      "id": "2sam-mefiboset-mesa",
+      "title": "Mefiboset, lisiado sentado a la mesa del rey por amor a Jonatán",
+      "type": "Persona",
+      "passages": ["9:1-13"],
+      "antitype": "El pecador invitado por gracia a la mesa del Rey, lisiado e indigno (Lc 14:21-23; Ro 5:8)",
+      "note": "Tradición cristiana. Mefiboset, hijo de Jonatán y cojo de ambos pies, se llama a sí mismo 'un perro muerto' (9:8), y el rey lo sienta siempre a su mesa por la promesa hecha a Jonatán (9:7). La lectura de la gracia es interpretativa."
+    },
+    {
+      "id": "2sam-ahitofel-traicion",
+      "title": "Ahitofel, consejero y amigo que traiciona al rey y se ahorca",
+      "type": "Persona",
+      "passages": ["15:12", "15:31", "16:23", "17:23"],
+      "antitype": "Judas, el amigo que come del pan del rey y lo traiciona, y que termina ahorcado (Sal 41:9; Jn 13:18; Mt 27:5)",
+      "note": "Tipología negativa de tradición. Ahitofel, cuyo consejo era como la palabra de Dios (16:23), se une a Absalón (15:12) y, rechazado su consejo, se ahorca (17:23). Juan 13:18 cita el Salmo 41:9 sobre el amigo que comía el pan, aplicado a Judas."
+    },
+    {
+      "id": "2sam-simei-maldicion",
+      "title": "David soporta las maldiciones de Simei sin devolverlas",
+      "type": "Persona",
+      "passages": ["16:5-13"],
+      "antitype": "Cristo, que soporta el oprobio y las maldiciones sin devolverlas (Ro 15:3; 1Pe 2:23)",
+      "note": "Tradición cristiana. Simei arroja piedras y maldiciones contra David (16:5-13), y el rey impide que sus hombres lo maten (16:10-12). Romanos 15:3 y 1 Pedro 2:23 aplican a Cristo el sufrimiento de los insultos sin devolverlos. Interpretativo."
+    },
+    {
+      "id": "2sam-david-cambio-absalon",
+      "title": "David desea morir en lugar de su hijo Absalón",
+      "type": "Persona",
+      "passages": ["18:33"],
+      "antitype": "Cristo, que murió en lugar de los suyos (Ro 5:8; Jn 15:13)",
+      "note": "Paralelo de tradición y por contraste. David expresa el deseo de morir en lugar de su hijo rebelde (18:33). Absalón no es inocente, y el sustituto de David no alcanza la realidad de la muerte de Cristo; la lectura es interpretativa."
+    },
+    {
+      "id": "2sam-amasa-beso-joab",
+      "title": "Joab mata a Amasa con un beso y una daga",
+      "type": "Persona",
+      "passages": ["20:8-10"],
+      "antitype": "Judas, que traiciona con un beso (Lc 22:47-48; Mt 26:48-49)",
+      "note": "Tipología negativa de tradición. Joab toma a Amasa por la barba como para besarlo y lo hiere con la daga que lleva oculta (20:9-10). El beso traidor se aplica a Judas en Lc 22:47-48."
+    },
+    {
+      "id": "2sam-siete-colgados",
+      "title": "Los siete descendientes de Saúl colgados para que cese el hambre de la tierra",
+      "type": "Evento",
+      "passages": ["21:6-9", "21:14"],
+      "antitype": "Cristo colgado de un madero, hecho maldición por nosotros, y la tierra librada (Gál 3:13; Dt 21:23)",
+      "note": "Tradición cristiana. Siete descendientes de Saúl son colgados delante del SEÑOR (21:6, 21:9), y después Dios responde a las oraciones por la tierra (21:14). Gálatas 3:13 cita Deuteronomio 21:23 para aplicar a Cristo la maldición del colgado. La relación de sustitución es interpretativa."
+    },
+    {
+      "id": "2sam-agua-belen",
+      "title": "El agua del pozo de Belén, traída con riesgo y derramada como ofrenda",
+      "type": "Objeto",
+      "passages": ["23:13-17"],
+      "antitype": "Cristo, cuya sangre se ofrece a Dios por su pueblo y lo redime (Heb 9:12-14; Jn 19:34)",
+      "note": "Lectura tradicional. Tres valientes rompen el campamento filisteo para traer agua del pozo de Belén (23:15-16). David no la bebe y la derrama ante el SEÑOR, diciendo que es la sangre de los hombres que arriesgaron su vida (23:17). El paralelo es interpretativo."
+    },
+    {
+      "id": "2sam-roca-salvacion",
+      "title": "El SEÑOR, mi roca y mi libertador",
+      "type": "Objeto",
+      "passages": ["22:2-3"],
+      "antitype": "Cristo, la Roca espiritual que acompañó a Israel en el desierto (1 Co 10:4)",
+      "note": "David canta: 'El SEÑOR es mi roca, mi fortaleza y mi libertador' (22:2). El salmo aplica 'roca' a Dios, no a un hombre; el NT identifica la roca del desierto con Cristo (1 Co 10:4). El paso de la imagen divina a Cristo es tradicional e interpretativo."
+    },
+    {
+      "id": "2sam-pozo-mensajeros",
+      "title": "Jonatán y Ajimaas escondidos en el pozo, que salen con el aviso de vida",
+      "type": "Persona",
+      "passages": ["17:17-21"],
+      "antitype": "Cristo, que sale de la sepultura y anuncia que la muerte ha sido vencida (Mt 28:5-7)",
+      "note": "Lectura tradicional. Los mensajeros se esconden en un pozo y, al salir, dicen a David: 'Levántense y crucen el río ya' (17:21). La comparación con la resurrección es interpretativa."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["11:1-27"],
+      "reason": "Relato histórico del adulterio de David y del asesinato de Urías; es una advertencia moral, no una tipología."
+    },
+    {
+      "passages": ["13:1-22"],
+      "reason": "Historia de la violación de Tamar por Amnón; narración de hechos familiares sin paralelo tipológico."
+    }
+  ]
+}

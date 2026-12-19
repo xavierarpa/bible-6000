@@ -1,0 +1,117 @@
+{
+  "book": "Exod",
+  "prophecies": [
+    {
+      "id": "Exod-3-7",
+      "title": "Dios librará a Israel de Egipto",
+      "summary": "Desde la zarza Dios anuncia que ha visto la opresión de su pueblo, que lo sacará de Egipto con brazo extendido, lo tomará por pueblo suyo y lo llevará a la tierra que fluye leche y miel.",
+      "passages": ["3:7-10", "3:16-17", "6:1", "6:6-8", "7:4-5"],
+      "status": "cumplida",
+      "tags": ["pacto"],
+      "fulfillment": ["Exod 12:41", "Exod 14:30-31", "Josh 21:43-45"]
+    },
+    {
+      "id": "Exod-3-12",
+      "title": "Israel adorará a Dios en el monte Sinaí",
+      "summary": "Dios da a Moisés como señal que, tras sacar al pueblo, lo adorarán en ese mismo monte, y luego anuncia que descenderá sobre el Sinaí al tercer día a la vista de todos.",
+      "passages": ["3:12", "19:9-11"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["Exod 19:16-20", "Exod 24:9-11"]
+    },
+    {
+      "id": "Exod-3-18",
+      "title": "Faraón resistirá y Egipto será herido con plagas",
+      "summary": "Dios anuncia que los ancianos escucharán, que Faraón no dejará ir al pueblo hasta ser forzado, y predice una tras otra las plagas sobre Egipto y la salida de Israel con los bienes de los egipcios.",
+      "passages": ["3:18-22", "4:21", "7:3", "7:17-18", "8:2-4", "8:10-11", "8:21-23", "8:29", "9:3-5", "9:18-19", "9:29", "10:4-6", "11:1-3", "11:9"],
+      "status": "cumplida",
+      "tags": ["juicio_naciones"],
+      "fulfillment": ["Exod 4:31", "Exod 7:20-21", "Exod 8:6", "Exod 8:24", "Exod 9:6", "Exod 9:23-26", "Exod 10:13-15", "Exod 12:35-36"]
+    },
+    {
+      "id": "Exod-4-14",
+      "title": "Aarón saldrá al encuentro de Moisés",
+      "summary": "Dios anuncia a Moisés que su hermano Aarón ya viene a su encuentro y se alegrará al verlo, y que le servirá de portavoz.",
+      "passages": ["4:14-16"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["Exod 4:27-30"]
+    },
+    {
+      "id": "Exod-4-22",
+      "title": "Muerte de los primogénitos de Egipto y la Pascua",
+      "summary": "Dios anuncia que, por negarse a soltar a Israel, su hijo primogénito, herirá de muerte a todo primogénito de Egipto a medianoche, pero pasará de largo las casas marcadas con sangre.",
+      "passages": ["4:22-23", "11:4-8", "12:12-13", "12:23"],
+      "status": "cumplida",
+      "tags": ["juicio_naciones"],
+      "fulfillment": ["Exod 12:29-33"],
+      "note": "El NT ve en el cordero pascual una figura de Cristo (1 Co 5:7), pero el anuncio en sí se cumplió aquella noche."
+    },
+    {
+      "id": "Exod-14-3",
+      "title": "Victoria sobre Faraón en el mar",
+      "summary": "Dios anuncia que endurecerá a Faraón para que persiga a Israel, que abrirá el mar para su pueblo y que será glorificado en la derrota del ejército egipcio, al que no volverán a ver.",
+      "passages": ["14:3-4", "14:13-18"],
+      "status": "cumplida",
+      "tags": ["juicio_naciones"],
+      "fulfillment": ["Exod 14:21-31"]
+    },
+    {
+      "id": "Exod-15-13",
+      "title": "Dios conducirá a su pueblo a su santa morada",
+      "summary": "El cántico del mar anuncia que Dios guiará a los redimidos, que las naciones vecinas temblarán y que los plantará en el monte de su heredad, donde estará su santuario.",
+      "passages": ["15:13-17"],
+      "status": "cumplida",
+      "tags": ["pacto"],
+      "fulfillment": ["Josh 2:9-11", "Josh 5:1", "1Kgs 8:10-13"],
+      "note": "La aclamación final del reinado eterno de Dios (15:18) es una confesión de alabanza más que un anuncio fechable."
+    },
+    {
+      "id": "Exod-16-4",
+      "title": "Pan del cielo y codornices",
+      "summary": "Dios anuncia que hará llover pan del cielo cada mañana, con ración doble el sexto día, y que esa misma tarde el pueblo comerá carne.",
+      "passages": ["16:4-5", "16:8", "16:12", "16:25-26"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["Exod 16:13-15", "Exod 16:22", "Exod 16:35"]
+    },
+    {
+      "id": "Exod-17-14",
+      "title": "Dios borrará la memoria de Amalec",
+      "summary": "Tras la batalla de Refidim, Dios ordena dejar por escrito que borrará por completo el recuerdo de Amalec y que estará en guerra contra él de generación en generación.",
+      "passages": ["17:14-16"],
+      "status": "cumplida",
+      "tags": ["juicio_naciones"],
+      "fulfillment": ["1Sam 15:2-8", "1Chr 4:43"]
+    },
+    {
+      "id": "Exod-23-20",
+      "title": "El ángel guiará a Israel y expulsará a los cananeos",
+      "summary": "Dios promete enviar su ángel delante de Israel, sembrar terror en las naciones, expulsarlas poco a poco y fijar las fronteras desde el mar Rojo hasta el Éufrates.",
+      "passages": ["23:20-31", "32:34", "33:2", "34:10-11", "34:24"],
+      "status": "cumplida",
+      "tags": ["pacto"],
+      "fulfillment": ["Josh 21:43-45", "Judg 2:1", "1Kgs 4:21"],
+      "note": "La expulsión fue gradual, como se anunció; las fronteras máximas se alcanzaron bajo David y Salomón."
+    },
+    {
+      "id": "Exod-25-8",
+      "title": "Dios habitará en medio de Israel",
+      "summary": "Dios anuncia que, en el santuario que construirán, se encontrará con Moisés sobre el propiciatorio, santificará el tabernáculo con su gloria y habitará entre los israelitas.",
+      "passages": ["25:8", "25:22", "29:42-46", "33:14"],
+      "status": "cumplida",
+      "tags": ["pacto"],
+      "fulfillment": ["Exod 40:34-38"],
+      "note": "Se cumplió cuando la gloria llenó el tabernáculo; la morada definitiva de Dios con los hombres (Ap 21:3) se registra en su propio libro."
+    },
+    {
+      "id": "Exod-32-33",
+      "title": "Castigo por el becerro de oro",
+      "summary": "Dios anuncia que borrará de su libro a quien haya pecado y que, en el día en que pida cuentas, castigará al pueblo por el becerro de oro.",
+      "passages": ["32:33-34"],
+      "status": "cumplida",
+      "tags": ["juicio_israel"],
+      "fulfillment": ["Exod 32:35"]
+    }
+  ]
+}

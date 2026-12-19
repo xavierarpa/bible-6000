@@ -1,0 +1,207 @@
+{
+  "book": "Jer",
+  "typologies": [
+    {
+      "id": "jer-rama-justa",
+      "title": "El renuevo justo, descendiente de David",
+      "type": "Persona",
+      "passages": ["23:5-6"],
+      "antitype": "Jesús, hijo de David y rey justo que reina y prospera (Mt 1:1; Ap 22:16)",
+      "note": "Dios promete levantar a David un renuevo justo que reinará con sabiduría y ejecutará el derecho en la tierra."
+    },
+    {
+      "id": "jer-raquel-llorando",
+      "title": "Raquel llorando a sus hijos",
+      "type": "Persona",
+      "passages": ["31:15"],
+      "antitype": "El llanto por los niños de Belén tras el nacimiento de Jesús (Mt 2:16-18)",
+      "note": "Mateo aplica este lamento a la matanza de los niños de Belén ordenada por Herodes, y ve en ello un cumplimiento."
+    },
+    {
+      "id": "jer-fuente-agua-viva",
+      "title": "La fuente de agua viva",
+      "type": "Objeto",
+      "passages": ["2:13"],
+      "antitype": "Cristo, de quien brota agua viva para vida eterna (Jn 4:13-14; Jn 7:37-38)",
+      "note": "Israel abandona a Dios, la fuente de agua viva, y cava cisternas rotas. Jesús ofrece esa agua a quien tiene sed."
+    },
+    {
+      "id": "jer-nuevo-pacto",
+      "title": "El nuevo pacto",
+      "type": "Institución",
+      "passages": ["31:31-34"],
+      "antitype": "Cristo, mediador de un pacto nuevo y mejor (Lc 22:20; Heb 8:8-13; Heb 9:15)",
+      "note": "El antiguo pacto se rompió. Dios promete uno nuevo, con perdón completo de los pecados, que el Nuevo Testamento vincula a la sangre de Cristo."
+    },
+    {
+      "id": "jer-ley-en-corazon",
+      "title": "La ley escrita en el corazón",
+      "type": "Institución",
+      "passages": ["31:33"],
+      "antitype": "El Espíritu Santo escribe la ley en el corazón de los creyentes (2 Cor 3:3; Heb 10:16)",
+      "note": "La ley deja de ser piedra y pasa a estar grabada en el interior de las personas, algo que Pablo atribuye a la obra del Espíritu."
+    },
+    {
+      "id": "jer-cordero-llevado-al-matadero",
+      "title": "Yo era como cordero llevado al matadero",
+      "type": "Persona",
+      "passages": ["11:19"],
+      "antitype": "Cristo, el Cordero llevado al matadero en silencio (Jn 1:29; 1 Pe 2:23)",
+      "note": "Lectura tipológica tradicional: el profeta describe su inocencia y el complot contra su vida. El silencio del cordero es la imagen que el NT aplica a Cristo."
+    },
+    {
+      "id": "jer-nuevo-exodo",
+      "title": "El nuevo éxodo y la reunión del remanente",
+      "type": "Evento",
+      "passages": ["23:7-8"],
+      "antitype": "El nuevo éxodo cumplido en Cristo, que reúne a los hijos de Dios dispersos (Lc 9:31; Jn 11:52)",
+      "note": "Jeremías anuncia un éxodo que eclipsará al de Egipto. Lucas llama 'éxodo' a la muerte de Jesús, y Juan habla de la reunión de los hijos de Dios dispersos."
+    },
+    {
+      "id": "jer-vina-verdadera",
+      "title": "La viña plantada por Dios, convertida en vid degenerada",
+      "type": "Objeto",
+      "passages": ["2:21"],
+      "antitype": "Cristo, la vid verdadera, frente a la vid degenerada de Israel (Jn 15:1)",
+      "note": "Dios plantó una vid de simiente verdadera, pero se volvió vid extraña. Jesús se presenta como la vid verdadera."
+    },
+    {
+      "id": "jer-jerusalen-justicia-nuestra",
+      "title": "La ciudad que se llamará Jehová, justicia nuestra",
+      "type": "Lugar",
+      "passages": ["33:15-16"],
+      "antitype": "Cristo, nuestra justicia, en quien el pueblo es justo (1 Cor 1:30)",
+      "note": "El nombre que se da a Jerusalén, 'Jehová, justicia nuestra', se aplica en el NT a Cristo como justicia de los creyentes."
+    },
+    {
+      "id": "jer-buen-camino-descanso",
+      "title": "El camino antiguo y el descanso para el alma",
+      "type": "Institución",
+      "passages": ["6:16"],
+      "antitype": "Cristo, el camino y el descanso que ofrece a los cansados (Mt 11:28-29; Jn 14:6)",
+      "note": "Jeremías llama a buscar el 'camino antiguo' y promete descanso para las almas. Jesús repite casi las mismas palabras al invitar a los cansados a su yugo."
+    },
+    {
+      "id": "jer-olivo-de-israel",
+      "title": "El olivo frondoso que Dios llamó",
+      "type": "Objeto",
+      "passages": ["11:16-17"],
+      "antitype": "La Iglesia, pueblo de Dios injertado en Cristo, raíz del olivo (Rom 11:17-24; Jn 15:5)",
+      "note": "Dios llamó a Israel olivo frondoso y luego lo quemó por su idolatría. Pablo describe a judíos y gentiles como ramas injertadas en el mismo olivo, con Cristo como raíz."
+    },
+    {
+      "id": "jer-circuncision-del-corazon",
+      "title": "Circuncidar el corazón",
+      "type": "Institución",
+      "passages": ["4:4"],
+      "antitype": "La circuncisión de Cristo y la circuncisión del corazón por el Espíritu (Col 2:11; Rom 2:28-29; Fil 3:3)",
+      "note": "Jeremías exige circuncidar el corazón, no solo la carne (cf. 9:25-26). Pablo describe a los creyentes en Cristo como la verdadera circuncisión."
+    },
+    {
+      "id": "jer-arca-del-pacto",
+      "title": "El arca de la alianza que ya no se recordará",
+      "type": "Objeto",
+      "passages": ["3:16"],
+      "antitype": "Cristo, el verdadero propiciatorio, donde Dios se encuentra con su pueblo (Rom 3:25; Heb 9:5; Jn 1:14)",
+      "note": "Lectura tipológica tradicional: Jeremías anuncia que el arca dejará de tener importancia cuando Jerusalén sea el trono del Señor. El NT presenta a Cristo como el lugar de la presencia y la expiación de Dios."
+    },
+    {
+      "id": "jer-templo-casa-del-senor",
+      "title": "El templo, casa que lleva el Nombre del Señor",
+      "type": "Lugar",
+      "passages": ["7:14"],
+      "antitype": "Cristo, el verdadero templo, cuerpo en el que habita Dios (Jn 2:19-21)",
+      "note": "Jeremías denuncia la confianza en el templo sin obediencia. Jesús habla de su propio cuerpo como el templo que sería levantado en tres días."
+    },
+    {
+      "id": "jer-sabado-reposo",
+      "title": "Guardar el día de reposo",
+      "type": "Institución",
+      "passages": ["17:21-22"],
+      "antitype": "Cristo, Señor del sábado, en quien se cumple el reposo; el sábado era sombra de lo que había de venir (Mt 12:8; Col 2:16-17; Heb 4:9-10)",
+      "note": "El precepto del sábado en Jerusalén se presenta en el NT como sombra de realidades futuras que se cumplen en Cristo."
+    },
+    {
+      "id": "jer-profeta-escarnecido",
+      "title": "El justo escarnecido por su pueblo",
+      "type": "Persona",
+      "passages": ["20:7-10"],
+      "antitype": "Cristo, escarnecido y rechazado por los suyos (Mt 27:29-31; Lc 23:11)",
+      "note": "Lectura tipológica tradicional: Jeremías es burla de todos y sus amigos acechan su caída. Los Evangelios describen al Justo sometido al mismo escarnio."
+    },
+    {
+      "id": "jer-profeta-juzgado-inocente",
+      "title": "El profeta juzgado por el pueblo y declarado reo de muerte",
+      "type": "Persona",
+      "passages": ["26:8-15"],
+      "antitype": "Cristo, condenado por los sacerdotes y el pueblo, y sangre inocente (Mt 26:65-66; Mt 27:4, 24-25)",
+      "note": "Jeremías se entrega a sus jueces y advierte que matarlo sería derramar sangre inocente, como sucede con Jesús ante el Sanedrín y Pilato."
+    },
+    {
+      "id": "jer-rescate-del-aljibe",
+      "title": "El profeta sacado del aljibe de lodo",
+      "type": "Evento",
+      "passages": ["38:6-13"],
+      "antitype": "La muerte, sepultura y resurrección de Cristo (Mt 27:60; Hch 2:31)",
+      "note": "Lectura tipológica tradicional de la Iglesia antigua: Jeremías es hundido en el lodo de una cisterna y sacado vivo por cuerdas. Se relaciona con la sepultura y resurrección de Jesús y con el Sal 69:2, que el NT aplica a Cristo (Jn 2:17)."
+    },
+    {
+      "id": "jer-sacerdocio-levitico",
+      "title": "El sacerdocio levítico que ofrece holocaustos",
+      "type": "Institución",
+      "passages": ["33:17-18"],
+      "antitype": "Cristo, sumo sacerdote eterno que ofrece un solo sacrificio por los pecados (Heb 7:23-27; Heb 10:11-12)",
+      "note": "El sacerdocio levítico ofrecía sacrificios continuamente. La carta a los Hebreos muestra que el sacrificio de Cristo es único y perfecto, y que él tiene un sacerdocio que no pasa."
+    },
+    {
+      "id": "jer-rito-alianza-becerro",
+      "title": "El rito de partir el becerro para sellar la alianza",
+      "type": "Institución",
+      "passages": ["34:18-19"],
+      "antitype": "Cristo, que sella el nuevo pacto con su sangre y su muerte (Mt 26:28; Heb 9:16-17)",
+      "note": "Interpretación tradicional: el rito de partir animales (cf. Gn 15:9-18) sella la alianza con la muerte de la víctima. Jesús habla de su sangre como sangre del pacto y Hebreos relaciona la muerte con la validez del testamento."
+    },
+    {
+      "id": "jer-pastores-segun-mi-corazon",
+      "title": "Pastores según el corazón de Dios",
+      "type": "Persona",
+      "passages": ["23:4"],
+      "antitype": "Cristo, el buen pastor que no pierde ninguna de sus ovejas (Jn 10:11; 1 Pe 2:25; Heb 13:20)",
+      "note": "Dios promete pastores que apacienten a su rebaño y que nadie se pierda. Jesús se presenta como el buen pastor que da su vida por las ovejas."
+    },
+    {
+      "id": "jer-copa-de-la-ira",
+      "title": "La copa del vino de la ira",
+      "type": "Objeto",
+      "passages": ["25:15-16"],
+      "antitype": "Cristo, que bebe la copa de la ira del Padre en Getsemaní (Mt 26:39; Mc 14:36; Jn 18:11)",
+      "note": "Dios manda a Jeremías dar a beber a las naciones la copa de su ira. Jesús pide que pase de él esa copa y la acepta como voluntad del Padre."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["18:1-6"],
+      "reason": "La imagen del alfarero muestra la soberanía de Dios sobre su pueblo, pero no tiene un antitipo claro en Cristo ni en la Iglesia; Pablo la usa en Rom 9:20-21 como argumento sobre la soberanía divina."
+    },
+    {
+      "passages": ["7:11"],
+      "reason": "La 'cueva de ladrones' es una advertencia moral sobre el culto hipócrita. Jesús la cita en Mt 21:13, pero como denuncia, no como tipología."
+    },
+    {
+      "passages": ["1:5"],
+      "reason": "Vocación personal del profeta antes de su nacimiento. Pablo (Gál 1:15) usa una fórmula semejante para sí mismo, pero no hay una figura tipológica que aplicar a Cristo."
+    },
+    {
+      "passages": ["22:30"],
+      "reason": "Maldición sobre Conías y sus descendientes. Mateo (1:12) menciona a Jeconías en la genealogía, pero el texto no es una figura tipológica."
+    },
+    {
+      "passages": ["31:22"],
+      "reason": "Pasaje de sentido disputado ('la mujer rodeará al varón'). Ninguna cita del NT lo aplica de forma explícita y las lecturas tipológicas son arbitrarias."
+    },
+    {
+      "passages": ["32:6-15"],
+      "reason": "Compra de un campo como acto legal de rescate familiar. El NT no lo cita ni lo usa tipológicamente."
+    }
+  ]
+}

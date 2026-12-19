@@ -1,0 +1,43 @@
+{
+  "book": "Phil",
+  "typologies": [
+    {
+      "id": "phil-libacion-pablo",
+      "title": "Pablo derramado como libación",
+      "type": "Institución",
+      "passages": ["2:17"],
+      "antitype": "La vida del creyente entregada en servicio y sacrificio (2 Tim 4:6)",
+      "note": "La libación era el vino derramado sobre el sacrificio (Nm 15:5-10). Pablo se aplica a sí mismo esa imagen. La relación con Nm 15 es tradicional."
+    },
+    {
+      "id": "phil-ofrenda-aceptable",
+      "title": "La ofrenda de olor fragante y sacrificio aceptable",
+      "type": "Institución",
+      "passages": ["4:18"],
+      "antitype": "Las ofrendas de los creyentes que agradan a Dios (Heb 13:15-16)",
+      "note": "Las dádivas de los filipenses se llaman 'olor fragante' y 'sacrificio aceptable', el lenguaje de los sacrificios de Levítico. Es una aplicación figurada, no una cita."
+    },
+    {
+      "id": "phil-adan-no-aferrarse",
+      "title": "Cristo, que no retuvo su igualdad con Dios, frente a Adán",
+      "type": "Persona",
+      "passages": ["2:6-8"],
+      "antitype": "Cristo, el último Adán, que se humilla en obediencia hasta la muerte (Rom 5:14-19; 1 Cor 15:45-47)",
+      "note": "Adán fue hecho a imagen de Dios (Gn 1:26-27) y quiso ser como Dios (Gn 3:5). Cristo, en forma de Dios, no se aferra a su igualdad y se hace siervo. El contraste con Adán es lectura tradicional; Pablo no cita Génesis en este pasaje."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["2:15"],
+      "reason": "La imagen de los luminares recuerda Gn 1:14-16, pero Filipenses no cita ni vincula el pasaje con Génesis. La conexión es tradicional y débil, así que no se trata como tipo."
+    },
+    {
+      "passages": ["2:7"],
+      "reason": "El siervo que toma forma de esclavo evoca el Siervo sufriente de Isaías (Is 42; 52:13-53:12). Es cumplimiento profético, no tipología."
+    },
+    {
+      "passages": ["3:3"],
+      "reason": "La circuncisión verdadera es la misma idea que Col 2:11 y Gn 17 (ver gen-circuncision). Se trata como metáfora espiritual, no como tipo nuevo."
+    }
+  ]
+}

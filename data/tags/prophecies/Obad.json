@@ -1,0 +1,23 @@
+{
+  "book": "Obad",
+  "prophecies": [
+    {
+      "id": "Obad-1-1",
+      "title": "Caída de Edom",
+      "summary": "Por su orgullo y su violencia contra su hermano Jacob, Edom será abatido desde sus alturas rocosas, saqueado y traicionado por sus aliados, y la casa de Esaú será consumida sin dejar sobrevivientes.",
+      "passages": ["1:1-10", "1:18"],
+      "status": "cumplida",
+      "tags": ["juicio_naciones"],
+      "note": "Edom fue desplazado por los nabateos (siglos VI-IV a. C.), sometido por Juan Hircano (c. 125 a. C.) y desapareció como pueblo tras el año 70 d. C. Algunos futuristas ven en 1:18 también un cumplimiento final."
+    },
+    {
+      "id": "Obad-1-15",
+      "title": "El día del Señor y el reino desde Sion",
+      "summary": "El día del Señor vendrá sobre todas las naciones; en el monte Sion habrá liberación, Israel recuperará sus posesiones y su territorio, y el reino será del Señor.",
+      "passages": ["1:15-17", "1:19-21"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "juicio_naciones", "restauracion_israel", "reino"],
+      "note": "El juicio de todas las naciones y el reino del Señor desde Sion corresponden a la segunda venida."
+    }
+  ]
+}

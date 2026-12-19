@@ -1,0 +1,44 @@
+{
+  "items": {
+    "1cor-comunion-altar-israel": {
+      "title": "Those who eat of the sacrifices share in the altar",
+      "antitype": "The Lord's table as communion in the body and blood of Christ, which makes many one body (1 Cor 10:16-17)",
+      "note": "Interpretive. Paul reasons from the Israelite practice of the peace offering (Lev 7:15-18), where part of the sacrifice is eaten, to explain Christian communion. It is a Pauline analogy, not a type announced in the OT. It complements 1cor-cena-pascua."
+    },
+    "1cor-pascua-cristo": {
+      "title": "Christ, our sacrificed Passover",
+      "antitype": "Christ, the Passover lamb slain for us (Exod 12; John 1:29; 1 Pet 1:19)",
+      "note": "Paul applies the Passover of Exodus 12 to the death of Christ and urges the removal of the old leaven. See also Exod.json, which records the Passover lamb."
+    },
+    "1cor-bautismo-mar-nube": {
+      "title": "Israel under the cloud and at the sea",
+      "antitype": "The baptism of the Church, under the cloud of the Spirit and through the waters",
+      "note": "Paul says the Israelites were 'baptized into Moses' when they passed the sea and the cloud (Exod 13:21-22; 14:22). This is Paul's typology; the baptismal parallel is his reading."
+    },
+    "1cor-roca-cristo": {
+      "title": "The rock that followed them is Christ",
+      "antitype": "Christ, the spiritual rock who accompanies and sustains his people",
+      "note": "Paul explicitly identifies the rock of the desert with Christ. Cf. Exod.json (the struck rock) and Num.json (the rock of Meribah)."
+    },
+    "1cor-ejemplos-desierto": {
+      "title": "The events of the desert as a warning to the Church",
+      "antitype": "The Christian community, warned not to repeat idolatry, immorality, testing, and grumbling",
+      "note": "Paul says those things 'happened as examples' (typoi) and were written for us. He refers to Num 11, 21, 25 and Exod 32. It is a typology of warning, not of promise."
+    },
+    "1cor-primicias-cristo": {
+      "title": "Christ, the firstfruits of those who have fallen asleep",
+      "antitype": "Christ, firstfruits of the resurrection: his resurrection guarantees that of his people (1 Cor 15:20-23)",
+      "note": "Background: the sheaf of firstfruits that was waved before the LORD on the day after the sabbath (Lev 23:10-14)."
+    },
+    "1cor-cena-pascua": {
+      "title": "The Lord's Supper, a memorial of the Passover",
+      "antitype": "The Lord's Supper, a memorial of the death of Christ until he comes (1 Cor 11:26; Luke 22:15-20)",
+      "note": "The Passover of Exod 12:14 is a memorial that is repeated; Paul applies the same meaning to the supper instituted by Christ on the night he was betrayed."
+    },
+    "1cor-templo-iglesia": {
+      "title": "The church as the temple of God",
+      "antitype": "The church as the temple of God where his Spirit dwells (1 Cor 3:16; 6:19; Eph 2:21)",
+      "note": "Paul applies the temple of God (1 Kgs 8) to the community. The same type is applied to Christ in john-templo-cuerpo."
+    }
+  }
+}

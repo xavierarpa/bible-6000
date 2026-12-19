@@ -1,0 +1,91 @@
+{
+  "book": "Neh",
+  "typologies": [
+    {
+      "id": "neh-copero-intercesor",
+      "title": "Nehemías, el copero que intercede ante el rey",
+      "type": "Persona",
+      "passages": ["1:11", "2:1-8"],
+      "antitype": "Cristo, que intercede por su pueblo ante el Padre (Heb 7:25; 1 Jn 2:1)",
+      "note": "Tipología de tradición, no enseñanza explícita del NT. Nehemías oye el clamor de su pueblo, ora y, como copero, tiene acceso al rey para obtener su favor. Hebreos y Juan presentan a Cristo como intercesor, pero no citan a Nehemías."
+    },
+    {
+      "id": "neh-muro-iglesia",
+      "title": "El muro de Jerusalén, figura de la iglesia",
+      "type": "Objeto",
+      "passages": ["2:17-18", "6:15"],
+      "antitype": "La iglesia, edificada sobre Cristo como muro y fundamento del pueblo de Dios (Ef 2:19-22; 1 Pe 2:5)",
+      "note": "Tradición de lectura. El muro se reconstruye con la mano de Dios sobre los obreros (2:18) y se completa en cincuenta y dos días (6:15). Efesios y Pedro usan la imagen del edificio espiritual, pero no citan el muro de Nehemías."
+    },
+    {
+      "id": "neh-ley-espiritu",
+      "title": "La lectura y explicación de la Ley",
+      "type": "Institución",
+      "passages": ["8:8", "9:20"],
+      "antitype": "El Espíritu Santo, que enseña y hace entender la Palabra (Jn 14:26; 1 Cor 2:12-13)",
+      "note": "Tradición de lectura. Los levitas leen la Ley y la explican para que el pueblo entienda (8:8), y la oración recuerda que Dios dio su buen Espíritu para instruirlos (9:20). El NT enseña explícitamente que el Espíritu guía a la comprensión de las Escrituras; el vínculo con este pasaje es interpretativo."
+    },
+    {
+      "id": "neh-puerta-ovejas",
+      "title": "La puerta de las Ovejas, consagrada para el pueblo",
+      "type": "Objeto",
+      "passages": ["3:1"],
+      "antitype": "Cristo, la puerta por la que entran las ovejas (Jn 10:7-9)",
+      "note": "Eliasib y los sacerdotes reconstruyen la puerta de las Ovejas y la consagran. Lectura tradicional: la puerta cercana al lugar del sacrificio sugiere a Cristo, el Cordero y la puerta."
+    },
+    {
+      "id": "neh-fiesta-tabernaculos",
+      "title": "La fiesta de los tabernáculos restaurada",
+      "type": "Institución",
+      "passages": ["8:14-17"],
+      "antitype": "Cristo, que habita entre nosotros y ofrece el agua viva en la fiesta (Jn 1:14; Jn 7:37-38)",
+      "note": "Se redescubre la fiesta de los tabernáculos y el pueblo vive en cabañas. Lectura tradicional: Juan presenta a Jesús en esta fiesta (Jn 7:2, 37)."
+    },
+    {
+      "id": "neh-jerusalen-ciudad-santa",
+      "title": "Jerusalén, la ciudad santa habitada",
+      "type": "Lugar",
+      "passages": ["11:1"],
+      "antitype": "La nueva Jerusalén, ciudad santa que desciende del cielo (Ap 21:2; Heb 12:22)",
+      "note": "Los jefes habitan en Jerusalén, la ciudad santa, y el pueblo echa suertes para llevar a uno de cada diez a la ciudad. Es un anuncio de la ciudad santa del NT."
+    },
+    {
+      "id": "neh-maldicion-bendicion",
+      "title": "La maldición de Balaam vuelta en bendición",
+      "type": "Evento",
+      "passages": ["13:2"],
+      "antitype": "La maldición de la ley cargada por Cristo en la cruz, para que llegue a los gentiles la bendición de Abraham (Gal 3:13-14)",
+      "note": "Al leer la Ley, el pueblo recuerda que Balaam fue contratado para maldecir a Israel, y que Dios volvió la maldición en bendición (13:2; cf. Dt 23:5). Pablo dice que Cristo nos redimió de la maldición de la ley y que la bendición de Abraham llega a los gentiles (Gal 3:13-14). La conexión entre ambos textos es tradicional: Nehemías no menciona la cruz y Pablo no cita este versículo."
+          },
+          {
+            "id": "neh-gobernador-renuncia",
+            "title": "Nehemías, gobernador que no reclama el sustento debido",
+            "type": "Persona",
+            "passages": ["5:14-18"],
+            "antitype": "Cristo, que renuncia a sus derechos y se hace siervo por su pueblo (Fil 2:6-8)",
+            "note": "Durante doce años Nehemías no come el sustento del gobernador ni exige la carga que sus antecesores imponían al pueblo (5:14-18). Lectura tradicional de renuncia por amor al pueblo; Filipenses no cita a Nehemías y la aplicación a Cristo es interpretativa."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["3:2-32"],
+      "reason": "Es una lista histórica de quiénes reconstruyeron cada puerta y sección del muro, sin sentido tipológico."
+    },
+    {
+      "passages": ["7:4-73", "10:1-27", "12:1-26"],
+      "reason": "Son listas genealógicas, de firmantes y de sacerdotes y levitas; historia y registro administrativo, no tipología."
+    },
+    {
+      "passages": ["4:1-23"],
+      "reason": "Relato de la oposición a la obra y de la vigilancia armada; conflicto histórico sin figura tipológica."
+    },
+    {
+      "passages": ["5:1-13", "5:19"],
+      "reason": "Conflicto social por la usura y la remisión de deudas; no hay figura tipológica."
+    },
+    {
+      "passages": ["13:3-31"],
+      "reason": "Reformas administrativas y disciplinarias tras el regreso; registro histórico sin valor tipológico."
+    }
+  ]
+}

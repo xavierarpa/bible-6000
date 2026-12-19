@@ -1,0 +1,83 @@
+{
+  "book": "Rom",
+  "prophecies": [
+    {
+      "id": "Rom-2-5",
+      "title": "El día de la ira y el tribunal de Dios",
+      "summary": "Llegará el día en que Dios juzgará con justicia los secretos de los hombres por medio de Cristo y pagará a cada uno según sus obras; todos compareceremos ante su tribunal y daremos cuenta de nosotros mismos.",
+      "passages": [
+        "2:5-10",
+        "2:16",
+        "14:10-12"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "juicio_naciones"
+      ],
+      "note": "El juicio según las obras se sitúa tras la segunda venida (tribunal de Cristo para los creyentes y juicio final para los incrédulos)."
+    },
+    {
+      "id": "Rom-8-11",
+      "title": "Vivificación y redención del cuerpo",
+      "summary": "El Dios que resucitó a Jesús dará vida también a los cuerpos mortales de los creyentes por su Espíritu; ellos esperan la adopción plena, la redención de su cuerpo.",
+      "passages": [
+        "8:11",
+        "8:23-25"
+      ],
+      "status": "puede_cumplirse",
+      "tags": [
+        "iglesia",
+        "ultimos_tiempos"
+      ],
+      "note": "La resurrección y transformación de los creyentes se asocia a la venida del Señor por su iglesia (1Cor 15:51-53; 1Tes 4:16-17), entendida como inminente."
+    },
+    {
+      "id": "Rom-8-17",
+      "title": "La creación será liberada de la corrupción",
+      "summary": "Los hijos de Dios serán glorificados con Cristo, y la creación, que gime como con dolores de parto, será liberada de la esclavitud de la corrupción para participar de la libertad gloriosa de los hijos de Dios.",
+      "passages": [
+        "8:17-22"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "ultimos_tiempos",
+        "segunda_venida"
+      ],
+      "note": "La manifestación de los hijos de Dios ocurre con la venida de Cristo en gloria; la renovación de la creación se asocia al reino y a la nueva creación."
+    },
+    {
+      "id": "Rom-11-11",
+      "title": "Todo Israel será salvo",
+      "summary": "El endurecimiento parcial de Israel durará hasta que entre la plenitud de los gentiles; después las ramas naturales serán injertadas de nuevo y todo Israel será salvo cuando venga de Sion el Libertador y quite sus pecados según el pacto.",
+      "passages": [
+        "11:11-12",
+        "11:15",
+        "11:23-29"
+      ],
+      "status": "parcial",
+      "tags": [
+        "restauracion_israel",
+        "pacto",
+        "segunda_venida",
+        "ultimos_tiempos"
+      ],
+      "note": "El endurecimiento parcial y la entrada de gentiles están en curso; la conversión nacional de Israel se vincula a la venida del Libertador (Zac 12:10). Otros entienden 'todo Israel' como la iglesia o el remanente elegido a lo largo de la historia."
+    },
+    {
+      "id": "Rom-16-20",
+      "title": "Dios aplastará pronto a Satanás",
+      "summary": "El Dios de paz aplastará pronto a Satanás bajo los pies de los creyentes.",
+      "passages": [
+        "16:20"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "reino"
+      ],
+      "note": "Eco de Gén 3:15. Tiene una aplicación cercana en la victoria sobre los que causaban divisiones en Roma, pero la derrota definitiva de Satanás (Ap 20:1-3, 10) sigue pendiente."
+    }
+  ]
+}

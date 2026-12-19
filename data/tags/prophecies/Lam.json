@@ -1,0 +1,15 @@
+{
+  "book": "Lam",
+  "prophecies": [
+    {
+      "id": "Lam-4-21",
+      "title": "La copa pasará a Edom; fin del castigo de Sion",
+      "summary": "Edom, que se alegra de la caída de Jerusalén, también beberá la copa del juicio y será descubierto en su pecado, mientras que el castigo de Sion llega a su fin y su exilio no se prolongará.",
+      "passages": ["4:21-22"],
+      "status": "cumplida",
+      "tags": ["juicio_naciones", "restauracion_israel", "exilio"],
+      "fulfillment": ["Mal 1:3-4", "Ezra 1:1-4"],
+      "note": "Edom fue devastado en el siglo VI a. C. (compárese Jeremías 49:7-22 y Abdías) y los judíos regresaron del exilio con el decreto de Ciro."
+    }
+  ]
+}

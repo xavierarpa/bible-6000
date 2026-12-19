@@ -1,0 +1,99 @@
+{
+  "book": "Mal",
+  "typologies": [
+    {
+      "id": "mal-mensajero-del-pacto",
+      "title": "El mensajero que prepara el camino del Señor",
+            "type": "Persona",
+      "passages": ["3:1"],
+      "antitype": "Juan el Bautista como precursor, y Cristo, el Señor y mensajero del pacto que llega a su templo (Mt 11:10; Mc 1:2; Lc 1:76)",
+      "note": "Malaquías anuncia un mensajero que preparará el camino y luego la llegada repentina del Señor a su templo. El Nuevo Testamento aplica el pasaje a Juan el Bautista y lo identifica con la venida de Cristo."
+    },
+    {
+      "id": "mal-elias-que-vendra",
+      "title": "Elías que ha de venir antes del día del Señor",
+            "type": "Persona",
+      "passages": ["4:5-6"],
+      "antitype": "Juan el Bautista, que viene con el espíritu y el poder de Elías (Mt 11:14; Mt 17:11-13; Lc 1:17)",
+      "note": "El profeta Elías es anunciado como precursor del día grande del Señor. Jesús identifica a Juan el Bautista con ese Elías que había de venir."
+    },
+    {
+      "id": "mal-sol-de-justicia",
+      "title": "El sol de justicia que nace con salvación",
+            "type": "Objeto",
+      "passages": ["4:2"],
+      "antitype": "Cristo, la luz que nace de lo alto para sanar y guiar a los suyos (Lc 1:78-79; Jn 8:12; Ap 22:16)",
+      "note": "La justicia de Dios aparece como un sol que sale con sanidad en sus alas. Zacarías aplica la imagen del amanecer de lo alto a la venida del Mesías."
+    },
+    {
+      "id": "mal-ofrenda-pura",
+      "title": "La ofrenda pura entre las naciones",
+            "type": "Institución",
+      "passages": ["1:11"],
+      "antitype": "La iglesia de entre las naciones, sacerdocio santo que ofrece sacrificios espirituales (Ro 15:16; Fil 4:18; 1 P 2:5)",
+      "note": "Dios declara que en todo lugar se le ofrece incienso y ofrenda pura en su nombre. Pablo se presenta como ministro de los gentiles y la iglesia ofrece sacrificios aceptables a Dios. Lectura tradicional: el versículo habla de ofrendas entre las naciones; llevarlo a la iglesia es interpretación."
+    },
+    {
+      "id": "mal-fuego-refinador",
+      "title": "El fuego del refinador y el jabón del lavandero",
+            "type": "Objeto",
+      "passages": ["3:2-3"],
+      "antitype": "El Espíritu Santo y el fuego que purifica al pueblo de Dios (Mt 3:11; 1 P 1:7)",
+      "note": "El Señor vendrá como fuego de refinador que purifica a los hijos de Leví. Juan anuncia que Cristo bautizará con el Espíritu Santo y con fuego, y Pedro habla de la fe probada por fuego."
+    },
+    {
+      "id": "mal-tesoro-propio",
+      "title": "El pueblo que es propiedad especial del Señor",
+            "type": "Objeto",
+      "passages": ["3:16-17"],
+      "antitype": "La iglesia, pueblo propio de Dios y tesoro suyo (Ex 19:5; Tit 2:14; 1 P 2:9)",
+      "note": "Los que temen al Señor son escritos en un libro de memoria y serán suyos como joyas el día que él actúe. Pedro aplica a la iglesia el lenguaje de pueblo propio y posesión de Dios."
+    },
+    {
+      "id": "mal-pacto-levi",
+      "title": "El pacto del sacerdocio de Leví",
+      "type": "Institución",
+      "passages": ["2:4-7"],
+      "antitype": "El sacerdocio de Cristo, mejor que el de Leví, según el orden de Melquisedec (Heb 7:11-17; Heb 8:6)",
+      "note": "Dios recuerda su pacto de vida y paz con Leví y la enseñanza fiel que salía de los labios del sacerdote. El sacerdocio levítico apunta al sacerdocio perfecto del Hijo."
+    },
+    {
+      "id": "mal-ofrenda-agradable",
+      "title": "La ofrenda de Judá y de Jerusalén agradable a Dios",
+      "type": "Institución",
+      "passages": ["3:4"],
+      "antitype": "Cristo, que se entregó como ofrenda y sacrificio agradable a Dios (Ef 5:2; Heb 10:5-10)",
+      "note": "La ofrenda de Judá y de Jerusalén será grata al Señor como en los días antiguos. El sacrificio de Cristo es la ofrenda que da olor agradable a Dios."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["4:1-3"],
+      "reason": "Descripción directa del día ardiente como horno y del juicio final; es escatología sin figura tipológica."
+    },
+    {
+      "passages": ["4:4"],
+      "reason": "Exhortación directa a recordar la ley de Moisés; es mandato, no tipo."
+    },
+    {
+      "passages": ["1:2-5"],
+      "reason": "Contraste entre Jacob y Esaú y los destinos de Edom e Israel. Es un argumento sobre el amor de elección de Dios hacia una nación concreta, sin tipo bíblico identificable que proyecte a Cristo o a la iglesia."
+    },
+    {
+      "passages": ["2:10-16"],
+      "reason": "Exhortación ética sobre el matrimonio, la fidelidad y el divorcio. Es enseñanza directa para la vida del pueblo, sin figura que apunte a una realidad neotestamentaria."
+    },
+    {
+      "passages": ["3:8-12"],
+      "reason": "Mandato sobre los diezmos y las ofrendas al templo. Aunque el Nuevo Testamento habla de generosidad (2 Co 9:6-7), no hay un paralelo tipológico claro con el diezmo en el texto neotestamentario."
+    },
+    {
+      "passages": ["3:6"],
+      "reason": "Afirmación de la inmutabilidad de Dios. Es un atributo divino enseñado directamente, no una figura o tipo que señale otra realidad."
+          },
+          {
+            "passages": ["1:14"],
+            "reason": "El animal sin defecto ya está tratado en lev-cordero-sin-defecto (Lv 22:19); el reproche por ofrecer un animal dañado no añade otra figura."
+    }
+  ]
+}

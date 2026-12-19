@@ -1,0 +1,54 @@
+{
+  "book": "Hag",
+  "prophecies": [
+    {
+      "id": "Hag-2-6",
+      "title": "La gloria postrera de esta casa",
+      "summary": "Dios sacudirá cielos, tierra y naciones; vendrán sus tesoros, llenará de gloria el templo y la gloria postrera superará a la primera.",
+      "passages": [
+        "2:6-9"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "segunda_venida",
+        "ultimos_tiempos"
+      ],
+      "fulfillment": [
+        "Heb 12:26-27"
+      ],
+      "note": "Cristo honró el segundo templo con su presencia (Luke 2:27-32), pero Hebreos aplica la sacudida final de cielos y tierra al futuro."
+    },
+    {
+      "id": "Hag-2-18",
+      "title": "Desde este día os bendeciré",
+      "summary": "A partir del día en que se pusieron los cimientos del templo, Dios promete bendecir las cosechas que antes había castigado.",
+      "passages": [
+        "2:18-19"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "note": "Promesa inmediata para la comunidad que reconstruía el templo."
+    },
+    {
+      "id": "Hag-2-21",
+      "title": "Caída de los reinos y Zorobabel como anillo de sello",
+      "summary": "Dios trastornará los tronos de las naciones y en aquel día hará de Zorobabel, su siervo escogido, como su anillo de sello.",
+      "passages": [
+        "2:21-23"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "juicio_naciones",
+        "segunda_venida"
+      ],
+      "fulfillment": [
+        "Matt 1:12-13"
+      ],
+      "note": "Zorobabel restaura el sello de la línea davídica (anulado en Jer 22:24) y es antepasado de Cristo; el derrocamiento de los reinos aguarda la venida del Mesías."
+    }
+  ]
+}

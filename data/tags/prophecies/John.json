@@ -1,0 +1,377 @@
+{
+  "book": "John",
+  "prophecies": [
+    {
+      "id": "John-1-33",
+      "title": "El que bautizará con el Espíritu Santo",
+      "summary": "Dios revela a Juan el Bautista que aquel sobre quien vea descender y permanecer el Espíritu es quien bautizará con el Espíritu Santo.",
+      "passages": [
+        "1:33"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "John 1:32",
+        "Acts 2:1-4"
+      ]
+    },
+    {
+      "id": "John-1-42",
+      "title": "Serás llamado Cefas",
+      "summary": "Jesús anuncia a Simón, hijo de Juan, que será llamado Cefas, es decir, Pedro.",
+      "passages": [
+        "1:42"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Matt 16:18"
+      ]
+    },
+    {
+      "id": "John-1-50",
+      "title": "Verán el cielo abierto y a los ángeles sobre el Hijo del Hombre",
+      "summary": "Jesús anuncia a Natanael que verá cosas mayores: el cielo abierto y los ángeles de Dios subiendo y bajando sobre el Hijo del Hombre.",
+      "passages": [
+        "1:50-51"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "John 2:11"
+      ],
+      "note": "Alusión a la escalera de Jacob (Gen 28:12): Jesús como enlace entre cielo y tierra, revelado en sus señales y su glorificación. Algunos lo leen también escatológicamente."
+    },
+    {
+      "id": "John-2-19",
+      "title": "Muerte y resurrección: el templo levantado en tres días",
+      "summary": "Jesús anuncia que levantará en tres días el templo de su cuerpo, que el Hijo del Hombre será levantado como la serpiente de Moisés, que pondrá su vida para volver a tomarla y que, tras un poco de tiempo sin verle, los discípulos volverán a verle con gozo.",
+      "passages": [
+        "2:19-22",
+        "3:14",
+        "8:28",
+        "10:11",
+        "10:15",
+        "10:17-18",
+        "12:23-24",
+        "12:32-33",
+        "14:18-19",
+        "16:16-22"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "John 18:32",
+        "John 19:16-30",
+        "John 20:19-20"
+      ],
+      "note": "Se agrupan los anuncios joánicos de la pasión: el templo destruido (2:19), ser 'levantado' (3:14; 8:28; 12:32-33), el buen pastor (cap. 10), el grano de trigo (12:24) y el 'poco de tiempo' (16:16-22)."
+    },
+    {
+      "id": "John-4-21",
+      "title": "Ni en este monte ni en Jerusalén",
+      "summary": "Jesús anuncia a la samaritana que llega la hora, y ya ha llegado, en que se adorará al Padre en espíritu y en verdad, sin depender de Gerizim ni de Jerusalén.",
+      "passages": [
+        "4:21-23"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "pacto",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 8:14-17"
+      ],
+      "note": "Inaugurado con la obra de Cristo y la venida del Espíritu; el culto del templo cesó con su destrucción en el año 70."
+    },
+    {
+      "id": "John-4-50",
+      "title": "Tu hijo vive",
+      "summary": "Jesús asegura al oficial del rey que su hijo, enfermo en Capernaúm, vivirá.",
+      "passages": [
+        "4:50"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "John 4:51-53"
+      ]
+    },
+    {
+      "id": "John-5-28",
+      "title": "La resurrección de los muertos en el día postrero",
+      "summary": "Jesús anuncia que llega la hora en que todos los que están en los sepulcros oirán su voz y saldrán, unos a resurrección de vida y otros de condenación, y que él resucitará a los suyos en el día postrero, cuando su palabra juzgará a quien la rechace.",
+      "passages": [
+        "5:28-29",
+        "6:39-40",
+        "6:44",
+        "6:54",
+        "12:48"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "juicio_naciones",
+        "segunda_venida"
+      ],
+      "note": "5:25 ('y ahora es') se refiere a la vida espiritual presente y no se incluye. Muchos futuristas distinguen la resurrección de los justos y la de los injustos separadas por el milenio (Rev 20:4-6)."
+    },
+    {
+      "id": "John-5-43",
+      "title": "Otro vendrá en su propio nombre y lo recibiréis",
+      "summary": "Jesús advierte que, habiéndole rechazado a él, sus oyentes recibirán a otro que venga en su propio nombre.",
+      "passages": [
+        "5:43"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "juicio_israel"
+      ],
+      "note": "La lectura futurista lo aplica al anticristo (2Thess 2:3-10). Otros lo ven cumplido en falsos mesías como Simón bar Kojba."
+    },
+    {
+      "id": "John-6-62",
+      "title": "Me voy al Padre",
+      "summary": "Jesús anuncia que el Hijo del Hombre subirá adonde estaba antes, que va al que lo envió y que los judíos lo buscarán sin hallarlo, porque adonde él va ellos no pueden ir.",
+      "passages": [
+        "6:62",
+        "7:33-34",
+        "8:21",
+        "13:33",
+        "16:28",
+        "20:17"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Acts 1:9-11"
+      ]
+    },
+    {
+      "id": "John-6-70",
+      "title": "Uno de vosotros me entregará",
+      "summary": "Jesús anuncia que uno de los doce elegidos es un diablo y lo entregará, y en la cena señala a Judas con el bocado mojado.",
+      "passages": [
+        "6:70-71",
+        "13:18-19",
+        "13:21-27"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "primera_venida",
+        "personal"
+      ],
+      "fulfillment": [
+        "John 18:2-5"
+      ]
+    },
+    {
+      "id": "John-7-38",
+      "title": "El Espíritu Consolador será enviado",
+      "summary": "Jesús anuncia que de los creyentes correrán ríos de agua viva, el Espíritu que recibirían tras su glorificación, y promete otro Consolador, el Espíritu de verdad, que el Padre enviará en su nombre para enseñarles, dar testimonio de él, convencer al mundo y guiarles a toda verdad.",
+      "passages": [
+        "7:38-39",
+        "14:16-17",
+        "14:26",
+        "15:26",
+        "16:7-15"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "iglesia",
+        "pacto"
+      ],
+      "fulfillment": [
+        "John 20:22",
+        "Acts 2:1-4",
+        "Acts 2:33"
+      ]
+    },
+    {
+      "id": "John-10-16",
+      "title": "Otras ovejas: un rebaño y un pastor",
+      "summary": "Jesús anuncia que tiene otras ovejas fuera de este redil que también traerá, y que habrá un solo rebaño y un solo pastor.",
+      "passages": [
+        "10:16"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 10:44-48",
+        "Acts 15:7-9"
+      ],
+      "note": "La incorporación de los gentiles comenzó en Hechos y continúa."
+    },
+    {
+      "id": "John-11-4",
+      "title": "La enfermedad de Lázaro no es para muerte",
+      "summary": "Jesús anuncia que la enfermedad de Lázaro no terminará en muerte sino que servirá para la gloria de Dios, que va a despertarlo y que su hermano resucitará.",
+      "passages": [
+        "11:4",
+        "11:11",
+        "11:23"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "John 11:43-44"
+      ],
+      "note": "Marta entiende 11:23 de la resurrección final (11:24); Jesús lo cumple ese mismo día."
+    },
+    {
+      "id": "John-11-50",
+      "title": "La profecía de Caifás",
+      "summary": "Sin saberlo, el sumo sacerdote profetiza que conviene que un hombre muera por el pueblo; Juan explica que Jesús moriría por la nación y para reunir en uno a los hijos de Dios dispersos.",
+      "passages": [
+        "11:50-52"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "mesianica",
+        "primera_venida",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "John 19:30",
+        "Acts 10:44-48"
+      ],
+      "note": "La muerte sustitutoria ya se cumplió; la reunión de los hijos de Dios dispersos está en curso."
+    },
+    {
+      "id": "John-12-31",
+      "title": "El príncipe de este mundo será echado fuera",
+      "summary": "Jesús anuncia que llega el juicio de este mundo y que su príncipe será echado fuera, pues ya está juzgado y no tiene nada en él.",
+      "passages": [
+        "12:31",
+        "14:30",
+        "16:11"
+      ],
+      "status": "parcial",
+      "tags": [
+        "ultimos_tiempos",
+        "segunda_venida"
+      ],
+      "note": "La derrota decisiva ocurre en la cruz (Col 2:15); la expulsión definitiva de Satanás se espera tras la segunda venida (Rev 20:10)."
+    },
+    {
+      "id": "John-13-36",
+      "title": "Pedro le seguirá: anuncio de su muerte",
+      "summary": "Jesús anuncia a Pedro que le seguirá más tarde y que, siendo viejo, extenderá las manos y otro lo llevará adonde no quiera, señalando la muerte con que glorificaría a Dios.",
+      "passages": [
+        "13:36",
+        "21:18-19"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "2Pet 1:14"
+      ],
+      "note": "La Escritura no narra su muerte; la tradición antigua afirma que Pedro fue crucificado en Roma hacia el año 64-67."
+    },
+    {
+      "id": "John-13-38",
+      "title": "Pedro lo negará tres veces",
+      "summary": "Jesús anuncia a Pedro que antes de que cante el gallo lo negará tres veces.",
+      "passages": [
+        "13:38"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "John 18:17",
+        "John 18:25-27"
+      ]
+    },
+    {
+      "id": "John-14-2",
+      "title": "Volveré y os tomaré conmigo",
+      "summary": "Jesús promete que va a preparar lugar en la casa de su Padre y que volverá para tomar consigo a los suyos; a Pedro le habla del discípulo amado como uno que podría quedar hasta su venida.",
+      "passages": [
+        "14:2-3",
+        "21:22-23"
+      ],
+      "status": "puede_cumplirse",
+      "tags": [
+        "segunda_venida",
+        "iglesia"
+      ],
+      "note": "Muchos futuristas ven en 14:3 el arrebatamiento de la iglesia. 21:23 aclara que no se predijo que el discípulo no moriría, pero da por cierta la venida."
+    },
+    {
+      "id": "John-15-20",
+      "title": "Os perseguirán y os expulsarán de las sinagogas",
+      "summary": "Jesús anuncia que el mundo perseguirá a sus discípulos como lo persiguió a él, que los expulsarán de las sinagogas y que algunos los matarán creyendo servir a Dios.",
+      "passages": [
+        "15:20-21",
+        "16:2-4",
+        "16:33"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "iglesia",
+        "personal"
+      ],
+      "fulfillment": [
+        "Acts 7:58-60",
+        "Acts 8:1-3",
+        "Acts 26:9-11"
+      ]
+    },
+    {
+      "id": "John-16-32",
+      "title": "Seréis esparcidos y me dejaréis solo",
+      "summary": "Jesús anuncia que llega la hora en que los discípulos serán dispersados, cada uno a lo suyo, y lo dejarán solo.",
+      "passages": [
+        "16:32"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 26:56",
+        "Mark 14:50"
+      ]
+    },
+    {
+      "id": "John-21-6",
+      "title": "Echad la red a la derecha y hallaréis",
+      "summary": "El Resucitado indica a los discípulos que echen la red a la derecha de la barca y encontrarán peces.",
+      "passages": [
+        "21:6"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "John 21:8-11"
+      ]
+    }
+  ]
+}

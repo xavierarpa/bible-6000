@@ -1,0 +1,29 @@
+{
+  "items": {
+    "2cor-tablas-piedra-corazones": {
+      "title": "The tablets of stone and the tablets of the heart",
+      "antitype": "The letter of Christ, written by the Spirit of the living God on tablets of human hearts (2 Cor 3:3)",
+      "note": "Paul explicitly contrasts not on tablets of stone with on tablets of human hearts, against the background of the tablets of the law (Exod 31:18; 32:15-16). The relation to the law written on the heart (Jer 31:33; Ezek 36:26) is interpretive: 2 Cor 3:3 does not quote those texts."
+    },
+    "2cor-eva-iglesia-desposada": {
+      "title": "Eve deceived and the church, a virgin betrothed to Christ",
+      "antitype": "The church, presented as a pure virgin to one husband, Christ, exposed like Eve to being deceived by the serpent's cunning and led away from the simplicity and purity of devotion (2 Cor 11:2-3)",
+      "note": "Explicit anchor in Gen 3:13 (Eve was deceived by the serpent's cunning). The Eve-church comparison is interpretive: Paul uses Eve as an example of danger, not as a direct prefiguring of the church."
+    },
+    "2cor-velo-moises": {
+      "title": "Moses' veil and the covered heart",
+      "antitype": "The veil that the Lord removes when one turns to him, through the work of the Spirit (2 Cor 3:17)",
+      "note": "Paul takes Moses' veil (Exod 34:33-35) as a symbol of Israel's hardened mind before the law. Reading the veil as a type of the Spirit who removes it is Pauline and interpretive tradition, not a direct correspondence to the Exodus text."
+    },
+    "2cor-templo-dios-vivo": {
+      "title": "The church, temple of the living God",
+      "antitype": "The church as the temple of the living God, God's dwelling in the midst of his people (2 Cor 6:16; 1 Cor 3:16)",
+      "note": "Paul combines Lev 26:12 and Ezek 37:27 to say the community is God's temple. See 1cor-templo-iglesia."
+    },
+    "2cor-sacrificio-pecado": {
+      "title": "Christ made sin for us, an offering for sin",
+      "antitype": "Christ, without sin, made sin for us as the sacrifice that takes away sin (2 Cor 5:21; Heb 9:26)",
+      "note": "Background of the sin offering (Lev 4:1-35; 16:21-22). The parallel is of sacrifice, not a textual quotation."
+    }
+  }
+}

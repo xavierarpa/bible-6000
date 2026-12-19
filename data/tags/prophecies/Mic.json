@@ -1,0 +1,248 @@
+{
+  "book": "Mic",
+  "prophecies": [
+    {
+      "id": "Mic-1-2",
+      "title": "Samaria reducida a escombros",
+      "summary": "El Señor descenderá en juicio y convertirá Samaria en un montón de ruinas, destrozando sus ídolos por la idolatría de Israel.",
+      "passages": [
+        "1:2-7"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 17:5-6",
+        "2Kgs 18:9-11"
+      ],
+      "note": "Asiria tomó Samaria en el 722 a. C."
+    },
+    {
+      "id": "Mic-1-8",
+      "title": "La invasión llega hasta las puertas de Jerusalén",
+      "summary": "La herida de Samaria alcanzará a Judá: un conquistador recorrerá las ciudades de la Sefelá y sus hijos irán al exilio.",
+      "passages": [
+        "1:8-16"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 18:13-17"
+      ],
+      "note": "Senaquerib arrasó Laquis y las ciudades de Judá en el 701 a. C.; el exilio de Judá llegó después con Babilonia."
+    },
+    {
+      "id": "Mic-2-3",
+      "title": "Desastre contra los que acaparan tierras",
+      "summary": "Dios trama una calamidad contra quienes roban campos y casas: perderán su heredad y no tendrán parte en la tierra.",
+      "passages": [
+        "2:3-5",
+        "2:10"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 25:11-12"
+      ],
+      "note": "Cumplido con la deportación babilónica de Judá."
+    },
+    {
+      "id": "Mic-2-12",
+      "title": "El remanente reunido con su Rey al frente",
+      "summary": "Dios reunirá al remanente de Jacob como un rebaño; uno que abre brecha irá delante y su Rey, el Señor, los guiará.",
+      "passages": [
+        "2:12-13"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "mesianica",
+        "segunda_venida"
+      ],
+      "note": "Muchos ven al que abre camino como el Mesías al frente del Israel restaurado."
+    },
+    {
+      "id": "Mic-3-4",
+      "title": "Sion arada como un campo",
+      "summary": "Por la corrupción de jefes, sacerdotes y profetas, Dios callará y Jerusalén quedará en ruinas, con el monte del templo hecho bosque.",
+      "passages": [
+        "3:4-7",
+        "3:9-12"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "Jer 26:18",
+        "2Kgs 25:8-10"
+      ],
+      "note": "Jeremías cita esta profecía; se cumplió en el 586 a. C. y de nuevo en el 70 d. C."
+    },
+    {
+      "id": "Mic-4-1",
+      "title": "El monte de la casa del Señor en los últimos días",
+      "summary": "En los postreros días las naciones subirán a Sion para aprender del Señor, que juzgará entre los pueblos; cesará la guerra y cada uno vivirá en paz.",
+      "passages": [
+        "4:1-4"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "reino"
+      ],
+      "note": "Paralelo de Isa 2:2-4; describe el reino mesiánico."
+    },
+    {
+      "id": "Mic-4-6",
+      "title": "El Señor reinará sobre el remanente en Sion",
+      "summary": "Dios reunirá a los cojos y dispersos, hará de ellos una nación fuerte y reinará en el monte Sion para siempre; el antiguo dominio volverá a Jerusalén.",
+      "passages": [
+        "4:6-8"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "reino",
+        "ultimos_tiempos"
+      ]
+    },
+    {
+      "id": "Mic-4-10",
+      "title": "Exilio a Babilonia y rescate desde allí",
+      "summary": "Sion saldrá de la ciudad e irá hasta Babilonia, pero allí el Señor la librará de sus enemigos.",
+      "passages": [
+        "4:10"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "exilio",
+        "juicio_israel",
+        "restauracion_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 25:11",
+        "Ezra 1:1-4"
+      ],
+      "note": "Anunciado más de un siglo antes, cuando Asiria era la potencia dominante."
+    },
+    {
+      "id": "Mic-4-11",
+      "title": "Las naciones reunidas contra Sion serán trilladas",
+      "summary": "Muchas naciones se juntan contra Sion sin conocer el plan de Dios, que las ha reunido como gavillas para que su pueblo las trille.",
+      "passages": [
+        "4:11-13"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "juicio_naciones",
+        "ultimos_tiempos"
+      ]
+    },
+    {
+      "id": "Mic-5-1",
+      "title": "Golpearán en la mejilla al juez de Israel",
+      "summary": "En medio de un asedio, herirán con vara en la mejilla al juez de Israel.",
+      "passages": [
+        "5:1"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 27:30",
+        "Mark 15:19"
+      ],
+      "note": "Algunos lo refieren al rey Sedequías durante el asedio babilónico; muchos lo leen junto a 5:2 como la humillación del Mesías."
+    },
+    {
+      "id": "Mic-5-2",
+      "title": "El gobernante nacerá en Belén",
+      "summary": "De la pequeña Belén Efrata saldrá el que gobernará a Israel, cuyo origen es desde la eternidad.",
+      "passages": [
+        "5:2"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 2:1-6",
+        "John 7:42"
+      ]
+    },
+    {
+      "id": "Mic-5-3",
+      "title": "El Pastor de Israel, grande hasta los confines de la tierra",
+      "summary": "Israel será dejado hasta que dé a luz la que ha de dar a luz; luego el resto volverá y el Mesías pastoreará con poder, siendo él la paz de su pueblo frente al invasor.",
+      "passages": [
+        "5:3-6"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "segunda_venida",
+        "restauracion_israel",
+        "reino"
+      ],
+      "note": "El abandono temporal de Israel ya ocurre; el regreso del resto y el pastoreo universal esperan la segunda venida."
+    },
+    {
+      "id": "Mic-5-7",
+      "title": "El remanente de Jacob entre las naciones y la purificación final",
+      "summary": "El remanente será rocío y león entre los pueblos; Dios quitará de Israel armas, hechicerías e ídolos y se vengará de las naciones desobedientes.",
+      "passages": [
+        "5:7-15"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "juicio_naciones",
+        "ultimos_tiempos"
+      ]
+    },
+    {
+      "id": "Mic-6-13",
+      "title": "Ruina de la ciudad injusta",
+      "summary": "Por sus fraudes y la herencia de Omri y Acab, la ciudad comerá sin saciarse, sembrará sin cosechar y quedará desolada ante las naciones.",
+      "passages": [
+        "6:13-16",
+        "7:4"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 25:1-11"
+      ]
+    },
+    {
+      "id": "Mic-7-8",
+      "title": "Sion se levantará y su enemiga será humillada",
+      "summary": "Aunque caída, Sion verá la justicia de Dios: sus muros serán reedificados, sus fronteras ampliadas, los pueblos acudirán y las naciones temblarán, mientras Dios perdona y cumple lo jurado a Abraham y Jacob.",
+      "passages": [
+        "7:8-13",
+        "7:15-20"
+      ],
+      "status": "parcial",
+      "tags": [
+        "restauracion_israel",
+        "pacto",
+        "juicio_naciones",
+        "ultimos_tiempos"
+      ],
+      "note": "Hubo un cumplimiento parcial con el regreso y la reconstrucción de los muros (Neh 6:15); la extensión de las fronteras y la sumisión de las naciones siguen pendientes."
+    }
+  ]
+}

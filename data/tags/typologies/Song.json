@@ -1,0 +1,151 @@
+{
+  "book": "Song",
+  "typologies": [
+    {
+      "id": "song-amado-amada",
+      "title": "El amado y la amada, Cristo y su esposa",
+      "type": "Persona",
+      "passages": ["2:16", "6:3"],
+      "antitype": "Cristo y su iglesia, unidos como esposo y esposa (Ef 5:25-32; Ap 19:7)",
+      "note": "La tradición cristiana lee el cantar como imagen de la relación entre Cristo y su pueblo. Pablo aplica la unión de esposo y esposa a Cristo y la iglesia."
+    },
+    {
+      "id": "song-rosa-de-saron",
+      "title": "La rosa de Sarón y el lirio de los valles",
+      "type": "Objeto",
+      "passages": ["2:1"],
+      "antitype": "Cristo, la flor que florece en medio de la aridez (Is 11:1; Jn 15:5)",
+      "note": "La amada se describe como flor humilde entre espinos. Muchos comentaristas leen en ella la humildad y belleza de Cristo, renuevo de Isaí."
+    },
+    {
+      "id": "song-salomon-corona",
+      "title": "El rey Salomón coronado el día de su boda",
+      "type": "Persona",
+      "passages": ["3:11"],
+      "antitype": "Cristo, el Rey coronado en el día de su gozo (Mt 12:42; Ap 19:12)",
+      "note": "Jesús se presenta como uno mayor que Salomón (Mt 12:42). Salomón es tipo del rey pacífico y sabio."
+    },
+    {
+      "id": "song-esposa-hermosa",
+      "title": "La esposa sin defecto",
+      "type": "Persona",
+      "passages": ["4:7"],
+      "antitype": "La iglesia, santificada y sin mancha ni arruga (Ef 5:27)",
+      "note": "El amado declara que la amada es toda hermosa y sin defecto. Pablo describe a la iglesia que Cristo presenta a sí mismo, gloriosa y sin mancha."
+    },
+    {
+      "id": "song-jardin-cerrado",
+      "title": "El jardín cerrado",
+      "type": "Lugar",
+      "passages": ["4:12"],
+      "antitype": "La iglesia, pueblo apartado para el esposo y guardado para él (2 Cor 11:2)",
+      "note": "La esposa es jardín cerrado y fuente sellada, reservada para el amado. Pablo habla de presentar a la iglesia como una virgen pura a Cristo."
+    },
+    {
+      "id": "song-viento-del-norte",
+      "title": "El viento que sopla sobre el jardín",
+      "type": "Objeto",
+      "passages": ["4:16"],
+      "antitype": "El Espíritu Santo que sopla y da vida (Jn 3:8; Hch 2:2)",
+      "note": "La amada pide que el viento sople sobre su jardín para que broten los aromas. Jesús compara la obra del Espíritu con el viento que sopla donde quiere."
+    },
+    {
+      "id": "song-amor-fuerte-como-muerte",
+      "title": "El amor fuerte como la muerte",
+      "type": "Cristo",
+      "passages": ["8:6-7"],
+      "antitype": "El amor de Cristo que se entrega hasta la muerte y no puede ser apagado (Ro 8:35-39; Jn 15:13)",
+      "note": "El amor es fuerte como la muerte y las muchas aguas no pueden apagarlo. Cristo muestra este amor entregándose por los suyos."
+    },
+    {
+      "id": "song-manojo-de-mirra",
+      "title": "El manojo de mirra entre los pechos del amado",
+      "type": "Objeto",
+      "passages": ["1:13"],
+      "antitype": "Cristo, cuya mirra acompaña su nacimiento y su sepultura (Mt 2:11; Jn 19:39)",
+      "note": "Lectura tradicional: la mirra es perfume de amor y de sepultura. El texto la presenta solo como símbolo de la cercanía del amado."
+    },
+    {
+      "id": "song-manzano-entre-arboles",
+      "title": "Como el manzano entre los árboles del bosque",
+      "type": "Persona",
+      "passages": ["2:3"],
+      "antitype": "Cristo, el amado que da sombra y dulzura a su esposa (lectura cristiana tradicional)",
+      "note": "Lectura tradicional del cantar como imagen de Cristo, que da reposo y fruto a quienes se acogen a él. No hay cita del NT."
+    },
+    {
+      "id": "song-banquete-nupcial",
+      "title": "El banquete de los amigos del esposo",
+      "type": "Institución",
+      "passages": ["5:1"],
+      "antitype": "El banquete de bodas del Cordero, al que son llamados los creyentes (Ap 19:7-9)",
+      "note": "El esposo invita a comer y beber con los amigos. Apocalipsis describe las bodas del Cordero y la cena a la que son llamados los invitados."
+    },
+    {
+      "id": "song-sube-como-alba",
+      "title": "La que sube como el alba, hermosa como la luna",
+      "type": "Persona",
+      "passages": ["6:10"],
+      "antitype": "La iglesia, esposa gloriosa que resplandece con la gloria de Dios (Ef 5:27; Ap 21:2)",
+      "note": "Lectura tradicional de la esposa resplandeciente. Apocalipsis describe a la esposa del Cordero adornada y gloriosa."
+    },
+    {
+      "id": "song-viga-de-cedro",
+      "title": "Las vigas de cedro de la casa",
+      "type": "Lugar",
+      "passages": ["1:17"],
+      "antitype": "La iglesia, casa espiritual edificada sobre Cristo, piedra viva (1 P 2:5; Ef 2:21)",
+      "note": "Lectura tradicional: la casa de cedro recuerda el templo de Salomón (1 R 6:9-18), y el templo es figura de la morada de Dios entre su pueblo. El texto habla solo de una casa y sus vigas."
+    },
+    {
+      "id": "song-sello-sobre-corazon",
+      "title": "El sello sobre el corazón y sobre el brazo",
+      "type": "Objeto",
+      "passages": ["8:6"],
+      "antitype": "El Espíritu Santo como sello que marca y garantiza a los creyentes (2 Co 1:22; Ef 1:13-14; Ef 4:30)",
+      "note": "Lectura tradicional: el sello es señal de propiedad y de garantía, que el Nuevo Testamento atribuye al Espíritu dado a los creyentes."
+    },
+    {
+      "id": "song-hermana-pequena-muro",
+      "title": "La hermana pequeña, muro o puerta",
+      "type": "Persona",
+      "passages": ["8:8-10"],
+      "antitype": "La iglesia formada también de los gentiles, unidos en paz a Cristo que derriba el muro intermedio (Ef 2:14-16; Hch 15:14)",
+      "note": "Lectura tradicional: la hermana aún sin pechos es el pueblo que todavía no ha sido llamado, y el muro o la puerta representan su vida entre los pueblos. Efesios aplica la imagen del muro derribado y la paz a judíos y gentiles."
+    },
+    {
+      "id": "song-vina-arrendada",
+      "title": "La viña de Salomón arrendada a labradores",
+      "type": "Lugar",
+      "passages": ["8:11-12"],
+      "antitype": "La viña de Dios confiada a labradores, que debe dar fruto a su dueño (Mt 21:33-41; Is 5:1-7)",
+      "note": "Lectura tradicional y alusiva: el cantar contrapone la viña arrendada de Salomón con la viña propia de la amada. La parábola de los labradores malvados usa la misma imagen de viña arrendada, pero no cita este pasaje."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["1:5-6"],
+      "reason": "Descripción de la apariencia y de la experiencia personal de la amada. Forzar una lectura tipológica aquí no tiene apoyo en el texto ni en el Nuevo Testamento."
+    },
+    {
+      "passages": ["2:7", "3:5", "8:4"],
+      "reason": "Refrán repetido sobre no despertar al amor. Su tema es el cuidado del amor en la relación, sin un paralelo tipológico claro en el Nuevo Testamento."
+    },
+    {
+      "passages": ["5:10-16"],
+      "reason": "Descripción física y poética del amado. Las lecturas alegóricas son arbitrarias y carecen de base en el resto de la Escritura."
+    },
+    {
+      "passages": ["7:1-9"],
+      "reason": "Descripción detallada del cuerpo de la amada. Es un texto de alabanza erótica sin tipo bíblico identificable; interpretarlo alegóricamente sería arbitrario."
+    },
+    {
+      "passages": ["2:14"],
+      "reason": "La paloma en las hendiduras de la peña es imagen de la amada. La asociación con el Espíritu por Mt 3:16 es solo analógica y no tiene apoyo en el texto."
+    },
+    {
+      "passages": ["8:14"],
+      "reason": "Llamado a huir al monte de las especias. Lecturas como imagen de la segunda venida son posteriores al texto y no están sostenidas por una cita del NT."
+    }
+  ]
+}

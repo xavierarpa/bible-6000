@@ -1,0 +1,57 @@
+{
+  "book": "2Tim",
+  "prophecies": [
+    {
+      "id": "2Tim-1-12",
+      "title": "Cristo juzgará a vivos y muertos en su manifestación",
+      "summary": "Cristo Jesús juzgará a los vivos y a los muertos en su manifestación y en su reino; en aquel día el Juez justo dará la corona de justicia a Pablo y a todos los que aman su venida.",
+      "passages": [
+        "1:12",
+        "1:18",
+        "2:12",
+        "4:1",
+        "4:8"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "reino",
+        "ultimos_tiempos"
+      ],
+      "note": "Las coronas se entregan en el tribunal de Cristo, tras la venida del Señor por los suyos; el reinado con él (2:12) corresponde al reino milenial."
+    },
+    {
+      "id": "2Tim-3-1",
+      "title": "Tiempos difíciles en los últimos días",
+      "summary": "En los últimos días vendrán tiempos peligrosos: hombres egoístas, avaros, soberbios y amantes de los placeres, con apariencia de piedad pero negando su poder; los malos irán de mal en peor, y llegará un tiempo en que no soportarán la sana doctrina y buscarán maestros a su gusto, volviéndose a las fábulas.",
+      "passages": [
+        "3:1-5",
+        "3:13",
+        "4:3-4"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "2Tim 3:5-8"
+      ],
+      "note": "Cumplida: los ??ltimos d?as? abarcan toda la era de la iglesia y Pablo ya ve estos rasgos en su tiempo (3:5-8, ?a estos evita?); se siguen repitiendo con un agravamiento hacia el final."
+    },
+    {
+      "id": "2Tim-4-6",
+      "title": "Pablo anuncia su partida inminente",
+      "summary": "Pablo declara que ya está siendo derramado como libación y que el tiempo de su partida ha llegado, confiando en que el Señor lo llevará a salvo a su reino celestial.",
+      "passages": [
+        "4:6",
+        "4:18"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "note": "Según la tradición, Pablo murió decapitado en Roma bajo Nerón, hacia el 67 d. C."
+    }
+  ]
+}

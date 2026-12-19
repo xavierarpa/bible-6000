@@ -1,0 +1,43 @@
+{
+  "book": "Col",
+  "typologies": [
+    {
+      "id": "col-sombras-realidad",
+      "title": "Las fiestas y sábados como sombra de lo que vendría",
+      "type": "Institución",
+      "passages": ["2:16-17"],
+      "antitype": "Cristo, que es la realidad de la sombra (Heb 8:5; 10:1)",
+      "note": "Pablo llama 'sombra' a las fiestas, lunas nuevas y sábados de la ley, y dice que el cuerpo pertenece a Cristo. Hebreos desarrolla la misma idea."
+    },
+    {
+      "id": "col-circuncision-bautismo",
+      "title": "La circuncisión y el bautismo",
+      "type": "Institución",
+      "passages": ["2:11-12"],
+      "antitype": "El bautismo como circuncisión de Cristo, que quita el cuerpo del pecado (Rom 6:3-4)",
+      "note": "La circuncisión (Gn 17:10-14) es el signo del pacto. Pablo la aplica a la circuncisión hecha por Cristo y la vincula al bautismo. Es una tipología explícita del propio texto."
+    },
+    {
+      "id": "col-templo-plenitud",
+      "title": "Cristo como morada de la plenitud de Dios",
+      "type": "Lugar",
+      "passages": ["2:9"],
+      "antitype": "Cristo como el verdadero templo (Jn 2:19-21)",
+      "note": "El templo y el tabernáculo eran la morada de la presencia de Dios. Que en Cristo habite toda la plenitud de la Deidad se lee como cumplimiento de ese tipo. La conexión es tradicional, no citada."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["3:9-10"],
+      "reason": "Despojarse del viejo hombre y vestirse del nuevo es una exhortación ética. El vestido aparece en Gn 3:21, pero Colosenses no lo cita ni lo vincula, así que no hay tipo declarado."
+    },
+    {
+      "passages": ["1:15"],
+      "reason": "Cristo como imagen de Dios evoca a Adán (Gn 1:26-27), pero Colosenses no lo desarrolla como tipología. Es más una afirmación cristológica."
+    },
+    {
+      "passages": ["1:20"],
+      "reason": "La reconciliación por la sangre de la cruz se asocia con el Día de la Expiación (Lv 16), pero el texto no lo menciona. Vínculo demasiado débil."
+    }
+  ]
+}

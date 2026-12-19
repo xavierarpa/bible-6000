@@ -1,0 +1,91 @@
+{
+  "book": "Zeph",
+  "typologies": [
+    {
+      "id": "zeph-sacrificio-del-senor",
+      "title": "El sacrificio preparado por el Señor",
+      "type": "Institución",
+      "passages": ["1:7"],
+      "antitype": "Cristo, el Cordero sacrificado por nosotros (Jn 1:29; 1 Co 5:7)",
+      "note": "Sofonías declara que el Señor ha preparado un sacrificio y consagrado a sus convidados. El Nuevo Testamento presenta a Cristo como el sacrificio que cumple y supera los sacrificios del antiguo pacto."
+    },
+    {
+      "id": "zeph-rey-en-medio",
+      "title": "El Rey de Israel en medio de su pueblo",
+      "type": "Persona",
+      "passages": ["3:15-17"],
+      "antitype": "Cristo, Dios con nosotros, que reina y salva a su pueblo (Mt 1:23; Jn 1:14)",
+      "note": "El Señor, Rey de Israel, habita en medio de Sion, la salva y se regocija sobre ella con cantos. Mateo aplica a Jesús el nombre Emanuel, Dios con nosotros."
+    },
+    {
+      "id": "zeph-lenguaje-purificado",
+      "title": "Los labios purificados y el servicio unánime",
+      "type": "Evento",
+      "passages": ["3:9"],
+      "antitype": "Pentecostés, cuando el Espíritu hace oír las maravillas de Dios en muchas lenguas (Hch 2:4-11)",
+      "note": "El Señor promete dar a los pueblos un labio puro para invocar su nombre y servirle de común acuerdo. En la tradición cristiana, Pentecostés se lee como reversión de la dispersión de Babel, donde se confundió la lengua (Gn 11:1-9)."
+    },
+    {
+      "id": "zeph-resto-humilde",
+      "title": "El remanente humilde que confía en el nombre del Señor",
+      "type": "Persona",
+      "passages": ["3:12-13"],
+      "antitype": "La iglesia, pueblo humilde que se refugia en el Señor y no practica la mentira (1 Co 1:27-28; Ro 11:5)",
+      "note": "Sofonías describe un resto humilde y pobre que se refugia en el nombre del Señor. Pablo muestra que Dios escogió a lo necio y débil del mundo, y que hay un remanente según la gracia."
+    },
+    {
+      "id": "zeph-dia-del-senor",
+      "title": "El día del Señor, día de ira y de angustia",
+      "type": "Evento",
+      "passages": ["1:14-16", "1:18"],
+      "antitype": "El día del Señor, juicio final en que ni la plata ni el oro librarán (1 Ts 5:2-3; 2 P 3:10)",
+      "note": "Sofonías describe el día de Jehová como día de ira, angustia y destrucción, en el que ni la plata ni el oro podrán librar. El Nuevo Testamento aplica la imagen del día del Señor al juicio final."
+    },
+    {
+      "id": "zeph-adoradores-de-cus",
+      "title": "Los adoradores de más allá de los ríos de Cus que traen ofrenda",
+      "type": "Persona",
+      "passages": ["3:10"],
+      "antitype": "Los gentiles que llegan a adorar al Señor, como el etíope que volvía de Jerusalén (Hch 8:27-39; Mt 2:11)",
+      "note": "Sofonías anuncia que desde más allá de los ríos de Cus vendrán los adoradores del Señor con su ofrenda. La lectura del etíope de Hechos 8 y de los magos de Mateo 2 como cumplimiento de esta promesa es tradicional; el texto apunta a la reunión de las naciones en el culto."
+    },
+    {
+      "id": "zeph-moab-como-sodoma",
+      "title": "Moab y Amón como Sodoma y Gomorra, destrucción perpetua",
+      "type": "Evento",
+      "passages": ["2:9"],
+      "antitype": "Sodoma y Gomorra, ejemplo de juicio para los impíos (Jud 7; 2 P 2:6)",
+      "note": "Sofonías compara la suerte de Moab y Amón con la de Sodoma y Gomorra, convertidas en un lugar de sal y maleza. Judas y Pedro usan la destrucción de esas ciudades como ejemplo del juicio venidero; la tipología es de advertencia y no una figura de salvación."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["1:2-6"],
+      "reason": "Oráculo de juicio contra Judá y Jerusalén por su idolatría. Es una denuncia histórica y moral sin paralelo tipológico directo."
+    },
+    {
+      "passages": ["1:8-13"],
+      "reason": "Juicio sobre los príncipes, la corte y los comerciantes de Jerusalén. Es una profecía de castigo ligada a su contexto histórico, sin figura tipológica identificable."
+    },
+    {
+      "passages": ["2:1-3"],
+      "reason": "Llamado a buscar al Señor y a la humildad antes del juicio. Es exhortación moral directa, no una prefiguración."
+    },
+    {
+      "passages": ["2:4-8", "2:10-15"],
+      "reason": "Oráculos de juicio contra Filistea, Moab, Amón, Etiopía y Asiria (el de Moab y Amón en 2:9 se trata aparte). Son profecías sobre naciones concretas, cumplidas en la historia antigua, sin tipo bíblico claro."
+    },
+    {
+      "passages": ["3:1-8"],
+      "reason": "Acusación contra Jerusalén por sus líderes corruptos y su rechazo a la corrección. Es una denuncia profética de pecado, no una figura tipológica."
+    },
+    {
+      "passages": ["3:11"],
+      "reason": "Promesa de que el pueblo ya no será avergonzado ni altivo en el monte santo. Es una promesa de restauración histórica de Israel, sin tipo neotestamentario claro (la ofrenda de los dispersos se trata en su propia entrada, 3:10)."
+    },
+    {
+      "passages": ["3:18-20"],
+      "reason": "Promesa de reunir a los afligidos y restaurar a Israel ante todos los pueblos. Su cumplimiento se enmarca en la restauración de Israel más que en una figura tipológica."
+    }
+  ]
+}

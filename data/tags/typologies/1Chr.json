@@ -1,0 +1,127 @@
+{
+  "book": "1Chr",
+  "typologies": [
+    {
+      "id": "1chr-linaje-davidico",
+      "title": "La promesa de un descendiente eterno de David",
+      "type": "Persona",
+      "passages": ["17:11-14"],
+      "antitype": "Cristo, hijo de David, cuyo trono es eterno (Lc 1:32-33; Hch 2:30; Heb 1:5)",
+      "note": "Dios promete a David un descendiente, de su linaje, que reinará para siempre. Heb 1:5 cita la promesa paralela de 2 Sam 7:14 para afirmar la filiación del Hijo; Lucas y Hechos aplican la promesa davídica a Jesús. Pasaje paralelo a 2 Sam 7."
+    },
+    {
+      "id": "1chr-salomon-constructor",
+      "title": "Salomón, hombre de paz que edifica la casa de Dios",
+      "type": "Persona",
+      "passages": ["22:9-10"],
+      "antitype": "Cristo, el Príncipe de paz que edifica la casa de Dios (Is 9:6; Zac 6:12-13; Jn 2:19-21)",
+      "note": "Su nombre significa 'pacífico' y su reinado trae descanso. Esta lectura tipológica es tradicional: Jesús es llamado Príncipe de paz y habla de su cuerpo como templo, pero el NT no identifica a Salomón con Cristo de forma explícita."
+    },
+    {
+      "id": "1chr-plano-templo",
+      "title": "El plano del templo recibido de Dios",
+      "type": "Objeto",
+      "passages": ["28:11-12", "28:19"],
+      "antitype": "La iglesia como casa espiritual edificada según el diseño de Dios (1 Pe 2:5; Ef 2:20-22; Heb 8:5)",
+      "note": "David entrega a Salomón el plano del templo y declara que el Señor se lo dio por escrito. Hebreos 8:5 habla del tabernáculo como copia de un modelo mostrado en el monte; la lectura de la iglesia como templo construido con piedras vivas es tradicional."
+    },
+    {
+      "id": "1chr-salmo-accion-gracias",
+      "title": "El salmo de acción de gracias de David",
+      "type": "Institución",
+      "passages": ["16:8", "16:34-36"],
+      "antitype": "La alabanza de la congregación redimida que da gracias al Señor (Ef 5:19-20; Col 3:16)",
+      "note": "David canta un salmo para dar gracias al Señor y el pueblo responde con amén y alabanza. Es una lectura tradicional: el NT no cita este pasaje, y el salmo se considera una compilación de fragmentos de los Salmos 96, 105 y 106."
+    },
+    {
+      "id": "1chr-arca-jerusalen",
+      "title": "El arca traída a la ciudad de David",
+      "type": "Objeto",
+      "passages": ["15:1-3"],
+      "antitype": "Cristo, en quien habita la presencia de Dios con su pueblo (Jn 1:14; Heb 9:4-5)",
+      "note": "David prepara un lugar para el arca y la lleva a Jerusalén. Lectura tradicional: el arca figura la presencia de Dios, que el NT aplica a Cristo."
+    },
+    {
+      "id": "1chr-altar-ornan",
+      "title": "El altar en la era de Ornán",
+      "type": "Objeto",
+      "passages": ["21:26-27"],
+      "antitype": "Cristo, el sacrificio que aplaca la ira de Dios (Rom 3:25; Heb 2:17)",
+      "note": "Tras la plaga, David ofrece holocaustos y el fuego del cielo consume el sacrificio. El altar se levanta en el lugar donde después se edificará el templo (22:1). Lectura tradicional."
+    },
+    {
+      "id": "1chr-sacerdocio-levitico",
+      "title": "El sacerdocio apartado para siempre",
+      "type": "Institución",
+      "passages": ["23:13"],
+      "antitype": "Cristo, Sumo Sacerdote según el orden de Melquisedec, y la Iglesia como sacerdocio real (Heb 7:24-28; 1 Pe 2:9)",
+      "note": "Aarón y sus hijos son apartados para siempre para consagrar lo santísimo y ofrecer incienso ante Jehová. El oficio levítico prefigura el sacerdocio perfecto de Cristo."
+    },
+    {
+      "id": "1chr-sion-ciudad-david",
+      "title": "Sion, la fortaleza tomada por David",
+      "type": "Lugar",
+      "passages": ["11:5-7"],
+      "antitype": "La Jerusalén celestial, ciudad del Dios vivo, y la Iglesia (Heb 12:22; Gal 4:26)",
+      "note": "David toma la fortaleza de Sion y la convierte en la ciudad de David. Lectura tradicional del monte Sion como lugar de la elección de Dios."
+    },
+    {
+      "id": "1chr-jerusalen-casa-dios",
+      "title": "Jerusalén, lugar elegido para la casa de Dios",
+      "type": "Lugar",
+      "passages": ["22:1"],
+      "antitype": "La Jerusalén celestial, madre de todos los redimidos (Ap 21:2-3; Gal 4:26)",
+      "note": "David señala el lugar donde se edificará la casa de Dios. Es un anuncio de la ciudad santa del NT."
+    },
+    {
+      "id": "1chr-espiritu-reviste-amasai",
+      "title": "El Espíritu que viene sobre Amasai, jefe de los treinta",
+      "type": "Espíritu Santo",
+      "passages": ["12:18"],
+      "antitype": "El Espíritu Santo que viene sobre la Iglesia y la capacita para el servicio (Lc 24:49; Hch 1:8)",
+      "note": "El Espíritu viene sobre Amasai, que habla y se pone al servicio de David. Lectura tradicional: el Espíritu capacita para el servicio en el reino."
+    },
+    {
+      "id": "1chr-agua-belen-derramada",
+      "title": "El agua del pozo de Belén, derramada ante el Señor",
+      "type": "Objeto",
+      "passages": ["11:17-19"],
+      "antitype": "Cristo, que entrega su vida por los suyos como ofrenda y no como precio arrancado a otros (Jn 15:13; Ef 5:2)",
+      "note": "David desea el agua del pozo junto a la puerta de Belén. Tres valientes la traen atravesando el campamento filisteo, y David la derrama como libación al Señor, porque es la vida de hombres que arriesgaron la suya. Lectura tradicional: Belén es la ciudad donde nace el Hijo de David, y el agua que se derrama por otros figura la vida entregada. El NT no cita este pasaje."
+          },
+          {
+            "id": "1chr-david-pastor-sustituto",
+            "title": "David, pastor que se ofrece por el rebaño",
+            "type": "Persona",
+            "passages": ["17:7", "21:17"],
+            "antitype": "Cristo, el buen pastor que da su vida por las ovejas (Jn 10:11, 15; Heb 13:20)",
+            "note": "Dios toma a David de detrás de las ovejas para pastorear a Israel (17:7). Cuando la plaga cae sobre el pueblo por su censo, David confiesa que él pecó y pide que la mano de Dios caiga sobre él y su casa, no sobre las ovejas (21:17). Lectura tradicional: el NT no cita este pasaje; la figura del pastor que sustituye al rebaño se aplica a Cristo."
+          },
+          {
+            "id": "1chr-arca-casa-obed-edom",
+            "title": "La casa bendecida por la presencia del arca",
+            "type": "Objeto",
+            "passages": ["13:13-14"],
+            "antitype": "La casa que recibe la presencia de Cristo y es bendecida por ella (Jn 14:23; Lc 19:9)",
+            "note": "El arca permanece tres meses en casa de Obed-edom y el Señor bendice su familia y todo lo que tiene (13:14). Lectura tradicional: la presencia de Dios que bendice a quien la recibe se aplica a Cristo y a quienes le reciben. El NT no cita este pasaje."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["1:1-9:44"],
+      "reason": "Son genealogías y listas de familias sin aplicación tipológica directa."
+    },
+    {
+      "passages": ["10:13-14"],
+      "reason": "Es el juicio histórico sobre la muerte de Saúl por su infidelidad, sin figura de Cristo ni de la iglesia."
+    },
+    {
+      "passages": ["18:1-20:8"],
+      "reason": "Relato de las guerras de David y sus victorias militares; historia sin figura tipológica."
+    },
+    {
+      "passages": ["26:1-27:34"],
+      "reason": "Listas de porteros, tesoreros y oficiales; registro administrativo sin valor tipológico."
+    }
+  ]
+}

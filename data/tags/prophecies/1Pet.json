@@ -1,0 +1,23 @@
+{
+  "book": "1Pet",
+  "prophecies": [
+    {
+      "id": "1Pet-1-4",
+      "title": "La revelación de Jesucristo y la gloria venidera",
+      "summary": "Una herencia incorruptible y una salvación lista para manifestarse en el tiempo final aguardan a los creyentes cuando Jesucristo sea revelado; entonces el Príncipe de los pastores aparecerá y dará una corona de gloria.",
+      "passages": ["1:4-5", "1:7", "1:13", "4:13", "5:1", "5:4"],
+      "status": "puede_cumplirse",
+      "tags": ["segunda_venida", "iglesia"],
+      "note": "Se refiere a la esperanza de la iglesia en la venida de Cristo; en la lectura pretribulacional el encuentro con los creyentes es inminente, mientras que otros lo identifican con la segunda venida visible."
+    },
+    {
+      "id": "1Pet-4-5",
+      "title": "El juicio de vivos y muertos; el fin está cerca",
+      "summary": "Los que viven en impiedad darán cuenta al que está preparado para juzgar a vivos y muertos; el fin de todas las cosas se acerca, y si el juicio comienza por la casa de Dios, peor será el final de los desobedientes.",
+      "passages": ["4:5-7", "4:17-18"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos"],
+      "note": "El juicio que «comienza por la casa de Dios» se vivía ya en la persecución; el juicio de los impíos pertenece al juicio final."
+    }
+  ]
+}

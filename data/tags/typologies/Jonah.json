@@ -1,0 +1,63 @@
+{
+  "book": "Jonah",
+  "typologies": [
+    {
+      "id": "jonah-vientre-del-pez",
+      "title": "Jonás en el vientre del gran pez tres días y tres noches",
+      "type": "Evento",
+      "passages": ["1:17", "2:10"],
+      "antitype": "Cristo en la tumba tres días y tres noches (Mt 12:40)",
+      "note": "Jesús mismo declara que la señal de Jonás es el tipo de su propia sepultura y resurrección (Mt 12:39-40). Es la tipología más explícitamente señalada por el Nuevo Testamento."
+    },
+    {
+      "id": "jonah-oracion-desde-el-abismo",
+      "title": "La oración de Jonás desde el seno del abismo",
+      "type": "Persona",
+      "passages": ["2:2-9"],
+      "antitype": "Cristo, que clama desde la muerte y es escuchado y librado (Heb 5:7; Sal 16:10)",
+      "note": "Jonás ora desde lo profundo y recibe respuesta y liberación de la muerte. Varios autores cristianos leen su salmo como anticipo de la oración de Cristo en su pasión y de su resurrección."
+    },
+    {
+      "id": "jonah-entrega-por-los-marineros",
+      "title": "Jonás se ofrece para ser arrojado al mar y calmar la tormenta",
+      "type": "Persona",
+      "passages": ["1:12", "1:15"],
+      "antitype": "Cristo, que se entrega a la muerte para salvar a otros y calma la tempestad (Jn 10:11; Mc 4:39)",
+      "note": "Jonás pide ser echado al mar para que los marineros se salven, y con ello el mar se calma. Cristo se entrega voluntariamente por los suyos y con su palabra aquieta el mar."
+    },
+    {
+      "id": "jonah-profeta-a-los-gentiles",
+      "title": "Jonás enviado a una ciudad gentil con el mensaje de juicio y salvación",
+      "type": "Persona",
+      "passages": ["3:1-5"],
+      "antitype": "La iglesia, enviada a las naciones con el evangelio de arrepentimiento (Mt 28:19; Hch 13:46-47)",
+      "note": "Dios envía a Jonás a Nínive, ciudad no israelita, y los habitantes se arrepienten. La misión de la iglesia a los gentiles es el cumplimiento de la misma misericordia de Dios hacia las naciones."
+    },
+    {
+      "id": "jonah-ninive-se-levantara",
+      "title": "Los ninivitas que se arrepienten frente a una generación incrédula",
+      "type": "Persona",
+      "passages": ["3:5-10"],
+      "antitype": "Los gentiles que creen mientras Israel incrédulo rehúsa, y el juicio de la generación que no se arrepiente (Mt 12:41; Lc 11:32)",
+      "note": "Jesús usa el arrepentimiento de Nínive como contraste con la generación que rechazaba su mensaje (Mt 12:41). El paralelo es de advertencia y no una figura directa de la iglesia, por lo que se lee como tipo de los gentiles que responden a la predicación."
+    },
+    {
+      "id": "jonah-sueno-en-la-tormenta",
+      "title": "Jonás dormido en la bodega mientras la tempestad azota el barco",
+      "type": "Persona",
+      "passages": ["1:5-6"],
+      "antitype": "Cristo dormido en la barca durante la tempestad, que calma el mar con su palabra (Mt 8:24-26; Mc 4:38-39)",
+      "note": "Jonás duerme profundamente mientras el mar se levanta y el capitán lo despierta para invocar a su Dios. La lectura del sueño como paralelo con el sueño de Jesús en la barca es de la tradición cristiana; los evangelios la narran en un contexto de fe y temor, no como cita de Jonás."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["4:6-8"],
+      "reason": "Relato de la calabacera, el gusano y el viento abrasador. Es un episodio pedagógico sobre la compasión de Dios, sin un paralelo tipológico identificable en el Nuevo Testamento."
+    },
+    {
+      "passages": ["4:10-11"],
+      "reason": "Cierre que contrasta la compasión de Dios con la indignación de Jonás. Es una lección moral para el profeta, sin tipo bíblico directo que la cumpla en Cristo o en la iglesia."
+    }
+  ]
+}

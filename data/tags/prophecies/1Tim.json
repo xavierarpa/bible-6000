@@ -1,0 +1,33 @@
+{
+  "book": "1Tim",
+  "prophecies": [
+    {
+      "id": "1Tim-4-1",
+      "title": "Apostasía en los postreros tiempos",
+      "summary": "El Espíritu anuncia claramente que en los tiempos postreros algunos abandonarán la fe, siguiendo espíritus engañadores y doctrinas de demonios, y prohibirán casarse y mandarán abstenerse de ciertos alimentos.",
+      "passages": [
+        "4:1-3"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "iglesia"
+      ],
+      "note": "Cumplida: estas desviaciones (prohibir el matrimonio, abstenerse de alimentos) aparecieron ya en el ascetismo gn?stico de los primeros siglos y se repiten a lo largo de la historia de la iglesia. La gran apostas?a final se registra aparte (2 Tes 2:3)."
+    },
+    {
+      "id": "1Tim-6-14",
+      "title": "La aparición de nuestro Señor Jesucristo",
+      "summary": "Timoteo debe guardar el mandamiento hasta la aparición de Jesucristo, que el único Soberano, Rey de reyes y Señor de señores, mostrará a su debido tiempo.",
+      "passages": [
+        "6:14-15"
+      ],
+      "status": "puede_cumplirse",
+      "tags": [
+        "segunda_venida",
+        "iglesia"
+      ],
+      "note": "Presentada como la esperanza inmediata del creyente; el momento lo fija Dios."
+    }
+  ]
+}

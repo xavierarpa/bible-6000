@@ -1,0 +1,34 @@
+{
+  "items": {
+    "jud-exodo-incredulos": {
+      "title": "The exodus and the destruction of those who did not believe",
+      "antitype": "The judgment on those who do not believe after having been saved (Jude 1:5; Num 14:29-37; 1 Cor 10:5)",
+      "note": "The Lord saved the people from Egypt and afterward destroyed those who did not believe. Jude uses it as a warning to the church."
+    },
+    "jud-sodoma": {
+      "title": "Sodom and Gomorrah, an example of eternal fire",
+      "antitype": "The punishment of fire on those who live in impurity (Jude 1:7; Gen 19:24-25; 2 Pet 2:6)",
+      "note": "Jude says that Sodom and Gomorrah are set forth as an example (deigma) of the punishment of eternal fire."
+    },
+    "jud-cain": {
+      "title": "The way of Cain",
+      "antitype": "The false teachers who follow the way of Cain, the brother who killed Abel (Jude 1:11; Gen 4:8; 1 John 3:12)",
+      "note": "Cain is the first example of ungodliness; Jude names him together with Balaam and Korah."
+    },
+    "jud-balaam": {
+      "title": "The error of Balaam",
+      "antitype": "Those who teach for profit, like Balaam (Jude 1:11; Num 22-24; 2 Pet 2:15)",
+      "note": "Balaam was corrupted by the wages, and Jude presents him as a model of the false teachers."
+    },
+    "jud-core": {
+      "title": "The rebellion of Korah",
+      "antitype": "Those who rebel against the authority of God and his servants (Jude 1:11; Num 16:1-35)",
+      "note": "Korah and his companions were destroyed for rebelling against Moses and Aaron; Jude applies this to those who rebel within the church."
+    },
+    "jud-enoc": {
+      "title": "Enoch, a prophet of the coming judgment",
+      "antitype": "The prophet who announces the Lord's judgment on the wicked (Jude 1:14-15; Gen 5:18-24)",
+      "note": "Jude quotes the prophecy of Enoch, the seventh from Adam, who announces the Lord's judgment."
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "items": {
+    "job-justo-sufriente": {
+      "title": "Job, the righteous sufferer",
+      "antitype": "Christ, the Righteous One who suffers without sin (1Pet 2:22-23; Jas 5:11)",
+      "note": "God declares Job blameless and upright, and Job does not sin with his lips in the midst of affliction. James explicitly cites Job's patience (Jas 5:11); reading Job as a figure of the suffering Christ is traditional and is not developed explicitly in the NT."
+    },
+    "job-mediador-redentor": {
+      "title": "The mediator and the living redeemer",
+      "antitype": "Christ, mediator between God and men (1Tim 2:5) and living redeemer",
+      "note": "Job laments that there is no arbiter who can lay his hand on both (9:33) and confesses that his Redeemer lives (19:25-26). The application to Christ is traditional; the Hebrew term for redeemer (go'el) describes the kinsman who rescues, and is not a direct NT reference."
+    },
+    "job-intercesor": {
+      "title": "Job intercedes for his friends",
+      "antitype": "Christ, intercessor for those who sinned against God (Rom 8:34; Heb 7:25)",
+      "note": "Job's friends must offer burnt offerings, and Job prays for them so that God will not deal with them according to their folly. It is a traditional reading and of lesser weight than the previous ones."
+    },
+    "job-sacrificio-hijos": {
+      "title": "Job offers sacrifice for his children",
+      "antitype": "Christ, the perfect sacrifice offered for the sin of his own (Heb 7:27; Heb 9:12)",
+      "note": "Job offers burnt offerings for each of his children, in case they had sinned. Traditional reading: a figure of the priesthood that offers sacrifice for the people."
+    },
+    "job-restauracion": {
+      "title": "Job's restoration after affliction",
+      "antitype": "The final restoration of the people of God after affliction (Jas 5:11; Rev 21:4)",
+      "note": "God restores Job's fortune and gives him twice what he had. James cites Job's patience and the outcome the Lord gave him (Jas 5:11)."
+    },
+    "job-espiritu-da-vida": {
+      "title": "The breath of the Almighty that gives life",
+      "antitype": "The Holy Spirit, who gives life and regenerates (John 3:5-6; 2Cor 3:6)",
+      "note": "Elihu affirms that the Spirit of God formed him and the breath of the Almighty gave him life. Traditional reading: the life the Spirit gives is applied in the NT to regeneration."
+    },
+    "job-interprete-rescate": {
+      "title": "The interpreter, one in a thousand, who delivers from the pit",
+      "antitype": "Christ, the unique mediator who gives himself as a ransom (1Tim 2:5-6; Matt 20:28)",
+      "note": "Elihu speaks of an interpreter who shows man his duty and delivers him from the pit by a ransom. Traditional reading that anticipates the mediator who gives himself as a ransom."
+    },
+    "job-testigo-abogado": {
+      "title": "The witness who is in heaven",
+      "antitype": "Christ, faithful witness and advocate who is in heaven (Rev 1:5; 1John 2:1)",
+      "note": "Job trusts that his witness is on high. Traditional reading; the NT presents Christ as advocate before the Father (1John 2:1)."
+    },
+    "job-leviatan": {
+      "title": "Leviathan, the monster no one can subdue",
+      "antitype": "Satan, the ancient serpent whom God defeats (Isa 27:1; Rev 12:9)",
+      "note": "Leviathan is a monster that no one can subdue. Christian tradition sees it as a figure of the adversary; the text does not identify it with Satan."
+    },
+    "job-fiador": {
+      "title": "Job asks for a guarantor who will answer for him",
+      "antitype": "Christ, guarantor of a better covenant who answers for his own (Heb 7:22)",
+      "note": "Job asks God for the pledge he demands and asks who will be his guarantor (17:3). Hebrews calls Jesus guarantor (egguos) of a better covenant (7:22). The reading of Job's plea as an announcement of the guarantor is traditional; Hebrews does not cite Job."
+    }
+  }
+}

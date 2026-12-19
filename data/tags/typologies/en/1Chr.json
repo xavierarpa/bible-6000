@@ -1,0 +1,69 @@
+{
+  "items": {
+    "1chr-linaje-davidico": {
+      "title": "The promise of an eternal descendant of David",
+      "antitype": "Christ, son of David, whose throne is eternal (Luke 1:32-33; Acts 2:30; Heb 1:5)",
+      "note": "God promises David a descendant, from his lineage, who will reign forever. Heb 1:5 quotes the parallel promise of 2 Sam 7:14 to affirm the Son's sonship; Luke and Acts apply the Davidic promise to Jesus. Parallel passage to 2 Sam 7."
+    },
+    "1chr-salomon-constructor": {
+      "title": "Solomon, a man of peace who builds the house of God",
+      "antitype": "Christ, the Prince of Peace who builds the house of God (Isa 9:6; Zech 6:12-13; John 2:19-21)",
+      "note": "His name means 'peaceful' and his reign brings rest. This typological reading is traditional: Jesus is called the Prince of Peace and speaks of his body as the temple, but the NT does not explicitly identify Solomon with Christ."
+    },
+    "1chr-plano-templo": {
+      "title": "The plan of the temple received from God",
+      "antitype": "The church as a spiritual house built according to God's design (1Pet 2:5; Eph 2:20-22; Heb 8:5)",
+      "note": "David hands Solomon the plan of the temple and declares that the LORD gave it to him in writing. Hebrews 8:5 speaks of the tabernacle as a copy of a pattern shown on the mountain; the reading of the Church as a temple built with living stones is traditional."
+    },
+    "1chr-salmo-accion-gracias": {
+      "title": "David's psalm of thanksgiving",
+      "antitype": "The praise of the redeemed congregation giving thanks to the Lord (Eph 5:19-20; Col 3:16)",
+      "note": "David sings a psalm to give thanks to the LORD, and the people respond with amen and praise. This is a traditional reading: the NT does not quote this passage, and the psalm is considered a compilation of fragments of Psalms 96, 105, and 106."
+    },
+    "1chr-arca-jerusalen": {
+      "title": "The ark brought to the city of David",
+      "antitype": "Christ, in whom the presence of God dwells with his people (John 1:14; Heb 9:4-5)",
+      "note": "David prepares a place for the ark and brings it to Jerusalem. Traditional reading: the ark prefigures God's presence, which the NT applies to Christ."
+    },
+    "1chr-altar-ornan": {
+      "title": "The altar on the threshing floor of Ornan",
+      "antitype": "Christ, the sacrifice that appeases the wrath of God (Rom 3:25; Heb 2:17)",
+      "note": "After the plague, David offers burnt offerings and fire from heaven consumes the sacrifice. The altar is set up on the site where the temple will later be built (22:1). Traditional reading."
+    },
+    "1chr-sacerdocio-levitico": {
+      "title": "The priesthood set apart forever",
+      "antitype": "Christ, High Priest according to the order of Melchizedek, and the Church as a royal priesthood (Heb 7:24-28; 1Pet 2:9)",
+      "note": "Aaron and his sons are set apart forever to consecrate the most holy things and to offer incense before the LORD. The Levitical office foreshadows the perfect priesthood of Christ."
+    },
+    "1chr-sion-ciudad-david": {
+      "title": "Zion, the stronghold taken by David",
+      "antitype": "The heavenly Jerusalem, the city of the living God, and the Church (Heb 12:22; Gal 4:26)",
+      "note": "David takes the stronghold of Zion and makes it the city of David. Traditional reading of Mount Zion as the place of God's election."
+    },
+    "1chr-jerusalen-casa-dios": {
+      "title": "Jerusalem, the place chosen for the house of God",
+      "antitype": "The heavenly Jerusalem, mother of all the redeemed (Rev 21:2-3; Gal 4:26)",
+      "note": "David points to the place where the house of God will be built. It is an announcement of the holy city of the NT."
+    },
+    "1chr-espiritu-reviste-amasai": {
+      "title": "The Spirit who comes upon Amasai, chief of the thirty",
+      "antitype": "The Holy Spirit who comes upon the Church and empowers it for service (Luke 24:49; Acts 1:8)",
+      "note": "The Spirit comes upon Amasai, who speaks and places himself at the service of David. Traditional reading: the Spirit empowers for service in the kingdom."
+    },
+    "1chr-agua-belen-derramada": {
+      "title": "The water from the well of Bethlehem, poured out before the LORD",
+      "antitype": "Christ, who gives his life for his own as an offering and not as a price taken from others (John 15:13; Eph 5:2)",
+      "note": "David longs for the water from the well by the gate of Bethlehem. Three brave men bring it through the Philistine camp, and David pours it out as a libation to the LORD, because it is the life of men who risked their own. Traditional reading: Bethlehem is the city where the Son of David is born, and water poured out for others prefigures a life given up. The NT does not quote this passage."
+    },
+    "1chr-david-pastor-sustituto": {
+      "title": "David, a shepherd who offers himself for the flock",
+      "antitype": "Christ, the good shepherd who gives his life for the sheep (John 10:11, 15; Heb 13:20)",
+      "note": "God takes David from behind the sheep to shepherd Israel (17:7). When the plague falls on the people because of his census, David confesses that he has sinned and asks that the hand of God fall on him and his house, not on the sheep (21:17). Traditional reading: the NT does not quote this passage; the figure of the shepherd who substitutes himself for the flock is applied to Christ."
+    },
+    "1chr-arca-casa-obed-edom": {
+      "title": "The house blessed by the presence of the ark",
+      "antitype": "The house that receives the presence of Christ and is blessed by it (John 14:23; Luke 19:9)",
+      "note": "The ark remains three months in the house of Obed-edom, and the LORD blesses his family and all that he has (13:14). Traditional reading: the presence of God that blesses whoever receives it is applied to Christ and to those who receive him. The NT does not quote this passage."
+    }
+  }
+}

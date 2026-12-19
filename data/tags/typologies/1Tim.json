@@ -1,0 +1,35 @@
+{
+  "book": "1Tim",
+  "typologies": [
+    {
+      "id": "1tim-pablo-hipotiposis",
+      "title": "Pablo como ejemplo de la misericordia de Cristo",
+      "type": "Persona",
+      "passages": ["1:16"],
+      "antitype": "Los que creerían en Cristo para vida eterna",
+      "note": "Pablo, el primero de los pecadores, recibe misericordia para ser ejemplo (en griego, hipotiposis, 'modelo') para quienes creerían. Es una figura personal y no una cita del Antiguo Testamento."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["2:13-14"],
+      "reason": "El orden de la creación de Adán y el engaño de Eva se usa como argumento, no como tipo. La figura de Adán como tipo de Cristo ya está en Gen.json (Rom 5:14) y no se repite aquí."
+    },
+    {
+      "passages": ["2:15"],
+      "reason": "La salvación por medio de la maternidad no se presenta como tipo de Eva ni de María en el texto. Sería una interpretación sin apoyo directo."
+    },
+    {
+      "passages": ["2:5-6"],
+      "reason": "Cristo como único mediador y rescate por todos es doctrina del Nuevo Testamento. El paralelo con Job (Job.json) y con Moisés (Gá 3:19-20, fuera de esta epístola) no se establece aquí."
+    },
+    {
+      "passages": ["3:15"],
+      "reason": "La iglesia como casa de Dios evoca el templo, pero esa correspondencia ya está tratada en 1Kgs.json, Ezra.json y Ezek.json. Repetirla aquí duplicaría la misma idea."
+    },
+    {
+      "passages": ["5:18"],
+      "reason": "Paulo cita Deuteronomio 25:4 para apoyar el sustento de los ancianos. Es una cita con aplicación práctica, no una tipología."
+    }
+  ]
+}

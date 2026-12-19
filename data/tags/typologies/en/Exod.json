@@ -1,0 +1,159 @@
+{
+  "items": {
+    "exod-cordero-pascua": {
+      "title": "The Passover lamb",
+      "antitype": "Christ, our Passover lamb (1 Cor 5:7; John 1:29; John 19:36; 1 Pet 1:19)",
+      "note": "Without defect, with the blood on the doorposts, and with no bone broken. John applies the unbroken bone to Jesus."
+    },
+    "exod-mar-rojo": {
+      "title": "Passage through the Red Sea",
+      "antitype": "Baptism, passing through the waters and being under Moses (1 Cor 10:1-2)",
+      "note": "Paul calls the Israelites who crossed the sea \"baptized into Moses\"."
+    },
+    "exod-maná": {
+      "title": "The manna, bread from heaven",
+      "antitype": "Christ, the true bread that comes down from heaven (John 6:31-35)",
+      "note": "The people eat manna for forty years. Jesus says that he is the bread of life that gives eternal life."
+    },
+    "exod-roca-herida": {
+      "title": "The struck rock that gives water",
+      "antitype": "Christ, the spiritual rock that followed them (1 Cor 10:4)",
+      "note": "Paul identifies the rock with Christ. The rock is struck once and gives water for all."
+    },
+    "exod-tabernaculo": {
+      "title": "The tabernacle, the dwelling place of God among the people",
+      "antitype": "Christ, in whom God dwells among us (John 1:14; Heb 8:2, 8:5)",
+      "note": "The tabernacle is a \"copy and shadow\" of the heavenly things (Heb 8:5)."
+    },
+    "exod-propiciatorio": {
+      "title": "The mercy seat, the place of meeting",
+      "antitype": "Christ as the propitiation for our sins (Rom 3:25; Heb 9:5)",
+      "note": "God meets with Moses above the mercy seat, between the cherubim."
+    },
+    "exod-velo": {
+      "title": "The veil that separates the most holy place",
+      "antitype": "The flesh of Christ, which opens the way into the sanctuary (Heb 10:19-20)",
+      "note": "The veil torn at the death of Jesus (Matt 27:51) is interpreted as his body given up."
+    },
+    "exod-aaron-sacerdote": {
+      "title": "Aaron and his sons as priests",
+      "antitype": "Christ, high priest according to the order of Melchizedek (Heb 5:4-5; Heb 7)",
+      "note": "Aaron's priesthood is called by God; Christ fulfills it perfectly."
+    },
+    "exod-moises-mediador": {
+      "title": "Moses, deliverer and mediator",
+      "antitype": "Christ, the greater deliverer, Son over the house and mediator of the new covenant (Acts 7:35-37; Heb 3:5-6)",
+      "note": "God sends Moses to bring his people out of Egypt. Hebrews presents him as a faithful servant, while Christ is the Son."
+    },
+    "exod-exodo": {
+      "title": "The exodus, departure from bondage",
+      "antitype": "Redemption in Christ and departure from the slavery of sin; his \"exodus\" in Jerusalem (Luke 9:31; Col 1:13-14)",
+      "note": "On that day God saves Israel from Egypt. Luke says that Jesus spoke of his departure, which he was going to accomplish in Jerusalem."
+    },
+    "exod-egipto": {
+      "title": "Egypt, house of slavery",
+      "antitype": "The world under sin, from which God brings out his own (Rev 11:8)",
+      "note": "Israel leaves the house of slavery. Revelation spiritually calls Egypt the great city that opposes God."
+    },
+    "exod-sinai": {
+      "title": "Mount Sinai, of fire and fear",
+      "antitype": "Mount Zion and the heavenly Jerusalem, in contrast with Sinai (Heb 12:18-24)",
+      "note": "Sinai is the mountain of the law, with fire and trembling. Hebrews contrasts it with Mount Zion, which is approached through Christ."
+    },
+    "exod-pueblo-sacerdotal": {
+      "title": "Israel, a kingdom of priests and a holy nation",
+      "antitype": "The church, a chosen race, a royal priesthood and a holy nation (1 Pet 2:9-10; Rev 1:6)",
+      "note": "God calls Israel to be a special people and a kingdom of priests. Peter applies these words to the church."
+    },
+    "exod-arca-pacto": {
+      "title": "The ark of the covenant",
+      "antitype": "Christ, in whom God's covenant with his people is fulfilled (Heb 9:4; Heb 8:6)",
+      "note": "The ark holds the testimony and is covered by the mercy seat."
+    },
+    "exod-candelabro": {
+      "title": "The golden lampstand",
+      "antitype": "Christ, the light of the world (John 8:12; Rev 1:12-13)",
+      "note": "A lampstand of solid gold with seven lamps lights the sanctuary."
+    },
+    "exod-pan-proposicion": {
+      "title": "The bread of the Presence",
+      "antitype": "Christ, the bread of the presence and the bread of life (John 6:35; Heb 9:2)",
+      "note": "The loaves are always set before God on the table of the sanctuary."
+    },
+    "exod-bezaleel": {
+      "title": "Bezalel, filled with the Spirit for the work of the sanctuary",
+      "antitype": "The Spirit who gives gifts to build God's dwelling place, the church (1 Cor 12:4-11; Eph 2:21-22)",
+      "note": "God fills Bezalel with the Spirit to build the sanctuary. Eph 2:22 calls the church God's dwelling place in the Spirit."
+    },
+    "exod-israel-hijo-llamado-egipto": {
+      "title": "Israel, the firstborn son called out of Egypt",
+      "antitype": "Christ, the Son called out of Egypt (Matt 2:15, citing Hos 11:1)",
+      "note": "God calls Israel \"my firstborn son\" and brings him out of Egypt. Matthew applies the departure from Egypt to Jesus; the link with Hos 11:1 is Matthew's reading of the text."
+    },
+    "exod-rescate-censo": {
+      "title": "The ransom of life by means of the half shekel",
+      "antitype": "Christ, who gives his life as a ransom for many (Matt 20:28; 1 Tim 2:6)",
+      "note": "Each male pays a ransom \"to make atonement for your lives\". The offering substitutes for the life of the one who pays it."
+    },
+    "exod-pascua-panes-sin-levadura": {
+      "title": "The Feast of Unleavened Bread",
+      "antitype": "Christ, our Passover, and a life of sincerity and truth without leaven (1 Cor 5:7-8)",
+      "note": "Paul uses the removal of leaven from the feast to exhort the church to live as unleavened bread, because Christ has already been sacrificed."
+    },
+    "exod-sangre-del-pacto": {
+      "title": "The blood of the covenant sprinkled on the people",
+      "antitype": "Christ, whose blood seals the new covenant (Matt 26:28; Heb 9:18-20)",
+      "note": "Moses sprinkles the blood of the covenant on the altar and the people. Jesus calls it \"my blood of the covenant\", and Hebrews cites this rite."
+    },
+    "exod-altar-incienso": {
+      "title": "The altar of incense, continual prayer before God",
+      "antitype": "Christ, who always intercedes for his own (Heb 7:25), and the prayers of the saints (Rev 8:3-4)",
+      "note": "The incense rises every morning and every evening before the veil. The link with Rev 8:3-4 is an interpretive reading."
+    },
+    "exod-pectoral-nombres": {
+      "title": "The breastpiece with the names of the tribes over the heart of the high priest",
+      "antitype": "Christ, who bears the names of his people before God and lives to intercede (Heb 7:25; Rom 8:34)",
+      "note": "Aaron bears the names of Israel on his heart when he enters the sanctuary. The high priest represents the people before God."
+    },
+    "exod-lamina-santidad": {
+      "title": "The plate \"Holy to the LORD\" on Aaron's forehead",
+      "antitype": "Christ, who bears the iniquity of his people so that their offerings are accepted (Isa 53:11; 1 Pet 2:24)",
+      "note": "Aaron wears on his forehead the inscription of holiness and thus \"bears the iniquity\" of the holy things. It is an interpretive link, not cited in the NT."
+    },
+    "exod-tablas-piedra": {
+      "title": "The stone tablets written by the finger of God",
+      "antitype": "The law written on the heart by the Spirit, on tablets of flesh (2 Cor 3:3; Heb 8:10)",
+      "note": "The law is written on stone. Paul contrasts the stone tablets with the Spirit who writes on hearts of flesh."
+    },
+    "exod-rostro-radiante-moises": {
+      "title": "Moses' radiant face and the veil",
+      "antitype": "The glory of God in the face of Christ, with no veil for believers (2 Cor 3:12-18; 2 Cor 4:6)",
+      "note": "Moses covers his face with a veil because the glory of God shines from it. Paul says that this veil is taken away in Christ."
+    },
+    "exod-nube-guia": {
+      "title": "The pillar of cloud and fire that guides the people",
+      "antitype": "Christ, the guide and presence of God with his people on the way (1 Cor 10:1-4; John 8:12)",
+      "note": "By day a cloud and by night a pillar of fire guide Israel. Paul mentions the cloud in 1 Cor 10:1; the relation to Christ is a traditional reading."
+    },
+    "exod-aceite-unción": {
+      "title": "The holy anointing oil",
+      "antitype": "The anointing of the Holy Spirit on Christ, the Anointed One, and on his own (Acts 10:38; 1 John 2:27)",
+      "note": "The oil consecrates the tabernacle and the priests. Peter says that God anointed Jesus with the Holy Spirit; the link with the oil is a traditional reading."
+    },
+    "exod-fuente-bronce": {
+      "title": "The bronze basin for washing hands and feet",
+      "antitype": "The regenerating washing of water and the word (Titus 3:5; Eph 5:26)",
+      "note": "Aaron and his sons wash their hands and feet before entering the sanctuary \"so that they will not die\". The link with baptism is interpretive, although Paul and Titus speak of washing."
+    },
+    "exod-moises-intercesion": {
+      "title": "Moses prays for the sinful people and offers to be blotted out",
+      "antitype": "Christ, who offers himself to make atonement for the sins of the people (Heb 7:25; Rom 8:34)",
+      "note": "Moses goes up to intercede for the sin of the golden calf and asks to be blotted out of the book if God does not forgive. He is a figure of intercession; the reading of it as substitution fulfilled in Christ is interpretive."
+    },
+    "exod-moises-infante-salvado": {
+      "title": "Infant Moses, saved from the order to kill the male children",
+      "antitype": "Christ, a child delivered from the slaughter of the children ordered by the king (Matt 2:13-18)",
+      "note": "Pharaoh orders the Hebrew boys to be thrown into the Nile; Moses survives in a basket. Matthew narrates Jesus' flight to Egypt but does not cite Moses; the parallel is a traditional reading."
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "book": "Jude",
+  "prophecies": [
+    {
+      "id": "Jude-1-6",
+      "title": "Juicio reservado para el gran día",
+      "summary": "Los ángeles que abandonaron su morada están guardados en prisiones de oscuridad para el juicio del gran día, y a los impíos infiltrados les espera la destrucción y la oscuridad eterna.",
+      "passages": [
+        "1:6",
+        "1:10",
+        "1:13"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos"
+      ],
+      "note": "Se refiere al juicio final."
+    },
+    {
+      "id": "Jude-1-14",
+      "title": "Profecía de Enoc: el Señor viene con sus santos",
+      "summary": "Enoc anunció que el Señor vendrá con miríadas de sus santos para juzgar a todos y convencer a los impíos de sus obras y palabras contra él.",
+      "passages": [
+        "1:14-15"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "juicio_naciones"
+      ],
+      "note": "Corresponde a la venida visible de Cristo con sus santos (Zac 14:5; Ap 19:11-21)."
+    },
+    {
+      "id": "Jude-1-17",
+      "title": "Burladores en el tiempo postrero",
+      "summary": "Los apóstoles advirtieron que en el tiempo final habría burladores guiados por sus deseos impíos; Judas los identifica con los que causan divisiones.",
+      "passages": [
+        "1:17-19"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Jude 1:19"
+      ],
+      "note": "Cumplida: Judas afirma que estos burladores ya est?n presentes (v. 19, ?estos son?); paralelo de 2 Pedro 3:3. El fen?meno contin?a."
+    }
+  ]
+}

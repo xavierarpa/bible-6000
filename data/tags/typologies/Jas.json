@@ -1,0 +1,31 @@
+{
+  "book": "Jas",
+  "typologies": [
+    {
+      "id": "jas-primicias",
+      "title": "Las primicias de sus criaturas",
+      "type": "Institución",
+      "passages": ["1:18"],
+      "antitype": "Los creyentes como primicias de la nueva creación (Rom 8:23; Ap 14:4)",
+      "note": "Las primicias eran la porción de la cosecha que se ofrecía a Dios antes del resto (Lv 23:10-11). El texto no cita el rito, pero la palabra es técnica del culto y Santiago la aplica al nuevo nacimiento por la palabra de verdad. Es un eco léxico, no una tipología explícita."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["2:21-25"],
+      "reason": "Abraham (Gn 22) y Rahab (Jos 2) aparecen como ejemplos de fe que obra; no son figuras de Cristo, la iglesia o el Espíritu. Isaac ya está en gen-isaac-ofrecido y Rahab en josh-cordon-escarlata."
+    },
+    {
+      "passages": ["5:17-18"],
+      "reason": "Elías aparece como ejemplo de oración eficaz, no como tipo. Su figura profética ya se trata en mal-elias-que-vendra."
+    },
+    {
+      "passages": ["5:10-11"],
+      "reason": "Los profetas y Job son ejemplos de paciencia y perseverancia. Job como figura de Cristo es tradición y está en job.json sin apoyo en Santiago."
+    },
+    {
+      "passages": ["5:14-15"],
+      "reason": "La unción con aceite es un rito de oración por el enfermo, sin antitipo explícito en el texto. Es práctica eclesial, no tipología."
+    }
+  ]
+}

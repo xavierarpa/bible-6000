@@ -1,0 +1,897 @@
+{
+  "book": "Jer",
+  "prophecies": [
+    {
+      "id": "Jer-1-8",
+      "title": "Jeremías será librado de sus enemigos",
+      "summary": "Dios promete a Jeremías que, aunque reyes, sacerdotes y pueblo lucharán contra él, no lo vencerán, porque Él estará con él para librarlo.",
+      "passages": [
+        "1:8",
+        "1:17-19",
+        "15:11",
+        "15:20-21"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Jer 26:24",
+        "Jer 36:26",
+        "Jer 38:7-13",
+        "Jer 39:11-14"
+      ],
+      "note": "Jeremías sufrió cárcel, cisterna y amenazas de muerte, pero sobrevivió a la caída de Jerusalén y fue tratado con favor por los babilonios."
+    },
+    {
+      "id": "Jer-1-13",
+      "title": "El desastre del norte: invasión de Judá y destrucción de Jerusalén",
+      "summary": "Un ejército del norte, enviado por Dios, sitiará y tomará Jerusalén, quemará la ciudad y el palacio y dejará desoladas las ciudades de Judá por su idolatría. Es el anuncio central del libro, repetido en muchos oráculos.",
+      "passages": [
+        "1:13-16",
+        "4:5-26",
+        "4:28-31",
+        "5:6",
+        "5:14-17",
+        "6:1-26",
+        "7:20",
+        "8:10-17",
+        "9:7-11",
+        "9:17-22",
+        "10:19-22",
+        "11:11-17",
+        "12:7-13",
+        "13:9-14",
+        "14:12",
+        "14:16-18",
+        "15:1-9",
+        "16:1-9",
+        "18:11-17",
+        "19:14-15",
+        "21:3-6",
+        "21:8-10",
+        "21:13-14",
+        "22:5-9",
+        "22:20-23",
+        "23:19-20",
+        "32:28-29",
+        "33:4-5",
+        "34:17-22",
+        "35:17",
+        "38:2-3"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 25:1-21",
+        "2Chr 36:17-19",
+        "Jer 39:1-10",
+        "Jer 52:4-27"
+      ],
+      "note": "Se cumplió con las campañas de Nabucodonosor, que culminaron en la toma y el incendio de Jerusalén en 586 a. C. Los oráculos anteriores a 605 a. C. hablan del 'enemigo del norte' sin nombrarlo; después se identifica con Babilonia."
+    },
+    {
+      "id": "Jer-2-36",
+      "title": "Egipto no salvará a Judá; los caldeos volverán",
+      "summary": "Judá quedará avergonzada de su confianza en Egipto; el ejército del faraón se retirará y los caldeos regresarán para tomar y quemar Jerusalén.",
+      "passages": [
+        "2:36-37",
+        "37:6-10"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "Jer 37:11",
+        "Jer 39:1-8"
+      ],
+      "note": "El faraón Hofra salió en ayuda de Sedequías, pero los babilonios lo rechazaron y reanudaron el asedio hasta tomar la ciudad."
+    },
+    {
+      "id": "Jer-3-14",
+      "title": "Sion, trono del Señor, e Israel y Judá reunidos",
+      "summary": "Dios traerá a un remanente a Sion con pastores conforme a su corazón; el arca ya no será recordada, Jerusalén será llamada trono del Señor, las naciones se reunirán allí y Judá e Israel volverán juntos del norte.",
+      "passages": [
+        "3:14-18"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "reino",
+        "ultimos_tiempos"
+      ],
+      "note": "El regreso de Babilonia fue un anticipo parcial, pero la reunión de todas las naciones en Jerusalén para honrar al Señor y la unión plena de Israel y Judá se esperan en el reino del Mesías."
+    },
+    {
+      "id": "Jer-4-27",
+      "title": "Dios no acabará del todo con su pueblo",
+      "summary": "Aunque la tierra será desolada, el Señor promete que no hará un exterminio completo de Judá y preservará un remanente.",
+      "passages": [
+        "4:27",
+        "5:10",
+        "5:18"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "Jer 40:11-12",
+        "Ezra 2:1"
+      ],
+      "note": "Un remanente quedó en la tierra y otro sobrevivió en el exilio y regresó. La misma promesa se repite en 30:11 y 46:28, dentro del oráculo de restauración."
+    },
+    {
+      "id": "Jer-5-19",
+      "title": "Destierro y dispersión entre las naciones",
+      "summary": "Por haber servido a dioses ajenos, el pueblo será arrancado de su tierra y llevado cautivo a una tierra desconocida, dispersado entre las naciones y sometido a sus enemigos.",
+      "passages": [
+        "5:19",
+        "9:12-16",
+        "10:17-18",
+        "13:15-17",
+        "13:20-27",
+        "15:13-14",
+        "16:10-13",
+        "16:16-18",
+        "17:1-4"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 24:14-16",
+        "2Kgs 25:11",
+        "2Chr 36:20",
+        "Jer 52:28-30"
+      ],
+      "note": "Las deportaciones a Babilonia de 597, 586 y 582 a. C. cumplieron el anuncio."
+    },
+    {
+      "id": "Jer-7-12",
+      "title": "El templo será como Silo",
+      "summary": "Porque confían en el templo mientras practican la maldad, Dios hará con su casa lo mismo que hizo con Silo y echará al pueblo de su presencia.",
+      "passages": [
+        "7:12-15",
+        "26:4-6"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 25:9",
+        "Jer 52:13"
+      ],
+      "note": "El templo de Salomón fue incendiado por Nabuzaradán en 586 a. C."
+    },
+    {
+      "id": "Jer-7-32",
+      "title": "Tofet será el valle de la matanza",
+      "summary": "El valle de Ben-hinom, donde se sacrificaban niños, será llamado valle de la matanza; los cadáveres quedarán sin sepultura, se profanarán los huesos de reyes y sacerdotes y en el asedio el hambre llevará a comer carne humana.",
+      "passages": [
+        "7:32-34",
+        "8:1-3",
+        "19:1-13"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 25:3",
+        "Lam 2:20",
+        "Lam 4:10"
+      ],
+      "note": "Lamentaciones describe el hambre extrema y el canibalismo durante el asedio de 588-586 a. C."
+    },
+    {
+      "id": "Jer-9-25",
+      "title": "La copa de la ira para Judá y las naciones vecinas",
+      "summary": "Dios castigará a Judá junto con Egipto, Edom, Amón, Moab, los filisteos, Tiro, Sidón, los árabes, Elam, Media y los reinos del norte; todos beberán la copa de su ira y al final también la beberá Babilonia (Sesac).",
+      "passages": [
+        "9:25-26",
+        "25:15-29"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones",
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 24:7",
+        "2Kgs 25:8-10",
+        "Dan 5:30-31"
+      ],
+      "note": "Nabucodonosor sometió sucesivamente a estos pueblos; después Babilonia cayó ante medos y persas en 539 a. C."
+    },
+    {
+      "id": "Jer-11-21",
+      "title": "Castigo de los hombres de Anatot",
+      "summary": "Los de Anatot que querían matar a Jeremías para silenciarlo morirán a espada y de hambre en el año de su castigo.",
+      "passages": [
+        "11:21-23"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "juicio_israel"
+      ],
+      "note": "Se cumplió en la invasión babilónica. Esdras 2:23 menciona a 128 hombres de Anatot que regresaron, lo que indica que el juicio cayó sobre los conspiradores y no sobre todo el pueblo."
+    },
+    {
+      "id": "Jer-12-14",
+      "title": "Las naciones vecinas: desarraigo y restauración futura",
+      "summary": "Los vecinos malvados de Israel serán arrancados de su tierra, pero después Dios tendrá compasión de ellos; Moab, Amón y Elam serán restaurados en los últimos días, y quienes aprendan los caminos de su pueblo serán establecidos entre ellos.",
+      "passages": [
+        "12:14-17",
+        "48:47",
+        "49:6",
+        "49:39"
+      ],
+      "status": "parcial",
+      "tags": [
+        "juicio_naciones",
+        "ultimos_tiempos",
+        "reino"
+      ],
+      "note": "El desarraigo se cumplió con Babilonia. La restauración 'en los postreros días' se espera en el reino mesiánico; algunos la ven anticipada en la conversión de gentiles, por ejemplo los elamitas de Hechos 2:9."
+    },
+    {
+      "id": "Jer-13-18",
+      "title": "Jeconías y la reina madre llevados al exilio",
+      "summary": "El rey Conías (Jeconías) y su madre serán entregados a Nabucodonosor y llevados a una tierra extraña donde morirán; ninguno de sus descendientes prosperará en el trono de David.",
+      "passages": [
+        "13:18-19",
+        "22:24-30"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 24:12-15",
+        "Jer 52:31-34"
+      ],
+      "note": "Joaquín murió en Babilonia y ningún descendiente suyo reinó en Judá. Jesús es heredero legal de David por José (Mateo 1:11-12), pero no descendiente biológico de Jeconías."
+    },
+    {
+      "id": "Jer-14-13",
+      "title": "Fin de los falsos profetas de paz",
+      "summary": "Los profetas que anuncian paz sin haber sido enviados por Dios morirán por la espada y el hambre que negaban, y serán avergonzados y echados de su presencia.",
+      "passages": [
+        "14:13-15",
+        "23:9-15",
+        "23:30-40"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "note": "Sus promesas de paz quedaron desmentidas con la caída de Jerusalén; Lamentaciones 2:14 y 4:13 recuerdan su culpa."
+    },
+    {
+      "id": "Jer-16-14",
+      "title": "El nuevo éxodo: reunión del remanente de todas las tierras",
+      "summary": "Dios castigará a los malos pastores y reunirá a su rebaño de todas las tierras, especialmente del norte, de modo que el regreso eclipsará al éxodo de Egipto; Israel y Judá habitarán de nuevo, plantados y prósperos, en su tierra.",
+      "passages": [
+        "16:14-15",
+        "23:1-4",
+        "23:7-8",
+        "31:2-14",
+        "31:16-30"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "restauracion_israel",
+        "ultimos_tiempos"
+      ],
+      "fulfillment": [
+        "Ezra 1:1-5"
+      ],
+      "note": "Hubo un cumplimiento parcial con el regreso de Babilonia, y muchos ven en el retorno moderno de judíos desde 'la tierra del norte' y todas las naciones un proceso en curso. La plenitud llegará con el reinado del Mesías. Algunos leen 31:22 como alusión a la concepción virginal."
+    },
+    {
+      "id": "Jer-16-19",
+      "title": "Las naciones vendrán al Señor desde los confines de la tierra",
+      "summary": "Pueblos de los extremos de la tierra reconocerán que sus ídolos eran vanidad y se volverán al Señor, que dará a conocer su poder y su nombre.",
+      "passages": [
+        "16:19-21"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 13:47-48",
+        "1Thess 1:9"
+      ],
+      "note": "Se está cumpliendo con la predicación del evangelio entre los gentiles y culminará en el reino."
+    },
+    {
+      "id": "Jer-20-3",
+      "title": "Pasur, 'terror por todas partes'",
+      "summary": "El sacerdote Pasur, que azotó y encarceló a Jeremías, verá caer a sus amigos y será llevado con su casa a Babilonia, donde morirá y será sepultado.",
+      "passages": [
+        "20:3-6"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "exilio"
+      ],
+      "note": "La Escritura no narra su final; se entiende cumplido con las deportaciones de 597 o 586 a. C."
+    },
+    {
+      "id": "Jer-21-7",
+      "title": "Sedequías entregado al rey de Babilonia",
+      "summary": "Sedequías no escapará: verá cara a cara al rey de Babilonia, será llevado allá y morirá en paz y no a espada; si se rindiera, la ciudad se salvaría, pero si no, sus mujeres e hijos serán entregados y la ciudad quemada.",
+      "passages": [
+        "21:7",
+        "32:3-5",
+        "34:2-5",
+        "37:17",
+        "38:17-23"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 25:4-7",
+        "Jer 39:4-7",
+        "Jer 52:8-11"
+      ],
+      "note": "Capturado cerca de Jericó, Sedequías vio en Ribla la muerte de sus hijos, fue cegado y murió en prisión en Babilonia."
+    },
+    {
+      "id": "Jer-22-10",
+      "title": "Salum (Joacaz) morirá en el destierro",
+      "summary": "Salum hijo de Josías, que salió de Jerusalén, no volverá a ver su tierra y morirá en el lugar adonde fue llevado.",
+      "passages": [
+        "22:10-12"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 23:31-34"
+      ],
+      "note": "El faraón Necao lo llevó a Egipto, donde murió."
+    },
+    {
+      "id": "Jer-22-18",
+      "title": "Joacim: sepultura de asno y sin sucesor estable",
+      "summary": "Nadie llorará a Joacim; su cuerpo será arrastrado y arrojado fuera de Jerusalén, expuesto al calor y a la helada, y no tendrá quien se siente firmemente en el trono de David.",
+      "passages": [
+        "22:18-19",
+        "36:29-31"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 24:6",
+        "2Kgs 24:8-12"
+      ],
+      "note": "Su hijo Joaquín reinó solo tres meses antes de ser deportado. Josefo (Antigüedades 10.6.3) relata que su cadáver fue arrojado fuera de los muros."
+    },
+    {
+      "id": "Jer-23-5",
+      "title": "El Renuevo justo de David: El Señor, justicia nuestra",
+      "summary": "Dios levantará a David un Renuevo justo que reinará con sabiduría y justicia; Judá será salvada y habitará segura, y el pacto con David y con los sacerdotes levitas permanecerá tan firme como el día y la noche.",
+      "passages": [
+        "23:5-6",
+        "33:14-22"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "primera_venida",
+        "segunda_venida",
+        "reino",
+        "pacto"
+      ],
+      "fulfillment": [
+        "Luke 1:32-33"
+      ],
+      "note": "Jesús es el Renuevo, nacido del linaje de David. Su reinado en justicia sobre una Judá segura y salvada se espera en su segunda venida. El ministerio levítico de 33:18 se interpreta de forma diversa (Hebreos 7; Ezequiel 40-48)."
+    },
+    {
+      "id": "Jer-24-1",
+      "title": "Los dos cestos de higos",
+      "summary": "Los deportados con Jeconías, como higos buenos, serán guardados y traídos de vuelta con un corazón para conocer a Dios; Sedequías y el remanente de Jerusalén y de Egipto, como higos malos, serán consumidos por espada, hambre y peste.",
+      "passages": [
+        "24:1-10",
+        "29:16-19"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio",
+        "restauracion_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 25:6-7",
+        "Ezra 1:5-11"
+      ],
+      "note": "Los que quedaron con Sedequías sufrieron la destrucción de 586 a. C., mientras que de los exiliados en Babilonia surgió la comunidad que regresó con Zorobabel y Esdras."
+    },
+    {
+      "id": "Jer-25-8",
+      "title": "Setenta años de servidumbre a Babilonia",
+      "summary": "Nabucodonosor, siervo de Dios, devastará Judá y las naciones vecinas, que servirán al rey de Babilonia setenta años; al cumplirse, Dios castigará a Babilonia, visitará a su pueblo y lo hará volver a su tierra.",
+      "passages": [
+        "25:8-14",
+        "29:10-14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio",
+        "restauracion_israel",
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "2Chr 36:20-23",
+        "Ezra 1:1-4",
+        "Dan 9:2",
+        "Dan 5:30-31"
+      ],
+      "note": "Se cuentan desde 605 a. C., primera deportación, hasta el decreto de Ciro de 538 a. C.; otros los cuentan desde la destrucción del templo en 586 hasta su reconstrucción en 516."
+    },
+    {
+      "id": "Jer-25-30",
+      "title": "El Señor rugirá contra todos los habitantes de la tierra",
+      "summary": "El Señor rugirá desde lo alto y entrará en juicio con toda la humanidad; la calamidad pasará de nación en nación y los muertos cubrirán la tierra de un extremo a otro.",
+      "passages": [
+        "25:30-38"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "juicio_naciones",
+        "ultimos_tiempos"
+      ],
+      "note": "Tuvo un cumplimiento cercano en las guerras babilónicas, pero su alcance universal se asocia con el juicio final de las naciones (Joel 3:16; Apocalipsis 19:15)."
+    },
+    {
+      "id": "Jer-27-2",
+      "title": "El yugo de Nabucodonosor sobre las naciones",
+      "summary": "Edom, Moab, Amón, Tiro, Sidón y Judá servirán a Nabucodonosor, a su hijo y a su nieto hasta que llegue el tiempo de su propia tierra; quien se rebele será destruido y el yugo de madera será sustituido por uno de hierro.",
+      "passages": [
+        "27:2-15",
+        "28:12-14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones",
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 25:27",
+        "Dan 5:30-31"
+      ],
+      "note": "La dinastía de Nabucodonosor continuó con Evil-merodac y terminó con la caída de Babilonia en 539 a. C. 'Hijo y nieto' puede entenderse como la sucesión de su dinastía."
+    },
+    {
+      "id": "Jer-27-16",
+      "title": "Los utensilios del templo irán a Babilonia y volverán",
+      "summary": "Los utensilios que quedaban en el templo y en el palacio serán llevados a Babilonia y permanecerán allí hasta que Dios los haga volver a su lugar.",
+      "passages": [
+        "27:16-22"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "restauracion_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 25:13-17",
+        "Jer 52:17-23",
+        "Ezra 1:7-11"
+      ]
+    },
+    {
+      "id": "Jer-28-15",
+      "title": "Muerte del falso profeta Hananías",
+      "summary": "Por anunciar mentiras y rebelión contra el Señor, Hananías morirá ese mismo año.",
+      "passages": [
+        "28:15-16"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Jer 28:17"
+      ]
+    },
+    {
+      "id": "Jer-29-21",
+      "title": "Acab y Sedequías, falsos profetas en Babilonia",
+      "summary": "Los profetas mentirosos Acab y Sedequías serán entregados a Nabucodonosor, que los matará ante los exiliados, y su nombre se usará como maldición.",
+      "passages": [
+        "29:21-23"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "note": "La Escritura no narra la ejecución, pero 29:22 presupone que fueron quemados por el rey de Babilonia."
+    },
+    {
+      "id": "Jer-29-31",
+      "title": "Castigo de Semaías el nehelamita",
+      "summary": "Semaías, que profetizó sin ser enviado, no tendrá descendiente entre el pueblo ni verá el bien que Dios hará a los suyos.",
+      "passages": [
+        "29:31-32"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "note": "No hay relato explícito; se entiende cumplido antes del regreso del exilio."
+    },
+    {
+      "id": "Jer-30-1",
+      "title": "El tiempo de angustia de Jacob y su liberación",
+      "summary": "Vendrá un día terrible sin igual, la angustia de Jacob, pero será librado; Dios romperá el yugo extranjero, destruirá a las naciones opresoras, sanará a Sion, reconstruirá la ciudad y su pueblo servirá a David su rey.",
+      "passages": [
+        "30:1-24",
+        "31:1",
+        "46:27-28"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "ultimos_tiempos",
+        "mesianica",
+        "segunda_venida",
+        "reino"
+      ],
+      "note": "Tuvo un anticipo en la caída de Babilonia y el regreso del exilio. En la lectura futurista, la angustia de Jacob es la gran tribulación (Daniel 12:1; Mateo 24:21) y 'David su rey' es el Mesías en su segunda venida."
+    },
+    {
+      "id": "Jer-31-15",
+      "title": "Raquel llora por sus hijos",
+      "summary": "Se oye en Ramá el llanto amargo de Raquel, que no quiere ser consolada porque sus hijos ya no existen.",
+      "passages": [
+        "31:15"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 2:16-18"
+      ],
+      "note": "En su contexto alude a los deportados reunidos en Ramá (40:1); Mateo lo aplica a la matanza de los niños de Belén por Herodes."
+    },
+    {
+      "id": "Jer-31-31",
+      "title": "El nuevo pacto",
+      "summary": "Dios hará un nuevo pacto con Israel y Judá, distinto del de Sinaí: pondrá su ley en sus corazones, todos le conocerán, perdonará sus pecados y les dará un solo corazón en un pacto eterno.",
+      "passages": [
+        "31:31-34",
+        "32:37-41",
+        "33:6-9",
+        "50:4-5",
+        "50:19-20"
+      ],
+      "status": "parcial",
+      "tags": [
+        "pacto",
+        "mesianica",
+        "primera_venida",
+        "iglesia",
+        "restauracion_israel"
+      ],
+      "fulfillment": [
+        "Luke 22:20",
+        "Heb 8:6-13",
+        "Heb 10:15-18",
+        "Rom 11:26-27"
+      ],
+      "note": "Cristo inauguró el nuevo pacto con su sangre y la iglesia participa de sus bendiciones; la conversión nacional de Israel y Judá unidos, que Pablo vincula con la venida del Libertador desde Sion, sigue pendiente."
+    },
+    {
+      "id": "Jer-31-35",
+      "title": "Israel nunca dejará de ser nación",
+      "summary": "Tan firme como el orden del sol, la luna y las estrellas, la descendencia de Israel no dejará de ser nación ante Dios ni será desechada; Dios no rechazará la descendencia de Jacob y de David.",
+      "passages": [
+        "31:35-37",
+        "33:23-26"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "pacto",
+        "restauracion_israel"
+      ],
+      "fulfillment": [
+        "Rom 11:1-2"
+      ],
+      "note": "Promesa perpetua cumplida: pese a exilios, dispersiones y persecuciones, el pueblo jud?o ha sobrevivido como pueblo a lo largo de la historia, y se sigue cumpliendo."
+    },
+    {
+      "id": "Jer-31-38",
+      "title": "Jerusalén reconstruida, santa y nunca más destruida",
+      "summary": "La ciudad será reconstruida para el Señor desde la torre de Hananel hasta la puerta del Ángulo; incluso el valle de los cadáveres será santo y nunca más será arrancada ni destruida.",
+      "passages": [
+        "31:38-40"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "reino",
+        "ultimos_tiempos"
+      ],
+      "note": "Nehemías reconstruyó esos sectores (Nehemías 3:1; 12:39), pero la ciudad fue destruida de nuevo en 70 d. C.; la promesa de que nunca más será derribada espera el reino mesiánico."
+    },
+    {
+      "id": "Jer-32-6",
+      "title": "Hanameel vendrá a vender su campo",
+      "summary": "Dios avisa a Jeremías de que su primo Hanameel vendrá a ofrecerle el derecho de redimir su campo en Anatot.",
+      "passages": [
+        "32:6-7"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Jer 32:8-9"
+      ]
+    },
+    {
+      "id": "Jer-32-14",
+      "title": "Volverán a comprarse campos en la tierra",
+      "summary": "Aunque la tierra quede desolada, en Judá y Benjamín se volverán a comprar casas, campos y viñas, habrá rebaños y pastores, y se oirán otra vez la alegría de las bodas y las ofrendas de acción de gracias en la casa del Señor.",
+      "passages": [
+        "32:14-15",
+        "32:42-44",
+        "33:10-13"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "restauracion_israel"
+      ],
+      "fulfillment": [
+        "Ezra 3:10-11",
+        "Neh 11:25-36"
+      ],
+      "note": "Se cumplió con el regreso del exilio y la repoblación de Judá y Benjamín."
+    },
+    {
+      "id": "Jer-35-18",
+      "title": "A Jonadab hijo de Recab no le faltará descendiente",
+      "summary": "Por su obediencia, la casa de los recabitas siempre tendrá un descendiente que esté delante del Señor.",
+      "passages": [
+        "35:18-19"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "pacto"
+      ],
+      "fulfillment": [
+        "Neh 3:14"
+      ],
+      "note": "Promesa perpetua cumplida: tras el exilio se menciona a Malqu?as hijo de Recab reconstruyendo una puerta de Jerusal?n (Neh 3:14). La tradici?n jud?a (Mishn?, Taanit 4:5) recuerda a los hijos de Jonadab hijo de Recab entre las familias que llevaban la ofrenda de le?a al templo, y Hegesipo (en Eusebio, Historia eclesi?stica 2.23) menciona a un sacerdote recabita en el siglo I."
+    },
+    {
+      "id": "Jer-39-15",
+      "title": "Ebed-melec será librado",
+      "summary": "Por haber confiado en el Señor y rescatado a Jeremías, el etíope Ebed-melec no caerá a espada el día de la caída de Jerusalén.",
+      "passages": [
+        "39:15-18"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "note": "El texto no narra su suerte posterior; se entiende cumplido en la toma de la ciudad."
+    },
+    {
+      "id": "Jer-42-15",
+      "title": "El remanente que huya a Egipto perecerá",
+      "summary": "Si el remanente de Judá desobedece y se refugia en Egipto, allí lo alcanzarán la espada, el hambre y la peste, y solo unos pocos fugitivos volverán a Judá.",
+      "passages": [
+        "42:15-22",
+        "44:11-14",
+        "44:24-29"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "personal"
+      ],
+      "note": "Se cumplió con la invasión de Egipto por Nabucodonosor hacia 568 a. C., atestiguada en un texto babilónico."
+    },
+    {
+      "id": "Jer-43-8",
+      "title": "Nabucodonosor herirá a Egipto",
+      "summary": "Nabucodonosor pondrá su trono en Tafnes, herirá Egipto, quemará los templos de sus dioses y llevará cautivos a sus habitantes; después Egipto volverá a ser habitado como antes.",
+      "passages": [
+        "43:8-13",
+        "46:13-26"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Una inscripción babilónica registra la campaña de Nabucodonosor contra Egipto en su año 37 (568/567 a. C.). Egipto siguió existiendo como reino, en consonancia con 46:26."
+    },
+    {
+      "id": "Jer-44-30",
+      "title": "El faraón Hofra entregado a sus enemigos",
+      "summary": "Como señal para los judíos en Egipto, Dios entregará al faraón Hofra en manos de quienes buscan su vida, igual que entregó a Sedequías.",
+      "passages": [
+        "44:30"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "juicio_naciones"
+      ],
+      "note": "Hofra (Apries) fue derrocado por Amasis y murió hacia 570 a. C. (Heródoto 2.169)."
+    },
+    {
+      "id": "Jer-45-2",
+      "title": "La vida de Baruc será preservada",
+      "summary": "Dios traerá calamidad sobre toda la tierra, pero a Baruc le concederá conservar la vida dondequiera que vaya.",
+      "passages": [
+        "45:2-5"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Jer 43:6"
+      ]
+    },
+    {
+      "id": "Jer-46-2",
+      "title": "Derrota de Egipto en Carquemis",
+      "summary": "El ejército del faraón Necao, que se levanta como el Nilo, caerá junto al Éufrates en el día de venganza del Señor y no hallará remedio.",
+      "passages": [
+        "46:2-12"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "2Kgs 24:7"
+      ],
+      "note": "Nabucodonosor derrotó a Necao en Carquemis en 605 a. C."
+    },
+    {
+      "id": "Jer-47-1",
+      "title": "Juicio sobre los filisteos",
+      "summary": "Aguas que suben del norte inundarán Filistea; Gaza y Ascalón serán destruidas y Tiro y Sidón quedarán sin aliados.",
+      "passages": [
+        "47:1-7"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Nabucodonosor destruyó Ascalón en 604 a. C., según la Crónica babilónica."
+    },
+    {
+      "id": "Jer-48-1",
+      "title": "Juicio sobre Moab",
+      "summary": "Moab, orgulloso y confiado, será devastado ciudad por ciudad, su dios Quemos irá al cautiverio y dejará de ser nación por haberse engrandecido contra el Señor.",
+      "passages": [
+        "48:1-46"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Nabucodonosor sometió Moab hacia 582 a. C. (Josefo, Antigüedades 10.9.7), y después Moab desapareció como pueblo. La restauración de 48:47 se registra en la entrada sobre las naciones vecinas."
+    },
+    {
+      "id": "Jer-49-1",
+      "title": "Juicio sobre Amón",
+      "summary": "Rabá de los amonitas será un montón de ruinas, su dios Milcom irá al exilio e Israel recuperará la tierra que Amón le había quitado.",
+      "passages": [
+        "49:1-5"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Amón fue sometido por Babilonia tras 582 a. C.; el dominio israelita sobre su territorio se dio en época asmonea. Algunos ven en 49:2 un cumplimiento final escatológico (Isaías 11:14)."
+    },
+    {
+      "id": "Jer-49-7",
+      "title": "Juicio sobre Edom",
+      "summary": "Edom será despojado por completo y Bosra quedará en ruinas perpetuas; como Sodoma y Gomorra nadie habitará allí, y Dios lo derribará de sus alturas como de un nido de águila.",
+      "passages": [
+        "49:7-22"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Mal 1:3-4"
+      ],
+      "note": "Paralelo de Abdías. Edom fue devastado en el siglo VI a. C. y desplazado por los nabateos."
+    },
+    {
+      "id": "Jer-49-23",
+      "title": "Juicio sobre Damasco",
+      "summary": "Damasco desfallecerá, sus jóvenes caerán en las calles y el fuego consumirá los palacios de Ben-adad.",
+      "passages": [
+        "49:23-27"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Damasco y Hamat quedaron bajo dominio babilónico en las campañas de Nabucodonosor."
+    },
+    {
+      "id": "Jer-49-28",
+      "title": "Juicio sobre Cedar y Hazor",
+      "summary": "Nabucodonosor saqueará a las tribus árabes de Cedar y Hazor, que vivían confiadas y sin muros; sus camellos y ganados serán botín y Hazor quedará desolada.",
+      "passages": [
+        "49:28-33"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "La Crónica babilónica registra la campaña de Nabucodonosor contra los árabes en 599/598 a. C."
+    },
+    {
+      "id": "Jer-49-34",
+      "title": "Juicio sobre Elam",
+      "summary": "Dios quebrará el arco de Elam, dispersará a sus habitantes a los cuatro vientos, destruirá a su rey y a sus príncipes y pondrá allí su trono.",
+      "passages": [
+        "49:34-38"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Elam perdió su independencia ante Babilonia y después quedó absorbido por el Imperio persa. La restauración de 49:39 se registra en la entrada sobre las naciones vecinas."
+    },
+    {
+      "id": "Jer-50-1",
+      "title": "La caída de Babilonia",
+      "summary": "Una coalición del norte encabezada por los medos tomará Babilonia, sus ídolos serán avergonzados y la tierra quedará desolada para siempre; Dios vengará a Sion y llama a su pueblo a huir de ella.",
+      "passages": [
+        "50:1-3",
+        "50:8-18",
+        "50:21-46",
+        "51:1-64"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Dan 5:30-31",
+        "2Chr 36:22-23"
+      ],
+      "note": "Babilonia cayó ante Ciro y los medos en 539 a. C. y quedó despoblada de forma progresiva hasta desaparecer. Algunos intérpretes futuristas ven un cumplimiento final en la Babilonia de Apocalipsis 17-18, que retoma 51:6-8, 51:45 y 51:63-64."
+    }
+  ]
+}

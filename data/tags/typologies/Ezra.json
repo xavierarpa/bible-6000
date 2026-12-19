@@ -1,0 +1,99 @@
+{
+  "book": "Ezra",
+  "typologies": [
+    {
+      "id": "ezra-zorobabel",
+      "title": "Zorobabel, gobernador de la línea davídica",
+      "type": "Persona",
+      "passages": ["3:2", "5:2"],
+      "antitype": "Cristo, hijo de David, en cuya genealogía aparece Zorobabel (Mt 1:12-13; Lc 3:27)",
+      "note": "Tradición: Zorobabel, descendiente de David, reconstruye el altar y el templo como líder del pueblo que regresa. El Nuevo Testamento solo lo menciona en las genealogías de Jesús (Mt 1:12-13; Lc 3:27); la lectura tipológica de Zorobabel como figura de Cristo es interpretación de la tradición cristiana."
+    },
+    {
+      "id": "ezra-templo-reconstruido",
+      "title": "La reconstrucción del templo",
+      "type": "Institución",
+      "passages": ["3:8-11", "6:15-16"],
+      "antitype": "Cristo, el templo verdadero, cuyo cuerpo es el lugar de la presencia de Dios (Jn 2:19-21)",
+      "note": "Enseñanza explícita del Nuevo Testamento: Jesús habla de destruir y levantar el templo, refiriéndose a su cuerpo (Jn 2:21). La extensión del templo a la comunidad de creyentes (1 Cor 3:16) es aplicación posterior."
+    },
+    {
+      "id": "ezra-altar-restaurado",
+      "title": "El altar restaurado sobre sus cimientos",
+      "type": "Objeto",
+      "passages": ["3:2-3"],
+      "antitype": "Cristo, el altar y sacrificio de la cruz, por quien tenemos acceso a Dios (Heb 13:10; Heb 10:19-20)",
+      "note": "Jesúa y Zorobabel levantan el altar sobre sus cimientos, a pesar del temor a los pueblos vecinos, para ofrecer holocaustos según la Ley de Moisés. Lectura tradicional."
+    },
+    {
+      "id": "ezra-jesua-sumo-sacerdote",
+      "title": "Jesúa, sumo sacerdote que restaura el sacerdocio",
+      "type": "Persona",
+      "passages": ["3:8-9"],
+      "antitype": "Cristo, Sumo Sacerdote que vive siempre para interceder (Heb 4:14-15; Zac 3:1-9)",
+      "note": "Jesúa, hijo de Josadac, sumo sacerdote, restaura el servicio del templo. Su nombre hebreo es el mismo que Josué y Jesús. Lectura tradicional."
+    },
+    {
+      "id": "ezra-regreso-exilio",
+      "title": "El decreto que abre el regreso del exilio",
+      "type": "Evento",
+      "passages": ["1:1-4"],
+      "antitype": "La liberación del pueblo cautivo, cumplida en la redención de Cristo (Lc 4:18-19; Is 61:1)",
+      "note": "El decreto de Ciro abre el regreso de los cautivos a Jerusalén. Lectura tradicional del regreso como figura de la liberación de los que están cautivos."
+    },
+    {
+      "id": "ezra-jerusalen-casa-dios",
+      "title": "Jerusalén, donde se edifica la casa de Dios",
+      "type": "Lugar",
+      "passages": ["1:3"],
+      "antitype": "La Jerusalén celestial y la Iglesia, casa de Dios (Gal 4:26; Heb 12:22)",
+      "note": "Ciro ordena que se edifique la casa de Dios en Jerusalén. Es un anuncio de la ciudad santa del NT."
+    },
+    {
+      "id": "ezra-escriba-ley",
+      "title": "Esdras, escriba que enseña la Ley",
+      "type": "Persona",
+      "passages": ["7:10"],
+      "antitype": "El maestro de la Palabra, que la pone por obra y la enseña (Mt 13:52; 2 Tim 2:2)",
+      "note": "Esdras prepara su corazón para inquirir la Ley, practicarla y enseñar sus estatutos. Lectura tradicional del escriba como modelo del ministerio de la Palabra."
+    },
+    {
+      "id": "ezra-vasos-templo",
+      "title": "Los vasos consagrados del templo",
+      "type": "Objeto",
+      "passages": ["8:25-27"],
+      "antitype": "Los vasos consagrados al servicio de Dios, y la Iglesia como vasos para honra (2 Tim 2:20-21)",
+      "note": "Esdras pesa la plata, el oro y los utensilios del templo para entregarlos a los sacerdotes. Lectura tradicional."
+    },
+    {
+      "id": "ezra-intercesor-confesion",
+      "title": "Esdras, intercesor que confiesa el pecado del pueblo",
+      "type": "Persona",
+      "passages": ["9:6"],
+      "antitype": "El creyente que intercede por el pueblo, figura del mediador que carga con nuestro pecado (Dan 9:20; 1 Jn 1:9)",
+      "note": "Esdras se identifica con el pecado del pueblo en su oración. Lectura tradicional; el paralelo con Cristo mediador es de tipo general."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["2:1-67"],
+      "reason": "Es una lista genealógica y administrativa de los que regresaron del exilio, sin rasgos tipológicos."
+    },
+    {
+      "passages": ["4:1-24"],
+      "reason": "Relata la oposición de los pueblos vecinos y el conflicto político con la corte persa; es historia sin carácter tipológico."
+    },
+    {
+      "passages": ["10:18-44"],
+      "reason": "Es un registro de nombres de hombres que tomaron mujeres extranjeras; historia y no tipología."
+    },
+    {
+      "passages": ["8:1-14"],
+      "reason": "Lista de familias y de hombres que regresan con Esdras; registro genealógico sin valor tipológico."
+    },
+    {
+      "passages": ["10:1-17"],
+      "reason": "Confesión pública y separación de mujeres extranjeras; historia de la reforma sin figura tipológica."
+    }
+  ]
+}

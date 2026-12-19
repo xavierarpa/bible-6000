@@ -1,0 +1,23 @@
+{
+  "book": "Eph",
+  "prophecies": [
+    {
+      "id": "Eph-1-10",
+      "title": "Todas las cosas reunidas en Cristo",
+      "summary": "Dios se propuso, para cuando se cumplan los tiempos, reunir bajo Cristo como cabeza todas las cosas, tanto las del cielo como las de la tierra.",
+      "passages": ["1:10"],
+      "status": "no_cumplida",
+      "tags": ["reino", "ultimos_tiempos"],
+      "note": "La sujeción plena de todo a Cristo se realiza en su reino y en la consumación final (1Cor 15:24-28)."
+    },
+    {
+      "id": "Eph-1-14",
+      "title": "El día de la redención de la iglesia",
+      "summary": "El Espíritu es la garantía de la herencia hasta la redención final de los que son de Dios; Cristo presentará a su iglesia gloriosa, sin mancha ni arruga, santa e irreprensible.",
+      "passages": ["1:14", "4:30", "5:27"],
+      "status": "puede_cumplirse",
+      "tags": ["iglesia", "ultimos_tiempos"],
+      "note": "La redención del cuerpo y la presentación de la iglesia se asocian a la venida del Señor por los suyos, entendida como inminente."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "book": "Deut",
+  "typologies": [
+    {
+      "id": "deut-circuncision-corazon",
+      "title": "La circuncisión del corazón",
+      "type": "Institución",
+      "passages": ["30:6"],
+      "antitype": "La circuncisión del corazón realizada por el Espíritu (Rom 2:29; Col 2:11)",
+      "note": "Moisés llama a circuncidar el corazón; en 30:6 Dios mismo lo hará. Pablo aplica la circuncisión interior obrada por el Espíritu, no la externa."
+    },
+    {
+      "id": "deut-ciudades-refugio",
+      "title": "Las ciudades de refugio",
+      "type": "Lugar",
+      "passages": ["4:41-43", "19:1-10"],
+      "antitype": "Cristo, nuestro refugio al que huimos para asirnos a la esperanza (Heb 6:18; Jn 14:6)",
+      "note": "El homicida involuntario corre a una ciudad de refugio para estar a salvo del vengador. El creyente halla refugio seguro en Cristo."
+    },
+    {
+      "id": "deut-colgado-madero",
+      "title": "El colgado en el madero, bajo maldición",
+      "type": "Objeto",
+      "passages": ["21:22-23"],
+      "antitype": "Cristo, hecho maldición por nosotros al morir colgado de un madero (Gal 3:13; Hch 5:30)",
+      "note": "Pablo cita 21:23 para explicar que Cristo cargó con la maldición de la ley al ser colgado en el madero."
+    },
+    {
+      "id": "deut-fiesta-semanas",
+      "title": "La fiesta de las semanas",
+      "type": "Institución",
+      "passages": ["16:9-12"],
+      "antitype": "El derramamiento del Espíritu en Pentecostés, cincuenta días después de la Pascua (Hch 2:1-4)",
+      "note": "La fiesta se celebra siete semanas después de comenzar la siega. En Pentecostés, cincuenta días después de la resurrección, el Espíritu desciende sobre la iglesia."
+    },
+    {
+      "id": "deut-cuarenta-anos",
+      "title": "Los cuarenta años en el desierto",
+      "type": "Evento",
+      "passages": ["8:2-3"],
+      "antitype": "Cristo, el Hijo que cumple en el desierto lo que Israel no cumplió (Mt 4:1-4)",
+      "note": "Israel es humillado y probado durante cuarenta años, y aprende que el hombre no vive solo de pan. Jesús, tras cuarenta días de ayuno, responde con el mismo texto."
+    },
+    {
+      "id": "deut-lugar-escogido",
+      "title": "El lugar que Dios escoge para poner su nombre",
+      "type": "Lugar",
+      "passages": ["12:5"],
+      "antitype": "Cristo, en quien Dios pone su nombre y se hace presente (Jn 2:19-21; Jn 4:21-23)",
+      "note": "Israel debe adorar en el lugar que el SEÑOR escoja para poner allí su nombre, sin levantar altares en cualquier sitio."
+    },
+    {
+      "id": "deut-pueblo-escogido",
+      "title": "Israel, pueblo escogido y tesoro particular",
+      "type": "Persona",
+      "passages": ["7:6-8"],
+      "antitype": "La iglesia, pueblo escogido y propiedad exclusiva de Dios (1 Pe 2:9; Tit 2:14)",
+      "note": "Dios escoge a Israel no por su número, sino por su amor. Pedro aplica a la iglesia la idea de pueblo escogido y propio."
+    },
+    {
+      "id": "deut-levitas",
+      "title": "El sacerdocio de los levitas",
+      "type": "Institución",
+      "passages": ["10:8-9", "18:1-2", "18:5"],
+      "antitype": "Cristo, sacerdote según el orden de Melquisedec, que cambia el sacerdocio levítico (Heb 7:11-12; Heb 8:1-2)",
+      "note": "Dios escoge a la tribu de Leví para ministrar en su nombre. Hebreos muestra que ese sacerdocio cede ante el de Cristo."
+    },
+    {
+      "id": "deut-ano-remision",
+      "title": "El año de remisión",
+      "type": "Institución",
+      "passages": ["15:1-2"],
+      "antitype": "Cristo, que proclama el año agradable del Señor y la libertad a los cautivos (Lc 4:18-19)",
+      "note": "Interpretación tradicional: al final de cada siete años se anulan las deudas y se proclama la liberación del SEÑOR. Lucas presenta a Jesús anunciando el año agradable del Señor en la sinagoga de Nazaret (cita de Isaías 61, que evoca el mismo tema)."
+    },
+    {
+      "id": "deut-goel-levirato",
+      "title": "El deber del pariente que levanta descendencia",
+      "type": "Institución",
+      "passages": ["25:5-10"],
+      "antitype": "Cristo, nuestro pariente redentor que nos llama hermanos y da descendencia en su nombre (Rut 4; Heb 2:11-17)",
+      "note": "Interpretación tradicional: la ley del levirato obliga al pariente a levantar descendencia para el hermano difunto y así preservar su nombre. Rut 4 muestra al goel Booz cumpliendo ese papel. Cristo se hace hermano de los suyos para redimirlos."
+    },
+    {
+      "id": "deut-arca-tablas-ley",
+      "title": "El arca que guarda las tablas de la ley",
+      "type": "Objeto",
+      "passages": ["10:1-5"],
+      "antitype": "Cristo, en cuyo corazón está la ley de Dios (Sal 40:8); la ley guardada en el arca del pacto (Heb 9:4)",
+      "note": "Interpretación tradicional: el arca guarda las tablas del pacto, y Hebreos la menciona en el santuario celestial. El Salmo 40:8 presenta al Mesías con la ley en su corazón."
+    },
+    {
+      "id": "deut-cantico-moises",
+      "title": "El cántico de Moisés como testimonio",
+      "type": "Objeto",
+      "passages": ["32:1-43"],
+      "antitype": "El cántico de Moisés, siervo de Dios, y el cántico del Cordero (Ap 15:3-4)",
+      "note": "Dios manda escribir el cántico como testimonio para el pueblo (31:19-22), y Moisés lo recita en 32:1-43. Apocalipsis une el cántico de Moisés con el del Cordero entre los vencedores."
+    },
+    {
+      "id": "deut-rey-de-entre-hermanos",
+      "title": "El rey escogido de entre los hermanos",
+      "type": "Persona",
+      "passages": ["17:15"],
+      "antitype": "Cristo, Rey de reyes, que se hizo semejante a sus hermanos (Heb 2:17; Ap 19:16)",
+      "note": "Dios manda escoger un rey de entre los hermanos de Israel, y prohíbe un extranjero. Interpretación tradicional: Hebreos subraya que Cristo se hizo en todo semejante a sus hermanos. El rey de Deuteronomio 17 queda como tipo imperfecto del Rey verdadero."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["18:15-18"],
+      "reason": "Es una profecía explícita sobre un profeta futuro, no una figura tipológica. Pedro (Hch 3:22-23) y Esteban (Hch 7:37) la aplican a Jesús."
+    },
+    {
+      "passages": ["4:11-12"],
+      "reason": "Es una teofanía en el monte Horeb (fuego, nube y voz de Dios), no una tipología."
+    }
+  ]
+}

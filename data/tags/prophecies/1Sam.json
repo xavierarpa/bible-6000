@@ -1,0 +1,184 @@
+{
+  "book": "1Sam",
+  "prophecies": [
+    {
+      "id": "1Sam-2-10",
+      "title": "El Señor juzgará los confines de la tierra y exaltará a su Ungido",
+      "summary": "En su cántico, Ana proclama que los adversarios del Señor serán quebrantados, que Él juzgará hasta los extremos de la tierra, dará poder a su rey y levantará el poder de su ungido.",
+      "passages": [
+        "2:10"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "segunda_venida",
+        "reino",
+        "juicio_naciones"
+      ],
+      "note": "Es la primera mención bíblica del 'ungido' (mesías) del Señor, anunciada antes de que Israel tuviera rey. Tuvo un cumplimiento parcial en David y su dinastía, y el cántico de María (Luke 1:46-55) lo retoma; el juicio universal y la exaltación plena del Rey Mesías se esperan en la segunda venida."
+    },
+    {
+      "id": "1Sam-2-27",
+      "title": "Juicio sobre la casa de Elí y un sacerdote fiel",
+      "summary": "Un hombre de Dios, y luego el propio Señor al joven Samuel, anuncian que la casa de Elí perderá su posición: no habrá ancianos en su familia, Ofni y Finees morirán el mismo día, los sobrevivientes mendigarán un oficio, y Dios levantará un sacerdote fiel con casa firme que andará delante de su ungido.",
+      "passages": [
+        "2:27-36",
+        "3:11-14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "personal"
+      ],
+      "fulfillment": [
+        "1Sam 4:11-18",
+        "1Sam 22:18-20",
+        "1Kgs 2:27",
+        "1Kgs 2:35"
+      ],
+      "note": "La muerte de los hijos en un solo día, la matanza de los sacerdotes de Nob y la destitución de Abiatar por Salomón cumplieron el juicio. El sacerdote fiel se identifica normalmente con Sadoc, cuya línea sirvió en el templo; algunos ven además una proyección en Cristo, y la lectura futurista nota que los sadoquitas reaparecen sirviendo en el templo de Ezek 44:15."
+    },
+    {
+      "id": "1Sam-7-3",
+      "title": "Liberación de los filisteos si Israel vuelve al Señor",
+      "summary": "Samuel asegura a Israel que, si se vuelve de todo corazón al Señor y quita los dioses ajenos, Él los librará de la mano de los filisteos.",
+      "passages": [
+        "7:3"
+      ],
+      "status": "cumplida",
+      "tags": [],
+      "fulfillment": [
+        "1Sam 7:10-13"
+      ],
+      "note": "Es una promesa condicionada, pero el pueblo cumplió la condición (7:4-6) y el texto registra la liberación inmediata en Mizpa."
+    },
+    {
+      "id": "1Sam-8-11",
+      "title": "Las cargas que impondrá el rey",
+      "summary": "Por orden divina, Samuel describe cómo actuará el rey que el pueblo pide: tomará hijos para sus carros y ejércitos, hijas para su servicio, campos y diezmos para sus siervos, y el pueblo clamará sin que Dios le responda.",
+      "passages": [
+        "8:11-18"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "1Sam 14:52",
+        "1Kgs 4:7",
+        "1Kgs 5:13-14",
+        "1Kgs 12:4"
+      ]
+    },
+    {
+      "id": "1Sam-9-16",
+      "title": "Saúl será ungido y librará a Israel de los filisteos",
+      "summary": "Dios revela a Samuel que al día siguiente le enviará un benjaminita al que debe ungir como príncipe, y que este salvará a su pueblo de los filisteos; al ver a Saúl le confirma que ese es el hombre.",
+      "passages": [
+        "9:16-17"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "1Sam 10:1",
+        "1Sam 14:47-48"
+      ]
+    },
+    {
+      "id": "1Sam-10-2",
+      "title": "Señales para Saúl tras su unción",
+      "summary": "Samuel anuncia a Saúl tres encuentros concretos en el camino (las asnas halladas, tres hombres con ofrendas y un grupo de profetas), que el Espíritu vendrá sobre él y que debe esperarlo siete días en Gilgal.",
+      "passages": [
+        "10:2-8"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "1Sam 10:9-13",
+        "1Sam 13:8-10"
+      ]
+    },
+    {
+      "id": "1Sam-12-16",
+      "title": "Truenos y lluvia en la siega del trigo",
+      "summary": "Samuel anuncia que, en plena época seca de la siega, invocará al Señor y Él enviará truenos y lluvia como señal de la maldad del pueblo al pedir rey.",
+      "passages": [
+        "12:16-17"
+      ],
+      "status": "cumplida",
+      "tags": [],
+      "fulfillment": [
+        "1Sam 12:18"
+      ]
+    },
+    {
+      "id": "1Sam-13-13",
+      "title": "El reino de Saúl no permanecerá",
+      "summary": "Samuel declara a Saúl, primero tras su sacrificio ilegítimo y luego tras su desobediencia con Amalec, que su reino no continuará: Dios lo ha rechazado y dará el reino a otro mejor, un hombre conforme a su corazón; después envía a Samuel a Belén por el nuevo rey.",
+      "passages": [
+        "13:13-14",
+        "15:22-29",
+        "16:1"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "reino"
+      ],
+      "fulfillment": [
+        "1Sam 16:13",
+        "1Sam 31:6",
+        "2Sam 5:1-4",
+        "Acts 13:22"
+      ]
+    },
+    {
+      "id": "1Sam-23-2",
+      "title": "David librará Keila",
+      "summary": "David consulta al Señor si debe atacar a los filisteos que asaltan Keila, y Él le responde dos veces que vaya, porque los entregará en su mano.",
+      "passages": [
+        "23:2-4"
+      ],
+      "status": "cumplida",
+      "tags": [],
+      "fulfillment": [
+        "1Sam 23:5"
+      ]
+    },
+    {
+      "id": "1Sam-28-16",
+      "title": "Muerte de Saúl y sus hijos al día siguiente",
+      "summary": "En Endor, Samuel anuncia a Saúl que el Señor ha dado el reino a David, que Israel será entregado a los filisteos y que al día siguiente él y sus hijos estarán con él entre los muertos.",
+      "passages": [
+        "28:16-19"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "personal"
+      ],
+      "fulfillment": [
+        "1Sam 31:1-6",
+        "1Chr 10:13-14"
+      ],
+      "note": "Se discute si apareció realmente Samuel o un espíritu engañoso; el texto lo trata como Samuel y la predicción se cumplió con exactitud."
+    },
+    {
+      "id": "1Sam-30-8",
+      "title": "David alcanzará a los amalecitas y recuperará todo",
+      "summary": "Tras el saqueo de Siclag, el Señor responde a David que persiga a la banda, porque ciertamente la alcanzará y recobrará todo.",
+      "passages": [
+        "30:8"
+      ],
+      "status": "cumplida",
+      "tags": [],
+      "fulfillment": [
+        "1Sam 30:17-19"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "book": "Acts",
+  "prophecies": [
+    {
+      "id": "Acts-1-4",
+      "title": "Bautismo con el Espíritu Santo dentro de pocos días",
+      "summary": "Jesús ordena a los apóstoles esperar en Jerusalén la promesa del Padre: en pocos días serán bautizados con el Espíritu Santo. Pedro recuerda después esta palabra en casa de Cornelio.",
+      "passages": [
+        "1:4-5",
+        "11:16"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 2:1-4",
+        "Acts 10:44-46"
+      ],
+      "note": "Se cumple en Pentecostés, diez días después de la ascensión, y se extiende a los gentiles en casa de Cornelio."
+    },
+    {
+      "id": "Acts-1-8",
+      "title": "Testigos hasta lo último de la tierra",
+      "summary": "Al venir el Espíritu, los discípulos recibirán poder y darán testimonio de Cristo en Jerusalén, Judea, Samaria y hasta los confines de la tierra.",
+      "passages": [
+        "1:8"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 2:1-41",
+        "Acts 8:4-25",
+        "Acts 13:47-49",
+        "Acts 28:30-31"
+      ],
+      "note": "Hechos narra el avance de Jerusalén a Roma; la extensión del testimonio a todos los pueblos sigue en curso."
+    },
+    {
+      "id": "Acts-1-11",
+      "title": "Jesús volverá de la misma manera",
+      "summary": "Dos ángeles anuncian a los discípulos que el mismo Jesús que ascendió al cielo regresará del mismo modo en que lo vieron irse.",
+      "passages": [
+        "1:11"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "ultimos_tiempos"
+      ],
+      "note": "Se refiere al regreso visible y corporal de Cristo, que en el marco futurista sigue a la tribulación (comparar Zac 14:4)."
+    },
+    {
+      "id": "Acts-3-20",
+      "title": "Envío de Cristo y restauración de todas las cosas",
+      "summary": "Pedro anuncia que Dios enviará de nuevo a Jesús, a quien el cielo retiene hasta los tiempos de la restauración de todo lo anunciado por los profetas.",
+      "passages": [
+        "3:20-21"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "reino",
+        "restauracion_israel"
+      ],
+      "note": "La restauración de todas las cosas se asocia a la segunda venida y al reino mesiánico."
+    },
+    {
+      "id": "Acts-5-9",
+      "title": "Muerte de Safira",
+      "summary": "Pedro anuncia a Safira que los mismos que sepultaron a su marido la sacarán también a ella.",
+      "passages": [
+        "5:9"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Acts 5:10"
+      ]
+    },
+    {
+      "id": "Acts-9-15",
+      "title": "Pablo, instrumento escogido para los gentiles",
+      "summary": "El Señor declara que Saulo llevará su nombre ante gentiles, reyes e Israel, que será testigo de lo que ha visto, que será enviado lejos a las naciones y que padecerá mucho por su nombre.",
+      "passages": [
+        "9:15-16",
+        "22:14-15",
+        "22:17-21",
+        "26:16-18"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 13:46-48",
+        "Acts 26:1-29",
+        "2Cor 11:23-28",
+        "2Tim 4:6-8"
+      ],
+      "note": "Pablo repite el encargo en sus defensas de los caps. 22 y 26; se cumplió en sus viajes, sufrimientos y comparecencias ante Agripa y el César."
+    },
+    {
+      "id": "Acts-10-42",
+      "title": "Cristo juzgará a vivos y muertos",
+      "summary": "Dios ha fijado un día en que juzgará al mundo con justicia por medio del hombre que designó, Jesús resucitado, juez de vivos y muertos.",
+      "passages": [
+        "10:42",
+        "17:31",
+        "24:25"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "ultimos_tiempos",
+        "juicio_naciones"
+      ],
+      "note": "El juicio venidero acompaña a la segunda venida y culmina en el juicio final."
+    },
+    {
+      "id": "Acts-11-13",
+      "title": "Cornelio y su casa serán salvos",
+      "summary": "El ángel dice a Cornelio que Pedro le traerá un mensaje por el cual él y toda su familia serán salvos.",
+      "passages": [
+        "11:13-14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 10:44-48"
+      ]
+    },
+    {
+      "id": "Acts-11-28",
+      "title": "Agabo anuncia una gran hambre",
+      "summary": "El profeta Agabo predice por el Espíritu una gran hambre en todo el mundo habitado.",
+      "passages": [
+        "11:28"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Acts 11:29-30"
+      ],
+      "note": "El propio texto indica que ocurrió en tiempos de Claudio (hambrunas documentadas hacia 44-48 d. C.)."
+    },
+    {
+      "id": "Acts-13-11",
+      "title": "Ceguera temporal de Elimas",
+      "summary": "Pablo anuncia al mago Elimas que la mano del Señor está contra él y quedará ciego por un tiempo.",
+      "passages": [
+        "13:11"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Acts 13:11-12"
+      ]
+    },
+    {
+      "id": "Acts-18-9",
+      "title": "Protección de Pablo en Corinto",
+      "summary": "En visión el Señor asegura a Pablo que nadie le hará daño en Corinto, porque tiene mucho pueblo en la ciudad.",
+      "passages": [
+        "18:9-10"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Acts 18:11-17"
+      ]
+    },
+    {
+      "id": "Acts-20-22",
+      "title": "Prisiones esperan a Pablo en Jerusalén",
+      "summary": "El Espíritu advierte en cada ciudad que a Pablo le esperan cadenas y aflicciones; Agabo, atándose con su cinto, anuncia que los judíos de Jerusalén lo atarán y lo entregarán a los gentiles.",
+      "passages": [
+        "20:22-23",
+        "21:4",
+        "21:10-11"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Acts 21:27-33",
+        "Acts 28:17"
+      ]
+    },
+    {
+      "id": "Acts-20-25",
+      "title": "Los ancianos de Éfeso no volverán a ver a Pablo",
+      "summary": "Pablo dice a los ancianos de Éfeso que ninguno de ellos volverá a ver su rostro.",
+      "passages": [
+        "20:25",
+        "20:38"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "note": "Hechos no registra otro encuentro. Algunos deducen de 1Tim 1:3 un viaje posterior por la región; aun así se trata como cumplida según el relato."
+    },
+    {
+      "id": "Acts-20-29",
+      "title": "Lobos rapaces y falsos maestros en Éfeso",
+      "summary": "Pablo anuncia que tras su partida entrarán lobos feroces que no perdonarán al rebaño, y que de entre los mismos ancianos surgirán hombres que torcerán la verdad.",
+      "passages": [
+        "20:29-30"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "iglesia"
+      ],
+      "fulfillment": [
+        "1Tim 1:3-7",
+        "2Tim 1:15",
+        "Rev 2:2"
+      ],
+      "note": "Las cartas a Timoteo y Apocalipsis 2 muestran falsos maestros en Éfeso; el patrón se repite en la historia de la iglesia."
+    },
+    {
+      "id": "Acts-23-3",
+      "title": "Dios herirá al sumo sacerdote Ananías",
+      "summary": "Pablo anuncia al sumo sacerdote Ananías, que lo hizo golpear injustamente, que Dios lo herirá.",
+      "passages": [
+        "23:3"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "note": "Según Josefo, Ananías fue asesinado por los sicarios al comienzo de la guerra judía (66 d. C.). Algunos lo leen como imprecación más que como predicción."
+    },
+    {
+      "id": "Acts-23-11",
+      "title": "Pablo dará testimonio en Roma",
+      "summary": "El Señor se presenta a Pablo de noche y le asegura que, así como testificó en Jerusalén, también debe testificar en Roma.",
+      "passages": [
+        "23:11"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Acts 28:16-31"
+      ],
+      "note": "Se confirma en 27:24 (comparecerá ante el César). Pablo había expresado en 19:21 su propósito de ver Roma."
+    },
+    {
+      "id": "Acts-24-15",
+      "title": "Resurrección de justos e injustos",
+      "summary": "Pablo afirma la esperanza de que habrá resurrección tanto de los justos como de los injustos.",
+      "passages": [
+        "24:15"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos"
+      ],
+      "note": "Ambas resurrecciones se sitúan al fin de la era (comparar Dan 12:2; Juan 5:28-29; Ap 20:4-15)."
+    },
+    {
+      "id": "Acts-27-22",
+      "title": "Ninguno perecerá en el naufragio",
+      "summary": "Tras la visita de un ángel, Pablo asegura que nadie del barco morirá, que sólo se perderá la nave, que encallarán en una isla y que él comparecerá ante el César.",
+      "passages": [
+        "27:22-26",
+        "27:34"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Acts 27:41-44",
+        "Acts 28:1"
+      ],
+      "note": "La advertencia previa de 27:10 fue un juicio prudencial de Pablo, corregido luego por la revelación angélica."
+    },
+    {
+      "id": "Acts-28-28",
+      "title": "Los gentiles oirán la salvación",
+      "summary": "Ante el rechazo de los judíos de Roma, Pablo declara que la salvación de Dios ha sido enviada a los gentiles y que ellos la escucharán.",
+      "passages": [
+        "28:28"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "iglesia"
+      ],
+      "note": "Se cumple en la amplia acogida del evangelio entre los gentiles; la cita de Isaías 6 en 28:26-27 se usa como cumplimiento y no se cuenta aparte."
+    }
+  ]
+}

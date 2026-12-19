@@ -1,0 +1,24 @@
+{
+  "items": {
+    "1pet-noe-bautismo": {
+      "title": "Noah and the ark saved through water, a figure of baptism",
+      "antitype": "Baptism, which saves through the resurrection of Jesus Christ (1 Pet 3:21; Rom 6:3-4)",
+      "note": "Peter says that few people, eight souls, were saved through water in the ark, and that the water 'corresponds to' the baptism that now saves. The flood and the ark already appear in Gen 6-8, but here the correspondence with baptism is explicit and is made by Peter himself."
+    },
+    "1pet-sacerdocio-real": {
+      "title": "Royal priesthood and holy people",
+      "antitype": "The church as a holy priesthood that offers spiritual sacrifices through Christ (Rev 1:6; Heb 13:15)",
+      "note": "Peter takes the categories of priesthood and people from Exod 19:6 and applies them to believers. It is a transfer of the priestly function to the church, not a specific rite."
+    },
+    "1pet-sangre-rociada": {
+      "title": "Being sprinkled with the blood",
+      "antitype": "The blood of Jesus Christ, which purifies and grants obedience to the elect (Heb 9:19-22; 1 John 1:7)",
+      "note": "It alludes to the sprinkling of the blood of the covenant (Exod 24:8) and of the atoning blood. Peter joins obedience with purification by the blood of Jesus Christ."
+    },
+    "1pet-casa-espiritual": {
+      "title": "The temple of living stones, God's spiritual house",
+      "antitype": "The church as a spiritual house built on Christ, the living stone (1 Pet 2:4-5; Eph 2:21-22)",
+      "note": "Peter describes believers as living stones built into a spiritual house, with the image of the temple as the place of God's presence. It is a metaphor that Peter applies to the community, not a rite or a specific building."
+    }
+  }
+}

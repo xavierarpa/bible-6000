@@ -1,0 +1,54 @@
+{
+  "items": {
+    "matt-salomon-mayor": {
+      "title": "One greater than Solomon",
+      "antitype": "Christ, Son of David and wisdom of God (1Cor 1:24; Col 2:3)",
+      "note": "Jesus is compared with Solomon, the wise king who built the temple (1Kgs 3-10). A typological reading supported by Matthew's own text."
+    },
+    "matt-templo-tres-dias": {
+      "title": "Destroy this temple and in three days I will raise it up",
+      "antitype": "Christ, the true temple whose body is raised on the third day (John 2:19-21)",
+      "note": "Matthew records the accusation about the temple. The Gospel of John explains that Jesus was speaking of his body; Matthew does not clarify this in this passage."
+    },
+    "matt-sangre-pacto": {
+      "title": "The blood of the covenant",
+      "antitype": "The blood of Christ, which ratifies the new covenant for forgiveness (Heb 9:20; Jer 31:31-34)",
+      "note": "Jesus says his blood is 'the blood of the covenant', the same expression as Exod 24:8, when Moses sprinkled the people with the blood of the Sinai covenant."
+    },
+    "matt-abel-justo": {
+      "title": "The blood of righteous Abel",
+      "antitype": "Christ, the righteous one who died for the people (Heb 12:24)",
+      "note": "Jesus mentions Abel as the first righteous man murdered. Hebrews contrasts the blood of Christ with that of Abel. Abel is not here an explicit typology of the Messiah."
+    },
+    "matt-paloma-espiritu": {
+      "title": "The dove descending on Jesus",
+      "antitype": "The Holy Spirit descending and resting on the Son (John 1:32-33)",
+      "note": "A traditional reading. Gen 8:8-11 presents a dove that finds no rest and returns with an olive leaf, a sign that the waters have receded. The connection with the Spirit and his rest is interpretive."
+    },
+    "matt-mar-calma": {
+      "title": "Jesus and the sea: power over the storm",
+      "antitype": "Christ, Lord over the waters and the storm (Mark 4:39; John 6:19-21)",
+      "note": "Jesus calms the sea and walks on it, while the boat is tossed by the wind. The sea as a symbol of chaos and judgment is an interpretive reading. Peter, who begins to sink, shows that faith is what sustains."
+    },
+    "matt-transfiguracion": {
+      "title": "Moses and Elijah on the mountain of the transfiguration",
+      "antitype": "Christ, to whom the law and the prophets bear witness, and whom the Father commands us to hear (Luke 24:27; John 1:45)",
+      "note": "Moses and Elijah talk with Jesus on the mountain, and the voice from heaven commands us to listen to the Son, an echo of the promise of a prophet like Moses (Deut 18:15). Matthew does not quote Deuteronomy here."
+    },
+    "matt-mayor-que-templo": {
+      "title": "One greater than the temple",
+      "antitype": "Christ, greater than the temple, in whom the presence of God dwells (John 1:14; John 2:19-21)",
+      "note": "Jesus affirms that one greater than the temple is here, in the context of the discussion about the Sabbath and worship."
+    },
+    "matt-sabado-senor": {
+      "title": "The Son of Man, Lord of the Sabbath",
+      "antitype": "Christ, Lord of rest, in whom the Sabbath finds its fulfillment (Heb 4:9-10; Col 2:16-17)",
+      "note": "Jesus responds to the Pharisees about the Sabbath after showing that the temple and the priests transcend it (Matt 12:5-6)."
+    },
+    "matt-doce-tribus-nuevo-israel": {
+      "title": "The twelve who judge the twelve tribes of Israel",
+      "antitype": "The church, the new Israel, whose twelve apostles share in the judgment and in the kingdom (Rev 21:12-14; Luke 22:30)",
+      "note": "Jesus promises the twelve that they will sit on thrones to judge the twelve tribes of Israel. Seeing God's people as the new Israel is a traditional reading; Revelation joins the twelve tribes and the twelve apostles in the city."
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "book": "Eph",
+  "typologies": [
+    {
+      "id": "eph-matrimonio-misterio",
+      "title": "El matrimonio como misterio de Cristo y la iglesia",
+      "type": "Institución",
+      "passages": ["5:31-32"],
+      "antitype": "La unión de Cristo con su iglesia (Ef 5:32)",
+      "note": "Pablo cita Gn 2:24 y dice que el pasaje es un gran misterio que se refiere a Cristo y la iglesia. La tipología se apoya en la lectura que hace el propio Pablo."
+    },
+    {
+      "id": "eph-ofrenda-olor-fragante",
+      "title": "La ofrenda de olor fragante",
+      "type": "Institución",
+      "passages": ["5:2"],
+      "antitype": "Cristo, que se entregó como ofrenda y sacrificio (Lv 1:9, 1:13; Heb 9:14)",
+      "note": "El lenguaje de 'olor fragante' viene del sistema sacrificial de Levítico. La conexión con los holocaustos es tradicional; el texto de Efesios solo alude a ella."
+    },
+    {
+      "id": "eph-templo-santo",
+      "title": "El templo santo edificado en el Señor",
+      "type": "Lugar",
+      "passages": ["2:19-22"],
+      "antitype": "La iglesia como morada de Dios en el Espíritu (1 Cor 3:16; 1 Pe 2:5)",
+      "note": "El templo de Jerusalén (1 R 6) era la morada de Dios entre su pueblo. Pablo aplica la imagen de edificio y templo a la iglesia. El vínculo con el templo de Salomón es tradicional."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["2:14"],
+      "reason": "El 'muro intermedio de separación' se asocia tradicionalmente con el muro del templo, pero el texto no lo dice. Es una imagen débil para tipología."
+    },
+    {
+      "passages": ["2:20"],
+      "reason": "La piedra angular procede de una profecía (Is 28:16), no de una tipología. Se trata de cumplimiento profético, no de un tipo."
+    },
+    {
+      "passages": ["6:13-17"],
+      "reason": "La armadura de Dios es una metáfora de la guerra espiritual, con eco de Is 59:17, pero no es un tipo de un hecho o rito anterior. Es exhortación moral."
+    },
+    {
+      "passages": ["1:13-14"],
+      "reason": "El sello y las arras del Espíritu son imágenes comerciales y jurídicas del uso común de la época. No hay un tipo del Antiguo Testamento declarado en el pasaje."
+    }
+  ]
+}

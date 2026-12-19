@@ -1,0 +1,76 @@
+{
+  "book": "Lev",
+  "prophecies": [
+    {
+      "id": "Lev-9-4",
+      "title": "La gloria del Señor se manifestará en la consagración",
+      "summary": "Moisés anuncia al pueblo, en el octavo día de la consagración de los sacerdotes, que ese mismo día el Señor se les aparecerá y verán su gloria.",
+      "passages": [
+        "9:4",
+        "9:6"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Lev 9:23-24"
+      ]
+    },
+    {
+      "id": "Lev-18-24",
+      "title": "La tierra vomitará a los cananeos",
+      "summary": "Dios declara que, por sus prácticas abominables, expulsa a las naciones de Canaán: la tierra arrojará a sus habitantes e Israel heredará su territorio.",
+      "passages": [
+        "18:24-25",
+        "20:23-24"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Josh 21:43-45"
+      ],
+      "note": "La advertencia paralela de que la tierra también vomitará a Israel (18:28; 20:22) es condicional y se desarrolla en el anuncio del exilio del capítulo 26."
+    },
+    {
+      "id": "Lev-26-14",
+      "title": "Castigos del pacto que culminan en el exilio",
+      "summary": "Si Israel rompe el pacto, Dios enviará castigos crecientes —enfermedad, derrota, sequía, fieras, espada, asedio y hambre— hasta arrasar ciudades y santuarios, dejar la tierra desolada para que goce sus sábados y esparcir al pueblo entre las naciones.",
+      "passages": [
+        "26:14-39"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 6:28-29",
+        "2Kgs 17:6-7",
+        "2Kgs 25:8-11",
+        "2Chr 36:20-21"
+      ],
+      "note": "Aunque se formula como advertencia condicional, la Escritura la trata como anuncio cumplido en las deportaciones asiria y babilónica; 2 Crónicas cita expresamente los sábados de la tierra. La dispersión del año 70 d.C. se entiende en la misma línea."
+    },
+    {
+      "id": "Lev-26-40",
+      "title": "Dios recordará su pacto con Israel disperso",
+      "summary": "Cuando el pueblo en el exilio confiese su pecado y humille su corazón, Dios recordará su pacto con Abraham, Isaac y Jacob y la tierra; aun en tierra enemiga no los desechará ni anulará su pacto.",
+      "passages": [
+        "26:40-45"
+      ],
+      "status": "parcial",
+      "tags": [
+        "restauracion_israel",
+        "pacto"
+      ],
+      "fulfillment": [
+        "Ezra 1:1-5",
+        "Neh 1:8-9"
+      ],
+      "note": "Hubo un cumplimiento parcial con el regreso de Babilonia; la restauración plena de Israel arrepentido, ligada a su conversión nacional, sigue pendiente (Rom 11:26-27)."
+    }
+  ]
+}

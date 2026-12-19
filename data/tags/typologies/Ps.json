@@ -1,0 +1,355 @@
+{
+  "book": "Ps",
+  "typologies": [
+    {
+      "id": "ps-hijo-rey",
+      "title": "El rey ungido, hijo de Dios",
+      "type": "Persona",
+      "passages": ["2:1-2", "2:7"],
+      "antitype": "Cristo, el Hijo de Dios y Ungido del Señor (Hech 13:33; Heb 1:5; Heb 5:5)",
+      "note": "Enseñanza explícita del NT: Pablo y el autor de Hebreos citan el 'Tú eres mi Hijo' de Sal 2:7 para hablar de la resurrección y la filiación de Jesús. Que el salmo sea una figura del rey davídico que se extiende al Mesías es tradición exegética de la Iglesia."
+    },
+    {
+      "id": "ps-resurreccion",
+      "title": "El Santo que no ve corrupción",
+      "type": "Persona",
+      "passages": ["16:8-11"],
+      "antitype": "La resurrección de Cristo, que no fue abandonado al Seol (Hech 2:25-31; Hech 13:35)",
+      "note": "Pedro y Pablo aplican Sal 16:10 a Cristo y no a David, que sí murió y fue sepultado (Hech 2:29-31). Es enseñanza explícita del NT sobre la resurrección."
+    },
+    {
+      "id": "ps-abandonado",
+      "title": "El justo abandonado que sufre",
+      "type": "Persona",
+      "passages": ["22:1", "22:16", "22:18"],
+      "antitype": "La crucifixión de Jesús: el grito de abandono, las manos y los pies traspasados y el reparto de sus vestidos (Mt 27:35-46; Jn 19:24)",
+      "note": "Los evangelistas citan explícitamente el inicio del salmo en la cruz (Mt 27:46; Mc 15:34) y el reparto de vestiduras (Jn 19:24). Leer todo el salmo como retrato de Cristo es tradición de la Iglesia; los versículos 16 y 18 se usan como cumplimiento del NT."
+    },
+    {
+      "id": "ps-hueso-no-quebrado",
+      "title": "El justo cuyos huesos no serán quebrados",
+      "type": "Persona",
+      "passages": ["34:20"],
+      "antitype": "Cristo en la cruz, cuyos huesos no fueron quebrados (Jn 19:33-36)",
+      "note": "Juan aplica explícitamente la promesa de Sal 34:20 a Jesús, al no quebrarle las piernas en la cruz. Juan cita también Éx 12:46 en el mismo pasaje."
+    },
+    {
+      "id": "ps-sacrificio-cuerpo",
+      "title": "El que viene a hacer la voluntad de Dios",
+      "type": "Institución",
+      "passages": ["40:6-8"],
+      "antitype": "Cristo, que ofrece un cuerpo y hace la voluntad del Padre en lugar de los sacrificios (Heb 10:5-10)",
+      "note": "Hebreos cita Sal 40:6-8 (versión griega, 'un cuerpo me has preparado') y lo pone en boca de Cristo al entrar en el mundo. Es enseñanza explícita del NT."
+    },
+    {
+      "id": "ps-celo-casa",
+      "title": "El celo por la casa de Dios y los insultos sufridos",
+      "type": "Persona",
+      "passages": ["69:9", "69:21"],
+      "antitype": "Cristo, que purifica el templo movido por el celo de la casa de Dios, y que recibe hiel y vinagre en la cruz (Jn 2:17; Rom 15:3; Mt 27:34)",
+      "note": "Juan cita Sal 69:9 al purificar el templo (Jn 2:17) y Pablo aplica los insultos del versículo a Cristo (Rom 15:3). La hiel y el vinagre (69:21) tienen cumplimiento en la pasión según Mateo. Se usa solo el versículo 9 y 21, no el resto del salmo, que contiene maldiciones."
+    },
+    {
+      "id": "ps-melquisedec",
+      "title": "El sacerdote según el orden de Melquisedec",
+      "type": "Persona",
+      "passages": ["110:1", "110:4"],
+      "antitype": "Cristo, sentado a la diestra de Dios y sumo sacerdote eterno según el orden de Melquisedec (Heb 5:6; Heb 7:17; Mt 22:44)",
+      "note": "Hebreos cita explícitamente Sal 110:4 y desarrolla el sacerdocio de Cristo en los capítulos 5 a 7. Jesús mismo cita Sal 110:1 (Mt 22:44). Es el salmo más citado del NT."
+    },
+    {
+      "id": "ps-piedra-angular",
+      "title": "La piedra desechada que llega a ser angular",
+      "type": "Objeto",
+      "passages": ["118:22-23"],
+      "antitype": "Cristo, la piedra que los edificadores desecharon (Mt 21:42; Hech 4:11; 1 Pe 2:7)",
+      "note": "Jesús cita el versículo 22 contra los principales sacerdotes (Mt 21:42), y Pedro lo aplica a sí mismo ante el Sanedrín (Hech 4:11). Es enseñanza explícita del NT."
+    },
+    {
+      "id": "ps-sion-monte-santo",
+      "title": "Sión, el monte santo donde el rey es puesto",
+      "type": "Lugar",
+      "passages": ["2:6"],
+      "antitype": "La Sión celestial, monte donde reina el Hijo de Dios (Heb 12:22; Ap 14:1)",
+      "note": "Dios establece a su rey sobre Sion, su monte santo. Hebreos presenta la Sión celestial como destino de quienes se acercan al Mediador."
+    },
+    {
+      "id": "ps-naciones-heredad",
+      "title": "El rey que recibe las naciones por heredad",
+      "type": "Persona",
+      "passages": ["2:8-9"],
+      "antitype": "Cristo, a quien el Padre da las naciones como herencia y que las gobierna con vara de hierro (Ap 2:26-27; Ap 19:15)",
+      "note": "El Hijo pide las naciones como heredad. Apocalipsis aplica a Cristo glorificado la vara de hierro de Sal 2:9."
+    },
+    {
+      "id": "ps-hijo-hombre-corona",
+      "title": "El hombre coronado de gloria y puesto sobre todo",
+      "type": "Persona",
+      "passages": ["8:4-6"],
+      "antitype": "Cristo, el Hijo del hombre coronado de gloria y honra, y puesto sobre todas las cosas (Heb 2:6-9; 1 Cor 15:27; Ef 1:22)",
+      "note": "Hebreos cita Sal 8:4-6 y ve su cumplimiento en Jesús, hecho un poco menor que los ángeles por el sufrimiento de la muerte."
+    },
+    {
+      "id": "ps-rey-alabado-naciones",
+      "title": "Te alabaré entre las naciones",
+      "type": "Persona",
+      "passages": ["18:49"],
+      "antitype": "Cristo, alabado entre los gentiles (Rom 15:9)",
+      "note": "Pablo cita este versículo para mostrar que Cristo vino a confirmar las promesas y a recibir la alabanza de los gentiles."
+    },
+    {
+      "id": "ps-burla-del-justo",
+      "title": "Los que pasan y se burlan del justo",
+      "type": "Persona",
+      "passages": ["22:7-8"],
+      "antitype": "Los que se burlan de Cristo en la cruz (Mt 27:39-43)",
+      "note": "Los transeúntes y los principales sacerdotes repiten las palabras del salmo al burlarse de Jesús."
+    },
+    {
+      "id": "ps-anunciar-a-hermanos",
+      "title": "Anunciaré tu nombre a mis hermanos",
+      "type": "Persona",
+      "passages": ["22:22"],
+      "antitype": "Cristo, que no se avergüenza de llamar hermanos a los suyos y anuncia el nombre del Padre (Heb 2:11-12)",
+      "note": "Hebreos cita el versículo 22 para mostrar la solidaridad del Hijo con los creyentes."
+    },
+    {
+      "id": "ps-amigo-traidor",
+      "title": "El amigo que comió de mi pan y alzó contra mí el talón",
+      "type": "Persona",
+      "passages": ["41:9"],
+      "antitype": "Judas, que comió con Jesús y lo entregó (Jn 13:18)",
+      "note": "Juan cita explícitamente el versículo 9 al anunciar la traición de Judas durante la cena."
+    },
+    {
+      "id": "ps-trono-eterno",
+      "title": "El trono eterno del rey ungido con óleo de alegría",
+      "type": "Persona",
+      "passages": ["45:6-7"],
+      "antitype": "Cristo, cuyo trono es eterno y a quien Dios ungió por encima de sus compañeros (Heb 1:8-9)",
+      "note": "Hebreos cita el salmo para mostrar la superioridad del Hijo sobre los ángeles."
+    },
+    {
+      "id": "ps-ascension-dones",
+      "title": "Subió a lo alto y dio dones a los hombres",
+      "type": "Evento",
+      "passages": ["68:18"],
+      "antitype": "La ascensión victoriosa de Cristo, que da dones a su iglesia (Ef 4:8-11)",
+      "note": "Pablo cita el versículo con variante ('dio dones'). El salmo describe la victoria de Dios que sube a su santuario tras vencer a sus enemigos."
+    },
+    {
+      "id": "ps-ciudad-de-dios",
+      "title": "Sión, ciudad de Dios y madre de sus hijos",
+      "type": "Lugar",
+      "passages": ["87:2-3"],
+      "antitype": "La Jerusalén de arriba, madre de los creyentes (Gál 4:26; Heb 12:22)",
+      "note": "Dios ama las puertas de Sion. Pablo contrapone la Jerusalén de arriba, nuestra madre, a la ciudad terrenal."
+    },
+    {
+      "id": "ps-rey-dominio-universal",
+      "title": "El rey justo cuyo dominio alcanza a todas las naciones",
+      "type": "Persona",
+      "passages": ["72:8-11"],
+      "antitype": "Cristo, rey universal al que las naciones traen presentes (Mt 2:11; Ap 11:15)",
+      "note": "Lectura tradicional del salmo regio: el dominio de mar a mar y los presentes de reyes apuntan a un reinado que excede a Salomón. Mateo sitúa a los magos ante el Rey recién nacido."
+    },
+    {
+      "id": "ps-hablare-parabolas",
+      "title": "Hablaré en parábolas y declararé lo oculto",
+      "type": "Persona",
+      "passages": ["78:2"],
+      "antitype": "Cristo, que enseña en parábolas lo oculto desde la fundación del mundo (Mt 13:34-35)",
+      "note": "Mateo cita el versículo 2 para explicar por qué Jesús hablaba en parábolas."
+    },
+    {
+      "id": "ps-pan-del-cielo",
+      "title": "El pan del cielo que Dios dio al pueblo",
+      "type": "Objeto",
+      "passages": ["78:24-25"],
+      "antitype": "Cristo, el pan verdadero que baja del cielo y da vida (Jn 6:31-35)",
+      "note": "El salmo recuerda el maná enviado desde el cielo. Juan muestra que Jesús es el pan verdadero que da vida al mundo."
+    },
+    {
+      "id": "ps-pacto-con-david",
+      "title": "El pacto con David y su descendencia para siempre",
+      "type": "Persona",
+      "passages": ["89:3-4"],
+      "antitype": "Cristo, hijo de David, cuyo reino no tendrá fin (Lc 1:32-33)",
+      "note": "Dios promete a David una descendencia y un trono eternos. El ángel anuncia a María que Jesús recibirá ese trono."
+    },
+    {
+      "id": "ps-primogenito-excelso",
+      "title": "El primogénito, más excelso que los reyes de la tierra",
+      "type": "Persona",
+      "passages": ["89:27"],
+      "antitype": "Cristo, primogénito de entre los muertos y soberano de los reyes de la tierra (Col 1:18; Ap 1:5)",
+      "note": "El salmo llama 'primogénito' al descendiente de David; el NT lo aplica al Cristo resucitado."
+    },
+    {
+      "id": "ps-angeles-guardan",
+      "title": "Los ángeles que guardan al justo en sus caminos",
+      "type": "Persona",
+      "passages": ["91:11-12"],
+      "antitype": "Cristo, guardado por los ángeles y que vence la tentación (Mt 4:6)",
+      "note": "Satanás cita este pasaje para tentar a Jesús en el templo; Jesús responde con Dt 6:16. La promesa de protección del justo se cumple en el Hijo."
+    },
+    {
+      "id": "ps-hoy-no-endurezcan",
+      "title": "Hoy, no endurezcáis vuestro corazón",
+      "type": "Evento",
+      "passages": ["95:7-11"],
+      "antitype": "La rebelión de Israel en el desierto, advertencia para el pueblo de Dios (Heb 3:7-11; Heb 4:7)",
+      "note": "Hebreos toma el 'hoy' del salmo y advierte a la iglesia que no repita la rebelión del desierto."
+    },
+    {
+      "id": "ps-fundaste-tierra",
+      "title": "Tú fundaste la tierra; ellos perecerán, tú permaneces",
+      "type": "Persona",
+      "passages": ["102:25-27"],
+      "antitype": "El Hijo, creador que permanece mientras la creación pasa (Heb 1:10-12)",
+      "note": "Hebreos aplica explícitamente este salmo al Hijo como Creador."
+    },
+    {
+      "id": "ps-hijo-de-david-fruto",
+      "title": "El fruto del vientre de David sentado en su trono",
+      "type": "Persona",
+      "passages": ["132:11"],
+      "antitype": "Cristo, descendiente de David según la carne, sentado en su trono (Hch 2:30; Lc 1:32)",
+      "note": "Pedro cita el juramento de Dios a David y lo ve cumplido en la resurrección de Cristo."
+    },
+    {
+      "id": "ps-el-que-viene",
+      "title": "El que viene en el nombre del Señor",
+      "type": "Persona",
+      "passages": ["118:26"],
+      "antitype": "Cristo, aclamado al entrar en Jerusalén como el que viene en el nombre del Señor (Mt 21:9)",
+      "note": "La multitud grita este versículo al entrar Jesús en Jerusalén."
+    },
+    {
+      "id": "ps-lampara-ungido",
+      "title": "La lámpara preparada para el ungido",
+      "type": "Objeto",
+      "passages": ["132:17"],
+      "antitype": "Cristo, luz del mundo y lámpara de la nueva Jerusalén (Jn 8:12; Ap 21:23)",
+      "note": "Dios prepara una lámpara para su ungido. Es figura de la luz que el Mesías trae."
+    },
+    {
+      "id": "ps-aborrecido-sin-causa",
+      "title": "El que es aborrecido sin causa",
+      "type": "Persona",
+      "passages": ["69:4"],
+      "antitype": "Cristo, aborrecido sin causa (Jn 15:25)",
+      "note": "Jesús cita este versículo para explicar el odio de quienes lo rechazaron."
+    },
+    {
+      "id": "ps-entrega-espiritu-padre",
+      "title": "En tus manos encomiendo mi espíritu",
+      "type": "Persona",
+      "passages": ["31:5"],
+      "antitype": "Cristo, que en la cruz entrega su espíritu en manos del Padre (Lc 23:46)",
+      "note": "Jesús pronuncia en la cruz las palabras de Sal 31:5. Es enseñanza explícita del NT (Lucas cita el versículo)."
+    },
+    {
+      "id": "ps-roca-espiritual",
+      "title": "La roca que brotó agua en el desierto",
+      "type": "Objeto",
+      "passages": ["78:15-16", "78:20", "114:8"],
+      "antitype": "Cristo, la roca espiritual que seguía a Israel en el desierto (1 Cor 10:4)",
+      "note": "Pablo identifica explícitamente la roca del desierto con Cristo (1 Cor 10:4). Los pasajes de Salmos recuerdan las aguas brotadas de la roca en Éxodo y Números."
+    },
+    {
+      "id": "ps-novia-del-rey",
+      "title": "La reina, desposada con el rey, presentada con alegría",
+      "type": "Persona",
+      "passages": ["45:10-15"],
+      "antitype": "La Iglesia, esposa del Cordero, presentada a Cristo con gozo (Ef 5:25-27; Ap 19:7; Ap 21:2)",
+      "note": "Lectura tradicional del salmo nupcial como figura de la unión de Cristo con su Iglesia. El NT usa la imagen del matrimonio para Cristo y la Iglesia (Ef 5:25-32), pero no cita este pasaje."
+    },
+    {
+      "id": "ps-rey-de-la-gloria",
+      "title": "El Rey de la gloria que entra por las puertas antiguas",
+      "type": "Persona",
+      "passages": ["24:7-10"],
+      "antitype": "Cristo, el Rey de la gloria que asciende y entra en el cielo (Ef 4:8-10; Heb 1:3)",
+      "note": "Interpretación tradicional de la Iglesia: el salmo describe la entrada triunfal del Rey de la gloria, que se aplica a la ascensión de Cristo. Es lectura tipológica, no cita explícita del NT."
+    },
+    {
+      "id": "ps-hijo-del-hombre-diestra",
+      "title": "El hombre a la diestra de Dios, hijo del hombre fortalecido",
+      "type": "Persona",
+      "passages": ["80:15-18"],
+      "antitype": "Cristo, el Hijo del hombre a la diestra del Padre (Hech 7:55-56; Mt 26:64)",
+      "note": "Interpretación tradicional: el 'hombre de tu diestra' y el 'hijo del hombre' de Sal 80:17 se aplican al Mesías exaltado. El NT alude a Cristo como Hijo del hombre a la diestra de Dios (Dn 7:13 y Sal 110:1)."
+    },
+    {
+      "id": "ps-jose-rechazado",
+      "title": "El enviado delante de ellos, vendido y luego exaltado",
+      "type": "Persona",
+      "passages": ["105:16-22"],
+      "antitype": "Cristo, rechazado por los suyos y exaltado para salvar a su pueblo (Hech 7:9-14)",
+      "note": "Tipología tradicional de José: humillado por sus hermanos, sufre, y después gobierna para salvar. Esteban recorre la historia de José en su discurso (Hech 7:9-14), pero la aplicación a Cristo es interpretativa."
+    },
+    {
+      "id": "ps-moises-mediador",
+      "title": "Moisés que se pone en la brecha ante Dios",
+      "type": "Persona",
+      "passages": ["106:23"],
+      "antitype": "Cristo, el mediador que intercede por su pueblo (1 Tim 2:5; Heb 7:25; Hech 3:22)",
+      "note": "Moisés intercede para que Dios no destruya a Israel. Pedro aplica a Cristo la profecía de un profeta como Moisés (Hech 3:22), y Hebreos presenta a Cristo como mediador superior. La lectura de Moisés como tipo de Cristo mediador es tradicional."
+    },
+    {
+      "id": "ps-puertas-de-bronce",
+      "title": "El que quiebra las puertas de bronce y los cerrojos de hierro",
+      "type": "Objeto",
+      "passages": ["107:10-16"],
+      "antitype": "Cristo, que vence a la muerte y quebranta las puertas del Seol (Ap 1:18; 1 Pe 3:19)",
+      "note": "Lectura tradicional (tradición del descenso a los infiernos): quien quiebra las puertas de bronce libera a los cautivos de las tinieblas y de la muerte. El NT no cita este pasaje; la conexión con Cristo es interpretativa."
+    },
+    {
+      "id": "ps-copa-salvacion",
+      "title": "Alzaré la copa de salvación",
+      "type": "Objeto",
+      "passages": ["116:12-13"],
+      "antitype": "La copa de la nueva alianza en la sangre de Cristo (Mt 26:27-28; 1 Cor 10:16)",
+      "note": "Lectura tradicional de la Iglesia: la 'copa de salvación' se relaciona con la copa eucarística. El salmo habla de una acción de gracias, no de la cena; la conexión es interpretativa."
+    },
+    {
+      "id": "ps-puerta-de-justicia",
+      "title": "La puerta de justicia por la que entran los justos",
+      "type": "Lugar",
+      "passages": ["118:19-20"],
+      "antitype": "Cristo, la puerta por la que entran las ovejas y son salvas (Jn 10:7-9)",
+      "note": "Lectura tradicional: el salmo habla de 'la puerta del SEÑOR' por la que entran los justos. Jesús se llama a sí mismo la puerta (Jn 10:7-9); la conexión con este versículo es interpretativa."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["137:7-9"],
+      "reason": "Es una imprecación de venganza contra Babilonia. No se trata de una tipología ni tiene uso tipológico en el NT."
+    },
+    {
+      "passages": ["109:6-20"],
+      "reason": "Es una imprecación contra el enemigo. El versículo 8 es citado en Hech 1:20 respecto a Judas, pero el pasaje es una maldición y no una figura de Cristo, por lo que no se incluye como tipología."
+    },
+    {
+      "passages": ["88:1-18"],
+      "reason": "Es un lamento sin esperanza expresa y sin uso tipológico ni citas del NT."
+    },
+    {
+      "passages": ["8:2"],
+      "reason": "Mateo (21:16) cita la alabanza de los niños como cumplimiento, pero es una aplicación de la alabanza, no una figura tipológica."
+    },
+    {
+      "passages": ["23:1-6"],
+      "reason": "Imagen general del cuidado de Dios como pastor. El NT aplica la figura del pastor a Cristo (Jn 10), pero no cita este salmo, así que no se establece una tipología directa."
+    },
+    {
+      "passages": ["51:1-19"],
+      "reason": "Oración penitencial personal de David sobre el pecado. Es confesión y no una figura de una realidad posterior."
+    },
+    {
+      "passages": ["19:1-6"],
+      "reason": "Descripción de la creación que proclama a Dios. Romanos 10:18 usa el versículo 4 como paralelo de la predicación, sin valor tipológico."
+    }
+  ]
+}

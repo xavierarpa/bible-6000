@@ -1,0 +1,215 @@
+{
+  "book": "Gen",
+  "typologies": [
+    {
+      "id": "gen-adan",
+      "title": "Adán dormido: Eva formada de su costado, figura de Cristo y la iglesia",
+      "type": "Persona",
+      "passages": ["2:21-24"],
+      "antitype": "Cristo y la iglesia (Ef 5:30-32; Rom 5:14)",
+      "note": "Eva es formada del costado de Adán mientras duerme; la iglesia nace del costado de Cristo. Pasaje tomado de la BSB."
+    },
+    {
+      "id": "gen-arbol-vida",
+      "title": "Árbol de la vida",
+      "type": "Objeto",
+      "passages": ["2:9"],
+      "antitype": "Cristo como fuente de vida (Ap 22:2, 22:14)",
+      "note": "El árbol de la vida aparece al inicio y vuelve al final del canon."
+    },
+    {
+      "id": "gen-simiente-mujer",
+      "title": "La simiente de la mujer",
+      "type": "Cristo",
+      "passages": ["3:15"],
+      "antitype": "Cristo, que hiere la cabeza de la serpiente (Gál 4:4; Ap 12)",
+      "note": "Es el primer anuncio del evangelio (protoevangelio). También funciona como profecía."
+    },
+    {
+      "id": "gen-vestidos-piel",
+      "title": "Vestidos de piel",
+      "type": "Objeto",
+      "passages": ["3:21"],
+      "antitype": "La cobertura por sacrificio, fundamento de la justificación (Is 61:10)",
+      "note": "Dios cubre la desnudez de Adán y Eva con pieles, lo que implica la muerte de un animal."
+    },
+    {
+      "id": "gen-abel-sacrificio",
+      "title": "Abel y el sacrificio aceptado",
+      "type": "Persona",
+      "passages": ["4:4", "4:10"],
+      "antitype": "Cristo, el cordero mejor ofrecido (Heb 11:4; Heb 12:24)",
+      "note": "Abel ofrece lo mejor de su rebaño y es aceptado por fe."
+    },
+    {
+      "id": "gen-pacto-animales",
+      "title": "Dios pasa solo entre los animales partidos",
+      "type": "Evento",
+      "passages": ["15:17"],
+      "antitype": "Cristo, que garantiza solo el pacto (Heb 6:13-18)",
+      "note": "Solo Dios pasa entre las mitades; Abraham no camina junto a él. Así se ratifica un pacto unilateral."
+    },
+    {
+      "id": "gen-simiente-abraham",
+      "title": "La simiente de Abraham y la bendición a las naciones",
+      "type": "Cristo",
+      "passages": ["12:3", "22:18"],
+      "antitype": "Cristo como la simiente singular (Gál 3:8, 3:16)",
+      "note": "Pablo entiende 'simiente' en singular como Cristo, a través de quien llega la bendición a todas las naciones."
+    },
+    {
+      "id": "gen-circuncision",
+      "title": "La circuncisión",
+      "type": "Institución",
+      "passages": ["17:10-14"],
+      "antitype": "La circuncisión de Cristo, que quita el cuerpo de la carne (Col 2:11)",
+      "note": "La señal del pacto en la carne se cumple en la circuncisión espiritual."
+    },
+    {
+      "id": "gen-isaac-ofrecido",
+      "title": "Isaac ofrecido y el carnero sustituto",
+      "type": "Persona",
+      "passages": ["22:2", "22:7-8", "22:13-14"],
+      "antitype": "Cristo, el Hijo entregado y sustituido (Jn 1:29; Heb 11:17-19)",
+      "note": "El carnero enredado en el matorral toma el lugar de Isaac. Es uno de los ejemplos más citados de sustitución."
+    },
+    {
+      "id": "gen-eliezer-novia",
+      "title": "Eliezer busca una esposa para Isaac",
+      "type": "Persona",
+      "passages": ["24:2-4", "24:67"],
+      "antitype": "El Espíritu que busca la novia para el Hijo; la iglesia como esposa (Jn 16:13-14; Ap 21:2)",
+      "note": "Lectura tipológica tradicional, no una cita explícita del NT. Se usa con cautela."
+    },
+    {
+      "id": "gen-judah-cetro",
+      "title": "Judá y el cetro hasta que venga Siloh",
+      "type": "Persona",
+      "passages": ["49:8-11"],
+      "antitype": "Cristo, león de la tribu de Judá, que lava sus vestidos en sangre de uvas (Ap 5:5; Ap 19:13; Jn 15:1)",
+      "note": "Más profecía que tipología. Se deja aquí porque el texto apunta a un gobernante futuro."
+    },
+    {
+      "id": "gen-sabado",
+      "title": "El séptimo día, bendecido y santificado",
+      "type": "Institución",
+      "passages": ["2:2-3"],
+      "antitype": "El reposo que queda para el pueblo de Dios en Cristo (Heb 4:9-10)",
+      "note": "Dios reposa el día séptimo y lo bendice. Hebreos muestra que el reposo apunta a un descanso mayor."
+    },
+    {
+      "id": "gen-arca-noe",
+      "title": "El arca de Noé",
+      "type": "Objeto",
+      "passages": ["6:14-16", "7:16"],
+      "antitype": "Cristo, en quien el creyente halla salvación del juicio; única puerta del arca (1 Pe 3:20-21; Jn 10:9)",
+      "note": "El arca, con una sola puerta y cubierta de brea, salva a la familia de Noé del diluvio."
+    },
+    {
+      "id": "gen-diluvio",
+      "title": "El diluvio que salva al arca",
+      "type": "Evento",
+      "passages": ["7:17-23"],
+      "antitype": "El bautismo, que salva por la resurrección de Jesucristo (1 Pe 3:20-21)",
+      "note": "Las aguas que destruyen al mundo levantan el arca. Pedro aplica el agua del diluvio al bautismo."
+    },
+    {
+      "id": "gen-melquisedec",
+      "title": "Melquisedec, rey de Salem y sacerdote",
+      "type": "Persona",
+      "passages": ["14:18-20"],
+      "antitype": "Cristo, sacerdote según el orden de Melquisedec (Heb 7:1-3; Sal 110:4)",
+      "note": "Rey de Salem y sacerdote del Dios altísimo, bendice a Abraham y recibe de él los diezmos."
+    },
+    {
+      "id": "gen-tierra-prometida",
+      "title": "La tierra prometida a Abraham",
+      "type": "Lugar",
+      "passages": ["13:14-15"],
+      "antitype": "La tierra de reposo y la patria celestial del pueblo de Dios (Heb 11:8-10, 11:16)",
+      "note": "Dios da a Abraham y a su descendencia la tierra, y Abraham vive como extranjero, esperando la ciudad de Dios."
+    },
+    {
+      "id": "gen-jose-rechazado",
+      "title": "José, rechazado por sus hermanos y exaltado",
+      "type": "Persona",
+      "passages": ["37:18-20", "37:26-28", "41:41-43", "41:55-57", "45:4-8", "50:19-21"],
+      "antitype": "Cristo, rechazado y vendido por los suyos, exaltado para salvar a su familia y a las naciones (Hch 7:9-14; Mt 26:15; Fil 2:9)",
+      "note": "Los hermanos traman matarlo y lo venden. Después Dios lo exalta y salva a su familia del hambre."
+    },
+    {
+      "id": "gen-betel",
+      "title": "Betel, casa de Dios y puerta del cielo",
+      "type": "Lugar",
+      "passages": ["28:16-17"],
+      "antitype": "Cristo, la verdadera casa de Dios y el camino al cielo (Jn 1:51; Jn 2:19-21)",
+      "note": "Jacob ve la escalera entre el cielo y la tierra y dice: 'Esta es casa de Dios, y esta es puerta del cielo'."
+    },
+    {
+      "id": "gen-enoc-traslado",
+      "title": "Enoc, trasladado sin ver muerte",
+      "type": "Persona",
+      "passages": ["5:22-24"],
+      "antitype": "Los creyentes que serán trasladados sin ver muerte (He 11:5; 1 Co 15:51-52)",
+      "note": "Enoc anda con Dios y 'no fue más, porque Dios lo llevó'. Hebreos cita el hecho como prueba de fe. Que sea figura del traslado de la iglesia es lectura interpretativa."
+    },
+    {
+      "id": "gen-noe-holocausto",
+      "title": "El altar de Noé y el aroma agradable",
+      "type": "Institución",
+      "passages": ["8:20-21"],
+      "antitype": "El sacrificio de Cristo, ofrenda y sacrificio a Dios en olor fragante (Ef 5:2)",
+      "note": "Noé ofrece holocaustos y el SEÑOR huele el aroma agradable. Efesios aplica esa misma imagen de olor fragante a la entrega de Cristo."
+    },
+    {
+      "id": "gen-agar-sara-alegoria",
+      "title": "Agar y Sara, dos pactos",
+      "type": "Persona",
+      "passages": ["16:1-4", "21:9-10"],
+      "antitype": "Los dos pactos: el de la esclavitud (Sinaí) y el de la promesa (Jerusalén de arriba) (Gál 4:22-31)",
+      "note": "Pablo usa explícitamente a Agar, la esclava, y a Sara, la libre, como alegoría. Gál 4:29 aplica a Ismael la persecución. Génesis 16:1-4 presenta a Agar; la expulsión de 21:9-10 completa el paralelo con Gálatas."
+    },
+    {
+      "id": "gen-lot-rescatado",
+      "title": "Lot sacado de Sodoma antes del juicio",
+      "type": "Persona",
+      "passages": ["19:15-17"],
+      "antitype": "El justo librado antes del juicio, modelo del remanente que Cristo rescata (2 P 2:7-9; Lc 17:28-32)",
+      "note": "Los ángeles sacan a Lot de la ciudad 'por la compasión del SEÑOR' antes de la destrucción. Pedro usa el caso de Lot para mostrar que Dios libra a los justos. Lucas lo cita en relación con el día del Hijo del hombre."
+    },
+    {
+      "id": "gen-jose-esposa-gentil",
+      "title": "José y su esposa egipcia, Asenat",
+      "type": "Persona",
+      "passages": ["41:45"],
+      "antitype": "La iglesia formada también de los gentiles, esposa de Cristo (Ef 3:6; Ef 5:32)",
+      "note": "José, rechazado por los suyos, recibe una esposa de fuera del pueblo de sus hermanos y de ella nacen Manasés y Efraín. Lectura tipológica tradicional, no una cita explícita del NT."
+    },
+    {
+      "id": "gen-judah-sustituto",
+      "title": "Judá ofrece su vida en lugar de Benjamín",
+      "type": "Persona",
+      "passages": ["43:8-9", "44:33-34"],
+      "antitype": "Cristo, que se ofrece como sustituto por los suyos (Jn 15:13; 2 Co 5:21)",
+      "note": "Judá pide quedarse como esclavo en lugar del muchacho para que el padre no muera de dolor. Es una sustitución voluntaria que anticipa la de Cristo. Lectura interpretativa, sin cita directa del NT."
+    },
+    {
+      "id": "gen-querubines-espada",
+      "title": "Querubines y espada guardan el camino al árbol de la vida",
+      "type": "Objeto",
+      "passages": ["3:24"],
+      "antitype": "El velo que impide el acceso a Dios, rasgado por Cristo, nuevo y vivo camino (He 10:19-20)",
+      "note": "Los querubines guardan el camino hacia el árbol de la vida. Después, los querubines bordados en el velo del tabernáculo cierran el paso al santísimo, que Hebreos interpreta como la carne de Cristo. Lectura interpretativa."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["32:24-30"],
+      "reason": "Es una cristofanía (aparición), no una tipología. Ver la página de cristofanías."
+    },
+    {
+      "passages": ["11:4", "11:9"],
+      "reason": "Babel es paralela a la Babilonia de Apocalipsis, pero el texto no la presenta como figura; sería una lectura temática."
+    }
+  ]
+}

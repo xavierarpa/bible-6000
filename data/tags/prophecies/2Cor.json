@@ -1,0 +1,23 @@
+{
+  "book": "2Cor",
+  "prophecies": [
+    {
+      "id": "2Cor-4-14",
+      "title": "Resurrección y morada celestial de los creyentes",
+      "summary": "El que resucitó a Jesús resucitará también a los creyentes y los presentará juntos ante sí; tienen preparada una morada eterna de Dios, y lo mortal será absorbido por la vida.",
+      "passages": ["4:14", "5:1-5"],
+      "status": "puede_cumplirse",
+      "tags": ["iglesia", "ultimos_tiempos"],
+      "note": "La resurrección y transformación de los creyentes se asocia a la venida del Señor por su iglesia (1Cor 15:51-53; 1Tes 4:16-17), entendida como inminente."
+    },
+    {
+      "id": "2Cor-5-10",
+      "title": "El tribunal de Cristo",
+      "summary": "Todos los creyentes comparecerán ante el tribunal de Cristo para recibir según lo que hayan hecho en el cuerpo, sea bueno o malo.",
+      "passages": ["5:10"],
+      "status": "no_cumplida",
+      "tags": ["iglesia", "ultimos_tiempos"],
+      "note": "El tribunal de Cristo para los creyentes sigue a la venida del Señor por su iglesia."
+    }
+  ]
+}

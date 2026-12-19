@@ -1,0 +1,163 @@
+{
+  "book": "1Sam",
+  "typologies": [
+    {
+      "id": "1sam-david-goliat",
+      "title": "David vence a Goliat con una piedra",
+      "type": "Persona",
+      "passages": ["17:45-47", "17:50"],
+      "antitype": "Cristo, que vence al enemigo por su muerte en la cruz y despoja a los poderes (Col 2:15)",
+      "note": "Tipología de tradición, no enunciada explícitamente en el NT: el débil vence al gigante con la fe en el nombre del SEÑOR y no con espada. Pablo habla de Cristo despojando a los poderes; la aplicación a Goliat es interpretativa."
+    },
+    {
+      "id": "1sam-cantico-ana",
+      "title": "El cántico de Ana",
+      "type": "Persona",
+      "passages": ["2:1-2", "2:8", "2:10"],
+      "antitype": "El Magníficat de María (Lc 1:46-55), que canta la exaltación del humilde y la victoria del rey de Dios",
+      "note": "Lucas refleja el cántico de Ana en el de María: la misma alabanza por la exaltación de los humildes y el poder dado al rey. El paralelo es de tradición y de eco textual, no una tipología formal del NT. El 'ungido' de 2:10 abre la puerta a la lectura mesiánica."
+    },
+    {
+      "id": "1sam-samuel-sacerdote-profeta",
+      "title": "Samuel, profeta confirmado y ministro fiel ante el SEÑOR",
+      "type": "Persona",
+      "passages": ["2:18", "3:1", "3:19-20"],
+      "antitype": "Cristo, sumo sacerdote fiel (Heb 2:17) y profeta a quien hay que escuchar (Hch 3:22-24)",
+      "note": "Samuel ministra ante el SEÑOR con efod de lino (2:18) y es confirmado como profeta de Israel (3:19-20). Pedro, en Hch 3:24, nombra a Samuel entre los profetas que anunciaron estos días, lo que apoya la lectura del profeta como figura de Cristo. El sacerdote fiel de 2:35 no es Samuel en el texto; la aplicación a Cristo en Heb 2:17 es de tradición."
+    },
+    {
+      "id": "1sam-david-ungido",
+      "title": "David, el ungido elegido por Dios",
+      "type": "Persona",
+      "passages": ["16:1", "16:12-13"],
+      "antitype": "Jesús, el Ungido de Dios y heredero del trono de David (Hch 4:27; Lc 1:32-33)",
+      "note": "Dios elige a David, el menor de los hijos de Isaí, y Samuel lo unge. La iglesia, en oración, llama a Jesús el 'santo siervo' ungido por Dios (Hch 4:27), con lo que la unción de David se convierte en figura del Mesías. El paralelo con el linaje davídico es explícito en Lucas; la lectura del menor elegido es de tradición."
+    },
+    {
+      "id": "1sam-espiritu-sobre-david",
+      "title": "El Espíritu del SEÑOR que desciende sobre el ungido",
+      "type": "Evento",
+      "passages": ["16:13"],
+      "antitype": "El Espíritu Santo que desciende sobre Jesús en su unción (Mt 3:16; Lc 4:18; Hch 10:38)",
+      "note": "Tras la unción, el Espíritu del SEÑOR viene con poder sobre David. Pedro dice en Hch 10:38 que Dios ungió a Jesús de Nazaret con el Espíritu Santo, lo que conecta la unción y el Espíritu de forma explícita. La lectura de David como tipo del Espíritu que capacita al Mesías es de tradición."
+    },
+    {
+      "id": "1sam-piedras-del-arroyo",
+      "title": "Las piedras lisas del arroyo",
+      "type": "Objeto",
+      "passages": ["17:40", "17:49"],
+      "antitype": "Cristo, la piedra desechada por los constructores que vino a ser cabeza del ángulo (Sal 118:22; Mt 21:42; 1 Pe 2:7)",
+      "note": "David escoge cinco piedras lisas y lanza una con la honda. El NT aplica a Cristo la piedra rechazada del Salmo 118, lo que da base a la lectura de la piedra como figura."
+    },
+    {
+      "id": "1sam-eben-ezer-mizpa",
+      "title": "La victoria de Mizpa y la piedra Eben-ezer",
+      "type": "Evento",
+      "passages": ["7:10-12"],
+      "antitype": "La victoria que Dios da a su pueblo y que es nuestra ayuda hasta aquí, en Cristo (1 Co 15:57)",
+      "note": "Samuel ofrece un cordero y el SEÑOR tronó sobre los filisteos. Samuel levanta la piedra Eben-ezer diciendo 'Hasta aquí nos ayudó el SEÑOR'. Lectura tradicional."
+    },
+    {
+      "id": "1sam-sacerdocio-fiel",
+      "title": "El sacerdocio fiel según el corazón de Dios",
+      "type": "Institución",
+      "passages": ["2:35"],
+      "antitype": "Cristo, sumo sacerdote fiel y compasivo (Heb 2:17; Heb 4:14-16)",
+      "note": "Dios promete levantar un sacerdote fiel que haga conforme a su corazón. El oficio sacerdotal es la figura; la aplicación a Cristo se apoya en Hebreos."
+    },
+    {
+      "id": "1sam-monarquia-israel",
+      "title": "La monarquía que Dios concede a Israel",
+      "type": "Institución",
+      "passages": ["9:16"],
+      "antitype": "Cristo, rey que gobierna a su pueblo para siempre (Lc 1:32-33; Ap 19:16)",
+      "note": "Dios dice a Samuel que el varón elegido gobernará a su pueblo. Aunque la monarquía se pidió con falta de fe (8:7), Dios la usa para anunciar un rey. La lectura mesiánica es de tradición."
+    },
+    {
+      "id": "1sam-samuel-cordero-intercesion",
+      "title": "Samuel ofrece un cordero de leche en holocausto y ora por Israel",
+      "type": "Persona",
+      "passages": ["7:5-9"],
+      "antitype": "Cristo, el Cordero ofrecido en holocausto y el intercesor que ora por su pueblo (Jn 1:29; Heb 7:25)",
+      "note": "Tradición cristiana. Samuel ofrece un cordero entero en holocausto y clama al SEÑOR por Israel, y el SEÑOR le responde (7:9). Hebreos 7:25 presenta a Cristo que intercede siempre por los suyos. La correspondencia es interpretativa."
+    },
+    {
+      "id": "1sam-david-hermanos-rechazan",
+      "title": "David, el menor de los hermanos, pastor de ovejas, despreciado y ungido",
+      "type": "Persona",
+      "passages": ["16:6-12", "17:28"],
+      "antitype": "Cristo, rechazado por sus hermanos y escogido por Dios como Rey (Jn 1:11; Jn 7:5; Hch 4:11)",
+      "note": "Tradición cristiana. Jesé presenta a sus hijos mayores y David, el menor, cuida las ovejas (16:11); su hermano Eliab lo reprende con ira (17:28). Juan 7:5 dice que ni sus hermanos creían en Jesús. El paralelo es interpretativo."
+    },
+    {
+      "id": "1sam-david-leon-oso",
+      "title": "David que libra al cordero de la boca del león y del oso",
+      "type": "Persona",
+      "passages": ["17:34-37"],
+      "antitype": "Cristo, buen pastor que da la vida por las ovejas y vence al león rugiente (Jn 10:11; 1Pe 5:8)",
+      "note": "Tradición cristiana. David cuenta cómo mató a un león y a un oso que se llevaban corderos de su rebaño (17:34-36). Jesús se llama buen pastor que da la vida por las ovejas (Jn 10:11). La correspondencia es interpretativa."
+    },
+    {
+      "id": "1sam-david-pan-consagrado",
+      "title": "David come el pan consagrado de la Presencia en Nob",
+      "type": "Persona",
+      "passages": ["21:1-6"],
+      "antitype": "Cristo, Señor del sábado y de la casa de Dios, que da lo santo a los necesitados (Mt 12:3-8)",
+      "note": "Tradición cristiana. El sacerdote da a David el pan de la Presencia, reservado a los sacerdotes (21:6). Jesús cita este episodio para defender a sus discípulos (Mt 12:3-4) y se presenta como mayor que el templo (Mt 12:6). El pan no se identifica con Cristo en el texto."
+    },
+    {
+      "id": "1sam-david-adulam",
+      "title": "David en la cueva de Adulam, refugio de los afligidos",
+      "type": "Persona",
+      "passages": ["22:1-2"],
+      "antitype": "Cristo, que acoge a los cansados y cargados y llama a los pecadores (Mt 11:28; Mt 9:13)",
+      "note": "Tradición cristiana. Se reúnen con David los afligidos, endeudados y descontentos (22:2). La correspondencia con Cristo que llama a los cansados es interpretativa."
+    },
+    {
+      "id": "1sam-abigail-intercede",
+      "title": "Abigaíl, que intercede, se postra y es llevada a casa del rey",
+      "type": "Persona",
+      "passages": ["25:23-35", "25:39-42"],
+      "antitype": "La Iglesia, esposa que intercede ante el rey, se postra y es unida a él (Ap 19:7; Ef 5:25-27)",
+      "note": "Lectura tradicional. Abigaíl se postra y pide que la culpa recaiga sobre ella (25:24), y después es tomada por esposa de David (25:39-42). La identificación con la Iglesia es interpretativa; el lenguaje de esposa aparece en Ef 5 y Ap 19."
+    },
+    {
+      "id": "1sam-jonatan-condenado",
+      "title": "Jonatán, condenado por el juramento de su padre y rescatado por el pueblo",
+      "type": "Persona",
+      "passages": ["14:39", "14:43-45"],
+      "antitype": "Cristo, el Hijo que no fue perdonado para que los suyos fueran librados (Ro 8:32; Is 53:5)",
+      "note": "Tradición cristiana. Saúl jura que Jonatán debe morir (14:39), pero el pueblo lo libra porque ha obrado una gran salvación (14:45). El paralelo es parcial: al Hijo de Dios no se le perdonó (Ro 8:32)."
+    },
+    {
+      "id": "1sam-arca-presencia",
+      "title": "El arca del pacto, signo de la presencia del SEÑOR",
+      "type": "Objeto",
+      "passages": ["4:4", "6:20"],
+      "antitype": "Cristo, en quien Dios habita entre los hombres y por quien nos acercamos a su presencia (Jn 1:14; Heb 4:16)",
+      "note": "Tradición cristiana. El arca es el signo de la presencia del SEÑOR, 'sentado entre los querubines' (4:4). Los hombres de Bet-semes preguntan quién puede estar en presencia de este Dios santo (6:20). La lectura de Cristo como presencia plena de Dios entre los suyos es interpretativa."
+    },
+    {
+      "id": "1sam-david-perdona-saul",
+      "title": "David perdona a Saúl, el ungido del SEÑOR, en la cueva y en el campamento",
+      "type": "Persona",
+      "passages": ["24:4-7", "26:9-11"],
+      "antitype": "Cristo, que no devuelve mal por mal y se encomienda al que juzga justamente (1 Pe 2:23)",
+      "note": "Tradición cristiana. David no levanta la mano contra el ungido del SEÑOR (24:6; 26:9) aunque Saúl lo persigue. Pedro describe a Cristo que, al ser injuriado, no injuriaba, sino que se encomendaba al que juzga justamente (1 Pe 2:23). La correspondencia es interpretativa."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["4:11", "4:21"],
+      "reason": "Es un relato histórico sobre la captura del arca y la muerte de los hijos de Elí, sin valor tipológico."
+    },
+    {
+      "passages": ["15:22-23"],
+      "reason": "Es una enseñanza moral de Samuel sobre la obediencia, no una figura de Cristo, la Iglesia ni el Espíritu."
+    },
+    {
+      "passages": ["31:4", "31:6"],
+      "reason": "Es el relato histórico de la muerte de Saul y sus hijos en Gilboa."
+    }
+  ]
+}

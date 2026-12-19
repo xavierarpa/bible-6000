@@ -1,0 +1,95 @@
+{
+  "book": "Job",
+  "typologies": [
+    {
+      "id": "job-justo-sufriente",
+      "title": "Job, el justo que sufre",
+      "type": "Persona",
+      "passages": ["1:1", "1:8", "2:10"],
+      "antitype": "Cristo, el Justo que sufre sin pecado (1 Pe 2:22-23; Jas 5:11)",
+      "note": "Dios declara a Job íntegro y recto, y Job no peca con sus labios en medio de la aflicción. Santiago cita explícitamente la paciencia de Job (Jas 5:11); la lectura de Job como figura de Cristo sufriente es tradicional y no está desarrollada de forma explícita en el NT."
+    },
+    {
+      "id": "job-mediador-redentor",
+      "title": "El mediador y el redentor que vive",
+      "type": "Persona",
+      "passages": ["9:33", "19:25-26"],
+      "antitype": "Cristo, mediador entre Dios y los hombres (1 Tim 2:5) y redentor vivo",
+      "note": "Job lamenta que no hay árbitro que ponga su mano sobre ambos (9:33) y confiesa que su Redentor vive (19:25-26). La aplicación a Cristo es tradicional; el término hebreo para redentor (go'el) describe al pariente que rescata, no es una referencia directa del NT."
+    },
+    {
+      "id": "job-intercesor",
+      "title": "Job intercede por sus amigos",
+      "type": "Persona",
+      "passages": ["42:7-8"],
+      "antitype": "Cristo, intercesor por los que pecaron contra Dios (Rom 8:34; Heb 7:25)",
+      "note": "Los amigos de Job deben ofrecer holocaustos, y Job ora por ellos para que Dios no los trate según su necedad. Es una lectura tradicional y de menor peso que las anteriores."
+    },
+    {
+      "id": "job-sacrificio-hijos",
+      "title": "Job ofrece sacrificio por sus hijos",
+      "type": "Institución",
+      "passages": ["1:5"],
+      "antitype": "Cristo, sacrificio perfecto que se ofrece por el pecado de los suyos (Heb 7:27; Heb 9:12)",
+      "note": "Job ofrece holocaustos por cada uno de sus hijos, por si pecaron. Lectura tradicional: figura del sacerdocio que ofrece sacrificio por el pueblo."
+    },
+    {
+      "id": "job-restauracion",
+      "title": "La restauración de Job tras la aflicción",
+      "type": "Evento",
+      "passages": ["42:10-12"],
+      "antitype": "La restauración final del pueblo de Dios tras la aflicción (Stg 5:11; Ap 21:4)",
+      "note": "Dios restaura la fortuna de Job y le da el doble de lo que tenía. Santiago cita la paciencia de Job y el fin que el Señor le dio (Stg 5:11)."
+    },
+    {
+      "id": "job-espiritu-da-vida",
+      "title": "El soplo del Omnipotente que da vida",
+      "type": "Espíritu Santo",
+      "passages": ["33:4"],
+      "antitype": "El Espíritu Santo que da vida y regenera (Jn 3:5-6; 2 Cor 3:6)",
+      "note": "Eliú afirma que el Espíritu de Dios lo formó y el soplo del Omnipotente le dio vida. Lectura tradicional: la vida que da el Espíritu se aplica en el NT a la regeneración."
+    },
+    {
+      "id": "job-interprete-rescate",
+      "title": "El intérprete, uno entre mil, que libra del hoyo",
+      "type": "Persona",
+      "passages": ["33:23-24"],
+      "antitype": "Cristo, el mediador único que se da en rescate (1 Tim 2:5-6; Mt 20:28)",
+      "note": "Eliú habla de un intérprete que muestra al hombre su deber y lo libra de la fosa por un rescate. Lectura tradicional que anticipa al mediador que se entrega en rescate."
+    },
+    {
+      "id": "job-testigo-abogado",
+      "title": "El testigo que está en los cielos",
+      "type": "Persona",
+      "passages": ["16:19"],
+      "antitype": "Cristo, testigo fiel y abogado que está en el cielo (Ap 1:5; 1 Jn 2:1)",
+      "note": "Job confía en que su testigo está en lo alto. Lectura tradicional; el NT presenta a Cristo como abogado ante el Padre (1 Jn 2:1)."
+    },
+    {
+      "id": "job-leviatan",
+      "title": "El Leviatán, monstruo que nadie domina",
+      "type": "Objeto",
+      "passages": ["41:1"],
+      "antitype": "Satanás, la serpiente antigua que Dios vence (Is 27:1; Ap 12:9)",
+      "note": "El Leviatán es un monstruo que nadie puede dominar. La tradición cristiana lo ve como figura del adversario; el texto no lo identifica con Satanás."
+    },
+    {
+      "id": "job-fiador",
+      "title": "Job pide un fiador que responda por él",
+      "type": "Persona",
+      "passages": ["17:3"],
+      "antitype": "Cristo, fiador de un mejor pacto que responde por los suyos (Heb 7:22)",
+      "note": "Job pide a Dios la prenda que exige y pregunta quién será su fiador (17:3). Hebreos llama a Jesús fiador (égguos) de un pacto mejor (7:22). La lectura de la súplica de Job como anuncio del fiador es tradicional; Hebreos no cita a Job."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["3:1-9:32", "9:34-16:18", "16:20-17:2", "17:4-19:24", "19:27-31:40"],
+      "reason": "Diálogo poético entre Job y sus amigos, sin una tipología concreta que se pueda fijar en un pasaje."
+    },
+    {
+      "passages": ["32:1-33:3", "33:5-22", "33:25-37:24", "38:1-40:24", "41:2-34"],
+      "reason": "Discurso de Eliú y discursos de Dios desde el torbellino; son largos y su enfoque es la sabiduría y el poder divino, no una figura de Cristo o de la Iglesia."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "book": "Jonah",
+  "prophecies": [
+    {
+      "id": "Jonah-3-4",
+      "title": "Nínive será destruida en cuarenta días",
+      "summary": "Jonás anuncia que dentro de cuarenta días Nínive será trastornada; la ciudad se arrepiente y Dios no envía el desastre.",
+      "passages": [
+        "3:4"
+      ],
+      "status": "evitada",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Jonah 3:10"
+      ],
+      "note": "No se cumplió: era un anuncio condicional (cf. Jer 18:7-8). Nínive se arrepintió y Dios no envió el desastre anunciado (3:10), así que el juicio quedó evitado y no queda nada pendiente. Algunos señalan que el verbo hebreo también admite el sentido de 'ser transformada', lo que sí habría ocurrido con la conversión de la ciudad. La destrucción de Nínive en 612 a. C., unos 150 años después, corresponde a otra profecía, la de Nahúm."
+    }
+  ]
+}

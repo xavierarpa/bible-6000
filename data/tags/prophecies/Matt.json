@@ -1,0 +1,540 @@
+{
+  "book": "Matt",
+  "prophecies": [
+    {
+      "id": "Matt-1-20",
+      "title": "El ángel anuncia a José el nacimiento de Jesús",
+      "summary": "Un ángel revela a José que María dará a luz un hijo concebido por el Espíritu Santo, al que llamará Jesús porque salvará a su pueblo de sus pecados.",
+      "passages": [
+        "1:20-21"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 1:25"
+      ],
+      "note": "El nacimiento y el nombre se cumplen en 1:25; la salvación de los pecados se consuma en la cruz (Matt 26:28)."
+    },
+    {
+      "id": "Matt-2-13",
+      "title": "Herodes buscará al niño para matarlo",
+      "summary": "El ángel advierte a José que Herodes buscará al niño para darle muerte y le manda huir a Egipto.",
+      "passages": [
+        "2:13"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Matt 2:16"
+      ]
+    },
+    {
+      "id": "Matt-3-10",
+      "title": "Juan anuncia el hacha y el fuego del juicio",
+      "summary": "Juan advierte que el hacha ya está puesta a la raíz de los árboles y que el que viene separará el trigo de la paja, quemando esta en fuego inextinguible.",
+      "passages": [
+        "3:10",
+        "3:12"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "juicio_israel",
+        "ultimos_tiempos"
+      ],
+      "note": "Algunos ven un cumplimiento parcial en el juicio sobre Jerusalén del año 70; la separación final y el fuego apuntan al juicio final."
+    },
+    {
+      "id": "Matt-3-11",
+      "title": "El que viene bautizará con Espíritu Santo y fuego",
+      "summary": "Juan anuncia que tras él viene uno más poderoso que bautizará con el Espíritu Santo y fuego.",
+      "passages": [
+        "3:11"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 2:1-4"
+      ],
+      "note": "El 'fuego' se entiende a veces como juicio (3:12); el bautismo en el Espíritu se cumplió en Pentecostés."
+    },
+    {
+      "id": "Matt-4-19",
+      "title": "Pescadores de hombres",
+      "summary": "Jesús promete a Pedro y Andrés que, si le siguen, los hará pescadores de hombres.",
+      "passages": [
+        "4:19"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 2:41"
+      ]
+    },
+    {
+      "id": "Matt-7-21",
+      "title": "El día del juicio",
+      "summary": "Jesús anuncia un día de juicio en el que rechazará a los que no hicieron la voluntad del Padre, en el que las ciudades incrédulas serán tratadas con más rigor que Sodoma y se dará cuenta de toda palabra ociosa.",
+      "passages": [
+        "7:21-23",
+        "10:15",
+        "11:20-24",
+        "12:36-37",
+        "12:41-42"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "juicio_naciones",
+        "ultimos_tiempos"
+      ]
+    },
+    {
+      "id": "Matt-8-11",
+      "title": "Muchos vendrán del oriente y del occidente al banquete del reino",
+      "summary": "Jesús anuncia que muchos gentiles se sentarán con Abraham, Isaac y Jacob en el reino, mientras los hijos del reino serán echados fuera.",
+      "passages": [
+        "8:11-12"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "segunda_venida"
+      ]
+    },
+    {
+      "id": "Matt-9-15",
+      "title": "El esposo les será quitado",
+      "summary": "Jesús anuncia que llegarán días en que el esposo les será quitado y entonces sus discípulos ayunarán.",
+      "passages": [
+        "9:15"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 27:50",
+        "Acts 13:2-3"
+      ]
+    },
+    {
+      "id": "Matt-10-16",
+      "title": "Persecución de los enviados",
+      "summary": "Jesús advierte a los doce que serán entregados a tribunales, azotados en sinagogas y llevados ante gobernadores y reyes, y que serán odiados por causa de su nombre.",
+      "passages": [
+        "10:16-22"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "iglesia",
+        "personal"
+      ],
+      "fulfillment": [
+        "Acts 4:1-3",
+        "Acts 5:40",
+        "Acts 12:1-4",
+        "Acts 24:1-27",
+        "Acts 25:1-27",
+        "Acts 26:1-32"
+      ]
+    },
+    {
+      "id": "Matt-10-23",
+      "title": "No terminarán las ciudades de Israel antes de que venga el Hijo del Hombre",
+      "summary": "Jesús asegura a los discípulos que no acabarán de recorrer las ciudades de Israel antes de que venga el Hijo del Hombre.",
+      "passages": [
+        "10:23"
+      ],
+      "status": "dudosa",
+      "tags": [
+        "segunda_venida",
+        "restauracion_israel"
+      ],
+      "note": "Dicho difícil. Lectura futurista: la misión a Israel queda inconclusa hasta la segunda venida. Otros lo refieren a la resurrección, a Pentecostés o al juicio del año 70."
+    },
+    {
+      "id": "Matt-12-39",
+      "title": "Muerte y resurrección del Hijo del Hombre al tercer día",
+      "summary": "Jesús anuncia repetidamente que será entregado a los principales sacerdotes y a los gentiles, que lo matarán y crucificarán, y que resucitará al tercer día, como Jonás en el vientre del pez.",
+      "passages": [
+        "12:39-40",
+        "16:4",
+        "16:21",
+        "17:9",
+        "17:22-23",
+        "20:17-19",
+        "26:2"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 27:26-50",
+        "Matt 28:5-7"
+      ]
+    },
+    {
+      "id": "Matt-13-24",
+      "title": "La separación al fin del siglo",
+      "summary": "En las parábolas del trigo y la cizaña y de la red, Jesús anuncia que al fin del siglo los ángeles separarán a los malos de los justos; los malos irán al fuego y los justos resplandecerán en el reino del Padre.",
+      "passages": [
+        "13:24-30",
+        "13:36-43",
+        "13:47-50"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "juicio_naciones",
+        "reino"
+      ]
+    },
+    {
+      "id": "Matt-13-31",
+      "title": "Crecimiento del reino: la semilla de mostaza y la levadura",
+      "summary": "El reino comienza pequeño como un grano de mostaza o un poco de levadura, pero crecerá hasta hacerse grande e impregnarlo todo.",
+      "passages": [
+        "13:31-33"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "reino",
+        "iglesia"
+      ],
+      "note": "Parábola con contenido predictivo; el crecimiento está en curso. Algunos intérpretes ven en la levadura una figura negativa (corrupción)."
+    },
+    {
+      "id": "Matt-16-18",
+      "title": "Edificaré mi iglesia",
+      "summary": "Jesús anuncia que edificará su iglesia y que las puertas del Hades no prevalecerán contra ella, y promete a Pedro las llaves del reino.",
+      "passages": [
+        "16:18-19"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 2:41-47",
+        "Acts 10:44-48"
+      ],
+      "note": "La edificación comenzó en Pentecostés y continúa; Pedro usó las 'llaves' abriendo la puerta a judíos y gentiles."
+    },
+    {
+      "id": "Matt-16-27",
+      "title": "El Hijo del Hombre vendrá en la gloria de su Padre",
+      "summary": "Jesús anuncia que vendrá con sus ángeles en la gloria del Padre para pagar a cada uno según sus obras, y que lo verán sentado a la diestra del Poder y viniendo en las nubes.",
+      "passages": [
+        "16:27",
+        "26:64"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "ultimos_tiempos"
+      ]
+    },
+    {
+      "id": "Matt-16-28",
+      "title": "Algunos no gustarán la muerte hasta ver al Hijo del Hombre en su reino",
+      "summary": "Jesús asegura que algunos de los presentes verán al Hijo del Hombre viniendo en su reino antes de morir.",
+      "passages": [
+        "16:28"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "reino"
+      ],
+      "fulfillment": [
+        "Matt 17:1-8"
+      ],
+      "note": "Lectura más común: anticipo cumplido en la transfiguración, seis días después. Otros lo refieren a la resurrección, a Pentecostés o al año 70."
+    },
+    {
+      "id": "Matt-17-10",
+      "title": "Elías vendrá y restaurará todas las cosas",
+      "summary": "Jesús afirma que Elías viene primero a restaurarlo todo, y que en cierto sentido ya vino en Juan el Bautista, a quien no reconocieron.",
+      "passages": [
+        "17:10-13"
+      ],
+      "status": "parcial",
+      "tags": [
+        "ultimos_tiempos",
+        "restauracion_israel"
+      ],
+      "fulfillment": [
+        "Matt 11:14"
+      ],
+      "note": "Cumplimiento parcial en Juan el Bautista; la lectura futurista espera una venida de Elías antes del día del Señor (Mal 4:5)."
+    },
+    {
+      "id": "Matt-17-27",
+      "title": "La moneda en la boca del pez",
+      "summary": "Jesús dice a Pedro que en la boca del primer pez que saque hallará una moneda para pagar el impuesto de ambos.",
+      "passages": [
+        "17:27"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "note": "El texto no narra el hallazgo, pero se da por cumplido implícitamente."
+    },
+    {
+      "id": "Matt-19-28",
+      "title": "Los doce se sentarán en tronos en la regeneración",
+      "summary": "En la renovación de todas las cosas, cuando el Hijo del Hombre se siente en su trono glorioso, los doce juzgarán a las doce tribus, y quienes lo dejaron todo recibirán cien veces más y la vida eterna.",
+      "passages": [
+        "19:28-29"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "segunda_venida",
+        "restauracion_israel"
+      ]
+    },
+    {
+      "id": "Matt-20-22",
+      "title": "Los hijos de Zebedeo beberán su copa",
+      "summary": "Jesús anuncia a Jacobo y Juan que beberán la copa de sufrimiento que él va a beber.",
+      "passages": [
+        "20:22-23"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Acts 12:1-2"
+      ],
+      "note": "Jacobo fue martirizado; Juan sufrió persecución y destierro (Rev 1:9)."
+    },
+    {
+      "id": "Matt-21-2",
+      "title": "Hallarán una asna atada y un pollino",
+      "summary": "Jesús envía a dos discípulos anunciándoles que encontrarán una asna atada con su pollino y que se los dejarán llevar.",
+      "passages": [
+        "21:2-3"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Matt 21:6-7"
+      ]
+    },
+    {
+      "id": "Matt-21-40",
+      "title": "El reino será quitado y dado a otro pueblo",
+      "summary": "Con las parábolas de los labradores y de las bodas, Jesús anuncia que el reino será quitado a los líderes que lo rechazan y dado a un pueblo que produzca sus frutos, y que el rey destruirá a los homicidas y quemará su ciudad.",
+      "passages": [
+        "21:40-44",
+        "22:7"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Acts 13:46",
+        "Acts 28:28"
+      ],
+      "note": "La quema de la ciudad se entiende como la destrucción de Jerusalén en el año 70."
+    },
+    {
+      "id": "Matt-23-34",
+      "title": "Juicio sobre Jerusalén y destrucción del templo",
+      "summary": "Jesús anuncia que la sangre de los justos vendrá sobre esa generación, que su casa quedará desierta y que del templo no quedará piedra sobre piedra.",
+      "passages": [
+        "23:34-38",
+        "24:1-2"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "note": "Cumplido en la destrucción de Jerusalén y del templo por Roma en el año 70."
+    },
+    {
+      "id": "Matt-23-39",
+      "title": "No me verán hasta que digan: Bendito el que viene",
+      "summary": "Jesús declara a Jerusalén que no lo volverá a ver hasta que lo reciba diciendo: Bendito el que viene en el nombre del Señor.",
+      "passages": [
+        "23:39"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "segunda_venida"
+      ]
+    },
+    {
+      "id": "Matt-24-4",
+      "title": "Principio de dolores: engaños, guerras y apostasía",
+      "summary": "Jesús anuncia falsos cristos, guerras, hambres y terremotos, persecución de los discípulos, falsos profetas y el enfriamiento del amor de muchos, como principio de dolores.",
+      "passages": [
+        "24:4-13"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "ultimos_tiempos"
+      ],
+      "note": "Señales que se han dado y siguen dándose a lo largo de la historia; la lectura futurista espera su intensificación antes del fin."
+    },
+    {
+      "id": "Matt-24-14",
+      "title": "El evangelio será predicado a todas las naciones",
+      "summary": "Jesús anuncia que el evangelio será predicado en todo el mundo a todas las naciones antes del fin, y manda a los discípulos hacer discípulos de todas las naciones con la promesa de su presencia.",
+      "passages": [
+        "24:14",
+        "26:13",
+        "28:19-20"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "iglesia",
+        "ultimos_tiempos"
+      ],
+      "fulfillment": [
+        "Acts 1:8",
+        "Col 1:23"
+      ],
+      "note": "En curso; 26:13 anuncia que la acción de la mujer de Betania se contará dondequiera que se predique el evangelio."
+    },
+    {
+      "id": "Matt-24-15",
+      "title": "La abominación desoladora y la gran tribulación",
+      "summary": "Jesús anuncia la abominación desoladora en el lugar santo, la huida de Judea y una tribulación sin igual, acortada por causa de los escogidos, con falsos cristos que harán señales.",
+      "passages": [
+        "24:15-28"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "juicio_israel"
+      ],
+      "note": "Lectura futurista: tribulación final antes de la venida (cf. Dan 9:27). Los preteristas la ven cumplida en el año 70 (cf. Luke 21:20)."
+    },
+    {
+      "id": "Matt-24-29",
+      "title": "Señales cósmicas y la venida del Hijo del Hombre",
+      "summary": "Tras la tribulación, el sol y la luna se oscurecerán, aparecerá la señal del Hijo del Hombre, que vendrá en las nubes con poder y gloria y reunirá a sus escogidos; la higuera enseña que está cerca.",
+      "passages": [
+        "24:29-35"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "ultimos_tiempos"
+      ],
+      "note": "'Esta generación' se entiende como la generación que vea las señales, o como el pueblo judío; los preteristas la refieren al año 70."
+    },
+    {
+      "id": "Matt-24-36",
+      "title": "La hora desconocida de la venida",
+      "summary": "Nadie sabe el día ni la hora; como en los días de Noé, uno será tomado y otro dejado. Las parábolas del siervo, las diez vírgenes y los talentos llaman a velar hasta la vuelta del Señor.",
+      "passages": [
+        "24:36-51",
+        "25:1-30"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "ultimos_tiempos"
+      ],
+      "note": "Algunos futuristas ven en 'uno será tomado' el arrebatamiento; otros, el juicio en la venida."
+    },
+    {
+      "id": "Matt-25-31",
+      "title": "El juicio de las naciones",
+      "summary": "Cuando el Hijo del Hombre venga en su gloria se sentará en su trono y separará a las naciones como ovejas y cabras, dando a unos el reino y a otros el castigo eterno.",
+      "passages": [
+        "25:31-46"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "juicio_naciones",
+        "segunda_venida",
+        "reino"
+      ]
+    },
+    {
+      "id": "Matt-26-21",
+      "title": "Uno de vosotros me entregará",
+      "summary": "En la cena, Jesús anuncia que uno de los doce que moja con él en el plato lo entregará, y señala a Judas.",
+      "passages": [
+        "26:21-25"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "primera_venida",
+        "personal"
+      ],
+      "fulfillment": [
+        "Matt 26:47-50"
+      ]
+    },
+    {
+      "id": "Matt-26-29",
+      "title": "Beberé el fruto de la vid nuevo en el reino",
+      "summary": "Jesús declara que no volverá a beber del fruto de la vid hasta beberlo nuevo con sus discípulos en el reino de su Padre.",
+      "passages": [
+        "26:29"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "segunda_venida"
+      ]
+    },
+    {
+      "id": "Matt-26-31",
+      "title": "Los discípulos serán dispersados; los precederá a Galilea",
+      "summary": "Jesús anuncia que todos se escandalizarán y huirán esa noche, pero que tras resucitar irá delante de ellos a Galilea, donde lo verán.",
+      "passages": [
+        "26:31-32",
+        "28:7",
+        "28:10"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 26:56",
+        "Matt 28:16-17"
+      ]
+    },
+    {
+      "id": "Matt-26-34",
+      "title": "Pedro lo negará tres veces",
+      "summary": "Jesús anuncia a Pedro que esa misma noche, antes de que cante el gallo, lo negará tres veces.",
+      "passages": [
+        "26:34"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Matt 26:69-75"
+      ]
+    }
+  ]
+}

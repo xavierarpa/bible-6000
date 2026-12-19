@@ -1,0 +1,171 @@
+{
+  "book": "Lev",
+  "typologies": [
+    {
+      "id": "lev-holocausto-imposicion",
+      "title": "La imposición de manos sobre el holocausto",
+      "type": "Institución",
+      "passages": ["1:4"],
+      "antitype": "Cristo, que carga con nuestros pecados como ofrenda aceptada (Heb 10:10-12; 2 Cor 5:21)",
+      "note": "El oferente pone la mano sobre el animal para que sea aceptado en su lugar."
+    },
+    {
+      "id": "lev-cordero-sin-defecto",
+      "title": "El animal sin defecto",
+      "type": "Institución",
+      "passages": ["22:19"],
+      "antitype": "Cristo, sin pecado, ofrecido sin mancha (1 Pe 1:19; Heb 9:14)",
+      "note": "La exigencia de un animal sin defecto apunta a la perfección del sacrificio de Cristo."
+    },
+    {
+      "id": "lev-dia-expiacion",
+      "title": "El día de la expiación y el santuario",
+      "type": "Institución",
+      "passages": ["16:2", "16:15-16", "23:27-28"],
+      "antitype": "Cristo entra una vez al lugar santísimo con su propia sangre (Heb 9:7, 9:12; Heb 9:24)",
+      "note": "El sumo sacerdote entra solo una vez al año, detrás del velo, con sangre."
+    },
+    {
+      "id": "lev-chivo-expiatorio",
+      "title": "El chivo expiatorio",
+      "type": "Institución",
+      "passages": ["16:7-10", "16:21-22"],
+      "antitype": "Cristo, que lleva los pecados lejos (Jn 1:29; Is 53:6; Heb 9:28)",
+      "note": "Los pecados se ponen sobre la cabeza del animal y se llevan al desierto."
+    },
+    {
+      "id": "lev-sangre-expiacion",
+      "title": "La vida está en la sangre",
+      "type": "Objeto",
+      "passages": ["17:11"],
+      "antitype": "La sangre de Cristo, que expía y limpia (Heb 9:22; 1 Jn 1:7)",
+      "note": "La sangre hace la expiación porque contiene la vida."
+    },
+    {
+      "id": "lev-primicias",
+      "title": "La gavilla de las primicias",
+      "type": "Institución",
+      "passages": ["23:10-11"],
+      "antitype": "Cristo, primicias de los que duermen (1 Cor 15:20-23)",
+      "note": "La gavilla se presenta el día después del sábado, igual que Cristo resucita el primer día de la semana."
+    },
+    {
+      "id": "lev-pan-levadura-pentecostes",
+      "title": "Los dos panes con levadura de Pentecostés",
+      "type": "Institución",
+      "passages": ["23:15-17"],
+      "antitype": "La iglesia recibe el Espíritu como primicias de la cosecha (Hch 2:1-4; Stg 1:18)",
+      "note": "Son dos panes con levadura, que representan a un pueblo formado por judíos y gentiles."
+    },
+    {
+      "id": "lev-sacerdote-ungido",
+      "title": "Aarón, sacerdote ungido con aceite",
+      "type": "Persona",
+      "passages": ["8:12"],
+      "antitype": "Cristo, sumo sacerdote ungido, perfecto y eterno (Heb 5:4-6; Heb 7:26-28)",
+      "note": "Moisés derrama el aceite de la unción sobre la cabeza de Aarón y lo consagra como sumo sacerdote."
+    },
+    {
+      "id": "lev-leproso-purificacion",
+      "title": "La purificación del leproso con sangre y ave viva",
+      "type": "Institución",
+      "passages": ["14:4-7"],
+      "antitype": "La purificación por la sangre de Cristo y su vida resucitada (Heb 9:13-14; Rom 6:4; Heb 9:19)",
+      "note": "Un ave se mata sobre agua viva, la otra se moja en su sangre y se suelta, y con ella se rocía al que es limpiado."
+    },
+    {
+      "id": "lev-jubileo",
+      "title": "El año del jubileo, libertad y restitución",
+      "type": "Institución",
+      "passages": ["25:10"],
+      "antitype": "Cristo, que proclama libertad a los cautivos y el año agradable del Señor (Lc 4:18-19; Is 61:1-2)",
+      "note": "Cada cincuenta años se proclama libertad en toda la tierra y cada uno vuelve a su posesión."
+    },
+    {
+      "id": "lev-pueblo-morada",
+      "title": "Dios morando entre su pueblo",
+      "type": "Persona",
+      "passages": ["26:11-12"],
+      "antitype": "La iglesia, pueblo de Dios y templo en quien él habita (2 Cor 6:16; Ap 21:3)",
+      "note": "Dios pone su morada entre el pueblo, anda entre ellos y es su Dios. Pablo cita esta promesa para la iglesia."
+    },
+    {
+      "id": "lev-fuera-campamento",
+      "title": "Quemar fuera del campamento",
+      "type": "Lugar",
+      "passages": ["4:12", "4:21", "16:27-28"],
+      "antitype": "Cristo, sacrificado fuera de la puerta, al que salimos llevando su afrenta (Heb 13:11-13)",
+      "note": "Los restos de los animales de la expiación se llevan y se queman fuera del campamento."
+    },
+    {
+      "id": "lev-holocausto-aroma",
+      "title": "El holocausto, aroma agradable al Señor",
+      "type": "Institución",
+      "passages": ["1:9"],
+      "antitype": "Cristo, que se entregó a Dios como ofrenda y sacrificio de olor fragante (Ef 5:2)",
+      "note": "Todo el animal se quema en el altar como aroma agradable. Pablo aplica esta imagen a la entrega de Cristo (vínculo tradicional)."
+    },
+    {
+      "id": "lev-ofrenda-paz",
+      "title": "La ofrenda de paz",
+      "type": "Institución",
+      "passages": ["3:1-5"],
+      "antitype": "Cristo, nuestra paz, que hace la paz por la sangre de su cruz (Ef 2:14; Col 1:20)",
+      "note": "El oferente pone la mano sobre el animal, se derrama la sangre y se quema la grasa para el Señor. El nombre de la ofrenda apunta a la reconciliación."
+    },
+    {
+      "id": "lev-trompetas-convocacion",
+      "title": "La fiesta de las trompetas",
+      "type": "Institución",
+      "passages": ["23:24-25"],
+      "antitype": "El llamado de la trompeta final, cuando los muertos resucitan y los creyentes son reunidos (1 Cor 15:52; 1 Tes 4:16)",
+      "note": "Es una convocatoria anunciada con toques de trompeta. La lectura profética es interpretativa, no explícita en el NT."
+    },
+    {
+      "id": "lev-cabanas-tabernaculo",
+      "title": "Habitar en cabañas durante la fiesta de los tabernáculos",
+      "type": "Institución",
+      "passages": ["23:42-43"],
+      "antitype": "Cristo que \"puso su morada\" entre nosotros, y la iglesia peregrina en tiendas hasta la casa eterna (Jn 1:14; 2 Cor 5:1)",
+      "note": "La cabaña recuerda que Dios hizo habitar a Israel en tiendas al sacarlo de Egipto. El verbo de Juan 1:14 alude a la morada en el tabernáculo (vínculo tradicional)."
+    },
+    {
+      "id": "lev-sabado-reposo",
+      "title": "El sábado, día de completo reposo",
+      "type": "Institución",
+      "passages": ["23:3"],
+      "antitype": "El reposo que queda para el pueblo de Dios en Cristo (Heb 4:9-10)",
+      "note": "El séptimo día es un sábado de descanso total. Hebreos aplica este reposo al descanso del creyente que cesa de sus obras."
+    },
+    {
+      "id": "lev-pariente-redentor",
+      "title": "El pariente redentor",
+      "type": "Institución",
+      "passages": ["25:25", "25:47-49"],
+      "antitype": "Cristo, nuestro redentor, que nos rescata por su sangre y nos compra para Dios (Gal 4:4-5; Ef 1:7)",
+      "note": "Si alguien empobrece, su pariente más cercano tiene derecho a redimir lo vendido. El término hebreo go'el se aplica a Cristo en sentido tradicional."
+    },
+    {
+      "id": "lev-sangre-oreja-pulgar",
+      "title": "La sangre en la oreja, el pulgar y el dedo gordo del leproso",
+      "type": "Institución",
+      "passages": ["8:23-24", "14:14"],
+      "antitype": "Los creyentes rociados con la sangre de Cristo para obediencia y limpieza (1 Pe 1:2; Heb 10:22)",
+      "note": "El sacerdote unta la sangre del cordero de la culpa en la oreja derecha, el pulgar y el dedo gordo, para consagrar al hombre por completo."
+    },
+    {
+      "id": "lev-ofrenda-cereal",
+      "title": "La ofrenda de cereal de flor de harina, con aceite e incienso y sin levadura",
+      "type": "Institución",
+      "passages": ["2:1-2", "2:11"],
+      "antitype": "Cristo, pan de vida y ofrenda sin levadura ni pecado, de perfección humana (Jn 6:35; Heb 7:26)",
+      "note": "La ofrenda es de flor de harina, con aceite e incienso, y no debe llevar levadura ni miel. Lectura tipológica tradicional: la pureza de la ofrenda anuncia la humanidad sin pecado de Cristo."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["4:4"],
+      "reason": "Describe el ritual del sacrificio por el pecado sin un vínculo tipológico directo en el texto. Se queda como referencia de procedimiento."
+    }
+  ]
+}

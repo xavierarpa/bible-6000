@@ -1,0 +1,75 @@
+{
+  "book": "Prov",
+  "typologies": [
+    {
+      "id": "prov-sabiduria-personificada",
+      "title": "La Sabiduría personificada, preexistente con Dios",
+      "type": "Cristo",
+      "passages": ["8:22-31"],
+      "antitype": "Cristo, sabiduría de Dios (1 Cor 1:24; Col 2:3; Jn 1:1-3)",
+      "note": "Pablo llama a Cristo 'poder de Dios y sabiduría de Dios' (1 Cor 1:24) y dice que en él están todos los tesoros de la sabiduría (Col 2:3). La lectura de la Sabiduría de 8:22-31 como figura de Cristo, preexistente y junto a Dios en la creación, es una tradición de la interpretación cristiana; el propio texto no nombra a Cristo."
+    },
+    {
+      "id": "prov-sabiduria-edifica-casa",
+      "title": "La Sabiduría que edifica su casa y prepara su mesa",
+      "type": "Lugar",
+      "passages": ["9:1-6"],
+      "antitype": "La Iglesia, casa edificada y sustentada por Cristo (Mt 16:18; Heb 3:3-6; 1 Tim 3:15; Ef 2:20-22)",
+      "note": "Lectura tradicional: la casa de la Sabiduría, con sus siete columnas y su banquete abierto a los simples, prefigura la Iglesia como casa de Dios. Ni Proverbios ni el NT citan 9:1-6 de forma explícita con este sentido; el vínculo es interpretativo."
+    },
+    {
+      "id": "prov-arbol-de-vida",
+      "title": "La sabiduría, árbol de vida para quien la abraza",
+      "type": "Objeto",
+      "passages": ["3:18"],
+      "antitype": "Cristo, árbol de vida para quienes creen en él (Ap 22:2; Jn 6:35)",
+      "note": "Proverbios compara la sabiduría con el árbol de vida del Edén. Apocalipsis describe el árbol de vida junto al río de la ciudad de Dios."
+    },
+    {
+      "id": "prov-sabiduria-clama-en-la-calle",
+      "title": "La Sabiduría que clama en las calles y puertas de la ciudad",
+      "type": "Cristo",
+      "passages": ["1:20-33"],
+      "antitype": "Cristo, Sabiduría de Dios que llama a Israel y es rechazado (Lc 11:49-51; Mt 23:37; Lc 13:34)",
+      "note": "Lucas 11:49 pone en boca de 'la sabiduría de Dios' el envío de profetas y apóstoles rechazados, y Mateo 23:37 y Lucas 13:34 muestran a Jesús deseando reunir a Jerusalén como la gallina reúne a sus polluelos. La identificación de la Sabiduría que llama con Cristo es una lectura de la tradición cristiana; el texto de Proverbios no nombra a Cristo."
+    },
+    {
+      "id": "prov-pan-y-vino-de-la-sabiduria",
+      "title": "El pan y el vino que la Sabiduría prepara en su mesa",
+      "type": "Objeto",
+      "passages": ["9:2-5"],
+      "antitype": "Cristo, pan de vida y vino de la alianza en la Cena del Señor (Jn 6:35; Mt 26:26-28)",
+      "note": "Lectura tradicional de los Padres: el banquete de la Sabiduría con pan y vino prefigura la Eucaristía. Jesús se llama a sí mismo 'pan de vida' (Jn 6:35). El vínculo es interpretativo; Proverbios no menciona sacramentos."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["3:11-12"],
+      "reason": "Hebreos 12:5-6 cita estos versículos sobre la disciplina del Señor como exhortación paterna; es una cita aplicada, no una tipología."
+    },
+    {
+      "passages": ["3:19-20"],
+      "reason": "Dios funda la tierra por la sabiduría; es una afirmación sobre la creación sin figura de una realidad posterior. El paralelo con Cristo como agente de la creación (Col 1:16; Jn 1:3) pertenece a 8:22-31."
+    },
+    {
+      "passages": ["30:4"],
+      "reason": "Menciona el nombre del Hijo, pero como pregunta sobre el poder de Dios en la creación; no es una figura ni una profecía tipológica."
+    },
+    {
+      "passages": ["18:10"],
+      "reason": "Torre fuerte que es el nombre de Jehová. Es una metáfora de protección sin paralelo tipológico explícito en el NT."
+    },
+    {
+      "passages": ["25:21-22"],
+      "reason": "Exhortación ética a tratar bien al enemigo. Romanos 12:20 la cita como norma moral, no como tipología."
+    },
+    {
+      "passages": ["26:11"],
+      "reason": "Proverbio sobre la necedad. 2 Pedro 2:22 lo usa como ilustración moral, no como figura de una realidad posterior."
+    },
+    {
+      "passages": ["31:10-31"],
+      "reason": "Elogio de la mujer virtuosa. Es una lectura moral y doméstica; el NT no la aplica tipológicamente, y las lecturas alegóricas de la Iglesia como esposa carecen de base textual."
+    }
+  ]
+}

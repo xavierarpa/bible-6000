@@ -1,0 +1,571 @@
+{
+  "book": "Ps",
+  "prophecies": [
+    {
+      "id": "Ps-2-1",
+      "title": "Las naciones conspiran contra el Ungido",
+      "summary": "Reyes y gobernantes de la tierra se alían contra el SEÑOR y contra su Ungido, intentando librarse de su autoridad.",
+      "passages": [
+        "2:1-3"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Acts 4:25-28"
+      ],
+      "note": "La iglesia de Jerusalén aplica el pasaje a Herodes, Pilato, los gentiles y el pueblo unidos contra Jesús."
+    },
+    {
+      "id": "Ps-2-6",
+      "title": "El Rey instalado en Sion: «Tú eres mi Hijo»",
+      "summary": "Dios declara que ha puesto a su Rey sobre Sion y proclama el decreto: el Ungido es su Hijo, engendrado hoy.",
+      "passages": [
+        "2:6-7"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Acts 13:33",
+        "Heb 1:5",
+        "Heb 5:5"
+      ],
+      "note": "El NT aplica el decreto a la resurrección y exaltación de Jesús como Hijo."
+    },
+    {
+      "id": "Ps-2-8",
+      "title": "El Hijo heredará las naciones y las regirá con vara de hierro",
+      "summary": "Dios dará al Hijo las naciones por herencia y los confines de la tierra como posesión; las quebrantará con vara de hierro, y se exhorta a los reyes a someterse a él antes de que se encienda su ira.",
+      "passages": [
+        "2:8-12"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "mesianica",
+        "segunda_venida",
+        "reino",
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Rev 2:26-27",
+        "Rev 12:5",
+        "Rev 19:15"
+      ],
+      "note": "Apocalipsis sitúa el gobierno con vara de hierro en el regreso de Cristo."
+    },
+    {
+      "id": "Ps-8-2",
+      "title": "La alabanza brota de los niños",
+      "summary": "Dios establece alabanza desde la boca de niños y lactantes para silenciar al enemigo.",
+      "passages": [
+        "8:2"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 21:16"
+      ],
+      "note": "Jesús lo cita cuando los niños lo aclaman en el templo."
+    },
+    {
+      "id": "Ps-8-4",
+      "title": "El Hijo del Hombre coronado y todo sometido bajo sus pies",
+      "summary": "El hombre, hecho un poco menor que los ángeles, es coronado de gloria y honra, y Dios pone todas las cosas bajo sus pies.",
+      "passages": [
+        "8:4-6"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "reino",
+        "ultimos_tiempos"
+      ],
+      "fulfillment": [
+        "Heb 2:6-9",
+        "1Cor 15:25-27",
+        "Eph 1:22"
+      ],
+      "note": "Hebreos aplica el texto a Jesús ya coronado tras su muerte, pero reconoce que aún no vemos todas las cosas sometidas a él."
+    },
+    {
+      "id": "Ps-16-8",
+      "title": "El Santo no verá corrupción",
+      "summary": "El salmista confía en que Dios no lo abandonará en el Seol ni permitirá que su Santo vea corrupción, sino que le mostrará la senda de la vida.",
+      "passages": [
+        "16:8-11"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Acts 2:25-31",
+        "Acts 13:35-37"
+      ],
+      "note": "Pedro y Pablo argumentan que David murió y se corrompió, por lo que el texto se cumple en la resurrección de Cristo."
+    },
+    {
+      "id": "Ps-22-1",
+      "title": "Los sufrimientos del Mesías",
+      "summary": "El justo clama por qué ha sido abandonado; es escarnecido por quienes menean la cabeza, rodeado de malhechores, con manos y pies traspasados, sediento, y sus vestidos repartidos a suertes.",
+      "passages": [
+        "22:1-21"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 27:46",
+        "Matt 27:39-43",
+        "John 19:23-24",
+        "John 19:28",
+        "Luke 23:33"
+      ],
+      "note": "Los evangelios citan o aluden a numerosos detalles del salmo en la crucifixión."
+    },
+    {
+      "id": "Ps-22-22",
+      "title": "Alabanza entre los hermanos y conversión de los confines de la tierra",
+      "summary": "El liberado anuncia el nombre de Dios a sus hermanos en la congregación; todos los confines de la tierra se volverán al SEÑOR y las generaciones futuras proclamarán su justicia.",
+      "passages": [
+        "22:22-31"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "mesianica",
+        "iglesia",
+        "reino"
+      ],
+      "fulfillment": [
+        "Heb 2:12"
+      ],
+      "note": "En curso mediante el evangelio entre las naciones; su plenitud corresponde al reino consumado."
+    },
+    {
+      "id": "Ps-34-20",
+      "title": "Ninguno de sus huesos será quebrado",
+      "summary": "Dios guarda todos los huesos del justo, de modo que ni uno de ellos se quiebra.",
+      "passages": [
+        "34:20"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "John 19:33-36"
+      ]
+    },
+    {
+      "id": "Ps-35-19",
+      "title": "Aborrecido sin causa",
+      "summary": "Los enemigos del justo lo odian sin motivo y se alegran de su desgracia.",
+      "passages": [
+        "35:19",
+        "69:4"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "John 15:25"
+      ],
+      "note": "Jesús declara que en el odio hacia él se cumple lo escrito en su ley."
+    },
+    {
+      "id": "Ps-40-6",
+      "title": "«He aquí, vengo para hacer tu voluntad»",
+      "summary": "Dios no se complace en sacrificios y ofrendas; el siervo se presenta, con la ley en su corazón, para cumplir la voluntad divina conforme a lo escrito en el rollo.",
+      "passages": [
+        "40:6-8"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Heb 10:5-10"
+      ],
+      "note": "Hebreos lo pone en boca de Cristo al entrar al mundo y ofrecer su cuerpo una vez para siempre."
+    },
+    {
+      "id": "Ps-41-9",
+      "title": "Traicionado por el amigo íntimo",
+      "summary": "El amigo de confianza que comía su pan levanta el talón contra él.",
+      "passages": [
+        "41:9"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "John 13:18",
+        "John 13:26-27",
+        "Matt 26:47-50"
+      ],
+      "note": "Jesús lo aplica a Judas en la última cena."
+    },
+    {
+      "id": "Ps-45-2",
+      "title": "El Rey divino de trono eterno y su esposa",
+      "summary": "Se canta a un Rey ungido sobre sus compañeros, que cabalga victorioso por la verdad y la justicia; su trono, oh Dios, es eterno; la reina es llevada ante él y su nombre será recordado por todas las generaciones.",
+      "passages": [
+        "45:2-17"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "reino",
+        "segunda_venida"
+      ],
+      "fulfillment": [
+        "Heb 1:8-9",
+        "Rev 19:7-9"
+      ],
+      "note": "Hebreos aplica al Hijo el trono eterno y la unción; la victoria final del Rey y las bodas con su esposa siguen pendientes."
+    },
+    {
+      "id": "Ps-60-6",
+      "title": "Oráculo de victoria sobre Siquem, Galaad, Moab, Edom y Filistea",
+      "summary": "Dios habla desde su santuario: repartirá Siquem y Sucot, Galaad y Manasés son suyos, Moab será su vasija y sobre Edom echará su sandalia, y triunfará sobre Filistea.",
+      "passages": [
+        "60:6-8",
+        "108:7-9"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones",
+        "personal"
+      ],
+      "fulfillment": [
+        "2Sam 8:1-14"
+      ],
+      "note": "Caso límite: oráculo divino citado en el salmo, cumplido en las victorias de David sobre los pueblos vecinos."
+    },
+    {
+      "id": "Ps-68-18",
+      "title": "Subió a lo alto, llevó cautiva la cautividad y dio dones",
+      "summary": "Dios asciende a lo alto llevando cautivos y recibe dones entre los hombres.",
+      "passages": [
+        "68:18"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Eph 4:8-10"
+      ],
+      "note": "Pablo lo aplica a la ascensión de Cristo y a los dones que reparte a su iglesia."
+    },
+    {
+      "id": "Ps-68-29",
+      "title": "Los reyes traerán presentes y Egipto y Cus se volverán a Dios",
+      "summary": "Por causa del templo en Jerusalén los reyes traerán ofrendas; vendrán embajadores de Egipto y Cus extenderá sus manos a Dios.",
+      "passages": [
+        "68:29-32"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "ultimos_tiempos"
+      ],
+      "note": "Caso límite: se interpreta como la sumisión futura de las naciones en el reino; hay anticipos parciales en la conversión de gentiles (p. ej. el etíope de Hechos 8)."
+    },
+    {
+      "id": "Ps-69-9",
+      "title": "El celo por la casa de Dios; hiel y vinagre",
+      "summary": "El justo es consumido por el celo de la casa de Dios y carga los insultos dirigidos a Él; en su sed le dan hiel por comida y vinagre por bebida.",
+      "passages": [
+        "69:9",
+        "69:21"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "John 2:17",
+        "Rom 15:3",
+        "Matt 27:34",
+        "Matt 27:48",
+        "John 19:28-30"
+      ]
+    },
+    {
+      "id": "Ps-69-22",
+      "title": "Juicio sobre los perseguidores y el traidor",
+      "summary": "Se anuncia que la mesa de los perseguidores se volverá trampa, sus ojos se oscurecerán, su morada quedará desierta y otro tomará el oficio del traidor, cuyos días serán pocos.",
+      "passages": [
+        "69:22-28",
+        "109:6-19"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Acts 1:16-20",
+        "Rom 11:9-10"
+      ],
+      "note": "Pedro aplica ambos salmos a Judas y a la elección de su sustituto; Pablo aplica el endurecimiento a Israel incrédulo."
+    },
+    {
+      "id": "Ps-72-1",
+      "title": "El reinado justo y universal del Rey",
+      "summary": "El Rey juzgará con justicia a los pobres, su dominio irá de mar a mar, los reyes de la tierra le servirán y le traerán tributo, y todas las naciones serán benditas en él mientras dure el sol.",
+      "passages": [
+        "72:1-17"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "mesianica",
+        "reino"
+      ],
+      "fulfillment": [
+        "Matt 2:11",
+        "Gal 3:8"
+      ],
+      "note": "Salomón es el tipo inmediato; los dones de los magos y la bendición de las naciones por el evangelio son anticipos, pero el dominio universal sigue pendiente."
+    },
+    {
+      "id": "Ps-78-2",
+      "title": "Hablará en parábolas",
+      "summary": "El salmista abre su boca en parábolas y declara cosas escondidas desde antiguo.",
+      "passages": [
+        "78:2"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 13:34-35"
+      ]
+    },
+    {
+      "id": "Ps-86-9",
+      "title": "Todas las naciones vendrán a adorar",
+      "summary": "Todas las naciones que Dios hizo vendrán, se postrarán ante Él y glorificarán su nombre.",
+      "passages": [
+        "86:9"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "ultimos_tiempos"
+      ],
+      "fulfillment": [
+        "Rev 15:4"
+      ]
+    },
+    {
+      "id": "Ps-87-4",
+      "title": "Las naciones inscritas como nacidas en Sion",
+      "summary": "Egipto, Babilonia, Filistea, Tiro y Cus serán contados entre los que conocen al SEÑOR; Dios registrará a los pueblos como nacidos en Sion.",
+      "passages": [
+        "87:4-6"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "iglesia",
+        "reino"
+      ],
+      "fulfillment": [
+        "Gal 4:26",
+        "Eph 2:19"
+      ],
+      "note": "En curso con la incorporación de gentiles al pueblo de Dios; su plenitud aguarda el reino."
+    },
+    {
+      "id": "Ps-89-3",
+      "title": "El pacto con David: descendencia y trono eternos",
+      "summary": "Dios jura a David que establecerá su descendencia para siempre y su trono por todas las generaciones; su Ungido será el primogénito, el más alto de los reyes, y el pacto no será quebrantado.",
+      "passages": [
+        "89:3-4",
+        "89:19-37",
+        "132:11-18"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "pacto",
+        "reino"
+      ],
+      "fulfillment": [
+        "Luke 1:32-33",
+        "Acts 2:30",
+        "Acts 13:22-23",
+        "Rev 1:5"
+      ],
+      "note": "El descendiente prometido ya vino y fue exaltado, pero el reinado visible sobre el trono de David sigue pendiente."
+    },
+    {
+      "id": "Ps-96-10",
+      "title": "El SEÑOR viene a juzgar la tierra",
+      "summary": "Toda la creación se regocija porque el SEÑOR viene a juzgar la tierra con justicia y a los pueblos con su verdad.",
+      "passages": [
+        "96:10-13",
+        "98:7-9"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "ultimos_tiempos",
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Acts 17:31"
+      ]
+    },
+    {
+      "id": "Ps-102-13",
+      "title": "El SEÑOR reedificará Sion y las naciones temerán su nombre",
+      "summary": "Dios se levantará para tener misericordia de Sion y la reedificará; las naciones y los reyes temerán su gloria y los pueblos se reunirán para servirle.",
+      "passages": [
+        "102:13-22"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "reino"
+      ],
+      "note": "Se escribe para una generación futura; el retorno del exilio fue un anticipo, pero la reunión de los pueblos para servir al SEÑOR en Sion sigue pendiente."
+    },
+    {
+      "id": "Ps-102-25",
+      "title": "Los cielos perecerán, pero el Hijo permanece",
+      "summary": "La tierra y los cielos envejecerán como un vestido y serán cambiados, pero Él permanece el mismo y sus años no se acaban.",
+      "passages": [
+        "102:25-27"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "mesianica",
+        "ultimos_tiempos"
+      ],
+      "fulfillment": [
+        "Heb 1:10-12",
+        "2Pet 3:10-13"
+      ],
+      "note": "Hebreos aplica el pasaje al Hijo; la transformación de cielos y tierra es futura."
+    },
+    {
+      "id": "Ps-110-1",
+      "title": "Siéntate a mi diestra hasta que ponga a tus enemigos por estrado",
+      "summary": "El SEÑOR dice al Señor de David que se siente a su diestra hasta que sus enemigos sean puestos bajo sus pies; desde Sion extenderá su cetro, juzgará a las naciones y quebrantará reyes.",
+      "passages": [
+        "110:1-3",
+        "110:5-7"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "segunda_venida",
+        "reino",
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Matt 22:41-45",
+        "Acts 2:34-36",
+        "Heb 10:12-13",
+        "1Cor 15:25"
+      ],
+      "note": "La entronización a la diestra ya se cumplió con la ascensión; la sujeción total de los enemigos y el juicio de las naciones siguen pendientes."
+    },
+    {
+      "id": "Ps-110-4",
+      "title": "Sacerdote para siempre según el orden de Melquisedec",
+      "summary": "El SEÑOR jura, sin arrepentirse, que el Rey será sacerdote eterno según el orden de Melquisedec.",
+      "passages": [
+        "110:4"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Heb 5:6",
+        "Heb 6:20",
+        "Heb 7:17-28"
+      ]
+    },
+    {
+      "id": "Ps-118-22",
+      "title": "La piedra desechada, hecha cabeza del ángulo",
+      "summary": "La piedra que rechazaron los edificadores se ha convertido en la piedra principal; es obra del SEÑOR y maravillosa a nuestros ojos.",
+      "passages": [
+        "118:22-23"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 21:42",
+        "Acts 4:11",
+        "1Pet 2:7"
+      ]
+    },
+    {
+      "id": "Ps-118-25",
+      "title": "«Bendito el que viene en el nombre del SEÑOR»",
+      "summary": "El pueblo clama por salvación y bendice al que viene en el nombre del SEÑOR.",
+      "passages": [
+        "118:25-26"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "primera_venida",
+        "segunda_venida",
+        "restauracion_israel"
+      ],
+      "fulfillment": [
+        "Matt 21:9",
+        "Matt 23:39"
+      ],
+      "note": "Se cumplió en la entrada triunfal, pero Jesús anunció que Jerusalén no lo verá de nuevo hasta que diga estas palabras."
+    },
+    {
+      "id": "Ps-137-8",
+      "title": "Babilonia será destruida",
+      "summary": "Se declara dichoso a quien dé a Babilonia, la destructora, el pago de lo que hizo a Jerusalén.",
+      "passages": [
+        "137:8-9"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Dan 5:30-31"
+      ],
+      "note": "Caso límite: el salmo da por segura la ruina de Babilonia, consumada con la conquista medo-persa."
+    }
+  ]
+}

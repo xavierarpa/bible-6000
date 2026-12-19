@@ -1,0 +1,94 @@
+{
+  "book": "Heb",
+  "prophecies": [
+    {
+      "id": "Heb-2-5",
+      "title": "Todo será sometido a Cristo en el mundo venidero",
+      "summary": "El mundo venidero quedará bajo el dominio del Hijo; aunque hoy no se ve todo sometido a él, Cristo espera sentado a la diestra de Dios hasta que sus enemigos sean puestos por estrado de sus pies.",
+      "passages": [
+        "2:5-8",
+        "10:12-13"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "reino",
+        "segunda_venida"
+      ],
+      "note": "La exaltación ya ocurrió; el sometimiento total de los enemigos se espera con su regreso y su reino (1 Cor 15:24-28)."
+    },
+    {
+      "id": "Heb-8-13",
+      "title": "El antiguo pacto pronto desaparecerá",
+      "summary": "Al hablar de un nuevo pacto, Dios declaró anticuado el primero, y lo que envejece está a punto de desaparecer.",
+      "passages": [
+        "8:13"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "pacto"
+      ],
+      "note": "El sistema sacrificial levítico cesó con la destrucción del templo de Jerusalén en el año 70 d. C."
+    },
+    {
+      "id": "Heb-9-27",
+      "title": "Juicio después de la muerte y fuego para los adversarios",
+      "summary": "A cada hombre le espera el juicio tras morir, y a quienes rechazan deliberadamente al Hijo les aguarda un juicio de fuego que consumirá a los adversarios.",
+      "passages": [
+        "9:27",
+        "10:26-31"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos"
+      ],
+      "note": "Apunta al juicio final, que sigue a la segunda venida y al milenio en el marco futurista."
+    },
+    {
+      "id": "Heb-9-28",
+      "title": "Cristo aparecerá por segunda vez",
+      "summary": "Cristo, ofrecido una vez por los pecados, volverá a aparecer, no para cargar pecado, sino para salvar a los que le esperan; dentro de muy poco el que ha de venir vendrá y no tardará.",
+      "passages": [
+        "9:28",
+        "10:25",
+        "10:36-37"
+      ],
+      "status": "puede_cumplirse",
+      "tags": [
+        "segunda_venida"
+      ],
+      "note": "Se presenta como inminente («el Día se acerca», «no tardará»); en la lectura pretribulacional la venida por los que le esperan corresponde al arrebatamiento. Otros lo leen como la segunda venida visible."
+    },
+    {
+      "id": "Heb-11-10",
+      "title": "La ciudad que ha de venir",
+      "summary": "Dios ha preparado para los creyentes una ciudad con fundamentos, una patria celestial que aún buscan, pues aquí no tienen ciudad permanente.",
+      "passages": [
+        "11:10",
+        "11:16",
+        "13:14"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "ultimos_tiempos"
+      ],
+      "note": "Se identifica con la nueva Jerusalén que desciende del cielo (Ap 21)."
+    },
+    {
+      "id": "Heb-12-26",
+      "title": "Dios sacudirá una vez más el cielo y la tierra",
+      "summary": "Dios prometió sacudir otra vez no solo la tierra sino también el cielo, removiendo lo creado para que permanezca el reino inconmovible que reciben los creyentes.",
+      "passages": [
+        "12:26-28"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "reino"
+      ],
+      "note": "Retoma Hageo 2:6 y lo aplica a la conmoción final y a la renovación de la creación."
+    }
+  ]
+}

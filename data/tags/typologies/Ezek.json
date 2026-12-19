@@ -1,0 +1,239 @@
+{
+  "book": "Ezek",
+  "typologies": [
+    {
+      "id": "ezek-buen-pastor",
+      "title": "El Señor como pastor de su pueblo",
+      "type": "Persona",
+      "passages": ["34:11-16", "34:23-24"],
+      "antitype": "Cristo, el buen pastor que da su vida por las ovejas (Jn 10:11-16; 1 Pe 5:4)",
+      "note": "Dios busca a sus ovejas y levanta a un pastor como David. Jesús se identifica como el buen pastor."
+    },
+    {
+      "id": "ezek-valle-huesos",
+      "title": "El valle de los huesos secos",
+      "type": "Evento",
+      "passages": ["37:1-14"],
+      "antitype": "La regeneración por el Espíritu y la resurrección (Jn 3:5-8; Rom 8:11)",
+      "note": "El aliento que viene de los cuatro vientos da vida a los huesos. Jesús compara el nuevo nacimiento con el viento que sopla donde quiere."
+    },
+    {
+      "id": "ezek-corazon-nuevo",
+      "title": "El corazón nuevo y el espíritu nuevo",
+      "type": "Objeto",
+      "passages": ["11:19-20", "18:31", "36:25-27"],
+      "antitype": "El lavamiento de la regeneración y la renovación por el Espíritu Santo (Tit 3:5; Jn 3:5)",
+      "note": "Dios rocía agua limpia, quita el corazón de piedra y pone su Espíritu dentro del pueblo. La misma promesa de corazón y espíritu nuevos aparece en 11:19-20 y 18:31."
+    },
+    {
+      "id": "ezek-rio-templo",
+      "title": "El río que sale del templo",
+      "type": "Objeto",
+      "passages": ["47:1-12"],
+      "antitype": "Los ríos de agua viva que brotan del creyente, dicho del Espíritu (Jn 7:37-39; Ap 22:1-2)",
+      "note": "El agua crece hasta volverse un río que da vida a todo lo que toca. Juan explica que Jesús habla del Espíritu que recibirían los que creyeran."
+    },
+    {
+      "id": "ezek-santuario-entre",
+      "title": "El santuario de Dios en medio de su pueblo",
+      "type": "Institución",
+      "passages": ["37:26-28"],
+      "antitype": "La iglesia como templo donde habita Dios por el Espíritu (1 Cor 3:16; 2 Cor 6:16; Ef 2:21-22)",
+      "note": "Dios promete poner su santuario para siempre entre ellos. Pablo aplica esta imagen a la comunidad de creyentes."
+    },
+    {
+      "id": "ezek-gloria-regresa",
+      "title": "La gloria del Señor que vuelve al templo",
+      "type": "Evento",
+      "passages": ["43:1-5"],
+      "antitype": "La gloria de Dios manifestada en Cristo, que habitó entre nosotros (Jn 1:14; Heb 1:3)",
+      "note": "La gloria que había salido del templo regresa por la puerta oriental y llena la casa. Juan dice que vimos su gloria en Jesús."
+    },
+    {
+      "id": "ezek-semejanza-hombre-trono",
+      "title": "La semejanza de hombre sentado en el trono",
+      "type": "Persona",
+      "passages": ["1:26-28"],
+      "antitype": "Cristo, imagen del Dios invisible y resplandor de su gloria, exaltado en el trono (Jn 1:14; Heb 1:3; Ap 4:2-3)",
+      "note": "Sobre el firmamento aparece una semejanza de hombre sentado en un trono, rodeado de resplandor. Juan describe al que está sentado en el trono y a Cristo glorificado con rasgos semejantes."
+    },
+    {
+      "id": "ezek-david-rey-eterno",
+      "title": "David, siervo y príncipe para siempre",
+      "type": "Persona",
+      "passages": ["37:24-25"],
+      "antitype": "Cristo, Hijo de David, que reina para siempre sobre el trono de David (Lc 1:32-33; Ap 22:16)",
+      "note": "Un solo pastor y David como rey perpetuo. El ángel anuncia a María que Dios dará a Jesús el trono de David su padre."
+    },
+    {
+      "id": "ezek-comer-rollo",
+      "title": "Ezequiel come el rollo",
+      "type": "Objeto",
+      "passages": ["3:1-3"],
+      "antitype": "Juan come el librito que es dulce en la boca y amargo en el vientre (Ap 10:9-10)",
+      "note": "El profeta come el rollo escrito por ambos lados, dulce como miel, y recibe la palabra para anunciarla. Juan repite la escena en Apocalipsis."
+    },
+    {
+      "id": "ezek-atalaya",
+      "title": "Ezequiel, atalaya de la casa de Israel",
+      "type": "Persona",
+      "passages": ["33:7-9"],
+      "antitype": "Los pastores y ancianos que velan por la iglesia y dan cuenta de las almas (Hch 20:28-31; Heb 13:17)",
+      "note": "El profeta es puesto como atalaya y debe advertir al impío. El Nuevo Testamento asigna a los pastores la misma tarea de vigilancia sobre el rebaño."
+    },
+    {
+      "id": "ezek-renuevo-cedro",
+      "title": "El tierno renuevo plantado en el monte alto",
+      "type": "Persona",
+      "passages": ["17:22-24"],
+      "antitype": "Cristo, el renuevo de David que Dios levanta como árbol de vida (Is 11:1; Jer 23:5; Mt 13:31-32)",
+      "note": "Dios toma un tierno renuevo del alto cedro y lo planta en un monte alto para que dé fruto y cobije a todas las aves. El Mesías aparece como renuevo de la raíz de Isaí."
+    },
+    {
+      "id": "ezek-puerta-cerrada",
+      "title": "La puerta oriental cerrada por la que sólo entra el Señor",
+      "type": "Objeto",
+      "passages": ["44:1-3"],
+      "antitype": "Cristo, la puerta por la que sólo entra el Señor y por la que entran las ovejas (Jn 10:7-9; Ap 3:7)",
+      "note": "La puerta oriental permanece cerrada porque por ella entró el SEÑOR, y sólo el príncipe se sienta en ella delante de Dios. La lectura de Cristo como puerta cerrada es tradicional; el texto sólo afirma que el Señor entró por ella."
+    },
+    {
+      "id": "ezek-jerusalen-esposa-lavada",
+      "title": "Jerusalén, la esposa lavada, ungida y vestida de lino fino",
+      "type": "Lugar",
+      "passages": ["16:8-14"],
+      "antitype": "La iglesia, esposa lavada con agua, vestida de lino fino y preparada para el Esposo (Ef 5:25-27; Ap 19:7-8)",
+      "note": "Dios extiende su manto sobre la mujer, la lava con agua, la unge con aceite y la viste de lino fino y seda. Pablo habla de Cristo que se entrega por la iglesia para santificarla con el lavamiento del agua; la aplicación a la iglesia es tipológica."
+    },
+    {
+      "id": "ezek-pacto-eterno",
+      "title": "El pacto eterno y el pacto de paz",
+      "type": "Institución",
+      "passages": ["16:60-63", "37:26"],
+      "antitype": "El nuevo pacto sellado con la sangre de Cristo y el pacto de paz (Lc 22:20; Heb 13:20; Ef 2:14-15)",
+      "note": "Dios recuerda el pacto de la juventud de Jerusalén y promete un pacto eterno que expía lo hecho. Hebreos habla de la sangre del pacto eterno, y Pablo presenta a Cristo como nuestra paz que une a judíos y gentiles."
+    },
+    {
+      "id": "ezek-vid-sin-fruto",
+      "title": "La madera de la vid inútil para el fuego",
+      "type": "Objeto",
+      "passages": ["15:2-6"],
+      "antitype": "Cristo, la vid verdadera; el sarmiento separado que se seca y se echa al fuego (Jn 15:1-6)",
+      "note": "La madera de la vid no sirve para nada, sino para el fuego, y así será Jerusalén. Jesús dice que el sarmiento que no permanece en la vid se seca y lo echan al fuego, en contraste con la vid verdadera. El paralelo es interpretativo."
+    },
+    {
+      "id": "ezek-varon-en-la-brecha",
+      "title": "El hombre que se pone en la brecha y no se halla",
+      "type": "Persona",
+      "passages": ["22:30"],
+      "antitype": "Cristo, el único mediador que se presenta ante Dios por su pueblo (1 Ti 2:5; Heb 7:25; Is 59:16)",
+      "note": "Dios busca entre su pueblo un varón que repare el muro y se ponga en la brecha, y no lo halla. Isaías dice que el brazo del SEÑOR le trajo salvación porque no había intercesor. Pablo declara que hay un solo mediador, Cristo Jesús."
+    },
+    {
+      "id": "ezek-lleva-iniquidad",
+      "title": "El profeta que carga con la iniquidad de la casa de Israel",
+      "type": "Persona",
+      "passages": ["4:4-6"],
+      "antitype": "Cristo, que lleva sobre sí los pecados de su pueblo (Is 53:11-12; 1 P 2:24)",
+      "note": "Ezequiel se acuesta sobre su lado izquierdo y después sobre el derecho, y dice que lleva la iniquidad de Israel y de Judá durante días determinados. Isaías y Pedro describen al Siervo y a Cristo llevando nuestros pecados. La lectura es interpretativa."
+    },
+    {
+      "id": "ezek-senal-en-la-frente",
+      "title": "La señal en la frente de los que gimen por las abominaciones",
+      "type": "Objeto",
+      "passages": ["9:4-6"],
+      "antitype": "El sello de Dios en la frente de sus siervos, que los preserva del juicio (Ap 7:3; Ap 9:4; Ef 1:13)",
+      "note": "El varón vestido de lino pone una marca en la frente de los que gimen y son preservados del juicio. Juan describe el sellamiento de los siervos de Dios en la frente, y Pablo habla del sello del Espíritu."
+    },
+    {
+      "id": "ezek-gog-magog",
+      "title": "Gog de la tierra de Magog, príncipe de Mesec y Tubal",
+      "type": "Persona",
+      "passages": ["38:2-3", "39:1-2"],
+      "antitype": "Gog y Magog, las naciones que se reúnen contra el campamento de los santos al final (Ap 20:7-9)",
+      "note": "Ezequiel anuncia que Gog subirá contra el pueblo restaurado en los últimos años. Juan menciona a Gog y Magog como naciones engañadas que se reúnen para la batalla final. La identificación es tradicional."
+    },
+    {
+      "id": "ezek-gran-cena-aves",
+      "title": "La gran cena sacrificial de las aves sobre los enemigos",
+      "type": "Evento",
+      "passages": ["39:17-20"],
+      "antitype": "La cena de Dios: las aves comen la carne de los reyes y de los capitanes derrotados (Ap 19:17-21)",
+      "note": "Ezequiel llama a las aves a comer carne de los poderosos y beber sangre de los príncipes en el sacrificio preparado por Dios. Juan describe la misma convocatoria de aves a la gran cena de Dios tras la derrota de la bestia y de los reyes."
+    },
+    {
+      "id": "ezek-pescadores-de-hombres",
+      "title": "Los pescadores que echan la red junto al río de vida",
+      "type": "Persona",
+      "passages": ["47:9-10"],
+      "antitype": "Los pescadores de hombres que echan la red para la salvación de los pueblos (Mt 4:19; Lc 5:10; Jn 21:6)",
+      "note": "Donde llega el río habrá peces en abundancia, y pescadores estarán junto a En-gedi tendiendo sus redes. Jesús llama a sus discípulos a ser pescadores de hombres. La lectura de la misión de la iglesia como pesca es tradicional."
+    },
+    {
+      "id": "ezek-jerusalen-monte-alto",
+      "title": "La ciudad vista desde un monte muy alto",
+      "type": "Lugar",
+      "passages": ["40:2"],
+      "antitype": "La ciudad santa, la Jerusalén nueva que desciende del cielo, vista desde un monte grande y alto (Ap 21:10-11)",
+      "note": "En visiones de Dios, el profeta es llevado a un monte muy alto y ve una estructura semejante a una ciudad. Juan es llevado a un monte grande y alto para ver la ciudad santa que desciende de Dios. El paralelo es visionario e interpretativo."
+    },
+    {
+      "id": "ezek-el-senor-esta-alli",
+      "title": "La ciudad cuyo nombre es 'El SEÑOR está allí'",
+      "type": "Lugar",
+      "passages": ["48:35"],
+      "antitype": "Cristo, Emanuel, Dios con nosotros, en medio de su pueblo (Mt 1:23; Jn 1:14)",
+      "note": "La ciudad recibe el nombre de 'El SEÑOR está allí'. Mateo aplica a Jesús el nombre Emanuel, 'Dios con nosotros', y Juan dice que el Verbo habitó entre nosotros. La lectura es interpretativa."
+    },
+    {
+      "id": "ezek-juicio-ovejas-cabritos",
+      "title": "El Pastor que juzga entre oveja y oveja, carnero y macho cabrío",
+      "type": "Persona",
+      "passages": ["34:17-22"],
+      "antitype": "Cristo, el Pastor que separa a las ovejas de los cabritos en el juicio final (Mt 25:31-33)",
+      "note": "El Señor juzga entre las ovejas gordas y las flacas, y entre carneros y machos cabríos. Jesús describe el juicio final como separación de ovejas y cabritos, y se presenta como el Pastor que juzga."
+    },
+    {
+      "id": "ezek-dos-maderos",
+      "title": "Los dos maderos hechos uno en la mano del Señor",
+      "type": "Objeto",
+      "passages": ["37:15-17", "37:22"],
+      "antitype": "Cristo, que de judíos y gentiles hace un solo pueblo (Ef 2:14-16; Jn 11:52)",
+      "note": "Ezequiel une dos maderos, uno de Judá y otro de José, y los hace uno en su mano. Dios anuncia una sola nación con un solo rey. Pablo afirma que Cristo ha hecho de los dos uno, derribando el muro de separación."
+    },
+    {
+      "id": "ezek-expiacion-altar",
+      "title": "La purificación del altar y del santuario por el sacrificio",
+      "type": "Institución",
+      "passages": ["43:18-20", "45:18-20"],
+      "antitype": "El sacrificio de Cristo, que purifica las cosas celestiales y obtiene expiación definitiva (Heb 9:12, 22-23; 10:1-4)",
+      "note": "El sacerdocio debe ofrecer un becerro de expiación y rociar la sangre en los cuernos del altar para purificarlo, y en el santuario se repite la purificación. Hebreos dice que las cosas del santuario se purifican con sacrificios mejores, y que la sombra no es la realidad."
+    },
+    {
+      "id": "ezek-rey-hasta-que-venga",
+      "title": "El que tiene el derecho, a quien Dios dará la corona",
+      "type": "Persona",
+      "passages": ["21:26-27", "21:10"],
+      "antitype": "Cristo, el Hijo a quien pertenece el derecho de reinar y que recibe el cetro (Lc 1:32-33; Ap 5:5; Ap 19:16)",
+      "note": "Ezequiel anuncia que la ruina no será restaurada hasta que venga aquel a quien pertenece el derecho, y llama al cetro 'el cetro de mi hijo'. Es una lectura mesiánica tradicional, afín a Gn 49:10, que el NT aplica a Cristo."
+    },
+    {
+      "id": "ezek-extranjeros-heredan",
+      "title": "Los extranjeros que reciben heredad como nativos de Israel",
+      "type": "Persona",
+      "passages": ["47:22-23"],
+      "antitype": "Los gentiles recibidos como coherederos y miembros de un mismo cuerpo, la iglesia (Ef 2:19; Ef 3:6)",
+      "note": "El Señor ordena repartir la tierra también a los extranjeros que viven entre el pueblo y tratarlos como a nativos. Pablo declara que los gentiles son coherederos y miembros del mismo cuerpo. La lectura es interpretativa: el texto habla de la tierra, no de la iglesia."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["1:4-25"],
+      "reason": "Es una visión descriptiva de los seres vivientes y las ruedas. Ni el texto ni el Nuevo Testamento la interpretan como tipología concreta."
+    },
+    {
+      "passages": ["40:1-27"],
+      "reason": "Son medidas arquitectónicas del templo sin interpretación tipológica directa en el Nuevo Testamento. Se trata de detalle descriptivo, no de un tipo."
+    }
+  ]
+}

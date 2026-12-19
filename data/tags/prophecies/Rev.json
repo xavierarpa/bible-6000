@@ -1,0 +1,264 @@
+{
+  "book": "Rev",
+  "prophecies": [
+    {
+      "id": "Rev-1-7",
+      "title": "El regreso glorioso de Cristo",
+      "summary": "Cristo vendrá con las nubes y todo ojo le verá; el cielo se abre y el Fiel y Verdadero sale en un caballo blanco con los ejércitos celestiales, derrota a la bestia y a los reyes de la tierra, y la bestia y el falso profeta son arrojados vivos al lago de fuego.",
+      "passages": ["1:7", "19:11-21"],
+      "status": "no_cumplida",
+      "tags": ["segunda_venida", "mesianica", "juicio_naciones", "ultimos_tiempos"],
+      "note": "Retoma Daniel 7:13 y Zacarías 12:10. En el marco futurista sigue a la tribulación y precede al milenio."
+    },
+    {
+      "id": "Rev-2-10",
+      "title": "Tribulación de diez días para Esmirna",
+      "summary": "Cristo anuncia a la iglesia de Esmirna que el diablo echará a algunos en la cárcel para probarlos y sufrirán tribulación diez días; les pide fidelidad hasta la muerte.",
+      "passages": ["2:10"],
+      "status": "cumplida",
+      "tags": ["iglesia", "personal"],
+      "note": "La iglesia de Esmirna sufrió persecuciones bajo el Imperio romano (por ejemplo, el martirio de Policarpo hacia 155 d. C.). Algunos ven además una referencia a las diez persecuciones imperiales."
+    },
+    {
+      "id": "Rev-3-10",
+      "title": "Guardados de la hora de la prueba",
+      "summary": "A la iglesia que guardó su palabra, Cristo promete librarla de la hora de prueba que vendrá sobre el mundo entero para probar a los habitantes de la tierra.",
+      "passages": ["3:10"],
+      "status": "puede_cumplirse",
+      "tags": ["iglesia", "ultimos_tiempos"],
+      "note": "En la lectura pretribulacional la iglesia es guardada mediante el arrebatamiento, que puede ocurrir en cualquier momento; la hora de prueba es la tribulación. Otros la entienden como preservación espiritual durante la prueba."
+    },
+    {
+      "id": "Rev-3-11",
+      "title": "Vengo pronto",
+      "summary": "Jesús asegura repetidamente que viene pronto y que trae consigo la recompensa para dar a cada uno según sus obras.",
+      "passages": ["3:11", "22:7", "22:12", "22:20"],
+      "status": "puede_cumplirse",
+      "tags": ["segunda_venida", "iglesia"],
+      "note": "La venida se presenta como inminente para la iglesia."
+    },
+    {
+      "id": "Rev-5-10",
+      "title": "El reino milenial: Satanás atado y los santos reinan",
+      "summary": "Los redimidos reinarán sobre la tierra: Satanás será atado y encerrado en el abismo mil años, y los fieles resucitados en la primera resurrección reinarán con Cristo durante ese tiempo.",
+      "passages": ["5:10", "20:1-6"],
+      "status": "no_cumplida",
+      "tags": ["reino", "ultimos_tiempos", "mesianica"],
+      "note": "Interpretación premilenial. El amilenialismo entiende los mil años como la era actual de la iglesia."
+    },
+    {
+      "id": "Rev-6-1",
+      "title": "Los cuatro jinetes: los primeros cuatro sellos",
+      "summary": "Al abrir el Cordero los primeros sellos salen un conquistador, la guerra, el hambre y la muerte, que recibe poder sobre la cuarta parte de la tierra.",
+      "passages": ["6:1-8"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "juicio_naciones"],
+      "note": "En el marco futurista abren la tribulación; lecturas preteristas e historicistas los sitúan en el siglo I o a lo largo de la historia."
+    },
+    {
+      "id": "Rev-6-9",
+      "title": "Quinto sello: los mártires bajo el altar",
+      "summary": "Las almas de los mártires claman por justicia y se les dice que esperen hasta que se complete el número de sus consiervos que también serán muertos.",
+      "passages": ["6:9-11"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos"]
+    },
+    {
+      "id": "Rev-6-12",
+      "title": "Sexto sello: gran terremoto y señales cósmicas",
+      "summary": "Un gran terremoto, el sol oscurecido, la luna como sangre y las estrellas cayendo anuncian el gran día de la ira, y los poderosos de la tierra intentan esconderse del Cordero.",
+      "passages": ["6:12-17"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "juicio_naciones"]
+    },
+    {
+      "id": "Rev-7-1",
+      "title": "Los 144.000 sellados de las tribus de Israel",
+      "summary": "Antes de que se dañe la tierra, 144.000 siervos de Dios de las doce tribus de Israel reciben su sello en la frente; luego aparecen con el Cordero en el monte Sion como primicias redimidas.",
+      "passages": ["7:1-8", "14:1-5"],
+      "status": "no_cumplida",
+      "tags": ["restauracion_israel", "ultimos_tiempos"],
+      "note": "El futurismo los entiende como israelitas creyentes durante la tribulación; otras lecturas los identifican simbólicamente con la iglesia."
+    },
+    {
+      "id": "Rev-7-9",
+      "title": "La gran multitud que sale de la gran tribulación",
+      "summary": "Una multitud incontable de todas las naciones, lavada en la sangre del Cordero, sale de la gran tribulación y sirve ante el trono, donde Dios enjugará toda lágrima.",
+      "passages": ["7:9-17"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos"]
+    },
+    {
+      "id": "Rev-8-1",
+      "title": "Séptimo sello y las primeras cuatro trompetas",
+      "summary": "Tras el silencio del séptimo sello, siete ángeles reciben trompetas; las cuatro primeras traen granizo y fuego, el mar convertido en sangre, aguas amargas y el oscurecimiento de un tercio de los astros.",
+      "passages": ["8:1-13"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "juicio_naciones"]
+    },
+    {
+      "id": "Rev-9-1",
+      "title": "Quinta trompeta: las langostas del abismo",
+      "summary": "Del abismo abierto salen langostas como escorpiones, guiadas por Abadón, que atormentan cinco meses a quienes no tienen el sello de Dios.",
+      "passages": ["9:1-12"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "juicio_naciones"],
+      "note": "Es el primer «ay»."
+    },
+    {
+      "id": "Rev-9-13",
+      "title": "Sexta trompeta: el ejército del Éufrates",
+      "summary": "Son soltados cuatro ángeles atados junto al Éufrates y un ejército de doscientos millones mata a la tercera parte de la humanidad, pero los demás no se arrepienten.",
+      "passages": ["9:13-21"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "juicio_naciones"],
+      "note": "Es el segundo «ay»."
+    },
+    {
+      "id": "Rev-10-5",
+      "title": "Séptima trompeta: el reino del mundo pasa a Cristo",
+      "summary": "Un ángel jura que no habrá más demora y que con la séptima trompeta se consumará el misterio de Dios; al sonar, el reino del mundo pasa a ser del Señor y de su Cristo, llega la ira y el tiempo de juzgar y recompensar.",
+      "passages": ["10:5-7", "11:15-19"],
+      "status": "no_cumplida",
+      "tags": ["reino", "ultimos_tiempos", "juicio_naciones"],
+      "note": "Es el tercer «ay», que se despliega en las copas de la ira."
+    },
+    {
+      "id": "Rev-11-1",
+      "title": "El templo medido y la ciudad hollada 42 meses",
+      "summary": "Juan mide el templo de Dios, pero el atrio exterior es entregado a las naciones, que pisotearán la ciudad santa durante cuarenta y dos meses.",
+      "passages": ["11:1-2"],
+      "status": "no_cumplida",
+      "tags": ["juicio_israel", "ultimos_tiempos"],
+      "note": "El futurismo lo sitúa en la segunda mitad de la tribulación (Dan 9:27; Luc 21:24); el preterismo lo aplica al asedio de Jerusalén del año 70."
+    },
+    {
+      "id": "Rev-11-3",
+      "title": "Los dos testigos",
+      "summary": "Dos testigos profetizarán 1.260 días con poder para cerrar el cielo y herir la tierra; la bestia del abismo los matará en la gran ciudad, pero tras tres días y medio resucitarán y subirán al cielo, seguidos de un gran terremoto.",
+      "passages": ["11:3-14"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "personal"],
+      "note": "Con frecuencia se los identifica con Elías y Moisés, o con Elías y Enoc."
+    },
+    {
+      "id": "Rev-12-6",
+      "title": "El dragón expulsado persigue a la mujer",
+      "summary": "Satanás es arrojado del cielo por Miguel y, sabiendo que le queda poco tiempo, persigue a la mujer, que es protegida en el desierto 1.260 días, y luego hace guerra contra el resto de su descendencia.",
+      "passages": ["12:6-17"],
+      "status": "no_cumplida",
+      "tags": ["restauracion_israel", "ultimos_tiempos"],
+      "note": "La mujer representa a Israel; el nacimiento y la ascensión del hijo (12:1-5) son ya pasados y no se cuentan aquí."
+    },
+    {
+      "id": "Rev-13-1",
+      "title": "La bestia que sube del mar",
+      "summary": "Una bestia de siete cabezas y diez cuernos recibe el poder del dragón, sana de una herida mortal, blasfema durante 42 meses, vence a los santos y es adorada por los habitantes de la tierra.",
+      "passages": ["13:1-10"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "juicio_naciones"],
+      "note": "El futurismo la identifica con el anticristo y su imperio final (Dan 7); el preterismo, con Nerón y Roma."
+    },
+    {
+      "id": "Rev-13-11",
+      "title": "La bestia de la tierra y la marca 666",
+      "summary": "Una segunda bestia, el falso profeta, hace señales, impone la adoración de la imagen de la primera bestia y obliga a todos a recibir su marca para poder comprar o vender.",
+      "passages": ["13:11-18"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos"]
+    },
+    {
+      "id": "Rev-14-6",
+      "title": "El evangelio eterno y la advertencia contra la marca",
+      "summary": "Un ángel proclama el evangelio eterno a toda nación anunciando la hora del juicio, y otro advierte que quien adore a la bestia o reciba su marca beberá el vino de la ira de Dios.",
+      "passages": ["14:6-7", "14:9-11"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "juicio_naciones"]
+    },
+    {
+      "id": "Rev-14-8",
+      "title": "Caída de Babilonia la grande",
+      "summary": "Babilonia, la gran ciudad que corrompió a las naciones y se enriqueció con su lujo, caerá en un solo día y será consumida por el fuego; reyes y mercaderes lloran mientras el cielo celebra el juicio de Dios.",
+      "passages": ["14:8", "18:1-24", "19:1-5"],
+      "status": "no_cumplida",
+      "tags": ["juicio_naciones", "ultimos_tiempos"],
+      "note": "Retoma los oráculos contra Babilonia y Tiro (Isa 13; 47; Jer 50-51; Eze 27). Se interpreta como el sistema político-comercial final, Roma o una ciudad literal."
+    },
+    {
+      "id": "Rev-14-14",
+      "title": "La cosecha de la tierra y el lagar de la ira",
+      "summary": "El Hijo del Hombre siega la tierra con su hoz y un ángel vendimia sus racimos, que son echados en el gran lagar de la ira de Dios, del que fluye sangre a gran distancia.",
+      "passages": ["14:14-20"],
+      "status": "no_cumplida",
+      "tags": ["juicio_naciones", "segunda_venida", "ultimos_tiempos"],
+      "note": "Anticipa la batalla final de 19:11-21 (Joel 3:13)."
+    },
+    {
+      "id": "Rev-15-1",
+      "title": "Las primeras cinco copas de la ira",
+      "summary": "Siete ángeles reciben las siete plagas finales; las cinco primeras copas traen úlceras, mares y ríos convertidos en sangre, un sol abrasador y tinieblas sobre el reino de la bestia, sin que los hombres se arrepientan.",
+      "passages": ["15:1-16:11"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "juicio_naciones"],
+      "note": "Incluye el cántico de los vencedores, que anuncia que todas las naciones vendrán a adorar a Dios (15:4)."
+    },
+    {
+      "id": "Rev-16-12",
+      "title": "Sexta copa: el Éufrates seco y Armagedón",
+      "summary": "El Éufrates se seca para dar paso a los reyes del oriente, y espíritus demoníacos reúnen a los reyes de la tierra en Armagedón para la batalla del gran día de Dios.",
+      "passages": ["16:12-16"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "juicio_naciones"]
+    },
+    {
+      "id": "Rev-16-17",
+      "title": "Séptima copa: «Hecho está»",
+      "summary": "La última copa provoca el mayor terremoto de la historia: la gran ciudad se divide en tres, caen las ciudades de las naciones, desaparecen islas y montes y cae un granizo enorme.",
+      "passages": ["16:17-21"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "juicio_naciones"]
+    },
+    {
+      "id": "Rev-17-1",
+      "title": "La gran ramera y la bestia escarlata",
+      "summary": "La mujer llamada Babilonia cabalga sobre la bestia de siete cabezas y diez cuernos; diez reyes darán su poder a la bestia, aborrecerán a la ramera y la destruirán, y harán guerra contra el Cordero, que los vencerá.",
+      "passages": ["17:1-18"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "juicio_naciones"],
+      "note": "Muchos futuristas la ven como el sistema religioso apóstata del fin; otros la identifican con la Roma imperial."
+    },
+    {
+      "id": "Rev-19-6",
+      "title": "Las bodas del Cordero",
+      "summary": "Ha llegado el tiempo de las bodas del Cordero; su esposa se ha preparado vestida de lino fino, y son dichosos los invitados a la cena.",
+      "passages": ["19:6-10"],
+      "status": "no_cumplida",
+      "tags": ["iglesia", "ultimos_tiempos"]
+    },
+    {
+      "id": "Rev-20-7",
+      "title": "Gog y Magog: la última rebelión",
+      "summary": "Al terminar los mil años Satanás será soltado, engañará a las naciones y las reunirá contra la ciudad amada, pero fuego del cielo las consumirá y el diablo será arrojado al lago de fuego para siempre.",
+      "passages": ["20:7-10"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos", "juicio_naciones"]
+    },
+    {
+      "id": "Rev-20-11",
+      "title": "El juicio ante el gran trono blanco",
+      "summary": "Los muertos, grandes y pequeños, comparecen ante el gran trono blanco y son juzgados según sus obras; la Muerte, el Hades y todo el que no está inscrito en el libro de la vida son lanzados al lago de fuego.",
+      "passages": ["20:11-15"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos"]
+    },
+    {
+      "id": "Rev-21-1",
+      "title": "Cielo nuevo, tierra nueva y la nueva Jerusalén",
+      "summary": "Dios hace nuevas todas las cosas: desciende la nueva Jerusalén, Dios habita con su pueblo sin muerte ni llanto, y la ciudad resplandece con su gloria, con el río y el árbol de la vida y sin maldición alguna.",
+      "passages": ["21:1-22:5"],
+      "status": "no_cumplida",
+      "tags": ["reino", "ultimos_tiempos", "restauracion_israel"],
+      "note": "Cumple la promesa de Isaías 65:17 y 66:22. Sus puertas llevan los nombres de las tribus de Israel y sus cimientos los de los apóstoles."
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "book": "Dan",
+  "prophecies": [
+    {
+      "id": "Dan-2-31",
+      "title": "La estatua: cuatro imperios sucesivos",
+      "summary": "El sueño de Nabucodonosor revela que a Babilonia (cabeza de oro) le seguirán tres reinos más: uno inferior de plata, otro de bronce y un cuarto fuerte como el hierro que lo triturará todo.",
+      "passages": [
+        "2:31-33",
+        "2:36-40"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Dan 5:28-31",
+        "Dan 8:20-21"
+      ],
+      "note": "Interpretación habitual: Babilonia, Medo-Persia, Grecia y Roma; la sucesión de los cuatro imperios ya ocurrió. Los pies de hierro y barro y la piedra se registran aparte porque siguen pendientes."
+    },
+    {
+      "id": "Dan-2-34",
+      "title": "La piedra no cortada por mano: el reino eterno de Dios",
+      "summary": "En los días de un reino dividido, mezcla de hierro y barro, Dios levantará un reino que destruirá a todos los demás, llenará la tierra y permanecerá para siempre.",
+      "passages": [
+        "2:34-35",
+        "2:41-45"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "mesianica",
+        "segunda_venida",
+        "reino",
+        "ultimos_tiempos",
+        "juicio_naciones"
+      ],
+      "note": "En la lectura futurista, la piedra hiere la estatua en los pies (fase final del cuarto imperio) y su reino llena la tierra en la segunda venida. Otra lectura ve su comienzo en la primera venida y la expansión de la iglesia."
+    },
+    {
+      "id": "Dan-4-10",
+      "title": "El árbol derribado: la locura de Nabucodonosor",
+      "summary": "El árbol cortado anuncia que Nabucodonosor será apartado de los hombres y vivirá como bestia siete tiempos, hasta reconocer que el Altísimo gobierna; luego recuperará su reino.",
+      "passages": [
+        "4:10-17",
+        "4:20-26",
+        "4:31-32"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Dan 4:33-36"
+      ]
+    },
+    {
+      "id": "Dan-5-25",
+      "title": "Mene, Tekel, Parsin: fin del reino de Belsasar",
+      "summary": "La escritura en la pared anuncia que los días del reino de Belsasar han terminado y que su reino será entregado a medos y persas.",
+      "passages": [
+        "5:25-28"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Dan 5:30-31"
+      ],
+      "note": "Se cumplió esa misma noche con la caída de Babilonia (539 a. C.)."
+    },
+    {
+      "id": "Dan-7-2",
+      "title": "Las cuatro bestias que suben del mar",
+      "summary": "Cuatro bestias (león, oso, leopardo y una cuarta terrible con dientes de hierro) representan cuatro reinos que se levantarán uno tras otro sobre la tierra.",
+      "passages": [
+        "7:2-7",
+        "7:17",
+        "7:19",
+        "7:23"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Dan 8:20-21"
+      ],
+      "note": "Paralelo de Dan 2: Babilonia, Medo-Persia, Grecia y Roma. Los diez cuernos y el cuerno pequeño se registran aparte por estar pendientes."
+    },
+    {
+      "id": "Dan-7-8",
+      "title": "Los diez cuernos y el cuerno pequeño",
+      "summary": "Del cuarto reino surgirán diez reyes y después otro que derribará a tres, hablará contra el Altísimo y perseguirá a los santos durante un tiempo, tiempos y medio tiempo.",
+      "passages": [
+        "7:8",
+        "7:20-21",
+        "7:24-25"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos"
+      ],
+      "note": "Interpretación futurista: confederación final de diez reyes y el anticristo durante la tribulación (cf. Ap 13 y 17). Requiere antes la formación de esa confederación."
+    },
+    {
+      "id": "Dan-7-9",
+      "title": "El Anciano de días y el Hijo del Hombre reciben el reino",
+      "summary": "Se celebra el juicio celestial, la bestia es destruida y uno como Hijo de Hombre viene con las nubes y recibe un dominio eterno que comparte con los santos del Altísimo.",
+      "passages": [
+        "7:9-14",
+        "7:18",
+        "7:22",
+        "7:26-27"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "mesianica",
+        "segunda_venida",
+        "reino",
+        "ultimos_tiempos",
+        "juicio_naciones"
+      ],
+      "note": "Jesús se aplica el título de Hijo del Hombre que viene en las nubes (Mt 26:64); la toma visible del reino y la destrucción de la bestia esperan la segunda venida."
+    },
+    {
+      "id": "Dan-8-3",
+      "title": "El carnero y el macho cabrío: Medo-Persia y Grecia",
+      "summary": "Un carnero de dos cuernos (Media y Persia) es derribado por un macho cabrío con un gran cuerno (el primer rey de Grecia), que se quiebra y da paso a cuatro reinos.",
+      "passages": [
+        "8:3-8",
+        "8:20-22"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Dan 11:2-4"
+      ],
+      "note": "Cumplido en las conquistas de Alejandro Magno (334-331 a. C.), su muerte (323 a. C.) y la división de su imperio entre cuatro generales."
+    },
+    {
+      "id": "Dan-8-9",
+      "title": "El cuerno pequeño que profana el santuario",
+      "summary": "De uno de los cuatro reinos saldrá un rey insolente que crecerá hacia la Tierra Hermosa, quitará el sacrificio continuo y profanará el santuario por 2.300 tardes y mañanas, pero será quebrantado sin intervención humana.",
+      "passages": [
+        "8:9-14",
+        "8:17-19",
+        "8:23-26"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "personal"
+      ],
+      "note": "Cumplido en Antíoco IV Epífanes, que profanó el templo (167 a. C.); el santuario fue purificado en 164 a. C. y él murió de enfermedad. Muchos futuristas lo ven además como tipo del anticristo por la mención del 'tiempo del fin', pero esa parte se registra en Dan 7 y Dan 11:36-45."
+    },
+    {
+      "id": "Dan-9-24",
+      "title": "Las setenta semanas y la semana final",
+      "summary": "Setenta semanas están determinadas sobre Israel y Jerusalén para acabar con el pecado y traer justicia eterna; en la última semana un príncipe confirmará un pacto, lo romperá a la mitad y pondrá la abominación desoladora hasta su destrucción.",
+      "passages": [
+        "9:24",
+        "9:27"
+      ],
+      "status": "parcial",
+      "tags": [
+        "ultimos_tiempos",
+        "restauracion_israel",
+        "mesianica",
+        "reino"
+      ],
+      "note": "La expiación se realizó en la cruz, pero el fin de la transgresión de Israel y la justicia eterna esperan la septuagésima semana, que el futurismo sitúa en la tribulación futura (cf. Mt 24:15; 2 Ts 2:3-4). Otra lectura aplica la semana 70 a Cristo y al año 70 d. C."
+    },
+    {
+      "id": "Dan-9-25",
+      "title": "Sesenta y nueve semanas hasta el Mesías Príncipe",
+      "summary": "Desde la orden de reconstruir Jerusalén hasta el Mesías pasarán siete y sesenta y dos semanas; después el Mesías será quitado y el pueblo de un príncipe venidero destruirá la ciudad y el santuario.",
+      "passages": [
+        "9:25-26"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida",
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "Neh 2:1-8",
+        "Luke 19:41-44",
+        "Luke 23:33-46",
+        "Luke 21:20-24"
+      ],
+      "note": "La orden de reconstrucción (Esd 7 o Neh 2), la muerte del Mesías y la destrucción de Jerusalén por Roma en el año 70 d. C. ya ocurrieron."
+    },
+    {
+      "id": "Dan-10-20",
+      "title": "De Persia a Grecia: reyes del norte y del sur",
+      "summary": "Tras cuatro reyes persas surgirá un rey poderoso cuyo reino se dividirá en cuatro; luego se detallan las guerras entre los reyes del norte y del sur hasta un rey despreciable que profanará el templo y perseguirá a los fieles.",
+      "passages": [
+        "10:20",
+        "11:2-35"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones",
+        "juicio_israel"
+      ],
+      "note": "Cumplido con detalle en la historia de Persia, Alejandro, los ptolomeos y seléucidas, y Antíoco IV Epífanes y la resistencia macabea (c. 530-164 a. C.)."
+    },
+    {
+      "id": "Dan-11-36",
+      "title": "El rey que se exalta sobre todo dios",
+      "summary": "Un rey se engrandecerá sobre todo dios, blasfemará contra el Dios de dioses, invadirá muchos países y la Tierra Hermosa, y llegará a su fin sin que nadie lo ayude.",
+      "passages": [
+        "11:36-45"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "juicio_naciones"
+      ],
+      "note": "El texto salta al 'tiempo del fin'; estos detalles no encajan con Antíoco y el futurismo los aplica al anticristo (cf. 2 Ts 2:4)."
+    },
+    {
+      "id": "Dan-12-1",
+      "title": "Tiempo de angustia sin igual y liberación de Israel",
+      "summary": "Miguel se levantará en un tiempo de angustia como nunca hubo, y el pueblo inscrito en el libro será librado; ese periodo durará tiempo, tiempos y medio tiempo, con 1.290 y 1.335 días desde la abominación desoladora.",
+      "passages": [
+        "12:1",
+        "12:7",
+        "12:11-12"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "restauracion_israel"
+      ],
+      "note": "Jesús cita este tiempo de angustia y la abominación como futuros (Mt 24:15, 21); el futurismo lo sitúa en la segunda mitad de la tribulación."
+    },
+    {
+      "id": "Dan-12-2",
+      "title": "Resurrección de justos e injustos",
+      "summary": "Muchos de los que duermen en el polvo despertarán, unos para vida eterna y otros para vergüenza eterna; los sabios brillarán como las estrellas, y Daniel mismo se levantará para recibir su heredad al final de los días.",
+      "passages": [
+        "12:2-3",
+        "12:13"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "ultimos_tiempos",
+        "reino"
+      ]
+    }
+  ]
+}

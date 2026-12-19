@@ -1,0 +1,87 @@
+{
+  "book": "1Cor",
+  "typologies": [
+    {
+      "id": "1cor-comunion-altar-israel",
+      "title": "Los que comen de los sacrificios participan del altar",
+      "type": "Institución",
+      "passages": ["10:16-18"],
+      "antitype": "La mesa del Señor como comunión en el cuerpo y la sangre de Cristo, que hace de muchos un solo cuerpo (1 Cor 10:16-17)",
+      "note": "Interpretativo. Pablo razona a partir de la práctica israelita de la ofrenda de paz (Lev 7:15-18), donde se come parte del sacrificio, para explicar la comunión cristiana. Es analogía paulina, no tipo anunciado en el AT. Complementa 1cor-cena-pascua."
+    },
+    {
+      "id": "1cor-pascua-cristo",
+      "title": "Cristo, nuestra Pascua sacrificada",
+      "type": "Institución",
+            "passages": ["5:7"],
+      "antitype": "Cristo, el cordero pascual inmolado por nosotros (Ex 12; Jn 1:29; 1 Pe 1:19)",
+      "note": "Pablo aplica la Pascua de Éxodo 12 a la muerte de Cristo y exhorta a quitar la vieja levadura. Ver también Exod.json, que recoge el cordero pascual."
+    },
+    {
+      "id": "1cor-bautismo-mar-nube",
+      "title": "Israel bajo la nube y en el mar",
+      "type": "Evento",
+      "passages": ["10:1-2"],
+      "antitype": "El bautismo de la Iglesia, bajo la nube del Espíritu y a través de las aguas",
+      "note": "Pablo dice que los israelitas fueron 'bautizados en Moisés' al pasar el mar y la nube (Ex 13:21-22; 14:22). Tipología de Pablo; el paralelo bautismal es su lectura."
+    },
+    {
+      "id": "1cor-roca-cristo",
+      "title": "La roca que los seguía es Cristo",
+      "type": "Objeto",
+            "passages": ["10:4"],
+      "antitype": "Cristo, la roca espiritual que acompaña y sustenta a su pueblo",
+      "note": "Pablo identifica explícitamente la roca del desierto con Cristo. Cf. Exod.json (la roca herida) y Num.json (la roca de Meribá)."
+    },
+    {
+      "id": "1cor-ejemplos-desierto",
+      "title": "Los sucesos del desierto como advertencia para la Iglesia",
+      "type": "Evento",
+            "passages": ["10:6-11"],
+      "antitype": "La comunidad cristiana, advertida para no repetir la idolatría, la inmoralidad, la tentación y la queja",
+      "note": "Pablo dice que aquello 'sucedió como ejemplos' (tipoi) y fue escrito para nosotros. Se refiere a Num 11, 21, 25 y Ex 32. Tipología de advertencia, no de promesa."
+    },
+    {
+      "id": "1cor-primicias-cristo",
+      "title": "Cristo, primicias de los que duermen",
+      "type": "Institución",
+      "passages": ["15:20-23"],
+      "antitype": "Cristo, primicias de la resurrección: su resurrección asegura la de su pueblo (1 Cor 15:20-23)",
+      "note": "Trasfondo: la gavilla de las primicias que se mecía delante de Jehová al día siguiente del sábado (Lev 23:10-14)."
+    },
+    {
+      "id": "1cor-cena-pascua",
+      "title": "La Cena del Señor, memorial de la Pascua",
+      "type": "Institución",
+      "passages": ["11:23-26"],
+      "antitype": "La Cena del Señor, memorial de la muerte de Cristo hasta que él venga (1 Cor 11:26; Lc 22:15-20)",
+      "note": "La Pascua de Ex 12:14 es un memorial que se repite; Pablo aplica el mismo sentido a la cena instituida por Cristo la noche en que fue entregado."
+    },
+    {
+      "id": "1cor-templo-iglesia",
+      "title": "La iglesia como templo de Dios",
+      "type": "Lugar",
+      "passages": ["3:16-17"],
+      "antitype": "La iglesia como templo de Dios donde habita su Espíritu (1 Cor 3:16; 6:19; Ef 2:21)",
+      "note": "Pablo aplica a la comunidad el templo de Dios (1 Re 8). El mismo tipo se aplica a Cristo en john-templo-cuerpo."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["9:9"],
+      "reason": "Cita de Dt 25:4 (no pondrás bozal al buey que trilla) usada como argumento de equidad del sostenimiento del ministerio; es aplicación moral, no tipo."
+    },
+    {
+      "passages": ["9:13-14"],
+      "reason": "Los que sirven en el altar comen de sus ofrendas: analogía del sostenimiento del ministerio, no figura con correspondencia tipológica."
+    },
+    {
+      "passages": ["10:3"],
+      "reason": "El maná como alimento espiritual, con Cristo como pan, ya está en john-pan-vida-mana (Jn 6:31-35); no se duplica."
+    },
+    {
+      "passages": ["15:45-49"],
+      "reason": "Adán como figura de Cristo, el último Adán, ya está en rom-adan-cabeza (Rom 5:14); no se duplica."
+    }
+  ]
+}

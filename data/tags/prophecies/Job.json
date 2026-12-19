@@ -1,0 +1,25 @@
+{
+  "book": "Job",
+  "prophecies": [
+    {
+      "id": "Job-19-25",
+      "title": "Mi Redentor vive y se levantará sobre la tierra",
+      "summary": "Job afirma que su Redentor vive, que al final se pondrá en pie sobre la tierra y que, aun después de deshecha su piel, él verá a Dios con sus propios ojos en su carne.",
+      "passages": ["19:25-27"],
+      "status": "no_cumplida",
+      "tags": ["mesianica", "segunda_venida", "ultimos_tiempos"],
+      "fulfillment": ["John 5:28-29", "1Cor 15:51-54", "Acts 1:11", "Zech 14:4"],
+      "note": "Que el Redentor vive se ve confirmado en la resurrección de Cristo, pero su venida a la tierra y la resurrección corporal de los creyentes siguen pendientes."
+    },
+    {
+      "id": "Job-42-8",
+      "title": "Dios aceptará la intercesión de Job por sus amigos",
+      "summary": "El SEÑOR ordena a los tres amigos ofrecer holocausto y anuncia que Job orará por ellos y que Él aceptará su oración para no tratarlos según su necedad.",
+      "passages": ["42:8"],
+      "status": "cumplida",
+      "tags": ["personal"],
+      "fulfillment": ["Job 42:9-10"],
+      "note": "Anuncio divino dentro de la narración, cumplido de inmediato cuando Job intercede y Dios restaura su suerte."
+    }
+  ]
+}

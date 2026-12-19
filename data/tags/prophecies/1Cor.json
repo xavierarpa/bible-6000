@@ -1,0 +1,50 @@
+{
+  "book": "1Cor",
+  "prophecies": [
+    {
+      "id": "1Cor-1-7",
+      "title": "Venida del Señor y resurrección de los creyentes",
+      "summary": "Los creyentes esperan la manifestación del Señor; en su venida, al sonar la última trompeta, los muertos en Cristo resucitarán incorruptibles y los que vivan serán transformados en un instante, y la muerte será sorbida en victoria.",
+      "passages": ["1:7-8", "6:14", "11:26", "15:20-23", "15:42-55", "16:22"],
+      "status": "puede_cumplirse",
+      "tags": ["iglesia", "ultimos_tiempos", "segunda_venida"],
+      "note": "La resurrección de Cristo como primicias ya se cumplió; la resurrección y transformación de los suyos 'en su venida' se identifica en el marco futurista con el arrebatamiento (1Tes 4:16-17), entendido como inminente. Otros la sitúan en la segunda venida visible."
+    },
+    {
+      "id": "1Cor-3-12",
+      "title": "El Día probará la obra de cada uno",
+      "summary": "El día del Señor revelará con fuego la calidad de la obra de cada creyente: quien edificó bien recibirá recompensa y quien no, sufrirá pérdida aunque sea salvo; el Señor sacará a la luz los propósitos de los corazones y cada uno recibirá su alabanza de Dios.",
+      "passages": ["3:12-15", "4:5"],
+      "status": "no_cumplida",
+      "tags": ["iglesia", "ultimos_tiempos"],
+      "note": "Se identifica con el tribunal de Cristo para los creyentes, que sigue a la venida del Señor por su iglesia."
+    },
+    {
+      "id": "1Cor-6-2",
+      "title": "Los santos juzgarán al mundo y a los ángeles",
+      "summary": "Pablo recuerda que los santos juzgarán al mundo e incluso a los ángeles.",
+      "passages": ["6:2-3"],
+      "status": "no_cumplida",
+      "tags": ["reino", "ultimos_tiempos"],
+      "note": "Se asocia al reinado de los santos con Cristo (Dan 7:22; Mat 19:28; Ap 20:4)."
+    },
+    {
+      "id": "1Cor-13-8",
+      "title": "Cuando venga lo perfecto, veremos cara a cara",
+      "summary": "Las profecías, las lenguas y el conocimiento parcial cesarán cuando llegue lo perfecto; entonces veremos cara a cara y conoceremos plenamente.",
+      "passages": ["13:8-12"],
+      "status": "puede_cumplirse",
+      "tags": ["iglesia", "ultimos_tiempos"],
+      "note": "Lo más común es identificar 'lo perfecto' con la venida de Cristo y la glorificación de los creyentes; algunos lo refieren a la conclusión del canon del NT, en cuyo caso la cesación de los dones ya habría ocurrido."
+    },
+    {
+      "id": "1Cor-15-24",
+      "title": "Cristo reinará hasta someter a todos sus enemigos",
+      "summary": "Cristo debe reinar hasta poner a todos sus enemigos bajo sus pies; el último enemigo destruido será la muerte, y entonces entregará el reino al Padre para que Dios sea todo en todos.",
+      "passages": ["15:24-28"],
+      "status": "no_cumplida",
+      "tags": ["reino", "segunda_venida", "ultimos_tiempos"],
+      "note": "En el marco futurista este reinado incluye el milenio y culmina con la destrucción de la muerte (Ap 20:14) y el estado eterno."
+    }
+  ]
+}

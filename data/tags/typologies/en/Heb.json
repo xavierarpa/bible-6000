@@ -1,0 +1,89 @@
+{
+  "items": {
+    "heb-melquisedec": {
+      "title": "Melchizedek, king of Salem and priest without genealogy",
+      "antitype": "Christ, a priest forever according to the order of Melchizedek (Heb 7:17, 7:24; Ps 110:4)",
+      "note": "The author reads the silence of Gen 14:18-20 about the origin and end of Melchizedek as a sign of a priesthood that does not depend on Levitical genealogy. The Genesis account does not appear in this file; the parallel with Ps 110:4 is in ps-melquisedec."
+    },
+    "heb-moises-hijo": {
+      "title": "Moses, a faithful servant in God's house",
+      "antitype": "Christ, the faithful Son over God's house, to whom Moses bears witness (Heb 3:5-6; Deut 18:15)",
+      "note": "The author contrasts the servant (Moses) with the Son over the house. Moses testifies to what would come later, so his figure points toward Christ. For the prophet like Moses, see amos-profeta-revela-secreto."
+    },
+    "heb-fuera-campamento": {
+      "title": "Burning the bodies outside the camp",
+      "antitype": "Jesus, who suffers outside the city gate to sanctify the people with his own blood (Heb 13:12)",
+      "note": "On the Day of Atonement, the bodies of the animals whose blood enters the sanctuary are burned outside the camp (Lev 16:27). The author applies this to Jesus' suffering outside Jerusalem. The connection with Lev 16:27 is the author of Hebrews' own, not an addition from tradition."
+    },
+    "heb-sombra-sacrificios": {
+      "title": "The sacrifices of the law, a shadow of the good things to come",
+      "antitype": "Christ, whose single sacrifice perfects forever those who draw near (Heb 10:10-14)",
+      "note": "Hebrews 10:1 is the key: the law has only a shadow of the good things to come and not the reality itself. This passage is the general framework for the sacrifices; the specific rites are treated in lev-dia-expiacion and lev-sangre-expiacion."
+    },
+    "heb-aaron-llamado": {
+      "title": "Aaron, called by God to the priesthood",
+      "antitype": "Christ, called by God as high priest according to the order of Melchizedek (Heb 5:5-6, 5:10)",
+      "note": "The high priest is taken from among men and called by God, as Aaron was. The author uses that calling to show that Christ did not glorify himself."
+    },
+    "heb-sacerdocio-levitico": {
+      "title": "The Levitical priesthood, imperfect and changed",
+      "antitype": "Christ, a permanent priest who saves perfectly (Heb 7:24-25; 8:1-2)",
+      "note": "The law given under the Levitical priesthood could not bring perfection; when the priesthood changes, the law changes too (7:12). There were many priests because death prevented them from continuing (7:23)."
+    },
+    "heb-santuario-verdadero": {
+      "title": "The earthly tabernacle, a copy of the heavenly sanctuary",
+      "antitype": "The heavenly sanctuary, into which Christ entered once for all with his own blood (Heb 9:12, 9:24)",
+      "note": "The earthly tabernacle is a copy and shadow of the true one, which is in heaven (8:5). For the description of the tabernacle see exod-tabernaculo."
+    },
+    "heb-mobiliario": {
+      "title": "The furnishings of the sanctuary",
+      "antitype": "The heavenly realities that the worship foreshadowed: access to God through Christ (Heb 9:8, 9:11)",
+      "note": "Lampstand, table, bread of the Presence, veil, the most holy place, the ark of the covenant and the mercy seat. The author does not explain them one by one, but sees them as part of a worship that did not give full access (9:8-9). For the mercy seat see exod-propiciatorio."
+    },
+    "heb-velo": {
+      "title": "The veil that separates the most holy place",
+      "antitype": "Christ, who enters behind the veil and opens a new and living way through his flesh (Heb 6:20; 10:20)",
+      "note": "The veil separates the most holy place from the rest of the sanctuary. Jesus passes through the veil as forerunner, and the author identifies the veil with his flesh."
+    },
+    "heb-sangre-rociada": {
+      "title": "The blood sprinkled on the book, the people and the tabernacle",
+      "antitype": "The blood of Christ, which cleanses the conscience from dead works (Heb 9:14; 12:24)",
+      "note": "Moses sprinkles with blood the book, the people and the tabernacle, with water, scarlet wool and hyssop (9:19). Without the shedding of blood there is no forgiveness (9:22)."
+    },
+    "heb-dia-expiacion": {
+      "title": "The sacrifice of the Day of Atonement",
+      "antitype": "Christ, who enters the sanctuary once with his own blood and does not need to repeat the offering (Heb 9:12, 9:25-26)",
+      "note": "Only the high priest entered the most holy place once a year, with blood for himself and for the sins of the people (9:7). The specific rites are described in lev-dia-expiacion."
+    },
+    "heb-pacto-antiguo": {
+      "title": "The first covenant, a figure of the new",
+      "antitype": "The new covenant, established on better promises (Heb 8:6, 8:8-12; Jer 31:31-34)",
+      "note": "The first covenant proved insufficient, and the author calls it aging and close to disappearing (8:13). Its function was to anticipate the covenant of grace."
+    },
+    "heb-reposo-sabatico": {
+      "title": "God's sabbath rest",
+      "antitype": "The rest that remains for the people of God, which is entered through faith in Christ (Heb 4:9-11; Matt 11:28)",
+      "note": "The author cites Gen 2:2 and God's rest on the seventh day. Joshua's rest was not the definitive one (4:8), so a sabbath rest remains for the people of God (4:9)."
+    },
+    "heb-sion-celestial": {
+      "title": "Mount Zion and the heavenly Jerusalem",
+      "antitype": "The heavenly Jerusalem, city of the living God, and the church of the firstborn enrolled in heaven (Rev 21:2; Gal 4:26)",
+      "note": "Mount Sinai, with fire, darkness and voice, is contrasted with Mount Zion and the city of the living God. For Mount Zion in the OT see mic-monte-casa-de-jehova and obad-monte-sion-santo."
+    },
+    "heb-isaias-hijos-senales": {
+      "title": "Isaiah and the children God gave him, as signs",
+      "antitype": "Jesus, who calls believers brothers and places his trust in God alongside the children God has given him (Heb 2:11-13)",
+      "note": "Heb 2:13 quotes Isa 8:17-18, where Isaiah trusts in the LORD and presents his children as signs for Israel. The author puts the prophet's words in the mouth of Christ. That Isaiah is a figure of Christ is a typological reading by Hebrews itself, not a typology that the text of Isaiah declares."
+    },
+    "heb-lavado-agua-pura": {
+      "title": "The washing with pure water of the priests at their consecration",
+      "antitype": "The purification of the believer by the blood of Christ and the washing of regeneration (Heb 10:22; Titus 3:5)",
+      "note": "Heb 10:22 alludes to the consecration rites, in which Aaron and his sons washed with water before serving (Exod 29:4; Exod 30:18-21). The author mentions it in passing, alongside the sprinkling of hearts; the connection with the rite is an allusion, not an explicit quotation."
+    },
+    "heb-sacrificio-alabanza": {
+      "title": "The sacrifice of praise and of good works",
+      "antitype": "The praise that confesses the name of God and the practice of doing good, as sacrifices pleasing to God (Heb 13:15-16; 1 Pet 2:5)",
+      "note": "The author takes the idea of the thanksgiving sacrifice (Lev 7:12-15; Ps 50:14) and transfers it to lips that confess God and to works of good. He cites no specific rite; it is a transfer of sacrificial language."
+    }
+  }
+}

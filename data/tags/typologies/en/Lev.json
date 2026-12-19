@@ -1,0 +1,104 @@
+{
+  "items": {
+    "lev-holocausto-imposicion": {
+      "title": "The laying on of hands on the burnt offering",
+      "antitype": "Christ, who bears our sins as an accepted offering (Heb 10:10-12; 2 Cor 5:21)",
+      "note": "The offerer places his hand on the animal so that it will be accepted in his place."
+    },
+    "lev-cordero-sin-defecto": {
+      "title": "The animal without defect",
+      "antitype": "Christ, without sin, offered without blemish (1 Pet 1:19; Heb 9:14)",
+      "note": "The requirement of an animal without defect points to the perfection of Christ's sacrifice."
+    },
+    "lev-dia-expiacion": {
+      "title": "The Day of Atonement and the sanctuary",
+      "antitype": "Christ enters once into the most holy place with his own blood (Heb 9:7, 9:12; Heb 9:24)",
+      "note": "The high priest enters alone once a year, behind the veil, with blood."
+    },
+    "lev-chivo-expiatorio": {
+      "title": "The scapegoat",
+      "antitype": "Christ, who carries sins far away (John 1:29; Isa 53:6; Heb 9:28)",
+      "note": "The sins are placed on the head of the animal and it is carried off into the wilderness."
+    },
+    "lev-sangre-expiacion": {
+      "title": "The life is in the blood",
+      "antitype": "The blood of Christ, which atones and cleanses (Heb 9:22; 1 John 1:7)",
+      "note": "The blood makes atonement because it contains the life."
+    },
+    "lev-primicias": {
+      "title": "The sheaf of firstfruits",
+      "antitype": "Christ, the firstfruits of those who have fallen asleep (1 Cor 15:20-23)",
+      "note": "The sheaf is presented the day after the Sabbath, just as Christ rises on the first day of the week."
+    },
+    "lev-pan-levadura-pentecostes": {
+      "title": "The two leavened loaves of Pentecost",
+      "antitype": "The church receives the Spirit as the firstfruits of the harvest (Acts 2:1-4; Jas 1:18)",
+      "note": "They are two loaves with leaven, representing a people formed of Jews and Gentiles."
+    },
+    "lev-sacerdote-ungido": {
+      "title": "Aaron, priest anointed with oil",
+      "antitype": "Christ, the anointed high priest, perfect and eternal (Heb 5:4-6; Heb 7:26-28)",
+      "note": "Moses pours the anointing oil on Aaron's head and consecrates him as high priest."
+    },
+    "lev-leproso-purificacion": {
+      "title": "The purification of the leper with blood and a living bird",
+      "antitype": "Purification by the blood of Christ and his risen life (Heb 9:13-14; Rom 6:4; Heb 9:19)",
+      "note": "One bird is killed over fresh water; the other is dipped in its blood and released, and with it the one being cleansed is sprinkled."
+    },
+    "lev-jubileo": {
+      "title": "The year of jubilee, freedom and restoration",
+      "antitype": "Christ, who proclaims liberty to the captives and the acceptable year of the Lord (Luke 4:18-19; Isa 61:1-2)",
+      "note": "Every fifty years liberty is proclaimed throughout the land and each person returns to his property."
+    },
+    "lev-pueblo-morada": {
+      "title": "God dwelling among his people",
+      "antitype": "The church, the people of God and the temple in whom he dwells (2 Cor 6:16; Rev 21:3)",
+      "note": "God sets his dwelling among the people, walks among them and is their God. Paul cites this promise for the church."
+    },
+    "lev-fuera-campamento": {
+      "title": "Burning outside the camp",
+      "antitype": "Christ, sacrificed outside the gate, to whom we go out bearing his reproach (Heb 13:11-13)",
+      "note": "The remains of the animals of atonement are carried out and burned outside the camp."
+    },
+    "lev-holocausto-aroma": {
+      "title": "The burnt offering, a pleasing aroma to the LORD",
+      "antitype": "Christ, who gave himself to God as an offering and sacrifice of fragrant aroma (Eph 5:2)",
+      "note": "The whole animal is burned on the altar as a pleasing aroma. Paul applies this image to the self-giving of Christ (traditional link)."
+    },
+    "lev-ofrenda-paz": {
+      "title": "The peace offering",
+      "antitype": "Christ, our peace, who makes peace by the blood of his cross (Eph 2:14; Col 1:20)",
+      "note": "The offerer places his hand on the animal, the blood is poured out, and the fat is burned for the LORD. The name of the offering points to reconciliation."
+    },
+    "lev-trompetas-convocacion": {
+      "title": "The Feast of Trumpets",
+      "antitype": "The call of the final trumpet, when the dead are raised and believers are gathered (1 Cor 15:52; 1 Thess 4:16)",
+      "note": "It is an assembly announced with blasts of trumpets. The prophetic reading is interpretive, not explicit in the NT."
+    },
+    "lev-cabanas-tabernaculo": {
+      "title": "Dwelling in booths during the Feast of Tabernacles",
+      "antitype": "Christ who \"tabernacled\" among us, and the church, a pilgrim living in tents until the eternal house (John 1:14; 2 Cor 5:1)",
+      "note": "The booth recalls that God made Israel live in tents when he brought them out of Egypt. The verb in John 1:14 alludes to dwelling in the tabernacle (traditional link)."
+    },
+    "lev-sabado-reposo": {
+      "title": "The Sabbath, a day of complete rest",
+      "antitype": "The rest that remains for the people of God in Christ (Heb 4:9-10)",
+      "note": "The seventh day is a Sabbath of total rest. Hebrews applies this rest to the believer's rest from his works."
+    },
+    "lev-pariente-redentor": {
+      "title": "The kinsman redeemer",
+      "antitype": "Christ, our redeemer, who rescues us by his blood and purchases us for God (Gal 4:4-5; Eph 1:7)",
+      "note": "If someone becomes poor, his nearest relative has the right to redeem what was sold. The Hebrew term go'el is applied to Christ in a traditional sense."
+    },
+    "lev-sangre-oreja-pulgar": {
+      "title": "The blood on the ear, thumb and big toe of the leper",
+      "antitype": "Believers sprinkled with the blood of Christ for obedience and cleansing (1 Pet 1:2; Heb 10:22)",
+      "note": "The priest applies the blood of the guilt offering lamb to the right ear, thumb and big toe, to consecrate the man completely."
+    },
+    "lev-ofrenda-cereal": {
+      "title": "The grain offering of fine flour, with oil and incense and without leaven",
+      "antitype": "Christ, bread of life and an offering without leaven or sin, of human perfection (John 6:35; Heb 7:26)",
+      "note": "The offering is of fine flour, with oil and incense, and must not contain leaven or honey. Traditional typological reading: the purity of the offering foreshadows the sinless humanity of Christ."
+    }
+  }
+}

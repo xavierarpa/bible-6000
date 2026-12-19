@@ -1,0 +1,135 @@
+{
+  "book": "Zech",
+  "typologies": [
+    {
+      "id": "zech-josue-sumo-sacerdote-renuevo",
+      "title": "El sumo sacerdote Josué y el Renuevo",
+            "type": "Persona",
+      "passages": ["3:8", "6:12-13"],
+      "antitype": "Cristo, el Renuevo que edifica el templo de Dios y es sacerdote sobre su trono (Heb 4:14; Heb 7:24-25; Zac 6:13 cumplido en Cristo)",
+      "note": "Josué, sumo sacerdote que se purifica y es vestido de nuevas vestiduras, prefigura al sacerdote perfecto. El Señor lo llama, junto con sus compañeros, señal de lo que vendrá, el Renuevo, siervo de Dios. El Nuevo Testamento presenta a Cristo como sumo sacerdote que vive para siempre y puede salvar por completo."
+    },
+    {
+      "id": "zech-rey-humilde-asno",
+      "title": "El rey que entra humilde montado en un asno",
+            "type": "Persona",
+      "passages": ["9:9"],
+      "antitype": "Cristo, Rey justo y salvador que entra en Jerusalén montado en un pollino (Mt 21:4-5; Jn 12:14-15)",
+      "note": "El profeta anuncia que el rey de Sión llega justo, victorioso y humilde, montado en un asno. Los evangelios citan este pasaje al describir la entrada triunfal de Jesús en Jerusalén."
+    },
+    {
+      "id": "zech-pastor-herido",
+      "title": "El pastor herido y las ovejas dispersas",
+            "type": "Persona",
+      "passages": ["13:7"],
+      "antitype": "Cristo, el Buen Pastor herido por la espada de la justicia, cuyos discípulos se dispersan (Mt 26:31; Mc 14:27)",
+      "note": "Dios llama 'mi pastor' y 'mi compañero' al varón herido, y las ovejas se dispersan. Jesús aplica este pasaje a sí mismo en la noche de su arresto, cuando sus discípulos lo abandonan."
+    },
+    {
+      "id": "zech-traspasado-miraran",
+      "title": "Al que traspasaron, lo mirarán",
+            "type": "Persona",
+      "passages": ["12:10"],
+      "antitype": "Cristo crucificado, a quien traspasaron y que todos verán al volver (Jn 19:37; Ap 1:7)",
+      "note": "Dios dice que el pueblo mirará a aquel a quien traspasaron y hará duelo por él. Juan ve el costado de Jesús traspasado y cita este versículo como cumplimiento."
+    },
+    {
+      "id": "zech-no-por-ejercito",
+      "title": "No por ejército, sino por el Espíritu",
+      "type": "Espíritu Santo",
+      "passages": ["4:6"],
+      "antitype": "El Espíritu Santo, que obra la obra de Dios sin fuerza humana (Jn 3:5-8; Hch 1:8; Ro 8:13-14)",
+      "note": "La palabra a Zorobabel declara que la obra de Dios no se realiza con fuerza ni poder humano, sino con el Espíritu del Señor. La iglesia vive y sirve por el poder del Espíritu que Cristo envía."
+    },
+    {
+      "id": "zech-aguas-vivas",
+      "title": "Las aguas vivas que salen de Jerusalén",
+            "type": "Objeto",
+      "passages": ["14:8"],
+      "antitype": "El Espíritu Santo, agua viva que fluye de Cristo y se da a los creyentes (Jn 7:37-39; Ap 22:1-2)",
+      "note": "En el día del Señor brotarán aguas vivas desde Jerusalén, en todas las estaciones. Juan explica que Jesús hablaba del Espíritu que los creyentes recibirían cuando él fuera glorificado."
+    },
+    {
+      "id": "zech-vestiduras-limpias",
+      "title": "Vestiduras nuevas para el sumo sacerdote",
+      "type": "Objeto",
+      "passages": ["3:4-5"],
+      "antitype": "Cristo, cuya justicia cubre al pecador, y los vestidos blancos de los redimidos (Ap 3:4-5; Ap 19:8)",
+      "note": "El Señor quita las vestiduras sucias de Josué, le pone vestidos nuevos y una mitra limpia. Es imagen del perdón y de la justicia que Dios concede."
+    },
+    {
+      "id": "zech-candelabro-olivos",
+      "title": "El candelabro de oro y los dos olivos",
+      "type": "Objeto",
+      "passages": ["4:2-3"],
+      "antitype": "La iglesia como candelabro que sostiene la luz de Cristo, alimentada por el Espíritu (Ap 1:12-13, 20; Mt 5:14-16)",
+      "note": "Zacarías ve un candelabro de oro con siete lámparas y dos olivos junto a él, que alimentan el aceite. Apocalipsis usa la imagen de candelabros para las iglesias."
+    },
+    {
+      "id": "zech-corona-sumo-sacerdote",
+      "title": "La corona sobre la cabeza del sumo sacerdote",
+      "type": "Objeto",
+      "passages": ["6:11"],
+      "antitype": "Cristo coronado de gloria y honor, rey y sacerdote sobre su trono (Heb 2:9; Ap 19:12)",
+      "note": "Dios manda poner coronas sobre la cabeza del sumo sacerdote Josué. Es símbolo de la dignidad real y sacerdotal que se cumplirá en el Hijo."
+    },
+    {
+      "id": "zech-sangre-pacto",
+      "title": "La sangre del pacto que libera a los cautivos",
+      "type": "Institución",
+      "passages": ["9:11"],
+      "antitype": "La sangre de Cristo, que ratifica el nuevo pacto y libera del pecado (Mt 26:28; Heb 13:20)",
+      "note": "El Señor dice: por la sangre de tu pacto he sacado a tus presos de la cisterna. Es la misma expresión de Éxodo 24:8 que Jesús aplica a su sangre."
+    },
+    {
+      "id": "zech-fiesta-tabernaculos",
+      "title": "La fiesta de los tabernáculos",
+      "type": "Institución",
+      "passages": ["14:16-19"],
+      "antitype": "Cristo, que cumple la fiesta de los tabernáculos y ofrece el agua viva (Jn 7:2, 37-39; Ap 21:3)",
+      "note": "En el día del Señor los pueblos subirán a celebrar la fiesta de los tabernáculos. Juan sitúa a Jesús en esa fiesta anunciando el agua viva."
+    },
+    {
+      "id": "zech-pastor-rechazado-por-su-grey",
+      "title": "El pastor rechazado por su propio rebaño",
+      "type": "Persona",
+      "passages": ["11:7-8"],
+      "antitype": "Cristo, el buen pastor rechazado por los suyos, que vino a lo suyo y los suyos no lo recibieron (Jn 1:11; Jn 10:11-15)",
+      "note": "El profeta pastorea el rebaño condenado a la matanza, y el rebaño lo aborrece. Lectura tradicional: el Nuevo Testamento cita el salario de 11:12-13 (Mt 27:9-10), no el rechazo del pastor como tal."
+    },
+    {
+      "id": "zech-iniquidad-en-un-dia",
+      "title": "Quitar la iniquidad de la tierra en un solo día",
+      "type": "Evento",
+      "passages": ["3:9"],
+      "antitype": "Cristo, que quita el pecado de una vez para siempre con un solo sacrificio (Heb 9:26; Heb 10:10-14)",
+      "note": "Dios dice que quitará la iniquidad de la tierra en un solo día. Es el mismo versículo de la piedra excluida arriba, pero aquí se toma solo la frase del día único. La conexión con el sacrificio único de Cristo es interpretativa."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["3:9"],
+      "reason": "La piedra con siete ojos puesta ante Josué no tiene cita ni tipo neotestamentario claro; la piedra de Cristo ya está en ps-piedra-angular e isa-piedra-angular."
+    },
+    {
+      "passages": ["14:4"],
+      "reason": "El Señor se afirma sobre el monte de los Olivos en escena escatológica; no hay tipo explícito, aunque Hechos 1:12 sitúa allí la ascensión."
+    },
+    {
+      "passages": ["4:7"],
+      "reason": "La montaña que se convierte en llanura y la piedra del remate se usan como imagen de la obra de Zorobabel, pero no hay tipo claro ni cita del Nuevo Testamento que lo haga tipo de Cristo; forzarlo sería arbitrario."
+    },
+    {
+      "passages": ["11:12-13"],
+      "reason": "Los treinta siclos de plata sí tienen relación con la traición de Judas (Mt 27:9-10), pero Mateo lo atribuye a Jeremías y el pasaje es más bien profecía de un hecho concreto que tipología; se trata como profecía cumplida, no como tipo."
+    },
+    {
+      "passages": ["13:1"],
+      "reason": "La fuente abierta para limpiar del pecado es una promesa de perdón general. Aunque se relaciona con la obra de Cristo, el texto no presenta una figura o acontecimiento que la anticipe de forma tipológica."
+    },
+    {
+      "passages": ["14:20-21"],
+      "reason": "Describe la santidad universal del culto en el día del Señor, escena escatológica sin figura del Nuevo Testamento que la tome como tipo."
+    }
+  ]
+}

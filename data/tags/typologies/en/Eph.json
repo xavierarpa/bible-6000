@@ -1,0 +1,19 @@
+{
+  "items": {
+    "eph-matrimonio-misterio": {
+      "title": "Marriage as a mystery of Christ and the church",
+      "antitype": "The union of Christ with his church (Eph 5:32)",
+      "note": "Paul quotes Gen 2:24 and says the passage is a great mystery that refers to Christ and the church. The typology rests on Paul's own reading."
+    },
+    "eph-ofrenda-olor-fragante": {
+      "title": "The fragrant aroma offering",
+      "antitype": "Christ, who gave himself as an offering and sacrifice (Lev 1:9, 1:13; Heb 9:14)",
+      "note": "The language of 'fragrant aroma' comes from the sacrificial system of Leviticus. The connection with the burnt offerings is traditional; the text of Ephesians only alludes to it."
+    },
+    "eph-templo-santo": {
+      "title": "The holy temple built in the Lord",
+      "antitype": "The church as the dwelling of God in the Spirit (1 Cor 3:16; 1 Pet 2:5)",
+      "note": "The temple of Jerusalem (1 Kgs 6) was God's dwelling among his people. Paul applies the image of building and temple to the church. The link with Solomon's temple is traditional."
+    }
+  }
+}

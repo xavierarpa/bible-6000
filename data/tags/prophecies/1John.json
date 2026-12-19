@@ -1,0 +1,23 @@
+{
+  "book": "1John",
+  "prophecies": [
+    {
+      "id": "1John-2-18",
+      "title": "El anticristo viene",
+      "summary": "Es la última hora: los creyentes han oído que el anticristo viene, y ya han surgido muchos anticristos y su espíritu está en el mundo.",
+      "passages": ["2:18", "2:22", "4:3"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos"],
+      "note": "Los «muchos anticristos» ya estaban presentes; el anticristo personal se manifestará en la tribulación (2 Tes 2:3-8; Ap 13)."
+    },
+    {
+      "id": "1John-2-28",
+      "title": "Cuando Cristo aparezca seremos semejantes a él",
+      "summary": "Cuando Cristo se manifieste en su venida, los creyentes le verán tal como es y serán transformados a su semejanza.",
+      "passages": ["2:28", "3:2"],
+      "status": "puede_cumplirse",
+      "tags": ["segunda_venida", "iglesia"],
+      "note": "En la lectura pretribulacional se vincula con el arrebatamiento, considerado inminente."
+    }
+  ]
+}

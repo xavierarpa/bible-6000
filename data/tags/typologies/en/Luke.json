@@ -1,0 +1,34 @@
+{
+  "items": {
+    "luke-sombra-espiritu": {
+      "title": "The Spirit and the shadow of the Most High",
+      "antitype": "The Holy Spirit who conceives the Son and makes him the Son of God (Matt 1:18-20)",
+      "note": "The shadow of the Most High recalls the cloud that covers the tabernacle and the glory of the Lord that fills it (Exod 40:34-35). The connection is a typological reading, not an explicit quotation by Luke."
+    },
+    "luke-exodo-jerusalen": {
+      "title": "The exodus that Jesus will accomplish in Jerusalem",
+      "antitype": "Christ, who carries out the definitive deliverance in his death and resurrection (1Cor 5:7; Luke 22:7)",
+      "note": "Moses and Elijah speak of his 'departure'. In Greek the word is exodus. Luke presents the cross as Jesus' exodus, in parallel with Israel's great exodus."
+    },
+    "luke-paraiso-restaurado": {
+      "title": "Paradise, the restored garden",
+      "antitype": "Christ, who opens paradise again to the believer (Rev 2:7)",
+      "note": "The word 'paradise' echoes the garden of Eden (Gen 2:8-9) and the tree of life. A typological reading; Luke does not explicitly quote Genesis for it."
+    },
+    "luke-adan-genealogia": {
+      "title": "Adam, son of God in the genealogy",
+      "antitype": "Christ, the last Adam, Son of God who restores what was lost (1Cor 15:45; Rom 5:14)",
+      "note": "Luke traces Jesus' genealogy back to Adam, son of God, and not only to Abraham as Matthew does."
+    },
+    "luke-david-trono": {
+      "title": "David and the throne the Son will receive",
+      "antitype": "Christ, Son of David who reigns forever on the throne of his father (Acts 2:29-31; Luke 1:69)",
+      "note": "The angel announces that the Lord will give Jesus the throne of his father David. Luke links the reign of the Son with the promise made to David."
+    },
+    "luke-samuel-nino-templo": {
+      "title": "The boy Samuel who grew before the Lord in the temple",
+      "antitype": "Jesus, a child who grows in wisdom and favor and is in his Father's house (Luke 2:49; Heb 2:17)",
+      "note": "Luke uses a verbal parallel with 1Sam 2:26, where Samuel grew in stature and in favor with the Lord and with men. Both boys are linked to the temple. Luke does not quote 1 Samuel; reading Samuel as a figure of Christ is traditional."
+    }
+  }
+}

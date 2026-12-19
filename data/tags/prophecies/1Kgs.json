@@ -1,0 +1,326 @@
+{
+  "book": "1Kgs",
+  "prophecies": [
+    {
+      "id": "1Kgs-2-4",
+      "title": "Promesa del trono de David",
+      "summary": "Dios reitera a David y a Salomón que no faltará descendiente suyo en el trono; aunque humillará a su casa, no será para siempre y le dejará una lámpara en Jerusalén.",
+      "passages": [
+        "2:4",
+        "8:25-26",
+        "9:4-5",
+        "11:36",
+        "11:39"
+      ],
+      "status": "parcial",
+      "tags": [
+        "pacto",
+        "mesianica",
+        "reino"
+      ],
+      "fulfillment": [
+        "Luke 1:32-33",
+        "Acts 2:30-31"
+      ],
+      "note": "Reiteración condicional del pacto davídico (2 Sam 7). La dinastía perduró en Judá hasta el exilio y la promesa se cumple en Cristo, hijo de David; el reinado visible sobre el trono de David espera la segunda venida."
+    },
+    {
+      "id": "1Kgs-3-11",
+      "title": "Sabiduría, riquezas y honra para Salomón",
+      "summary": "Dios promete a Salomón en Gabaón un corazón sabio sin igual y, además, riquezas y gloria superiores a las de cualquier rey de su tiempo.",
+      "passages": [
+        "3:11-14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "1Kgs 4:29-34",
+        "1Kgs 5:12",
+        "1Kgs 10:23-24"
+      ],
+      "note": "La promesa de alargar sus días era condicional a su obediencia."
+    },
+    {
+      "id": "1Kgs-9-6",
+      "title": "Destierro de Israel y ruina del templo si se apartan",
+      "summary": "Dios advierte a Salomón que, si el pueblo sirve a otros dioses, Israel será arrancado de la tierra y el templo quedará en ruinas, objeto de asombro para los que pasen.",
+      "passages": [
+        "9:6-9"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 17:6-23",
+        "2Kgs 25:8-21"
+      ],
+      "note": "Aviso del pacto que se cumplió con el destierro asirio de Israel (722 a. C.) y la destrucción babilónica del templo (586 a. C.)."
+    },
+    {
+      "id": "1Kgs-11-11",
+      "title": "División del reino de Salomón",
+      "summary": "Dios anuncia a Salomón, y luego Ahías a Jeroboam rasgando su manto en doce pedazos, que diez tribus serán arrancadas de la casa de David en tiempos de su hijo y dadas a Jeroboam, quedando una tribu para David.",
+      "passages": [
+        "11:11-13",
+        "11:29-35",
+        "11:37-38"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "personal"
+      ],
+      "fulfillment": [
+        "1Kgs 12:15-20"
+      ],
+      "note": "El propio texto señala el cumplimiento en la rebelión de las tribus del norte contra Roboam."
+    },
+    {
+      "id": "1Kgs-13-2",
+      "title": "Josías profanará el altar de Betel",
+      "summary": "Un hombre de Dios de Judá anuncia que un hijo de David llamado Josías sacrificará sobre el altar de Betel a sus sacerdotes y quemará huesos humanos, y da como señal que el altar se partirá.",
+      "passages": [
+        "13:2-3",
+        "13:32"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "personal"
+      ],
+      "fulfillment": [
+        "1Kgs 13:5",
+        "2Kgs 23:15-20"
+      ],
+      "note": "La señal se cumplió en el acto; el anuncio principal, unos tres siglos después, con la reforma de Josías."
+    },
+    {
+      "id": "1Kgs-13-21",
+      "title": "El hombre de Dios no será sepultado con sus padres",
+      "summary": "Por haber desobedecido la orden divina, el profeta de Betel le anuncia al hombre de Dios de Judá que su cuerpo no llegará al sepulcro de sus padres.",
+      "passages": [
+        "13:21-22"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "1Kgs 13:24-30"
+      ]
+    },
+    {
+      "id": "1Kgs-14-10",
+      "title": "Exterminio de la casa de Jeroboam",
+      "summary": "Ahías anuncia a la esposa de Jeroboam que Dios cortará a todo varón de su casa y levantará un rey que la destruirá.",
+      "passages": [
+        "14:10-11",
+        "14:14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "1Kgs 15:27-30"
+      ]
+    },
+    {
+      "id": "1Kgs-14-12",
+      "title": "Muerte del hijo de Jeroboam",
+      "summary": "Ahías anuncia que el niño Abías morirá en cuanto su madre entre en la ciudad y que será el único de la casa de Jeroboam en recibir sepultura y duelo.",
+      "passages": [
+        "14:12-13"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "1Kgs 14:17-18"
+      ]
+    },
+    {
+      "id": "1Kgs-14-15",
+      "title": "Israel será desarraigado más allá del Éufrates",
+      "summary": "Ahías anuncia que Dios sacudirá a Israel como caña en el agua, lo arrancará de la buena tierra y lo esparcirá más allá del río por los pecados de Jeroboam.",
+      "passages": [
+        "14:15-16"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 17:6",
+        "2Kgs 17:21-23"
+      ]
+    },
+    {
+      "id": "1Kgs-16-1",
+      "title": "Juicio sobre la casa de Baasa",
+      "summary": "Jehú hijo de Hanani anuncia que la casa de Baasa será barrida como la de Jeroboam y que sus muertos serán comidos por perros y aves.",
+      "passages": [
+        "16:1-4",
+        "16:7"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "1Kgs 16:11-13"
+      ]
+    },
+    {
+      "id": "1Kgs-17-1",
+      "title": "Sequía y lluvia por la palabra de Elías",
+      "summary": "Elías anuncia a Acab que no habrá lluvia ni rocío sino por su palabra; al tercer año Dios le promete enviar lluvia y Elías anuncia el sonido de un gran aguacero.",
+      "passages": [
+        "17:1",
+        "18:1",
+        "18:41-44"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "personal"
+      ],
+      "fulfillment": [
+        "1Kgs 17:7",
+        "1Kgs 18:2",
+        "1Kgs 18:45"
+      ]
+    },
+    {
+      "id": "1Kgs-17-14",
+      "title": "La harina y el aceite de la viuda no se acabarán",
+      "summary": "Elías promete a la viuda de Sarepta que su harina y su aceite no se agotarán hasta que Dios envíe lluvia.",
+      "passages": [
+        "17:14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "1Kgs 17:15-16"
+      ]
+    },
+    {
+      "id": "1Kgs-19-15",
+      "title": "Hazael, Jehú y Eliseo como instrumentos de juicio",
+      "summary": "Dios encarga a Elías ungir a Hazael, a Jehú y a Eliseo, anuncia que entre ellos darán muerte a los idólatras y asegura que ha reservado siete mil fieles.",
+      "passages": [
+        "19:15-18"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "personal"
+      ],
+      "fulfillment": [
+        "1Kgs 19:19-21",
+        "2Kgs 8:7-15",
+        "2Kgs 9:1-10:28",
+        "2Kgs 10:32-33"
+      ]
+    },
+    {
+      "id": "1Kgs-20-13",
+      "title": "Victoria de Acab sobre Ben-adad en Samaria",
+      "summary": "Un profeta anuncia que Dios entregará el gran ejército arameo en manos de Acab por medio de los jóvenes de los gobernadores.",
+      "passages": [
+        "20:13-14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones",
+        "personal"
+      ],
+      "fulfillment": [
+        "1Kgs 20:19-21"
+      ]
+    },
+    {
+      "id": "1Kgs-20-22",
+      "title": "Segunda campaña aramea y victoria en Afec",
+      "summary": "El profeta avisa que el rey de Aram volverá en primavera, y un hombre de Dios anuncia que, por llamar al Señor dios de los montes, el ejército arameo será entregado en la llanura.",
+      "passages": [
+        "20:22",
+        "20:28"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones",
+        "personal"
+      ],
+      "fulfillment": [
+        "1Kgs 20:26",
+        "1Kgs 20:29-30"
+      ]
+    },
+    {
+      "id": "1Kgs-20-36",
+      "title": "Un león matará al que desobedeció",
+      "summary": "Un hijo de los profetas anuncia a su compañero que, por no obedecer la palabra del Señor, un león lo matará al apartarse.",
+      "passages": [
+        "20:36"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "1Kgs 20:36"
+      ]
+    },
+    {
+      "id": "1Kgs-20-42",
+      "title": "Muerte de Acab",
+      "summary": "Se anuncia a Acab que pagará con su vida por soltar a Ben-adad, que los perros lamerán su sangre como la de Nabot y, por boca de Micaías, que caerá en Ramot de Galaad y no volverá en paz.",
+      "passages": [
+        "20:42",
+        "21:19",
+        "22:17-23",
+        "22:25",
+        "22:28"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "1Kgs 22:34-38"
+      ],
+      "note": "Micaías también anuncia a Sedequías que se esconderá en un aposento; el texto no narra ese detalle, pero la profecía principal se cumple al morir Acab. Parte de la pena de 21:19 recayó sobre su hijo Joram (2 Re 9:25-26)."
+    },
+    {
+      "id": "1Kgs-21-21",
+      "title": "Exterminio de la casa de Acab y muerte de Jezabel",
+      "summary": "Elías anuncia que Dios cortará a todo varón de Acab, que los perros comerán a Jezabel junto al muro de Jezreel y, ante la humillación de Acab, que el mal vendrá en días de su hijo.",
+      "passages": [
+        "21:21-24",
+        "21:29"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 9:24-26",
+        "2Kgs 9:30-37",
+        "2Kgs 10:1-17"
+      ]
+    }
+  ]
+}

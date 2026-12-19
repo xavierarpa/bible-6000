@@ -1,0 +1,584 @@
+{
+  "book": "Ezek",
+  "prophecies": [
+    {
+      "id": "Ezek-3-25",
+      "title": "La mudez de Ezequiel y la llegada del fugitivo",
+      "summary": "Ezequiel quedará atado y mudo salvo cuando Dios le hable; el día en que caiga Jerusalén un fugitivo le traerá la noticia y su boca será abierta.",
+      "passages": [
+        "3:25-27",
+        "24:25-27"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Ezek 33:21-22"
+      ],
+      "note": "El propio libro registra la llegada del fugitivo y el fin de la mudez del profeta."
+    },
+    {
+      "id": "Ezek-4-1",
+      "title": "Asedio, hambre y caída de Jerusalén",
+      "summary": "Mediante actos simbólicos, parábolas y oráculos repetidos, Dios anuncia que Jerusalén será sitiada por el rey de Babilonia, sufrirá hambre, peste y espada, el templo será profanado y sus habitantes morirán o serán dispersados entre las naciones.",
+      "passages": [
+        "4:1-17",
+        "5:1-17",
+        "7:1-27",
+        "12:17-28",
+        "14:21-23",
+        "15:1-8",
+        "16:35-43",
+        "20:45-49",
+        "21:1-24",
+        "22:1-22",
+        "23:22-35",
+        "23:46-49",
+        "24:1-14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 25:1-21",
+        "2Chr 36:17-21",
+        "Jer 52:4-27",
+        "Lam 4:10"
+      ],
+      "note": "Se unen en una sola entrada los anuncios del mismo asedio y caída (586 a. C.): el ladrillo y los días acostado, el cabello dividido en tercios, 'el fin', la vid quemada, la mujer adúltera (caps. 16 y 23), la espada, el horno, la olla y la elección de Jerusalén por Nabucodonosor en la encrucijada. Los 390 y 40 días de 4:4-6 tienen interpretaciones diversas."
+    },
+    {
+      "id": "Ezek-6-1",
+      "title": "Juicio sobre los montes de Israel y sus lugares altos",
+      "summary": "La espada destruirá los altares idólatras de los montes de Israel y la tierra quedará desolada; un remanente dispersado entre las naciones se acordará del Señor y aborrecerá su pecado.",
+      "passages": [
+        "6:1-14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 25:9-11",
+        "Dan 9:4-19",
+        "Neh 9:33-35"
+      ],
+      "note": "La devastación llegó con la invasión babilónica; el arrepentimiento del remanente en el exilio aparece en las oraciones de Daniel y Nehemías."
+    },
+    {
+      "id": "Ezek-8-18",
+      "title": "Visión de la matanza en Jerusalén y la partida de la gloria",
+      "summary": "En visión, ejecutores divinos castigan a la ciudad comenzando por el santuario, salvo a los marcados que gimen por las abominaciones; brasas son esparcidas sobre la ciudad y la gloria del Señor abandona el templo.",
+      "passages": [
+        "8:18",
+        "9:1-11",
+        "10:2-7",
+        "10:18-19",
+        "11:22-23"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 25:8-10",
+        "2Chr 36:17-19"
+      ],
+      "note": "La visión anticipa la destrucción del templo por los babilonios en 586 a. C.; justos como Jeremías y Ebed-melec fueron preservados (Jer 39:11-18)."
+    },
+    {
+      "id": "Ezek-11-1",
+      "title": "Juicio contra los veinticinco dirigentes de Jerusalén",
+      "summary": "Los líderes que se creían seguros en la ciudad serán sacados de ella, entregados a extranjeros y juzgados en la frontera de Israel.",
+      "passages": [
+        "11:1-12"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "personal"
+      ],
+      "fulfillment": [
+        "2Kgs 25:18-21",
+        "Jer 52:24-27"
+      ],
+      "note": "Los dirigentes fueron ejecutados en Ribla, en la frontera norte. La muerte de Pelatías (11:13) ocurrió mientras el profeta hablaba."
+    },
+    {
+      "id": "Ezek-11-16",
+      "title": "Reunión de Israel con un corazón nuevo y un espíritu nuevo",
+      "summary": "Dios reunirá a su pueblo de entre las naciones, lo devolverá a su tierra, lo purificará, le quitará el corazón de piedra, le dará un corazón de carne y pondrá su Espíritu dentro de él.",
+      "passages": [
+        "11:16-21",
+        "36:22-32"
+      ],
+      "status": "parcial",
+      "tags": [
+        "restauracion_israel",
+        "pacto",
+        "ultimos_tiempos"
+      ],
+      "note": "Mismo anuncio repetido en caps. 11 y 36. Cumplimiento parcial en el regreso de Babilonia y en el nuevo pacto inaugurado por Cristo (Juan 3:5; Heb 8:8-12); la regeneración nacional de Israel queda pendiente para la venida del Señor (Rom 11:26-27)."
+    },
+    {
+      "id": "Ezek-12-1",
+      "title": "Exilio del príncipe Sedequías",
+      "summary": "El príncipe de Jerusalén huirá de noche por una brecha en el muro, será capturado, llevado a Babilonia sin verla y morirá allí; por romper el pacto con el rey de Babilonia, Egipto no lo salvará y su corona será quitada.",
+      "passages": [
+        "12:1-16",
+        "17:1-21",
+        "19:10-14",
+        "21:25-26"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio",
+        "personal"
+      ],
+      "fulfillment": [
+        "2Kgs 25:4-7",
+        "Jer 39:4-7",
+        "Jer 52:7-11"
+      ],
+      "note": "Sedequías fue cegado en Ribla y llevado a Babilonia, donde murió sin haberla visto. Se unen la señal del equipaje, la parábola de las águilas, el lamento de la vid y la retirada de la corona."
+    },
+    {
+      "id": "Ezek-13-1",
+      "title": "Juicio contra los falsos profetas y profetisas",
+      "summary": "Los profetas que anunciaban paz sin haber sido enviados no entrarán en la tierra de Israel y perecerán cuando caiga el muro que blanquearon; Dios librará a su pueblo de las adivinas que lo engañaban.",
+      "passages": [
+        "13:1-23"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "Jer 28:15-17",
+        "Jer 29:21-22"
+      ],
+      "note": "La caída de Jerusalén desmintió el mensaje de paz; Jeremías registra la muerte de falsos profetas como Hananías, Acab y Sedequías hijo de Maasías."
+    },
+    {
+      "id": "Ezek-16-53",
+      "title": "Restauración de Jerusalén y pacto eterno",
+      "summary": "Dios restaurará la suerte de Jerusalén junto con la de sus hermanas Samaria y Sodoma, establecerá con ella un pacto eterno y hará expiación por todo lo que hizo.",
+      "passages": [
+        "16:53-63"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "pacto",
+        "reino"
+      ],
+      "note": "Marco futurista: se cumple plenamente en el reino tras la segunda venida. La restauración de Sodoma y Samaria se entiende de forma diversa (las ciudades y regiones, o los pueblos de esas zonas)."
+    },
+    {
+      "id": "Ezek-17-22",
+      "title": "El renuevo plantado en el monte alto de Israel",
+      "summary": "Dios tomará un tierno brote de la copa del cedro y lo plantará en un monte alto de Israel, donde se convertirá en un cedro majestuoso que dará refugio a toda clase de aves.",
+      "passages": [
+        "17:22-24"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "reino"
+      ],
+      "note": "El brote es el Mesías de la casa de David. Su origen humilde se cumplió en la primera venida; el cedro que cobija a las naciones corresponde al reino mesiánico futuro."
+    },
+    {
+      "id": "Ezek-20-33",
+      "title": "Juicio y purificación de Israel en el desierto de los pueblos",
+      "summary": "Dios sacará a Israel de las naciones con mano fuerte, lo juzgará cara a cara, lo hará pasar bajo la vara, eliminará a los rebeldes y los fieles le servirán en su monte santo.",
+      "passages": [
+        "20:33-44"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "ultimos_tiempos",
+        "pacto"
+      ],
+      "note": "Lectura futurista: la reunión final de Israel con su purificación al final de la tribulación. Otros lo aplican al regreso de Babilonia."
+    },
+    {
+      "id": "Ezek-21-27",
+      "title": "Ruina hasta que venga aquel a quien pertenece el derecho",
+      "summary": "La corona de Judá quedará en ruinas y no será restaurada hasta que llegue aquel a quien corresponde el derecho de juzgar, y a él se le dará.",
+      "passages": [
+        "21:27"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "segunda_venida",
+        "reino"
+      ],
+      "note": "Eco de Gen 49:10. Ningún rey davídico reinó tras Sedequías; el derecho pertenece a Cristo (Luc 1:32-33), que vino en su primera venida, pero ocupará el trono de David en su segunda venida según el marco futurista."
+    },
+    {
+      "id": "Ezek-21-28",
+      "title": "Juicio contra Amón",
+      "summary": "Por burlarse de la ruina de Judá, Amón será juzgado en su propia tierra, entregado a los pueblos del oriente y borrado de entre las naciones.",
+      "passages": [
+        "21:28-32",
+        "25:1-7"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Nabucodonosor sometió a Amón hacia el 582 a. C. (Josefo, Antigüedades 10.9.7); después la región fue ocupada por tribus árabes y Amón desapareció como nación."
+    },
+    {
+      "id": "Ezek-24-15",
+      "title": "La muerte de la esposa de Ezequiel como señal",
+      "summary": "Dios quitará a Ezequiel la delicia de sus ojos y no deberá hacer duelo; así también el pueblo perderá su santuario y a sus hijos sin poder lamentarse.",
+      "passages": [
+        "24:15-24"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal",
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "Ezek 24:18",
+        "2Kgs 25:9"
+      ],
+      "note": "La esposa del profeta murió esa misma tarde; el templo fue destruido poco después."
+    },
+    {
+      "id": "Ezek-25-8",
+      "title": "Juicio contra Moab",
+      "summary": "Por decir que Judá era como las demás naciones, Moab perderá sus ciudades fronterizas y será entregado, junto con Amón, a los pueblos del oriente.",
+      "passages": [
+        "25:8-11"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Moab fue sometido por Babilonia (582 a. C.) e invadido después por tribus árabes; desapareció como pueblo."
+    },
+    {
+      "id": "Ezek-25-12",
+      "title": "Juicio contra Edom y el monte Seir",
+      "summary": "Por su odio antiguo y su venganza contra Judá, Edom será asolado de Temán a Dedán, sus ciudades quedarán en ruinas para siempre y la venganza vendrá por mano de Israel.",
+      "passages": [
+        "25:12-14",
+        "35:1-15"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Edom fue desplazado por los nabateos y sometido por Juan Hircano (c. 125 a. C.), que obligó a los idumeos a judaizarse; después desapareció. Algunos ven además un juicio escatológico sobre Edom (Isa 63:1-6)."
+    },
+    {
+      "id": "Ezek-25-15",
+      "title": "Juicio contra los filisteos",
+      "summary": "Por su venganza contra Judá, Dios destruirá a los cereteos y al resto de la costa filistea.",
+      "passages": [
+        "25:15-17"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Las ciudades filisteas fueron arrasadas por Babilonia y, más tarde, por Alejandro y los asmoneos; los filisteos desaparecieron como pueblo."
+    },
+    {
+      "id": "Ezek-26-1",
+      "title": "Tiro arrasada por muchas naciones",
+      "summary": "Muchas naciones subirán contra Tiro como olas del mar; sus piedras y escombros serán arrojados al agua, quedará como roca desnuda para tender redes y las naciones costeras lamentarán su naufragio.",
+      "passages": [
+        "26:1-6",
+        "26:12-21",
+        "27:1-36"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Alejandro Magno tomó la Tiro insular en 332 a. C. construyendo un terraplén con los escombros de la ciudad continental. La expresión 'nunca será reedificada' se aplica a la antigua ciudad; hay debate sobre su alcance."
+    },
+    {
+      "id": "Ezek-26-7",
+      "title": "Nabucodonosor asedia Tiro",
+      "summary": "Nabucodonosor vendrá del norte con su ejército, destruirá las aldeas continentales de Tiro y la asediará con rampas y arietes.",
+      "passages": [
+        "26:7-11"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Ezek 29:18"
+      ],
+      "note": "Nabucodonosor asedió Tiro unos trece años (c. 585-572 a. C.) y destruyó la ciudad continental, aunque no obtuvo botín de la isla."
+    },
+    {
+      "id": "Ezek-28-1",
+      "title": "Caída del príncipe y rey de Tiro",
+      "summary": "El soberano de Tiro, que se creía dios por su sabiduría y riqueza, morirá a manos de extranjeros despiadados y será arrojado de su esplendor ante los reyes.",
+      "passages": [
+        "28:1-19"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones",
+        "personal"
+      ],
+      "note": "Los reyes de Tiro cayeron ante Babilonia y la ciudad ante Alejandro. Muchos ven en el lamento de 28:11-19 una alusión a la caída de Satanás, cuyo juicio final queda pendiente (Apoc 20:10)."
+    },
+    {
+      "id": "Ezek-28-20",
+      "title": "Juicio contra Sidón",
+      "summary": "Dios enviará peste y espada contra Sidón y mostrará su santidad en ella.",
+      "passages": [
+        "28:20-23"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Sidón sufrió repetidas conquistas; la más devastadora fue la de Artajerjes III (351 a. C.)."
+    },
+    {
+      "id": "Ezek-28-24",
+      "title": "Israel habitará seguro en su tierra",
+      "summary": "Cuando Dios reúna a Israel de los pueblos, no habrá más espinas a su alrededor; habitará seguro en la tierra dada a Jacob, edificará casas y plantará viñas.",
+      "passages": [
+        "28:24-26"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "reino"
+      ],
+      "note": "Marco futurista: la seguridad plena, sin enemigos que lo desprecien, corresponde al reino tras la segunda venida."
+    },
+    {
+      "id": "Ezek-29-1",
+      "title": "Egipto desolado cuarenta años y convertido en reino humilde",
+      "summary": "El faraón, el gran monstruo del Nilo, será abatido; Egipto quedará desolado cuarenta años y disperso, y después será restaurado como un reino humilde que nunca volverá a dominar a las naciones.",
+      "passages": [
+        "29:1-16"
+      ],
+      "status": "dudosa",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Tras la invasión babilónica y el dominio persa, Egipto nunca volvió a ser un imperio dominante. Los cuarenta años de desolación no están bien documentados; algunos los ven como cifra simbólica o los aplican a un cumplimiento futuro."
+    },
+    {
+      "id": "Ezek-29-17",
+      "title": "Nabucodonosor conquista Egipto",
+      "summary": "Como pago por su trabajo contra Tiro, Dios entregará Egipto a Nabucodonosor: la espada caerá sobre Egipto y sus aliados, el brazo del faraón será quebrado, sus ciudades arderán y su multitud descenderá al abismo como Asiria.",
+      "passages": [
+        "29:17-21",
+        "30:1-26",
+        "31:1-18",
+        "32:1-32"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Nabucodonosor invadió Egipto hacia el 568 a. C. según una inscripción babilónica; el faraón Hofra fue derrocado y muerto (Jer 44:30). Algunos ven en 'el día del Señor' (30:3) un eco escatológico, y en el 'cuerno' de 29:21 un anuncio de renovación para Israel o mesiánico."
+    },
+    {
+      "id": "Ezek-33-23",
+      "title": "Castigo de los que quedaron en las ruinas de Judá",
+      "summary": "Los que habitaban entre las ruinas y reclamaban la tierra como herencia caerán a espada, por las fieras o por la peste, y la tierra quedará desolada.",
+      "passages": [
+        "33:23-33"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "Jer 52:30",
+        "2Kgs 25:25-26"
+      ],
+      "note": "Tras el asesinato de Gedalías muchos huyeron a Egipto y hubo una nueva deportación en 582 a. C."
+    },
+    {
+      "id": "Ezek-34-1",
+      "title": "Juicio contra los malos pastores de Israel",
+      "summary": "Dios se pondrá contra los pastores que se apacentaban a sí mismos, les pedirá cuentas de su rebaño y los quitará de su oficio.",
+      "passages": [
+        "34:1-10"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Kgs 25:6-7",
+        "2Kgs 25:18-21"
+      ],
+      "note": "Los gobernantes de Judá fueron depuestos y ejecutados con la caída de Jerusalén."
+    },
+    {
+      "id": "Ezek-34-11",
+      "title": "Dios pastoreará a su rebaño bajo su siervo David",
+      "summary": "El Señor buscará y reunirá a sus ovejas dispersas, juzgará entre ovejas y carneros, pondrá sobre ellas un solo pastor, su siervo David, y hará con ellas un pacto de paz en una tierra segura y fértil.",
+      "passages": [
+        "34:11-31"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "mesianica",
+        "restauracion_israel",
+        "reino",
+        "pacto"
+      ],
+      "note": "Jesús se presenta como el buen pastor (Juan 10:11-16). La reunión de Israel bajo el Mesías davídico con paz plena en la tierra se cumple, según el marco futurista, en el reino tras la segunda venida."
+    },
+    {
+      "id": "Ezek-36-1",
+      "title": "Restauración de los montes y ciudades de Israel",
+      "summary": "Las naciones que se burlaron sufrirán afrenta, mientras los montes de Israel volverán a dar fruto, serán poblados de nuevo, las ruinas reconstruidas y la tierra desolada será como el huerto del Edén.",
+      "passages": [
+        "36:1-15",
+        "36:33-38"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "restauracion_israel",
+        "reino"
+      ],
+      "note": "Hubo cumplimientos parciales tras el regreso de Babilonia y en la repoblación moderna de la tierra; la restauración completa, sin afrenta de las naciones, queda para el reino futuro."
+    },
+    {
+      "id": "Ezek-37-1",
+      "title": "El valle de los huesos secos",
+      "summary": "Los huesos secos, que representan a toda la casa de Israel sin esperanza, recibirán carne y aliento; Dios abrirá sus sepulcros, los devolverá a su tierra y pondrá su Espíritu en ellos.",
+      "passages": [
+        "37:1-14"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "restauracion_israel",
+        "ultimos_tiempos"
+      ],
+      "note": "Se refiere a la restauración nacional de Israel. Muchos futuristas ven en la reunión física moderna una primera etapa (huesos con carne sin aliento) y esperan la vida espiritual por el Espíritu al regreso de Cristo."
+    },
+    {
+      "id": "Ezek-37-15",
+      "title": "Los dos palos: un solo reino bajo David",
+      "summary": "Judá y Efraín serán unidos en una sola nación en su tierra, con un solo rey, el siervo David, bajo un pacto de paz eterno y con el santuario de Dios en medio de ellos para siempre.",
+      "passages": [
+        "37:15-28"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "mesianica",
+        "restauracion_israel",
+        "reino",
+        "pacto"
+      ],
+      "note": "La unidad perpetua bajo el rey davídico y el santuario eterno corresponden al reino mesiánico tras la segunda venida."
+    },
+    {
+      "id": "Ezek-38-1",
+      "title": "Invasión y destrucción de Gog de Magog",
+      "summary": "En los últimos días, Gog vendrá del extremo norte con una coalición de naciones contra Israel, que habitará seguro tras ser reunido; Dios lo destruirá con terremoto, espada, granizo y fuego sobre los montes de Israel, y sus armas y cadáveres serán quemados y sepultados durante meses y años.",
+      "passages": [
+        "38:1-23",
+        "39:1-20"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "juicio_naciones",
+        "ultimos_tiempos"
+      ],
+      "note": "Los futuristas lo sitúan antes o durante la tribulación (otros, al final del milenio por Apoc 20:8). Se clasifica como no cumplida porque Israel debe 'habitar seguro', condición que muchos vinculan con hechos profetizados previos."
+    },
+    {
+      "id": "Ezek-39-21",
+      "title": "Israel conocerá al Señor y recibirá su Espíritu",
+      "summary": "Tras la derrota de Gog, las naciones entenderán por qué Israel fue exiliado; Dios reunirá a todo Israel sin dejar a ninguno, no volverá a esconder su rostro y derramará su Espíritu sobre ellos.",
+      "passages": [
+        "39:21-29"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "restauracion_israel",
+        "ultimos_tiempos",
+        "pacto"
+      ],
+      "note": "La reunión completa y el derramamiento del Espíritu sobre la nación corresponden, en el marco futurista, a la conversión nacional de Israel al regreso de Cristo."
+    },
+    {
+      "id": "Ezek-40-1",
+      "title": "El templo futuro y el regreso de la gloria",
+      "summary": "En visión, un hombre mide un nuevo templo con sus puertas, atrios y cámaras; la gloria del Señor vuelve por la puerta oriental, llena la casa y Dios declara que habitará allí para siempre en medio de Israel.",
+      "passages": [
+        "40:1-43:12"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "restauracion_israel",
+        "ultimos_tiempos"
+      ],
+      "note": "Este templo nunca se construyó tras el exilio; el marco futurista lo identifica con el templo del reino milenial. Otras lecturas lo ven como un ideal simbólico cumplido en Cristo y la iglesia."
+    },
+    {
+      "id": "Ezek-43-13",
+      "title": "Altar, sacerdocio y culto del templo futuro",
+      "summary": "Se describen el altar y su consagración, la puerta oriental cerrada, el servicio exclusivo de los sacerdotes sadoquitas, los deberes de los levitas y del príncipe, y las ofrendas y fiestas que se celebrarán en ese templo.",
+      "passages": [
+        "43:13-44:31",
+        "45:9-46:24"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "ultimos_tiempos"
+      ],
+      "note": "Es en gran parte legislación, pero dirigida a un orden de culto aún futuro. Los futuristas entienden los sacrificios como memoriales en el milenio; otros intérpretes los leen simbólicamente."
+    },
+    {
+      "id": "Ezek-45-1",
+      "title": "Reparto de la tierra y la ciudad 'El Señor está allí'",
+      "summary": "La tierra se repartirá por igual entre las doce tribus, con una porción santa para el santuario, los sacerdotes, los levitas, la ciudad y el príncipe; los extranjeros residentes recibirán herencia, y la ciudad se llamará 'El Señor está allí'.",
+      "passages": [
+        "45:1-8",
+        "47:13-48:35"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "restauracion_israel"
+      ],
+      "note": "Este reparto en franjas tribales nunca se ha realizado; el marco futurista lo sitúa en el reino milenial."
+    },
+    {
+      "id": "Ezek-47-1",
+      "title": "El río que brota del templo",
+      "summary": "Un río sale de debajo del umbral del templo, crece hasta no poder cruzarse, sanea las aguas del mar Muerto y nutre árboles que dan fruto cada mes y hojas para sanidad.",
+      "passages": [
+        "47:1-12"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "reino",
+        "ultimos_tiempos"
+      ],
+      "note": "Paralelo con Zac 14:8 y Apoc 22:1-2. El marco futurista lo entiende como una realidad del reino milenial."
+    }
+  ]
+}

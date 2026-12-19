@@ -1,0 +1,151 @@
+{
+  "book": "2Sam",
+  "prophecies": [
+    {
+      "id": "2Sam-5-19",
+      "title": "Los filisteos serán entregados a David",
+      "summary": "Cuando los filisteos suben contra el nuevo rey, David consulta al Señor, quien le asegura que los entregará en su mano; en el segundo ataque le indica rodearlos y esperar el sonido de marcha en las copas de los árboles, señal de que Él sale delante.",
+      "passages": [
+        "5:19",
+        "5:23-24"
+      ],
+      "status": "cumplida",
+      "tags": [],
+      "fulfillment": [
+        "2Sam 5:20-21",
+        "2Sam 5:25"
+      ]
+    },
+    {
+      "id": "2Sam-7-9",
+      "title": "Nombre grande para David y lugar seguro para Israel",
+      "summary": "Por medio de Natán, Dios promete a David un nombre como el de los grandes de la tierra, descanso de sus enemigos, y un lugar propio donde plantará a Israel para que no sea perturbado más ni oprimido por los malvados.",
+      "passages": [
+        "7:9-11"
+      ],
+      "status": "parcial",
+      "tags": [
+        "pacto",
+        "restauracion_israel",
+        "reino",
+        "ultimos_tiempos"
+      ],
+      "fulfillment": [
+        "2Sam 8:14",
+        "1Kgs 4:20-25"
+      ],
+      "note": "El nombre de David y el descanso se cumplieron en su reinado y en el de Salomón, pero la promesa de que Israel no volvería a ser perturbado quedó pendiente tras las invasiones y exilios; en el marco futurista se cumplirá con la restauración definitiva de Israel en el reino mesiánico."
+    },
+    {
+      "id": "2Sam-7-12",
+      "title": "Un hijo de David edificará la casa de Dios",
+      "summary": "Dios anuncia que, tras la muerte de David, levantará a un descendiente salido de él, afirmará su reino y este edificará casa a su Nombre; será tratado como hijo, corregido con vara humana si peca, pero no perderá la misericordia divina como Saúl.",
+      "passages": [
+        "7:12-15"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "pacto",
+        "reino",
+        "personal"
+      ],
+      "fulfillment": [
+        "1Kgs 5:5",
+        "1Kgs 8:20",
+        "1Kgs 11:11-13"
+      ],
+      "note": "En su sentido inmediato se cumplió en Salomón, que construyó el templo y fue disciplinado sin perder la dinastía. Hebreos aplica la filiación de 7:14 a Cristo (Heb 1:5); la parte eterna de la promesa se registra en la entrada siguiente."
+    },
+    {
+      "id": "2Sam-7-16",
+      "title": "Casa, reino y trono eternos para David",
+      "summary": "La promesa culmina en que la casa, el reino y el trono de David permanecerán firmes para siempre delante de Dios.",
+      "passages": [
+        "7:16"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "reino",
+        "pacto",
+        "segunda_venida"
+      ],
+      "fulfillment": [
+        "Luke 1:32-33",
+        "Acts 2:30-31",
+        "Heb 1:5"
+      ],
+      "note": "Es el corazón del pacto davídico. Jesús, hijo de David, ya es heredero resucitado del trono (cumplimiento inicial), pero el reinado visible del Mesías sobre Israel desde el trono de David se espera, según la lectura futurista, en su segunda venida. David mismo lo recuerda como pacto eterno en 23:5."
+    },
+    {
+      "id": "2Sam-12-10",
+      "title": "La espada no se apartará de la casa de David",
+      "summary": "Tras el pecado con Betsabé y la muerte de Urías, Natán anuncia que la espada no se apartará nunca de la casa de David, que el mal surgirá de su propia familia, que otro tomará públicamente a sus mujeres a plena luz y que el niño nacido morirá.",
+      "passages": [
+        "12:10-14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "2Sam 12:18",
+        "2Sam 13:28-29",
+        "2Sam 16:21-22",
+        "2Sam 18:14-15",
+        "1Kgs 2:24-25"
+      ]
+    },
+    {
+      "id": "2Sam-22-44",
+      "title": "Pueblos extranjeros servirán al rey ungido y a su descendencia para siempre",
+      "summary": "En su cántico de liberación, David declara que ha sido puesto por cabeza de naciones, que pueblos desconocidos le servirán, que alabará a Dios entre los gentiles y que la misericordia divina acompañará a su ungido y a su descendencia para siempre.",
+      "passages": [
+        "22:44-51"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "reino",
+        "juicio_naciones",
+        "segunda_venida"
+      ],
+      "fulfillment": [
+        "2Sam 8:1-14",
+        "Rom 15:9"
+      ],
+      "note": "Tuvo un cumplimiento histórico en la sumisión de pueblos vecinos a David. Pablo aplica 22:50 (y su paralelo en Ps 18:49) a la alabanza de los gentiles por medio de Cristo; el sometimiento pleno de las naciones al Hijo de David se espera en su reino futuro."
+    },
+    {
+      "id": "2Sam-23-1",
+      "title": "Últimas palabras de David: el gobernante justo",
+      "summary": "En su último oráculo, inspirado por el Espíritu, David transmite que quien gobierne con justicia y temor de Dios será como luz de la mañana sin nubes, apela al pacto eterno con su casa y anuncia que los perversos serán como espinos arrojados al fuego.",
+      "passages": [
+        "23:1-7"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "mesianica",
+        "reino",
+        "pacto",
+        "segunda_venida"
+      ],
+      "note": "Ningún rey davídico encarnó plenamente este ideal; la tradición judía y cristiana lo lee como retrato del Mesías, cuyo gobierno justo y juicio de los impíos se esperan en su reinado futuro."
+    },
+    {
+      "id": "2Sam-24-11",
+      "title": "Castigo por el censo de David",
+      "summary": "Por medio del profeta Gad, Dios ofrece a David elegir entre tres castigos por el censo (hambre, huida ante enemigos o peste); David se pone en manos del Señor y llega la peste.",
+      "passages": [
+        "24:11-14"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "2Sam 24:15-16"
+      ]
+    }
+  ]
+}

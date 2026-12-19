@@ -1,0 +1,51 @@
+{
+  "book": "Nah",
+  "typologies": [
+    {
+      "id": "nah-senor-manda-sobre-el-mar",
+      "title": "El Señor que reprende al mar y lo seca",
+      "type": "Evento",
+      "passages": ["1:4"],
+      "antitype": "Cristo, que reprende al mar y calma la tempestad (Mt 8:26; Mc 4:39)",
+      "note": "Nahum describe al Señor que reprende al mar y lo seca como señal de su poder soberano. Los evangelios muestran a Jesús ejerciendo esa misma autoridad sobre el mar."
+    },
+    {
+      "id": "nah-yugo-quebrado",
+      "title": "El yugo quebrado y las cadenas rotas",
+      "type": "Objeto",
+      "passages": ["1:13"],
+      "antitype": "Cristo, que libera de la opresión y del yugo del pecado (Mt 11:29-30; Gá 5:1)",
+      "note": "Dios promete romper el yugo y las cadenas de su pueblo. Jesús ofrece descanso a los cansados y cargados, y el Nuevo Testamento habla de la libertad que Cristo trae."
+    },
+    {
+      "id": "nah-mensajero-de-paz",
+      "title": "El mensajero que trae buenas nuevas de paz",
+      "type": "Persona",
+      "passages": ["1:15"],
+      "antitype": "Cristo, que anuncia la paz a los lejos y a los cerca y es nuestra paz (Ef 2:17; Ro 10:15)",
+      "note": "El pasaje anuncia a un mensajero que trae paz sobre los montes y la destrucción del impío. Pablo aplica a la predicación del evangelio la imagen de los pies del que anuncia la paz (Ro 10:15), y Cristo es quien hace la paz (Ef 2:17). La lectura tipológica es de la tradición cristiana; el Nuevo Testamento cita directamente Isaías 52:7."
+    },
+    {
+      "id": "nah-ciudad-de-sangre",
+      "title": "Nínive, la ciudad de sangre juzgada por Dios",
+      "type": "Lugar",
+      "passages": ["3:1-4"],
+      "antitype": "Babilonia, la gran ciudad enemiga de Dios, en la que se halló sangre de profetas y santos, y cae en juicio (Ap 17:6; 18:2, 24)",
+      "note": "Nahum llama a Nínive ciudad de sangre, llena de mentira y de rapiña. La lectura de Nínive como figura de la ciudad imperial enemiga de Dios es tradicional y se apoya en el paralelo de Apocalipsis 18:24; no es una cita directa."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["1:2-3"],
+      "reason": "Declaración de los celos y la ira de Dios contra sus enemigos. Es un atributo del juicio divino que no tiene un tipo o antitipo específico en el Nuevo Testamento."
+    },
+    {
+      "passages": ["2:1-13"],
+      "reason": "Descripción del asedio y la caída de Nínive como juicio histórico. Aunque Nínive aparece en Jonás y Mateo 12:41, la caída de la ciudad no tiene un paralelo tipológico claro en el Nuevo Testamento."
+    },
+    {
+      "passages": ["3:5-19"],
+      "reason": "Continuación de la acusación contra Nínive (3:5-19), con su lamento y su condena. Es una denuncia concreta sin tipo bíblico identificable; el aspecto de ciudad sanguinaria se trata en la entrada anterior."
+    }
+  ]
+}

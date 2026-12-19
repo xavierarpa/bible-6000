@@ -1,0 +1,257 @@
+{
+  "book": "Num",
+  "prophecies": [
+    {
+      "id": "Num-11-16",
+      "title": "El Espíritu reposará sobre setenta ancianos",
+      "summary": "Dios anuncia a Moisés que descenderá a hablarle y que tomará del Espíritu que está sobre él para ponerlo sobre setenta ancianos, que le ayudarán a llevar la carga del pueblo.",
+      "passages": [
+        "11:16-17"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Num 11:24-26"
+      ]
+    },
+    {
+      "id": "Num-11-18",
+      "title": "Carne durante un mes entero",
+      "summary": "Ante la queja del pueblo, Dios anuncia que comerán carne no uno ni pocos días sino un mes completo, hasta hastiarse, y reta a Moisés a ver si su palabra se cumple.",
+      "passages": [
+        "11:18-20",
+        "11:23"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "Num 11:31-34"
+      ]
+    },
+    {
+      "id": "Num-14-21",
+      "title": "La generación incrédula morirá en el desierto",
+      "summary": "Tras rechazar la tierra, Dios jura que ninguno de los adultos censados la verá, salvo Caleb y Josué; el pueblo vagará cuarenta años, un año por cada día de exploración, y serán sus hijos quienes entren.",
+      "passages": [
+        "14:21-24",
+        "14:28-35",
+        "32:11-12"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "Num 14:36-38",
+        "Num 26:64-65",
+        "Josh 5:6",
+        "Josh 14:6-14"
+      ]
+    },
+    {
+      "id": "Num-14-41",
+      "title": "Derrota de la subida presuntuosa",
+      "summary": "Moisés advierte que el intento de conquistar la región montañosa sin el Señor fracasará y que caerán ante amalecitas y cananeos.",
+      "passages": [
+        "14:41-43"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "Num 14:44-45"
+      ]
+    },
+    {
+      "id": "Num-16-5",
+      "title": "Juicio sobre Coré y los rebeldes",
+      "summary": "Moisés anuncia que al día siguiente el Señor mostrará a quién ha escogido, y que la tierra abrirá su boca y tragará vivos a los rebeldes como prueba de que él fue enviado por Dios.",
+      "passages": [
+        "16:5-7",
+        "16:28-30"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel"
+      ],
+      "fulfillment": [
+        "Num 16:31-35"
+      ]
+    },
+    {
+      "id": "Num-17-5",
+      "title": "La vara del escogido florecerá",
+      "summary": "Dios anuncia que, de las doce varas depositadas ante el testimonio, brotará la del hombre que él elija, para acallar las murmuraciones contra Aarón.",
+      "passages": [
+        "17:5"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Num 17:8"
+      ]
+    },
+    {
+      "id": "Num-20-12",
+      "title": "Moisés y Aarón no entrarán en la tierra",
+      "summary": "Por no honrar a Dios en Meriba, Moisés y Aarón no introducirán al pueblo en la tierra: Aarón morirá en el monte Hor y Moisés, tras contemplar la tierra y vengar a Israel de Madián, será reunido con su pueblo.",
+      "passages": [
+        "20:12",
+        "20:24-26",
+        "27:12-14",
+        "31:2"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "personal"
+      ],
+      "fulfillment": [
+        "Num 20:27-28",
+        "Deut 34:1-5"
+      ]
+    },
+    {
+      "id": "Num-21-8",
+      "title": "La serpiente levantada que da vida",
+      "summary": "Dios manda poner una serpiente sobre un asta y promete que todo mordido que la mire vivirá, figura que Jesús aplica a su propia elevación en la cruz.",
+      "passages": [
+        "21:8"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Num 21:9",
+        "John 3:14-15"
+      ],
+      "note": "Se incluye como tipo mesiánico expresamente interpretado en el NT; el cumplimiento inmediato fue la curación en el desierto."
+    },
+    {
+      "id": "Num-21-34",
+      "title": "Og de Basán entregado en manos de Israel",
+      "summary": "Dios dice a Moisés que no tema a Og, porque ya lo ha entregado en su mano con todo su pueblo y su tierra, como a Sehón.",
+      "passages": [
+        "21:34"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "Num 21:35"
+      ]
+    },
+    {
+      "id": "Num-23-7",
+      "title": "Balaam bendice a Israel en lugar de maldecirlo",
+      "summary": "En sus tres primeros oráculos Balaam declara que Israel es un pueblo apartado e innumerable, que ningún encantamiento prevalecerá contra él, que se levantará como león contra sus enemigos y que su rey será mayor que Agag.",
+      "passages": [
+        "23:7-10",
+        "23:18-24",
+        "24:3-9"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "pacto"
+      ],
+      "fulfillment": [
+        "Josh 24:9-10",
+        "1Sam 15:8",
+        "2Sam 5:12"
+      ],
+      "note": "La fórmula final de 24:9 retoma la promesa a Abraham (Gn 12:3), que sigue vigente; el contenido predictivo del oráculo se cumplió en la conquista y la monarquía."
+    },
+    {
+      "id": "Num-24-14",
+      "title": "Una estrella saldrá de Jacob",
+      "summary": "Balaam anuncia para tiempos futuros a un gobernante de Israel, estrella y cetro, que aplastará a Moab, poseerá Edom y dominará sobre sus enemigos.",
+      "passages": [
+        "24:14-19"
+      ],
+      "status": "parcial",
+      "tags": [
+        "mesianica",
+        "segunda_venida",
+        "reino",
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "2Sam 8:2",
+        "2Sam 8:14"
+      ],
+      "note": "Hubo un cumplimiento parcial en David, que sometió a Moab y Edom; el dominio pleno del Mesías, la estrella resplandeciente de la mañana (Ap 22:16), sobre las naciones aguarda su segunda venida."
+    },
+    {
+      "id": "Num-24-20",
+      "title": "Fin de Amalec",
+      "summary": "Balaam declara que Amalec, primero entre las naciones, terminará en destrucción.",
+      "passages": [
+        "24:20"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "1Sam 15:7-8",
+        "1Chr 4:43"
+      ]
+    },
+    {
+      "id": "Num-24-21",
+      "title": "Los ceneos serán llevados por Asiria",
+      "summary": "Balaam anuncia que, aunque su morada parezca segura en la roca, los ceneos serán consumidos cuando Asiria los lleve cautivos.",
+      "passages": [
+        "24:21-22"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 15:29"
+      ],
+      "note": "Los ceneos vivían entre las tribus del norte y de Judá; su cautiverio se asocia a las deportaciones asirias."
+    },
+    {
+      "id": "Num-24-23",
+      "title": "Naves de Quitim contra Asiria y Éber",
+      "summary": "En su último oráculo Balaam anuncia que vendrán naves desde las costas de Chipre que afligirán a Asiria y a Éber, pero que también ellas perecerán para siempre.",
+      "passages": [
+        "24:23-24"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Se identifica tradicionalmente con las potencias occidentales (Grecia y luego Roma) que dominaron Mesopotamia y a los hebreos y después desaparecieron; Daniel 11:30 retoma la imagen de las naves de Quitim."
+    },
+    {
+      "id": "Num-25-11",
+      "title": "Pacto de sacerdocio perpetuo para Finees",
+      "summary": "Por su celo, Dios concede a Finees su pacto de paz: un sacerdocio perpetuo para él y su descendencia.",
+      "passages": [
+        "25:11-13"
+      ],
+      "status": "parcial",
+      "tags": [
+        "pacto"
+      ],
+      "fulfillment": [
+        "1Chr 6:4-15",
+        "Ezra 7:1-5"
+      ],
+      "note": "La línea de Finees ejerció el sumo sacerdocio, a través de Sadoc, hasta el exilio y después de él; el servicio de los hijos de Sadoc en el templo futuro (Ez 44:15) aún está pendiente."
+    }
+  ]
+}

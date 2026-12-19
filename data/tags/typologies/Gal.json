@@ -1,0 +1,51 @@
+{
+  "book": "Gal",
+  "typologies": [
+    {
+      "id": "gal-ismael-perseguidor",
+      "title": "Ismael, el hijo de la carne que persigue al hijo del Espíritu",
+      "type": "Persona",
+      "passages": ["4:29-30"],
+      "antitype": "La carne, que persigue a quien nace del Espíritu, y la expulsión de la esclava y su hijo, que no comparten la herencia con el hijo libre (Gal 4:29-30; cf. 5:17)",
+      "note": "Pablo no nombra a Ismael; la identificación viene de Gn 16 y 21 y del contexto de 4:22-23. La persecución alude a Gn 21:9 (Ismael se burlaba de Isaac). La lectura carne/Espíritu es interpretativa y alegórica de Pablo. Figura distinta de Agar (gal-agar-sara-dos-pactos)."
+    },
+    {
+      "id": "gal-agar-sara-dos-pactos",
+      "title": "Agar y Sara, dos pactos y dos Jerusalenes",
+      "type": "Persona",
+      "passages": ["4:24-26", "4:28-31"],
+      "antitype": "La Jerusalén de arriba, libre, madre de los hijos de la promesa, la Iglesia",
+      "note": "Pablo dice que el relato es una alegoría (Gen 16 y 21): Agar representa el pacto del monte Sinaí y la esclavitud; Sara, la Jerusalén de arriba. Pablo mismo usa el término alegórico, por lo que es lectura apostólica y no correspondencia directa del texto de Génesis."
+    },
+    {
+      "id": "gal-sinai-esclavitud",
+      "title": "El monte Sinaí, madre de esclavitud",
+      "type": "Lugar",
+      "passages": ["4:24-25"],
+      "antitype": "El pacto de la ley, que engendra esclavitud, en contraste con la libertad de la promesa (Gal 4:24-25)",
+      "note": "Pablo identifica Agar con el monte Sinaí, lugar de la ley. Es lectura alegórica del propio Pablo sobre Ex 19-20, no una correspondencia directa del texto de Génesis."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["3:8-9"],
+      "reason": "Bendición de Abraham para las naciones: la idea ya está en Gen.json ('La simiente de Abraham y la bendición a las naciones')."
+    },
+    {
+      "passages": ["3:13"],
+      "reason": "Cristo maldito por nosotros al ser colgado de un madero (Deut 21:23): ya recogido en Deut.json ('El colgado en el madero'), no se duplica."
+    },
+    {
+      "passages": ["3:16"],
+      "reason": "Argumento exegético sobre la 'simiente' singular (Gen 22:18) que apunta a Cristo; es interpretación de texto, no tipo."
+    },
+    {
+      "passages": ["3:23-25"],
+      "reason": "La ley como ayo o pedagogo que conduce a Cristo: metáfora pedagógica, no tipo de una realidad posterior."
+    },
+    {
+      "passages": ["4:26"],
+      "reason": "La Jerusalén de arriba es el antitipo ya recogido en gal-agar-sara-dos-pactos; no se duplica como figura aparte."
+    }
+  ]
+}

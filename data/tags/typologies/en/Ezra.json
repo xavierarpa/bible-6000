@@ -1,0 +1,49 @@
+{
+  "items": {
+    "ezra-zorobabel": {
+      "title": "Zerubbabel, governor of the Davidic line",
+      "antitype": "Christ, son of David, in whose genealogy Zerubbabel appears (Matt 1:12-13; Luke 3:27)",
+      "note": "Tradition: Zerubbabel, a descendant of David, rebuilds the altar and the temple as leader of the people who return. The New Testament mentions him only in the genealogies of Jesus (Matt 1:12-13; Luke 3:27); the typological reading of Zerubbabel as a figure of Christ is an interpretation from the Christian tradition."
+    },
+    "ezra-templo-reconstruido": {
+      "title": "The rebuilding of the temple",
+      "antitype": "Christ, the true temple, whose body is the place of God's presence (John 2:19-21)",
+      "note": "Explicit New Testament teaching: Jesus speaks of destroying and raising up the temple, referring to his body (John 2:21). The extension of the temple to the community of believers (1Cor 3:16) is a later application."
+    },
+    "ezra-altar-restaurado": {
+      "title": "The altar restored on its foundations",
+      "antitype": "Christ, the altar and sacrifice of the cross, through whom we have access to God (Heb 13:10; Heb 10:19-20)",
+      "note": "Jeshua and Zerubbabel set up the altar on its foundations, despite fear of the surrounding peoples, to offer burnt offerings according to the Law of Moses. Traditional reading."
+    },
+    "ezra-jesua-sumo-sacerdote": {
+      "title": "Jeshua, high priest who restores the priesthood",
+      "antitype": "Christ, the High Priest who lives forever to intercede (Heb 4:14-15; Zech 3:1-9)",
+      "note": "Jeshua, son of Jozadak, the high priest, restores the service of the temple. His Hebrew name is the same as Joshua and Jesus. Traditional reading."
+    },
+    "ezra-regreso-exilio": {
+      "title": "The decree that opens the return from exile",
+      "antitype": "The liberation of the captive people, fulfilled in the redemption of Christ (Luke 4:18-19; Isa 61:1)",
+      "note": "Cyrus's decree opens the return of the captives to Jerusalem. Traditional reading of the return as a figure of the liberation of those held captive."
+    },
+    "ezra-jerusalen-casa-dios": {
+      "title": "Jerusalem, where the house of God is built",
+      "antitype": "The heavenly Jerusalem and the Church, the house of God (Gal 4:26; Heb 12:22)",
+      "note": "Cyrus orders that the house of God be built in Jerusalem. It is an announcement of the holy city of the New Testament."
+    },
+    "ezra-escriba-ley": {
+      "title": "Ezra, a scribe who teaches the Law",
+      "antitype": "The teacher of the Word, who puts it into practice and teaches it (Matt 13:52; 2Tim 2:2)",
+      "note": "Ezra prepares his heart to study the Law, practice it, and teach its statutes. Traditional reading of the scribe as a model of the ministry of the Word."
+    },
+    "ezra-vasos-templo": {
+      "title": "The consecrated vessels of the temple",
+      "antitype": "The vessels consecrated to the service of God, and the Church as vessels for honor (2Tim 2:20-21)",
+      "note": "Ezra weighs the silver, the gold, and the utensils of the temple to hand them over to the priests. Traditional reading."
+    },
+    "ezra-intercesor-confesion": {
+      "title": "Ezra, intercessor who confesses the sin of the people",
+      "antitype": "The believer who intercedes for the people, a figure of the mediator who bears our sin (Dan 9:20; 1John 1:9)",
+      "note": "Ezra identifies himself with the sin of the people in his prayer. Traditional reading; the parallel with Christ as mediator is of a general type."
+    }
+  }
+}

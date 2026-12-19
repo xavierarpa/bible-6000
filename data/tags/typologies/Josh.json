@@ -1,0 +1,151 @@
+{
+  "book": "Josh",
+  "typologies": [
+    {
+      "id": "josh-josue-jesus",
+      "title": "Josué, sucesor de Moisés que introduce al pueblo",
+      "type": "Persona",
+      "passages": ["1:1-2", "1:5-6"],
+      "antitype": "Jesús, que lleva a su pueblo al verdadero reposo (Heb 4:8; Mt 1:21)",
+      "note": "El nombre hebreo Josué (Yehoshua) es el mismo que Jesús. Dios le promete estar con él como estuvo con Moisés, y él introduce al pueblo en la tierra prometida."
+    },
+    {
+      "id": "josh-cordon-escarlata",
+      "title": "El cordón de grana en la ventana de Rahab",
+      "type": "Objeto",
+      "passages": ["2:18", "2:21"],
+      "antitype": "La sangre de Cristo, que salva a quien confía en ella (Heb 11:31; Mt 1:5; Ef 2:13)",
+      "note": "Rahab salva a su familia atando un cordón de grana en la ventana, señal de protección para quienes permanecen dentro de la casa."
+    },
+    {
+      "id": "josh-cruce-jordan",
+      "title": "El cruce del Jordán sobre tierra seca",
+      "type": "Evento",
+      "passages": ["3:14-17", "4:23"],
+      "antitype": "El paso por las aguas de la muerte y la resurrección, es decir, el bautismo (Rom 6:3-4; 1 Cor 10:1-2)",
+      "note": "El arca va delante y las aguas se detienen. Dios hace con el Jordán lo que hizo con el mar Rojo, y el pueblo pasa a una vida nueva."
+    },
+    {
+      "id": "josh-jericho-muros",
+      "title": "La caída de los muros de Jericó",
+      "type": "Lugar",
+      "passages": ["6:20"],
+      "antitype": "La victoria de Cristo sobre el poder del pecado y del enemigo, obtenida por la fe (Heb 11:30; 1 Jn 5:4)",
+      "note": "La ciudad cae por la fe y no por la fuerza militar. Hebreos 11:30 presenta su caída como un acto de fe."
+    },
+    {
+      "id": "josh-ciudades-refugio",
+      "title": "Las ciudades de refugio",
+      "type": "Lugar",
+      "passages": ["20:2-6"],
+      "antitype": "Cristo, nuestro refugio frente al juicio, al que huimos para tener esperanza (Heb 6:18)",
+      "note": "Quien mata sin intención huye a una ciudad de refugio para escapar del vengador de la sangre. Hebreos 6:18 describe a los creyentes huyendo a la esperanza puesta delante de ellos."
+    },
+    {
+      "id": "josh-reposo",
+      "title": "El reposo que Dios da a su pueblo",
+      "type": "Lugar",
+      "passages": ["21:44-45"],
+      "antitype": "El reposo que Cristo da al pueblo de Dios (Heb 4:8-9; Mt 11:28)",
+      "note": "Dios da reposo a Israel y ninguna promesa falla. Hebreos 4:8-9 muestra que este reposo apuntaba a un descanso mayor que queda para el pueblo de Dios."
+    },
+    {
+      "id": "josh-arca-jordan",
+      "title": "El arca que va delante en el Jordán",
+      "type": "Objeto",
+      "passages": ["3:3-4"],
+      "antitype": "Cristo, que va delante de nosotros por la muerte hasta el reposo (Heb 6:19-20)",
+      "note": "El arca del pacto va delante del pueblo para mostrar el camino que no habían recorrido antes."
+    },
+    {
+      "id": "josh-circuncision-gilgal",
+      "title": "La segunda circuncisión en Gilgal",
+      "type": "Institución",
+      "passages": ["5:2-9"],
+      "antitype": "La circuncisión de Cristo, que quita el cuerpo de la carne (Col 2:11-13)",
+      "note": "Josué circuncida a la nueva generación en Gilgal, y Dios quita el oprobio de Egipto de sobre ellos."
+    },
+    {
+      "id": "josh-pascua-gilgal",
+      "title": "La Pascua en Gilgal y el fin del maná",
+      "type": "Institución",
+      "passages": ["5:10-12"],
+      "antitype": "Cristo, el pan verdadero del cielo, que reemplaza al maná (Jn 6:32-35)",
+      "note": "Celebran la Pascua en Gilgal, comen del fruto de la tierra y el maná cesa. Así termina el sustento del desierto."
+    },
+    {
+      "id": "josh-rahab-fe",
+      "title": "Rahab, la extranjera que confiesa al Dios de Israel y habita en medio de Israel",
+      "type": "Persona",
+      "passages": ["2:11-13", "6:25"],
+      "antitype": "Rahab, gentil salvada por la fe e incorporada al pueblo de Dios (Heb 11:31; Mt 1:5)",
+      "note": "Rahab confiesa que Jehová es Dios arriba en el cielo y abajo en la tierra, y pide misericordia para su familia."
+    },
+    {
+      "id": "josh-achan-adan",
+      "title": "Achán, cuyo pecado trae el juicio sobre toda la comunidad",
+      "type": "Persona",
+      "passages": ["7:1", "7:24-26"],
+      "antitype": "Adán, cuya transgresión trajo el pecado y la muerte sobre todos (Rom 5:12-19; 1 Cor 15:22)",
+      "note": "Un solo hombre toma lo que estaba consagrado al SEÑOR y, aunque el pecado es de uno, la ira recae sobre todo Israel. Lectura tipológica interpretativa, no explícita en el NT."
+    },
+    {
+      "id": "josh-rey-ai-madero",
+      "title": "El rey de Ai colgado de un árbol",
+      "type": "Persona",
+      "passages": ["8:29", "10:26"],
+      "antitype": "Cristo colgado en el madero, maldito por nosotros (Gal 3:13; Dt 21:23)",
+      "note": "Josué cuelga al rey de Ai de un árbol hasta la noche y luego lo sepulta bajo un montón de piedras. Pablo aplica a Cristo la maldición de quien cuelga de un madero (Dt 21:23, citado en Gal 3:13)."
+    },
+    {
+      "id": "josh-piedras-gilgal",
+      "title": "Las doce piedras del Jordán levantadas en Gilgal",
+      "type": "Objeto",
+      "passages": ["4:9", "4:20-21"],
+      "antitype": "La Iglesia, piedras vivas edificadas como casa espiritual sobre el fundamento de los apóstoles (1 Pe 2:5; Ef 2:20; Ap 21:14)",
+      "note": "Las doce piedras sacadas del río son memorial para las generaciones futuras. Lectura tipológica interpretativa, a partir de la imagen de las piedras vivas del NT."
+    },
+    {
+      "id": "josh-piedra-siquem",
+      "title": "La gran piedra testigo bajo la encina de Siquem",
+      "type": "Objeto",
+      "passages": ["24:26-27"],
+      "antitype": "Cristo, la piedra angular desechada por los constructores y puesta por fundamento (Sal 118:22; Mt 21:42; 1 Pe 2:6-8)",
+      "note": "Josué levanta una gran piedra que da testimonio contra el pueblo si niega a su Dios. Tipología interpretativa, a partir de la imagen de la piedra en el NT."
+    },
+    {
+      "id": "josh-altar-testigo",
+      "title": "El altar testigo junto al Jordán",
+      "type": "Objeto",
+      "passages": ["22:28"],
+      "antitype": "Cristo, el verdadero altar, cuyo sacrificio es la realidad que las figuras anunciaban (Heb 13:10; Heb 8:5)",
+      "note": "Las tribus al este del Jordán levantan una réplica del altar del SEÑOR como testigo, no para ofrecer sacrificios. Hebreos habla de los sacrificios de la ley como copia y sombra de lo celestial, y describe a Cristo como el altar verdadero."
+    },
+    {
+      "id": "josh-pies-sobre-cuellos",
+      "title": "Los capitanes que ponen sus pies sobre el cuello de los reyes",
+      "type": "Evento",
+      "passages": ["10:24-25"],
+      "antitype": "Cristo, que reina hasta poner a todos sus enemigos bajo sus pies (1 Cor 15:25; Heb 10:12-13; Ef 1:22)",
+      "note": "Josué ordena a sus capitanes poner los pies sobre el cuello de los cinco reyes vencidos. El Salmo 110:1, citado en Heb 10:13, anuncia el dominio del Mesías sobre sus enemigos."
+    },
+    {
+      "id": "josh-gabaonitas-casa-dios",
+      "title": "Los gabaonitas, siervos en la casa de Dios tras una alianza de paz",
+      "type": "Persona",
+      "passages": ["9:23", "9:27"],
+      "antitype": "Los gentiles que, por la alianza de paz, sirven en la casa de Dios y en el altar (Ef 2:12-13; Is 56:6-7)",
+      "note": "Los gabaonitas, extranjeros del pueblo heveo, quedan con vida por el juramento de paz y sirven como leñadores y aguadores en la casa de Dios. Lectura tipológica de la inclusión de los gentiles, en la línea de Rahab."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["5:13-15"],
+      "reason": "Es una teofanía, el Capitán del ejército del SEÑOR se aparece a Josué; no es una tipología."
+    },
+    {
+      "passages": ["10:12-14"],
+      "reason": "El sol que se detiene es un milagro de la batalla de Gabaón, sin una relación tipológica clara con Cristo o la Iglesia."
+    }
+  ]
+}

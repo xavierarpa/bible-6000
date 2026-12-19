@@ -1,0 +1,79 @@
+{
+  "items": {
+    "judg-otniel": {
+      "title": "Othniel, a deliverer filled with the Spirit",
+      "antitype": "Jesus, anointed with the Spirit to set captives free (Luke 4:18; Acts 10:38)",
+      "note": "Traditional typology, not explicitly taught in the NT. Othniel is the first judge: God raises up a deliverer and the Spirit of the LORD comes upon him. The parallel with Jesus anointed by the Spirit is a Christian reading, not a direct quotation."
+    },
+    "judg-vellon-gedeon": {
+      "title": "Gideon's fleece, wet in the midst of dryness",
+      "antitype": "The dew of the Spirit upon a dry land (Ps 72:6 as an Old Testament echo)",
+      "note": "Traditional typology, with no direct basis in the NT. Gideon asks that only the fleece be wet and then that only the ground be wet; reading it as grace descending on dry land is interpretive and should be presented as such."
+    },
+    "judg-sansón-nazareo": {
+      "title": "Samson, a Nazirite who begins the deliverance",
+      "antitype": "Jesus, conceived by the work of the Spirit to save his people (Luke 1:31-35; Matt 1:21)",
+      "note": "Traditional typology. The angel announces that the child \"will begin to deliver Israel,\" and then the Spirit of the LORD comes upon Samson with power. Hebrews 11:32 names Samson only among the heroes of faith, without explicit typology."
+    },
+    "judg-sansón-muerte": {
+      "title": "The death of Samson, who defeats more than in life",
+      "antitype": "The cross as victory over enemy powers (Col 2:15)",
+      "note": "Traditional typology, weaker than the previous ones. Samson kills more enemies in his death than in his life. Colossians 2:15 speaks of Christ disarming the powers at the cross, but does not mention Samson."
+    },
+    "judg-gedeon-llamado": {
+      "title": "Gideon, called by the LORD who goes with him",
+      "antitype": "Christ, sent by the Father and accompanied by him in his work (John 8:29); Gideon appears among the heroes of faith (Heb 11:32)",
+      "note": "Christian tradition. The angel tells him \"The LORD is with you, mighty warrior\" and God promises him victory over Midian."
+    },
+    "judg-altar-jehova-paz": {
+      "title": "The altar \"The LORD is peace\"",
+      "antitype": "Christ, our peace, who reconciles us to God (Eph 2:14; Rom 5:1)",
+      "note": "Gideon builds an altar and gives it that name. Applying it to Christ is traditional; the NT does not mention this altar."
+    },
+    "judg-victoria-trescientos": {
+      "title": "The victory with three hundred men",
+      "antitype": "The victory of Christ by the power of God and not by human strength (2 Cor 12:9)",
+      "note": "God reduces the army to three hundred men so that the victory is his work, and the enemy destroys itself (7:22). Traditional reading."
+    },
+    "judg-angel-manoa": {
+      "title": "The angel of the LORD who appears to Manoah",
+      "antitype": "The preexistent Christ, whose name is \"Wonderful\" (Isa 9:6) and who ascends in the flame of the sacrifice (Acts 1:9)",
+      "note": "Traditional Christian reading of the christophanies of the angel of the LORD. Asked his name, he answers that it is \"beyond understanding\" (13:18), a Hebrew word related to the one in Isa 9:6, and he ascends in the flame of the altar (13:20). The identification with Christ is interpretive; the NT does not cite it."
+    },
+    "judg-ehud-espada": {
+      "title": "Ehud, who strikes the king with a double-edged sword and says he brings a message from God",
+      "antitype": "Christ, the deliverer who strikes the enemy with the Word of God, the double-edged sword (Heb 4:12; Rev 19:15)",
+      "note": "Christian tradition. Ehud, who is left-handed, carries a double-edged sword a cubit long (3:16) and tells the king he brings a message from God (3:20). Hebrews 4:12 calls the Word \"sharper than any double-edged sword.\" The correspondence is interpretive."
+    },
+    "judg-jefte-rechazado": {
+      "title": "Jephthah, the rejected son who returns to deliver his people",
+      "antitype": "Christ, rejected by his own and who afterward delivers them and is their head (John 1:11; Isa 53:3)",
+      "note": "Christian tradition. His brothers drive him out of his father's house (11:2), and when Gilead needs him they make him their leader (11:11). The parallel with the rejected Messiah is traditional; the NT names Jephthah only in Heb 11:32."
+    },
+    "judg-samson-entregado": {
+      "title": "Samson bound and handed over to the Philistines by the men of Judah",
+      "antitype": "Christ, handed over by his own to his enemies without resisting (John 18:12; Matt 27:2)",
+      "note": "Christian tradition. The men of Judah bind Samson with new ropes to hand him over to the Philistines (15:11-13), and he lets himself be bound. The likeness is partial: Samson is set free by the Spirit of the LORD (15:14)."
+    },
+    "judg-leon-panal": {
+      "title": "The lion killed by Samson and the honeycomb in its carcass",
+      "antitype": "Christ, who defeats the roaring lion and from whose death life and sweetness come (1 Pet 5:8; 1 Cor 15:54-57)",
+      "note": "Christian tradition. Samson tears a lion apart with the strength of the Spirit (14:6) and later finds honey in its carcass (14:8-9). His riddle speaks of what comes out of the eater and of the sweet that came out of the strong (14:14). The relation to Christ's death that gives life is interpretive."
+    },
+    "judg-agua-lehi": {
+      "title": "The water that bursts from the hollow at Lehi for the thirsty Samson",
+      "antitype": "Christ, the spiritual rock that gives the water of life (1 Cor 10:4; John 7:37-38)",
+      "note": "Christian tradition. Samson cries out to the LORD, and God opens the hollow at Lehi so that water comes out (15:19). Paul applies to Christ the rock that gave water in the wilderness (1 Cor 10:4). The link with Lehi is interpretive."
+    },
+    "judg-puertas-gaza": {
+      "title": "Samson rises at midnight and carries off the gates of Gaza",
+      "antitype": "Christ, who rises by night and overcomes the gates of death (Matt 16:18; 1 Cor 15:4)",
+      "note": "Traditional patristic reading. His enemies wait for dawn to kill him (16:2), but at midnight he tears up the city gates and carries them to the hilltop facing Hebron (16:3). Matthew 16:18 speaks of the gates of Hades. The link is interpretive."
+    },
+    "judg-vasijas-gedeon": {
+      "title": "Gideon's broken jars that let the light of the torches show",
+      "antitype": "The Church, a clay jar that holds the treasure and lets God's light shine out (2 Cor 4:6-7)",
+      "note": "Christian tradition. Each soldier carries a jar with a torch inside, and when the jars are broken the light appears (7:16-20). Paul calls believers \"clay jars\" who hold the treasure of God's light (2 Cor 4:6-7). The correspondence is interpretive."
+    }
+  }
+}

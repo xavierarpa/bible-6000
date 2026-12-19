@@ -1,0 +1,71 @@
+{
+  "book": "Hab",
+  "typologies": [
+    {
+      "id": "hab-ungido-salvador",
+      "title": "El ungido que sale a salvar",
+      "type": "Persona",
+      "passages": ["3:13"],
+      "antitype": "Cristo, el Ungido que sale a salvar a su pueblo (Hch 4:26-27; Lc 4:18-21)",
+      "note": "Habacuc describe a Dios saliendo en juicio y salvación para librar a su ungido. La tradición cristiana lee en el 'ungido' al Mesías, cumplido en Jesús, el Cristo (ungido), que salva a los suyos."
+    },
+    {
+      "id": "hab-justo-vive-por-fe",
+      "title": "El justo que vive por su fe",
+      "type": "Persona",
+      "passages": ["2:3-4"],
+      "antitype": "La iglesia, que vive por la fe mientras espera la venida del que ha de venir (Ro 1:17; Gá 3:11; He 10:37-38)",
+      "note": "Dios manda esperar la visión aunque tarde, y declara que el justo vivirá por su fe. El Nuevo Testamento aplica este principio a la vida del creyente y de la comunidad que espera al Señor."
+    },
+    {
+      "id": "hab-conocimiento-de-la-gloria",
+      "title": "La tierra llena del conocimiento de la gloria de Jehová",
+      "type": "Lugar",
+      "passages": ["2:14"],
+      "antitype": "La iglesia extendida por el mundo para anunciar la gloria de Dios (Hch 1:8; Ro 15:9-12)",
+      "note": "La promesa de que la tierra se llenará del conocimiento de la gloria de Jehová se cumple en la expansión del evangelio entre las naciones. Es más una profecía cumplida que un tipo estricto, por eso se incluye con cautela."
+    },
+    {
+      "id": "hab-templo-santo",
+      "title": "El santo templo donde Jehová habita",
+      "type": "Lugar",
+      "passages": ["2:20"],
+      "antitype": "Cristo, el templo que sería levantado tras ser destruido, y la iglesia, morada de Dios por el Espíritu (Jn 2:19-21; 1 Co 3:16; Ef 2:21-22)",
+      "note": "Habacuc declara que Jehová está en su santo templo y que toda la tierra debe callar ante él. Jesús habla de su cuerpo como templo, y Pablo aplica la imagen a la iglesia."
+    },
+    {
+      "id": "hab-dios-aplasta-la-cabeza-del-impio",
+      "title": "Dios que aplasta la cabeza del impío en la victoria de su salvación",
+      "type": "Evento",
+      "passages": ["3:13"],
+      "antitype": "La victoria de Cristo sobre el enemigo que aplasta la cabeza de la serpiente (Gn 3:15; Ro 16:20; He 2:14)",
+      "note": "Habacuc describe a Dios que sale para salvar a su pueblo y aplasta la cabeza de la casa del impío. La lectura de esta victoria como eco del protoevangelio de Génesis 3:15 es tradicional; Pablo promete que el Dios de paz aplastará a Satanás bajo los pies de los creyentes."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["1:2-4"],
+      "reason": "Lamento del profeta por la violencia y la injusticia en Judá. Es una queja histórica sin paralelo tipológico identificable en el Nuevo Testamento."
+    },
+    {
+      "passages": ["1:12-17"],
+      "reason": "Pregunta sobre el uso de Babilonia como instrumento de juicio. Su sentido es el de la providencia divina en la historia de Israel, sin figura tipológica clara."
+    },
+    {
+      "passages": ["3:6-12"],
+      "reason": "Descripción poética de una teofanía con imágenes cósmicas (montes, ríos, sol y luna). Leerla alegóricamente sería arbitrario, pues el texto no ofrece un tipo que el Nuevo Testamento retome."
+    },
+    {
+      "passages": ["3:17-19"],
+      "reason": "Confesión personal de gozo en Jehová en medio de la escasez. Es una expresión de fe del profeta sin figura tipológica definida en el resto de la Escritura."
+    },
+    {
+      "passages": ["1:5"],
+      "reason": "Mandato de mirar entre las naciones a una obra que no se creerá. Hechos 13:41 lo cita en la predicación de Pablo como advertencia; es una cita aplicada a otra situación, no una figura tipológica."
+    },
+    {
+      "passages": ["3:3"],
+      "reason": "Descripción de Dios que viene desde Temán y el monte de Parán. Es parte de la teofanía de 3:3-15 y su lugar geográfico no tiene un tipo neotestamentario específico."
+    }
+  ]
+}

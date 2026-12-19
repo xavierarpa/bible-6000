@@ -1,0 +1,173 @@
+{
+  "book": "Hos",
+  "prophecies": [
+    {
+      "id": "Hos-1-4",
+      "title": "Jezreel, Lo-ruhama y Lo-ammi: fin del reino de Israel",
+      "summary": "Los nombres de los hijos de Oseas anuncian el castigo de la casa de Jehú por la sangre de Jezreel, el fin del reino del norte y que Dios dejará de compadecerse de Israel y de llamarlo su pueblo.",
+      "passages": [
+        "1:4-6",
+        "1:9"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "personal"
+      ],
+      "fulfillment": [
+        "2Kgs 15:8-12",
+        "2Kgs 17:5-6"
+      ],
+      "note": "La dinastía de Jehú terminó con el asesinato de Zacarías (c. 752 a. C.) y el reino del norte cayó ante Asiria en 722 a. C."
+    },
+    {
+      "id": "Hos-1-7",
+      "title": "Judá salvada sin arco ni espada",
+      "summary": "Dios tendrá compasión de Judá y la librará por su propio poder, no mediante armas, caballos ni ejércitos.",
+      "passages": [
+        "1:7"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "fulfillment": [
+        "2Kgs 19:32-36"
+      ],
+      "note": "Cumplida cuando el ángel del Señor destruyó al ejército de Senaquerib ante Jerusalén (701 a. C.)."
+    },
+    {
+      "id": "Hos-1-10",
+      "title": "Restauración: 'Pueblo mío' y unión de Israel y Judá",
+      "summary": "Los que fueron llamados 'no pueblo mío' serán llamados hijos del Dios viviente; Israel y Judá se reunirán bajo un solo jefe, Dios los desposará para siempre, traerá paz a la tierra y los hará volver de Egipto y Asiria para sanarlos y hacerlos florecer.",
+      "passages": [
+        "1:10-2:1",
+        "2:14-23",
+        "11:10-11",
+        "14:4-7"
+      ],
+      "status": "parcial",
+      "tags": [
+        "restauracion_israel",
+        "pacto",
+        "reino",
+        "ultimos_tiempos",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "Rom 9:25-26",
+        "1Pet 2:10"
+      ],
+      "note": "Pablo y Pedro aplican 1:10 y 2:23 a la inclusión de los gentiles en la iglesia, pero la reunión de Israel y Judá bajo un solo jefe, la abolición de la guerra en la tierra y el desposorio definitivo esperan el reino futuro."
+    },
+    {
+      "id": "Hos-2-2",
+      "title": "Juicio y destierro del reino del norte",
+      "summary": "Por su idolatría, Israel será despojado de sus cosechas y fiestas, sus becerros y altares serán destruidos, sus reyes cortados, y el pueblo será llevado a Asiria y dispersado entre las naciones.",
+      "passages": [
+        "2:2-13",
+        "4:3-10",
+        "4:19",
+        "5:1-9",
+        "5:11",
+        "7:12-13",
+        "7:16",
+        "8:3-10",
+        "8:13",
+        "9:2-17",
+        "10:2-8",
+        "10:10",
+        "10:13-15",
+        "11:5-7",
+        "12:11",
+        "12:14",
+        "13:3",
+        "13:7-8",
+        "13:15-16"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 15:29",
+        "2Kgs 17:1-23"
+      ],
+      "note": "Cumplido en las campañas asirias y la caída de Samaria en 722 a. C. Jesús y Apocalipsis retoman la imagen de 10:8 ('cubridnos', Lc 23:30; Ap 6:16) para juicios posteriores, sin que eso cree una profecía distinta aquí."
+    },
+    {
+      "id": "Hos-3-4",
+      "title": "Muchos días sin rey, luego vuelta a David en los últimos días",
+      "summary": "Israel vivirá mucho tiempo sin rey, sin sacrificio y sin ídolos; después, en su aflicción, buscará al Señor y a David su rey en los últimos días.",
+      "passages": [
+        "3:4-5",
+        "5:15"
+      ],
+      "status": "parcial",
+      "tags": [
+        "restauracion_israel",
+        "mesianica",
+        "ultimos_tiempos",
+        "reino"
+      ],
+      "note": "La primera parte se cumple desde el exilio y sobre todo desde el año 70 d. C.; la conversión nacional de Israel al Mesías, hijo de David, sigue pendiente (cf. Zac 12:10; Rom 11:26)."
+    },
+    {
+      "id": "Hos-5-10",
+      "title": "Juicio sobre Judá",
+      "summary": "Judá también será castigada: Dios derramará su ira sobre sus príncipes, será como carcoma para ella y enviará fuego sobre sus ciudades fortificadas.",
+      "passages": [
+        "5:10",
+        "5:12-14",
+        "6:11",
+        "8:14",
+        "12:2"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_israel",
+        "exilio"
+      ],
+      "fulfillment": [
+        "2Kgs 18:13",
+        "2Kgs 25:8-11"
+      ],
+      "note": "Cumplido en la invasión de Senaquerib (701 a. C.) y en la destrucción babilónica de Jerusalén (586 a. C.)."
+    },
+    {
+      "id": "Hos-11-1",
+      "title": "De Egipto llamé a mi hijo",
+      "summary": "Dios recuerda que llamó a su hijo Israel desde Egipto; Mateo ve en este hecho un anticipo del regreso de Jesús niño desde Egipto.",
+      "passages": [
+        "11:1"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 2:14-15"
+      ],
+      "note": "En Oseas es un recuerdo histórico del éxodo; se incluye porque el NT lo cita como cumplido tipológicamente en Cristo."
+    },
+    {
+      "id": "Hos-13-14",
+      "title": "Rescate del poder de la muerte",
+      "summary": "Dios redimirá a su pueblo del Seol y de la muerte, y desafía a la muerte preguntando dónde están su plaga y su aguijón.",
+      "passages": [
+        "13:14"
+      ],
+      "status": "puede_cumplirse",
+      "tags": [
+        "ultimos_tiempos",
+        "iglesia"
+      ],
+      "fulfillment": [
+        "1Cor 15:54-55"
+      ],
+      "note": "Pablo afirma que esta palabra se cumplirá cuando los creyentes resuciten y sean transformados, lo que en el marco futurista ocurre en el arrebatamiento, considerado inminente. En su contexto inmediato algunos leen el versículo como amenaza retórica."
+    }
+  ]
+}

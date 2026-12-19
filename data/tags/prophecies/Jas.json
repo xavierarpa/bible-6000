@@ -1,0 +1,23 @@
+{
+  "book": "Jas",
+  "prophecies": [
+    {
+      "id": "Jas-5-1",
+      "title": "Miserias que vendrán sobre los ricos opresores",
+      "summary": "Los ricos que acumularon en los últimos días y defraudaron a sus obreros lloren, porque les sobrevendrán desgracias y su propia riqueza testificará contra ellos.",
+      "passages": ["5:1-6"],
+      "status": "no_cumplida",
+      "tags": ["ultimos_tiempos"],
+      "note": "Algunos ven un cumplimiento parcial en la ruina de la aristocracia judía en la guerra de 66-70 d. C.; el juicio pleno se asocia a la venida del Señor (5:7-9)."
+    },
+    {
+      "id": "Jas-5-7",
+      "title": "La venida del Señor está cerca",
+      "summary": "Los creyentes deben esperar con paciencia, como el labrador, porque la venida del Señor se acerca y el Juez ya está a la puerta.",
+      "passages": ["5:7-9"],
+      "status": "puede_cumplirse",
+      "tags": ["segunda_venida"],
+      "note": "Presentada como inminente; en el marco pretribulacional el encuentro con los creyentes puede ocurrir en cualquier momento."
+    }
+  ]
+}

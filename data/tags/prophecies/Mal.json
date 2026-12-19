@@ -1,0 +1,85 @@
+{
+  "book": "Mal",
+  "prophecies": [
+    {
+      "id": "Mal-1-4",
+      "title": "Edom no podrá reconstruirse",
+      "summary": "Aunque Edom intente reedificar sus ruinas, Dios las derribará y será llamado tierra de impiedad.",
+      "passages": [
+        "1:4-5"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "juicio_naciones"
+      ],
+      "note": "Los nabateos desplazaron a Edom, y los idumeos desaparecieron como pueblo tras el siglo I."
+    },
+    {
+      "id": "Mal-1-11",
+      "title": "El nombre del Señor grande entre las naciones",
+      "summary": "Desde oriente hasta occidente se ofrecerá incienso y ofrenda pura al nombre del Señor en todo lugar.",
+      "passages": [
+        "1:11"
+      ],
+      "status": "en_curso",
+      "tags": [
+        "iglesia",
+        "reino"
+      ],
+      "note": "En curso con la adoración de los gentiles mediante el evangelio (John 4:21-23); su plenitud llegará con el reino."
+    },
+    {
+      "id": "Mal-3-1",
+      "title": "El mensajero que prepara el camino",
+      "summary": "Dios enviará a su mensajero delante de Él, y luego el Señor, el mensajero del pacto, vendrá de repente a su templo.",
+      "passages": [
+        "3:1"
+      ],
+      "status": "cumplida",
+      "tags": [
+        "mesianica",
+        "primera_venida"
+      ],
+      "fulfillment": [
+        "Matt 11:10",
+        "Mark 1:2",
+        "Luke 7:27",
+        "Luke 2:22-32"
+      ]
+    },
+    {
+      "id": "Mal-3-2",
+      "title": "El día de su venida como fuego de fundidor",
+      "summary": "Nadie podrá resistir su venida: purificará a los levitas, juzgará a los malvados, apartará a los que le temen como su tesoro y el día ardiente consumirá a los soberbios mientras sale el sol de justicia.",
+      "passages": [
+        "3:2-5",
+        "3:17-4:3"
+      ],
+      "status": "no_cumplida",
+      "tags": [
+        "segunda_venida",
+        "ultimos_tiempos",
+        "mesianica"
+      ]
+    },
+    {
+      "id": "Mal-4-5",
+      "title": "Elías vendrá antes del día del Señor",
+      "summary": "Antes del día grande y terrible, Dios enviará al profeta Elías para volver el corazón de padres e hijos.",
+      "passages": [
+        "4:5-6"
+      ],
+      "status": "parcial",
+      "tags": [
+        "ultimos_tiempos",
+        "personal"
+      ],
+      "fulfillment": [
+        "Luke 1:17",
+        "Matt 11:14",
+        "Matt 17:10-13"
+      ],
+      "note": "Juan el Bautista vino en el espíritu de Elías; Jesús también anunció que Elías vendrá a restaurarlo todo, y muchos esperan un cumplimiento futuro (Rev 11:3-6)."
+    }
+  ]
+}

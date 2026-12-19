@@ -1,0 +1,171 @@
+{
+  "book": "Luke",
+  "typologies": [
+    {
+      "id": "luke-sombra-espiritu",
+      "title": "El Espíritu y la sombra del Altísimo",
+            "type": "Objeto",
+      "passages": ["1:35"],
+      "antitype": "El Espíritu Santo que concibe al Hijo y lo hace Hijo de Dios (Mt 1:18-20)",
+      "note": "La sombra del Altísimo recuerda la nube que cubre el tabernáculo y la gloria del Señor que lo llena (Éx 40:34-35). La relación es una lectura tipológica, no una cita explícita de Lucas."
+    },
+    {
+      "id": "luke-exodo-jerusalen",
+      "title": "El éxodo que Jesús cumplirá en Jerusalén",
+            "type": "Evento",
+      "passages": ["9:31"],
+      "antitype": "Cristo, que lleva a cabo la liberación definitiva en su muerte y resurrección (1 Cor 5:7; Lc 22:7)",
+      "note": "Moisés y Elías hablan de su 'partida'. En griego la palabra es éxodo. Lucas presenta la cruz como la salida de Jesús, en paralelo con el gran éxodo de Israel."
+    },
+    {
+      "id": "luke-paraiso-restaurado",
+      "title": "Paraíso, el jardín restaurado",
+            "type": "Lugar",
+      "passages": ["23:43"],
+      "antitype": "Cristo, que abre de nuevo el paraíso al creyente (Ap 2:7)",
+      "note": "La palabra 'paraíso' ecoa el jardín del Edén (Gén 2:8-9) y el árbol de la vida. Lectura tipológica; Lucas no lo cita explícitamente del Génesis."
+    },
+    {
+      "id": "luke-adan-genealogia",
+      "title": "Adán, hijo de Dios en la genealogía",
+      "type": "Persona",
+      "passages": ["3:38"],
+      "antitype": "Cristo, el último Adán, Hijo de Dios que restaura lo perdido (1 Co 15:45; Ro 5:14)",
+      "note": "Lucas remonta la genealogía de Jesús hasta Adán, hijo de Dios, y no solo hasta Abraham como Mateo."
+    },
+    {
+      "id": "luke-david-trono",
+      "title": "David y el trono que recibirá el Hijo",
+      "type": "Persona",
+      "passages": ["1:32"],
+      "antitype": "Cristo, Hijo de David que reina para siempre sobre el trono de su padre (Hch 2:29-31; Lc 1:69)",
+      "note": "El ángel anuncia que el Señor dará a Jesús el trono de David su padre. Lucas une el reinado del Hijo con la promesa hecha a David."
+    },
+    {
+      "id": "luke-samuel-nino-templo",
+      "title": "El niño Samuel que crecía delante del Señor en el templo",
+      "type": "Persona",
+      "passages": ["2:40", "2:52"],
+      "antitype": "Jesús, niño que crece en sabiduría y gracia y está en la casa de su Padre (Lc 2:49; Heb 2:17)",
+      "note": "Lucas usa un paralelo verbal con 1 Samuel 2:26, donde Samuel crecía en estatura y en gracia delante del Señor y de los hombres. Ambos niños quedan ligados al templo. Lucas no cita 1 Samuel; la lectura de Samuel como figura de Cristo es tradicional."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["2:23"],
+      "reason": "La consagración del primogénito (Éx 13:2) es citada por Lucas como cumplimiento de la ley; es mandato, no tipo explícito."
+    },
+    {
+      "passages": ["4:1-13"],
+      "reason": "Los cuarenta días y las tentaciones en el desierto ya están en deut-cuarenta-anos (ver Mt 4:1-11)."
+    },
+    {
+      "passages": ["5:14"],
+      "reason": "Mandato de purificación de Moisés (Lev 14); instrucción ritual sin tipo explícito."
+    },
+    {
+      "passages": ["1:76", "7:27"],
+      "reason": "El profeta del Altísimo que prepara el camino (Mal 3:1) ya está en mal-mensajero-del-pacto."
+    },
+    {
+      "passages": ["2:4-7"],
+      "reason": "Belén, ciudad de David (Miq 5:2), ya está en mic-belen-nacimiento."
+    },
+    {
+      "passages": ["3:4-6"],
+      "reason": "Cita de Isaías 40:3-5 que cumple la profecía sobre Juan; no es tipología."
+    },
+    {
+      "passages": ["9:54-55"],
+      "reason": "Propuesta de hacer caer fuego del cielo como Elías (2 Re 1:10-12); Jesús los reprende, no es tipología de Cristo."
+    },
+    {
+      "passages": ["11:29-30"],
+      "reason": "La señal de Jonás ya está en jonah-vientre-del-pez."
+    },
+    {
+      "passages": ["17:28-30"],
+      "reason": "Sodoma en los días de Lot: ejemplo de juicio, sin tipo explícito."
+    },
+    {
+      "passages": ["19:29-38"],
+      "reason": "Entrada en Jerusalén sobre el pollino (Zac 9:9), ya en zech-rey-humilde-asno."
+    },
+    {
+      "passages": ["20:9-18"],
+      "reason": "Parábola de la viña de Isaías 5: profecía de juicio, no tipología."
+    },
+    {
+      "passages": ["20:37"],
+      "reason": "Éxodo 3:6 usado como argumento sobre la resurrección; no es tipología."
+    },
+    {
+      "passages": ["22:7-15"],
+      "reason": "La Pascua como marco de la cena; la tipología del cordero está en exod-cordero-pascua."
+    },
+    {
+      "passages": ["22:37"],
+      "reason": "Cita de Isaías 53:12 que cumple la profecía sobre el siervo; no es tipología."
+    },
+    {
+      "passages": ["23:45"],
+      "reason": "El velo rasgado ya está en exod-velo."
+    },
+    {
+      "passages": ["24:27"],
+      "reason": "Jesús explica a los discípulos lo que de él decían Moisés y los profetas: afirmación general, cuyas figuras concretas se tratan aparte."
+    },
+    {
+      "passages": ["11:31"],
+      "reason": "La reina del Sur y Salomón ya se tratan en matt-salomon-mayor."
+    },
+    {
+      "passages": ["22:20"],
+      "reason": "La copa del nuevo pacto es la misma tipología de la sangre del pacto, ya tratada en matt-sangre-pacto."
+    },
+    {
+      "passages": ["1:46-55"],
+      "reason": "El cántico de María sigue la forma del cántico de Ana, ya en 1sam-cantico-ana. Es paralelismo literario, no tipología de Cristo."
+    },
+    {
+      "passages": ["3:22"],
+      "reason": "La paloma sobre Jesús ya se trata en matt-paloma-espiritu."
+    },
+    {
+      "passages": ["11:50-51"],
+      "reason": "La sangre de Abel ya se trata en matt-abel-justo."
+    },
+    {
+      "passages": ["4:18-19"],
+      "reason": "Cita de Isaías 61 que cumple la profecía; no es tipología."
+    },
+    {
+      "passages": ["2:24"],
+      "reason": "Lucas cita la ley de la purificación (Lev 12:8). Es cumplimiento de la ley, no tipología clara."
+    },
+    {
+      "passages": ["17:26-27"],
+      "reason": "Los días de Noé son una comparación del juicio, no una tipología clara."
+    },
+    {
+      "passages": ["20:17-18"],
+      "reason": "La piedra desechada ya está en ps-piedra-angular e isa-piedra-angular."
+    },
+    {
+      "passages": ["4:25-27"],
+      "reason": "Elías con la viuda y Eliseo con Naamán ya están en 1kgs-viuda-sarepta y 2kgs-naaman."
+    },
+    {
+      "passages": ["1:17"],
+      "reason": "El espíritu de Elías (Mal 4:5-6) ya está en mal-elias-que-vendra."
+          },
+          {
+            "passages": ["9:30"],
+            "reason": "Moisés y Elías hablando de la partida: la transfiguración está en matt-transfiguracion y el éxodo en luke-exodo-jerusalen (9:31)."
+          },
+          {
+            "passages": ["6:5"],
+            "reason": "Señor del sábado: mismo dicho que matt-sabado-senor (Mt 12:8); se trata allí."
+    }
+  ]
+}

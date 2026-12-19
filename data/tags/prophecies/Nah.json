@@ -1,0 +1,32 @@
+{
+  "book": "Nah",
+  "prophecies": [
+    {
+      "id": "Nah-1-8",
+      "title": "La caída de Nínive",
+      "summary": "Dios acabará con Nínive como con una inundación: su ciudad será saqueada, su linaje cortado, sus ídolos destruidos y su ruina celebrada por todos.",
+      "passages": ["1:8-11", "1:14", "2:1", "2:3-13", "3:1-19"],
+      "status": "cumplida",
+      "tags": ["juicio_naciones"],
+      "note": "Nínive cayó en el 612 a. C. ante babilonios y medos, en parte por la crecida del río, y el imperio asirio desapareció poco después."
+    },
+    {
+      "id": "Nah-1-12",
+      "title": "Judá liberada del yugo asirio",
+      "summary": "Dios dejará de afligir a Judá y romperá el yugo asirio; el mensajero de buenas nuevas anunciará que el opresor no volverá a pasar.",
+      "passages": ["1:12-13", "1:15"],
+      "status": "cumplida",
+      "tags": ["juicio_naciones"],
+      "note": "Asiria no volvió a invadir Judá tras su caída. La imagen del mensajero reaparece en Isa 52:7 y Rom 10:15 aplicada al evangelio."
+    },
+    {
+      "id": "Nah-2-2",
+      "title": "Restauración del esplendor de Jacob",
+      "summary": "El Señor devolverá a Jacob su gloria, como la de Israel, aunque los destructores lo hayan devastado.",
+      "passages": ["2:2"],
+      "status": "no_cumplida",
+      "tags": ["restauracion_israel"],
+      "note": "La restauración plena del pueblo unido (Jacob e Israel) se entiende como futura."
+    }
+  ]
+}

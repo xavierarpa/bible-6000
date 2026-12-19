@@ -1,0 +1,159 @@
+{
+  "book": "2Chr",
+  "typologies": [
+    {
+      "id": "2chr-gloria-templo",
+      "title": "La nube y la gloria que llenan el templo",
+      "type": "Evento",
+      "passages": ["5:13-14"],
+      "antitype": "Cristo, en quien habita la plenitud de Dios y que es el verdadero templo (Jn 1:14; Jn 2:19-21)",
+      "note": "Explícito en el NT: Jesús habla de 'este templo' refiriéndose a su cuerpo (Jn 2:19-21). La lectura de Juan 1:14 ('habitó entre nosotros') como continuación de la presencia de la gloria es interpretación tradicional."
+    },
+    {
+      "id": "2chr-fuego-del-cielo",
+      "title": "El fuego que desciende del cielo sobre el altar",
+      "type": "Evento",
+      "passages": ["7:1-3"],
+      "antitype": "El Espíritu Santo que desciende como fuego sobre la iglesia en Pentecostés (Hch 2:3-4)",
+      "note": "Lectura tradicional, no declarada por el NT: el fuego celestial que consume el sacrificio y la gloria que llena el templo se comparan con las lenguas como de fuego en Pentecostés. Hch 2 no cita este pasaje."
+    },
+    {
+      "id": "2chr-humillarse-y-sanar",
+      "title": "El pueblo que se humilla, ora y busca el rostro de Dios",
+      "type": "Evento",
+      "passages": ["7:14"],
+      "antitype": "El pueblo de Dios que se humilla, ora y se aparta del pecado para recibir perdón y sanidad (1 Pe 5:5-6; Stg 4:6-10)",
+      "note": "Lectura tradicional y aplicación pastoral más que tipología explícita. Pedro y Santiago citan el principio de que Dios da gracia a los humildes, pero no citan este versículo."
+    },
+    {
+      "id": "2chr-templo-institucion",
+      "title": "El templo como institución de culto en Moriah",
+      "type": "Institución",
+      "passages": ["3:1"],
+      "antitype": "El templo verdadero: el cuerpo de Cristo y la comunidad de creyentes (Jn 2:19-21; 1 Cor 3:16)",
+      "note": "Salomón comienza a edificar la casa de Jehová en el monte Moriah. Lectura tradicional: Juan 2:19-21 identifica el templo con el cuerpo de Cristo."
+    },
+    {
+      "id": "2chr-jerusalen-escogida",
+      "title": "Jerusalén, la ciudad escogida para el nombre de Dios",
+      "type": "Lugar",
+      "passages": ["6:5-6"],
+      "antitype": "La Jerusalén celestial, ciudad del gran Rey (Ap 21:2-3; Heb 12:22)",
+      "note": "Dios declara que escogió Jerusalén para que su nombre esté allí. Es un anuncio de la ciudad santa del NT."
+    },
+    {
+      "id": "2chr-columnas-jaquin-boaz",
+      "title": "Las columnas Jaquín y Boaz",
+      "type": "Objeto",
+      "passages": ["3:17"],
+      "antitype": "La Iglesia, columna y baluarte de la verdad (1 Tim 3:15; Gal 2:9)",
+      "note": "Las dos columnas delante del templo llevan nombres que aluden a la firmeza de Dios. Lectura tradicional."
+    },
+    {
+      "id": "2chr-altar-bronce",
+      "title": "El altar de bronce para los holocaustos",
+      "type": "Objeto",
+      "passages": ["4:1"],
+      "antitype": "Cristo, el altar sobre el que se ofrece el sacrificio perfecto (Heb 13:10)",
+      "note": "Salomón hace un altar de bronce de veinte codos donde se consumen los holocaustos. Lectura tradicional."
+    },
+    {
+      "id": "2chr-arca-propiciatorio",
+      "title": "El arca bajo las alas de los querubines",
+      "type": "Objeto",
+      "passages": ["5:7-8"],
+      "antitype": "Cristo, el propiciatorio donde Dios se encuentra con el pecador (Rom 3:25; Heb 9:4-5)",
+      "note": "El arca se coloca en el lugar santísimo bajo las alas de los querubines. Heb 9:5 llama propiciatorio a la cubierta del arca."
+    },
+    {
+      "id": "2chr-pascua-ezequias",
+      "title": "La Pascua restaurada por Ezequías",
+      "type": "Institución",
+      "passages": ["30:15-20"],
+      "antitype": "Cristo, nuestra Pascua sacrificada (1 Cor 5:7; Jn 1:29)",
+      "note": "Los sacerdotes sacrifican el cordero pascual y el rey intercede por los que no estaban limpios, y Dios los sana (30:18-20). Lectura tradicional."
+    },
+    {
+      "id": "2chr-reposo-tierra-exilio",
+      "title": "El exilio y los sábados de la tierra",
+      "type": "Evento",
+      "passages": ["36:20-21"],
+      "antitype": "El reposo que Dios da a su pueblo, cumplido en Cristo (Heb 4:9-10)",
+      "note": "El exilio cumple los sábados que la tierra no había guardado (Lv 26:34-35). Lectura tradicional: el descanso de la tierra apunta al reposo definitivo de Dios."
+    },
+    {
+      "id": "2chr-josafat-batalla-alabanza",
+      "title": "La batalla que es de Dios, ganada con cánticos de alabanza",
+      "type": "Evento",
+      "passages": ["20:15-22"],
+      "antitype": "La victoria del Señor sobre sus enemigos, alcanzada sin combate humano y celebrada por su pueblo (Col 2:15; Ef 5:19-20)",
+      "note": "Jahaziel anuncia que la batalla no es de Judá sino de Dios (20:15). Los cantores van delante del ejército, y al comenzar la alabanza el Señor pone emboscadas contra los enemigos, que se destruyen entre sí (20:21-23). Lectura tradicional: la victoria obtenida por el Señor en la que el pueblo solo canta anticipa la victoria de Cristo sobre los poderes (Col 2:15). El NT no cita este pasaje."
+    },
+    {
+      "id": "2chr-joas-nino-escondido",
+      "title": "El niño real escondido de la matanza y restaurado al trono",
+      "type": "Persona",
+      "passages": ["22:10-12", "23:11"],
+      "antitype": "Cristo, preservado de la matanza del linaje real y reconocido como Rey legítimo (Mt 2:13-16; Ap 12:5)",
+      "note": "Atalía destruye a toda la descendencia real, pero Josaba esconde a Joás en la casa de Dios durante seis años (22:11-12). Después Joyadá lo presenta, lo corona, le da el Testimonio y lo unge como rey (23:11). Lectura tradicional: el niño preservado de la matanza del linaje real anticipa a Cristo, que escapa de Herodes. Mateo no aplica este pasaje a Joás."
+    },
+    {
+      "id": "2chr-zacarias-martir",
+      "title": "Zacarías, profeta apedreado en el atrio del templo",
+      "type": "Persona",
+      "passages": ["24:20-22"],
+      "antitype": "Cristo, enviado a su pueblo y rechazado, cuya sangre pide cuentas a la generación (Mt 23:35; Lc 11:51)",
+      "note": "Zacarías hijo de Joyadá reprende al pueblo por abandonar al Señor. El rey Joás ordena apedrearlo en el atrio de la casa de Jehová, y él pide que el Señor lo vea y lo juzgue (24:20-22). Jesús menciona la sangre de Zacarías como la de un mártir del AT (Mt 23:35; Lc 11:51). Que Mateo se refiera a este Zacarías, y no a Zacarías el profeta, es identificación tradicional."
+    },
+    {
+      "id": "2chr-monte-moriah",
+      "title": "El monte Moriah, lugar donde Dios provee el sacrificio",
+      "type": "Lugar",
+      "passages": ["3:1"],
+      "antitype": "El Gólgota, lugar del sacrificio del Hijo de Dios (Jn 19:17; Heb 11:17-19)",
+      "note": "Salomón comienza a edificar la casa de Jehová en el monte Moriah, donde el Señor se había aparecido a David. Gn 22:2 sitúa en esa tierra el sacrificio de Isaac, y la tradición cristiana identifica Moriah con el lugar de la cruz. El NT no lo afirma; la lectura es geográfico-tradicional."
+          },
+          {
+            "id": "2chr-reina-sheba-sabiduria",
+            "title": "Salomón, rey cuya sabiduría atrae a las naciones",
+            "type": "Persona",
+            "passages": ["9:1-12", "9:22-23"],
+            "antitype": "Cristo, mayor que Salomón, en quien están escondidos los tesoros de la sabiduría (Mt 12:42; Col 2:3)",
+            "note": "La reina de Sabá viene a Jerusalén a probar a Salomón, reconoce su sabiduría y le trae regalos (9:1-12), y los reyes de la tierra buscan oírle (9:23). Jesús alude a la reina del sur que vino a oír la sabiduría de Salomón y dice que aquí hay alguien mayor (Mt 12:42). La lectura tipológica parte de esa alusión; el NT no cita 2 Crónicas 9."
+          },
+          {
+            "id": "2chr-micaias-ovejas-sin-pastor",
+            "title": "Israel disperso como ovejas sin pastor",
+            "type": "Persona",
+            "passages": ["18:16"],
+            "antitype": "Cristo, el Buen Pastor que se compadece de las ovejas sin pastor (Mt 9:36; Mc 6:34)",
+            "note": "Micaías ve a Israel disperso por los montes como ovejas sin pastor (18:16; cf. 1 R 22:17). Mateo 9:36 y Marcos 6:34 usan la misma imagen para describir la compasión de Jesús por la multitud. El paralelo verbal es explícito en el NT; la aplicación a Cristo como pastor es lectura del NT."
+          },
+          {
+            "id": "2chr-expiacion-por-israel",
+            "title": "El sacrificio por el pecado que el rey ofrece por todo Israel",
+            "type": "Institución",
+            "passages": ["29:21-24"],
+            "antitype": "Cristo, el sacrificio por el pecado de todo el pueblo, ofrecido una vez para siempre (1 Jn 2:2; Heb 10:10)",
+            "note": "Ezequías ofrece becerros, carneros, corderos y machos cabríos como ofrenda por el pecado por el reino, el santuario y Judá, y los sacerdotes hacen expiación por todo Israel (29:24). Lectura tradicional: el NT no cita este pasaje; la expiación por todo el pueblo se aplica a Cristo."
+    }
+  ],
+  "excluded": [
+    {
+      "passages": ["6:18"],
+      "reason": "Es una pregunta teológica de Salomón sobre si Dios habitará con el hombre; no establece una correspondencia tipológica."
+    },
+    {
+      "passages": ["36:22-23"],
+      "reason": "Es un decreto de Ciro registrado como historia de la restauración; no es una tipología."
+    },
+    {
+      "passages": ["10:1-20:14", "20:23-22:9", "23:1-10", "23:12-24:19", "24:23-28:27"],
+      "reason": "Historia de los reyes de Judá con sus reformas y apostasías; las figuras relevantes ya se toman en otros pasajes."
+    },
+    {
+      "passages": ["34:1-35:27"],
+      "reason": "Reforma de Josías y celebración de la Pascua; es narrativa histórica y la lectura tipológica no es explícita."
+    }
+  ]
+}
