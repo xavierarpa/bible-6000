@@ -47,6 +47,17 @@ npm test               # pruebas con vitest
 npm run typecheck      # comprobación de tipos
 ```
 
+## Aplicación de escritorio (Tauri)
+
+Requiere Rust (`rustup`) y las herramientas de C++ de Visual Studio en Windows. Los datos deben estar generados antes (`npm run build:data`).
+
+```bash
+npm run desktop:dev    # abre la app en modo desarrollo
+npm run desktop:build  # genera el instalador en src-tauri/target/release/bundle/
+```
+
+La app incluye un runtime de Node que sirve la interfaz y la API en un puerto local libre; se cierra al cerrar la ventana.
+
 ## Estructura
 
 ```

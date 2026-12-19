@@ -7,7 +7,7 @@ import { BOOKS } from './core/canon.js';
 import { expandPassage, loadProphecies } from './prophecies.js';
 import { loadTypologies } from './typologies.js';
 
-const ROOT = process.cwd();
+const ROOT = process.env.BIBLE_ROOT ?? process.cwd();
 const DATA = join(ROOT, 'data', 'generated');
 const WEB = join(ROOT, 'web');
 const PORT = Number(process.env.PORT ?? 3000);
