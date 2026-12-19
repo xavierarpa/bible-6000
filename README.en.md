@@ -2,15 +2,22 @@
 
 [🇪🇸 Español](./README.md) · 🇬🇧 English
 
-A TypeScript project that organizes the Bible into data you can query from code (books, chapters, verses, words, cross-references and thematic tags) and displays it in a static web app served locally. The interface is available in Spanish and English.
+A Bible for studying, searching and connecting verses, made for the new generations. Works without internet.
 
-## What it includes
+## Download it on your computer (Windows)
 
-- **Reading:** books, chapters and verses, with the number of cross-references for each verse.
-- **Word search:** search for words in the text, select several words at once, and filter by books, chapters or verses.
-- **Prophecies, christophanies, typologies:** curated lists with their reference texts.
-- **Timeline** and **hermeneutics** as study pages.
-- **Cross-references:** a map of connections between books, based on OpenBible data.
+1. Go to the [Releases](https://github.com/xavierarpa/bible-6000/releases) page.
+2. Download the `.msi` file.
+3. Open it and follow the installer steps.
+4. Open **Biblia 6000** from the Start menu.
+
+## What can you do?
+
+- **Read** books, chapters and verses, with the number of cross-references for each verse.
+- **Search words** in the text, pick several at once, and filter by books, chapters or verses.
+- **Explore prophecies, christophanies and typologies**, with their reference texts.
+- **See the timeline** and read hermeneutics pages for study.
+- **Discover connections** between books with the cross-references map.
 
 ## Editions
 
@@ -21,18 +28,22 @@ A TypeScript project that organizes the Bible into data you can query from code 
 
 Edition labels show the language in parentheses, for example `BSB (EN)` or `RV1909 (ES)`.
 
-## Requirements
+## For developers
+
+This section is for those who want to build, modify or regenerate the data. If you only want to use the app, you don't need anything below.
+
+### Requirements
 
 - Node.js 20 or later
 - npm
 
-## Installation
+### Installation
 
 ```bash
 npm install
 ```
 
-## Usage
+### Usage in the browser
 
 Start the local server (http://127.0.0.1:3000):
 
@@ -49,7 +60,7 @@ npm test               # tests with vitest
 npm run typecheck      # type checking
 ```
 
-## Desktop app (Tauri)
+### Building the desktop app (Tauri)
 
 On Windows this requires Rust (`rustup`) and the Visual Studio C++ tools. Data must be generated first (`npm run build:data`).
 
@@ -60,7 +71,7 @@ npm run desktop:build  # builds the installer in src-tauri/target/release/bundle
 
 The app bundles a Node runtime that serves the interface and API on a free local port, and shuts down when the window closes.
 
-## Structure
+### Project structure
 
 ```
 src/            TypeScript code: Bible core, data generation and server (serve.ts)

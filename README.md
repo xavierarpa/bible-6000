@@ -2,15 +2,22 @@
 
 🇪🇸 Español · [🇬🇧 English](./README.en.md)
 
-Proyecto en TypeScript que organiza la Biblia en datos consultables por código (libros, capítulos, versículos, palabras, referencias cruzadas y etiquetas temáticas) y los muestra en una web estática servida localmente. La interfaz está disponible en español e inglés.
+Una Biblia para estudiar, buscar y conectar versículos, pensada para las nuevas generaciones. Funciona sin internet.
 
-## Qué incluye
+## Descárgala en tu computadora (Windows)
 
-- **Lectura:** libros, capítulos y versículos, con el número de referencias cruzadas de cada versículo.
-- **Busca palabras:** búsqueda de palabras en el texto, selección de varias palabras a la vez y filtro por libros, capítulos o versículos.
-- **Profecías, cristofanías, tipologías:** listados curados con sus textos de referencia.
-- **Línea de tiempo** y **hermenéutica** como páginas de estudio.
-- **Referencias cruzadas:** mapa de conexiones entre libros, a partir de datos de OpenBible.
+1. Ve a la página de [Releases](https://github.com/xavierarpa/bible-6000/releases).
+2. Descarga el archivo `.msi`.
+3. Ábrelo y sigue los pasos del instalador.
+4. Abre **Biblia 6000** desde el menú inicio.
+
+## ¿Qué puedes hacer?
+
+- **Leer** libros, capítulos y versículos, con el número de referencias cruzadas de cada versículo.
+- **Buscar palabras** en el texto, elegir varias a la vez y filtrar por libros, capítulos o versículos.
+- **Explorar profecías, cristofanías y tipologías**, con sus textos de referencia.
+- **Ver la línea de tiempo** y leer páginas de hermenéutica para estudiar.
+- **Descubrir conexiones** entre libros con el mapa de referencias cruzadas.
 
 ## Ediciones
 
@@ -21,18 +28,22 @@ Proyecto en TypeScript que organiza la Biblia en datos consultables por código 
 
 Las etiquetas de edición se muestran con el idioma entre paréntesis, por ejemplo `BSB (EN)` o `RV1909 (ES)`.
 
-## Requisitos
+## Para programadores
+
+Esta sección es para quienes quieren compilar, modificar o regenerar los datos. Si solo quieres usar la app, no necesitas nada de lo que sigue.
+
+### Requisitos
 
 - Node.js 20 o superior
 - npm
 
-## Instalación
+### Instalación
 
 ```bash
 npm install
 ```
 
-## Uso
+### Uso en el navegador
 
 Arrancar el servidor local (http://127.0.0.1:3000):
 
@@ -49,7 +60,7 @@ npm test               # pruebas con vitest
 npm run typecheck      # comprobación de tipos
 ```
 
-## Aplicación de escritorio (Tauri)
+### Compilar la aplicación de escritorio (Tauri)
 
 Requiere Rust (`rustup`) y las herramientas de C++ de Visual Studio en Windows. Los datos deben estar generados antes (`npm run build:data`).
 
@@ -60,7 +71,7 @@ npm run desktop:build  # genera el instalador en src-tauri/target/release/bundle
 
 La app incluye un runtime de Node que sirve la interfaz y la API en un puerto local libre; se cierra al cerrar la ventana.
 
-## Estructura
+### Estructura del proyecto
 
 ```
 src/            código TypeScript: núcleo bíblico, generación de datos y servidor (serve.ts)
