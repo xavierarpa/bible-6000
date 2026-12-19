@@ -1,6 +1,7 @@
 [package]
 name = "biblia-6000"
 version = "0.1.0"
+license = "MIT"
 description = "Biblia 6000: la Biblia del milenio para las nuevas generaciones"
 edition = "2021"
 

@@ -1,5 +1,7 @@
 # Biblia 6000
 
+🇪🇸 Español · [🇬🇧 English](./README.en.md)
+
 Proyecto en TypeScript que organiza la Biblia en datos consultables por código (libros, capítulos, versículos, palabras, referencias cruzadas y etiquetas temáticas) y los muestra en una web estática servida localmente. La interfaz está disponible en español e inglés.
 
 ## Qué incluye
@@ -78,4 +80,4 @@ Los datos curados en español son la fuente. Las traducciones al inglés están 
 
 ## Licencia del código
 
-Pendiente de definir por el autor.
+El código está bajo la [licencia MIT](./LICENSE). Los textos bíblicos y los datos de terceros conservan sus propias licencias, indicadas arriba.
